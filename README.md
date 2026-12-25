@@ -1,6 +1,6 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-25 05:33 UTC · 2026-12-24 21:33 PST
+> **Status** · 2026-12-25 05:47 UTC · 2026-12-24 21:47 PST
 >
 > | | |
 > |---|---|
@@ -12,7 +12,7 @@
 > | **Memory** | 3.7 GB at most. Limit: none set |
 > | **Disk** | 11.2 GB. Limit: none set |
 > | **Codex** | **$43.92** at published prices, for 27.6 million tokens (26.6 million read again from cache). Limit: none set.<br>AI working time by reasoning level: medium (gpt-6-astra) 1.29 h · ultra (gpt-6-astra) 0.06 h · low (gpt-5.6-luna) 0.02 h.<br>Account limits used now: not recorded |
-> | **Claude** | **$1.85** at published prices, for 1.7 million tokens (1.6 million read again from cache). Limit: none set.<br>AI working time by reasoning level: xhigh (claude-opus-5-6) 0.06 h.<br>Account limits used now: 5-hour 14% · weekly 0% (whole account, read 2026-12-25 05:32 UTC) |
+> | **Claude** | **$2.00** at published prices, for 2.1 million tokens (2.0 million read again from cache). Limit: none set.<br>AI working time by reasoning level: xhigh (claude-opus-5-6) 0.07 h.<br>Account limits used now: 5-hour 16% · weekly 1% (whole account, read 2026-12-25 05:47 UTC) |
 >
 > **Questions that need the investigator**
 >
