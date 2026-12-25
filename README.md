@@ -1,22 +1,22 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-25 19:50 UTC · 2026-12-25 11:50 PST
+> **Status** · 2026-12-25 20:00 UTC · 2026-12-25 12:00 PST
 >
 > | | |
 > |---|---|
 > | **Done** | **Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. **Version 2** (Claude, since December 24, 2026): the data set of the 2006 paper was recovered from its Figure 1 (266 of 270 seismograms named, 264 downloaded), the processing was matched to five published seismograms, and the original earthquakes were imaged again. |
-> | **Running** | Large download: 38,093 of 66,700 earthquake-station pairs asked for, 31,027 received, about 2 h left; 9 other programs of this project |
+> | **Running** | Large download: 39,940 of 66,700 earthquake-station pairs asked for, 32,208 received, about 2 h left; 1 other program of this project |
 > | **Next** | Images of the paper's region with all stations, then of the new regions around the Pacific. Then the other figures, the data supplements, the report, and new pages that replace those of version 1. |
 > | **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about 20 minutes the first time. Version 2: not measured yet. |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $57.08 | $200 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 100.8 million, of which 97.3 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 2.05 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 23% · weekly 5% (whole account, read 2026-12-25 19:50 UTC) | |
-> | **CPUs in use now** | | 24.9 by this project, 30.3 by all of the user's programs | 48 for all of the user's programs |
-> | **CPU time** of finished runs | 2.0 CPU-hours | 14.7 CPU-hours | |
+> | **AI cost** at published prices | $43.92 | $60.48 | $200 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 106.2 million, of which 102.5 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 2.24 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 50% · weekly 9% (whole account, read 2026-12-25 19:59 UTC) | |
+> | **CPUs in use now** | | 0.0 by this project, 1.1 by all of the user's programs | 48 for all of the user's programs |
+> | **CPU time** of finished runs | 2.0 CPU-hours | 17.2 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 21.1 GB | 100 GB for all of the user's programs |
 > | **Disk** | 11.2 GB | 2.1 GB | 60 GB |
 >
