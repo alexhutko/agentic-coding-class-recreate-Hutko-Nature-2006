@@ -32,15 +32,18 @@ RUNS = PROJECT / "github_copy/logs/runs.csv"          # runs of version 2
 NEW_FOLDERS = ("raw", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
 
 DONE = ("**Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. "
-        "**Version 2** (Claude, since December 24, 2026): the earthquakes and stations of the 2006 paper were read "
-        "from its Figure 1, 262 of the 266 seismograms that could be named were downloaded, and the processing was "
-        "adjusted until it matched five published wiggles.")
-RUNNING = "Version 2: imaging the original data set again"
-NEXT = ("A review of old and new record sections by the investigator, "
-        "before the large download: earthquakes worldwide, and all of USArray's path across the United States.")
+        "**Version 2** (Claude, since December 24, 2026): the data set of the 2006 paper was recovered from its "
+        "Figure 1 (266 of 270 seismograms named, 264 downloaded), the processing was matched to five published "
+        "seismograms, and the original earthquakes were imaged again.")
+RUNNING = "Nothing. A sample of old and new figures and a written summary are with the investigator for review"
+NEXT = ("After the review, the large download: about 66,700 earthquake-station pairs from 293 earthquakes around "
+        "the Pacific, recorded by all of USArray (about 13 hours). Then the images of the same region and of the new ones.")
 QUESTIONS = [
+    "**Start the large download with the processing shown in the review sample?** Recommended: yes.",
     "**Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. "
     "Suggested for version 2: 48 CPUs, 100 GB memory, 60 GB disk, $200 for Claude.",
+    "**May two panels of Figure 2a of the 2006 paper be shown on these pages, next to the new ones?** "
+    "Nature Publishing Group holds the copyright. Without permission, only the new images will be shown.",
 ]
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.
