@@ -3,6 +3,9 @@
   python3 scripts/status.py            write the two pages
   python3 scripts/status.py --publish  write them, then commit and push them,
                                        unless nothing else changed for a day
+  python3 scripts/status.py --start    do that every ten minutes, at the lowest priority,
+                                       until the computer restarts
+  python3 scripts/status.py --stop     end the ten-minute refresh
 
 No AI is used. The numbers come from records on the project's own computer:
   version 1   logs/version1-use.json, a fixed record of what Codex and its runs used in October 2026
@@ -29,22 +32,19 @@ HOME = Path.home()
 # Readings of the Claude account limits, saved on this computer by the rupture imaging project.
 CLAUDE_LIMITS = HOME / "DATA/RUPTURE_IMAGING/.status/claude-limits.tsv"
 RUNS = PROJECT / "github_copy/logs/runs.csv"          # runs of version 2
+PROGRESS = PROJECT / "raw/waves/progress.json"         # written by the download program
+TIMER = "hutko2006-status"
+SLICE = "hutko2006.slice"                             # Linux adds up the CPU time of all jobs in it
 NEW_FOLDERS = ("raw", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
 
 DONE = ("**Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. "
         "**Version 2** (Claude, since December 24, 2026): the data set of the 2006 paper was recovered from its "
         "Figure 1 (266 of 270 seismograms named, 264 downloaded), the processing was matched to five published "
         "seismograms, and the original earthquakes were imaged again.")
-RUNNING = "Nothing. A sample of old and new figures and a written summary are with the investigator for review"
-NEXT = ("After the review, the large download: about 66,700 earthquake-station pairs from 293 earthquakes around "
-        "the Pacific, recorded by all of USArray (about 13 hours). Then the images of the same region and of the new ones.")
-QUESTIONS = [
-    "**Start the large download with the processing shown in the review sample?** Recommended: yes.",
-    "**Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. "
-    "Suggested for version 2: 48 CPUs, 100 GB memory, 60 GB disk, $200 for Claude.",
-    "**May two panels of Figure 2a of the 2006 paper be shown on these pages, next to the new ones?** "
-    "Nature Publishing Group holds the copyright. Without permission, only the new images will be shown.",
-]
+RUNNING = "Writing the new pages"
+NEXT = ("Images of the paper's region with all stations, then of the new regions around the Pacific. "
+        "Then the other figures, the data supplements, the report, and new pages that replace those of version 1.")
+QUESTIONS = []
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.
 # OpenAI: developers.openai.com/api/docs/pricing, read December 24, 2026.
@@ -193,17 +193,37 @@ def caps():
     return {key.strip(): value.strip() for key, value in pairs}
 
 
-def running_programs():
-    """How many of this project's calculations run now."""
-    count = 0
+def running_now(now):
+    """What runs now: the progress of the download, and how many other calculations of this project."""
+    parts, count = [], 0
+    if PROGRESS.is_file():
+        p = json.loads(PROGRESS.read_text())
+        if now - p["updated"] < 1200:
+            waiting = p["states"].get("never asked", 0)
+            parts.append(f"Large download: {p['wanted'] - waiting:,} of {p['wanted']:,} earthquake-station pairs asked for, "
+                         f"{p['states'].get('received', 0):,} received, about {p['hours_left']:.0f} h left")
     for process in Path("/proc").glob("[0-9]*"):
         try:
-            command = (process / "cmdline").read_bytes().replace(b"\0", b" ").decode(errors="replace")
-            if ("scripts/" in command or "programs/" in command) and "status.py" not in command and in_project(os.readlink(process / "cwd")):
+            words = (process / "cmdline").read_bytes().decode(errors="replace").split("\0")
+            programs = [w for w in words if w.endswith(".py") and " " not in w and Path(w).parent.name in ("scripts", "programs", "work")]
+            if programs and Path(programs[0]).name not in ("status.py", "measure.py", "download.py") and in_project(os.readlink(process / "cwd")):
                 count += 1
         except OSError:
             continue                       # it ended, or belongs to another user
-    return count
+    if count:
+        parts.append(f"{count} other program{'s' * (count > 1)} of this project")
+    return "; ".join(parts) or RUNNING
+
+
+def cpus_now():
+    """CPUs in use now, measured over two seconds: by this project, and by all programs of the user."""
+    user = Path(f"/sys/fs/cgroup/user.slice/user-{os.getuid()}.slice")
+    groups = user / f"user@{os.getuid()}.service" / SLICE / "cpu.stat", user / "cpu.stat"
+    def used():
+        return [int(g.read_text().split()[1]) / 1e6 if g.is_file() else 0.0 for g in groups]
+    first, start = used(), time.time()
+    time.sleep(2)
+    return [(b - a) / (time.time() - start) for a, b in zip(first, used())]
 
 
 def ai_cells(use):
@@ -250,24 +270,26 @@ def block(now):
     claude = claude_use()
     cpu, memory = new_computing()
     disk = sum(disk_gb(PROJECT / name) for name in NEW_FOLDERS)
-    programs = running_programs()
+    here, everywhere = cpus_now()
     a, b = ai_cells(one), ai_cells(claude)
     rows = [
         f"**Status** · {utc(now)} · {local(now)}", "",
         "| | |", "|---|---|",
         f"| **Done** | {DONE} |",
-        f"| **Running** | {RUNNING if not programs else f'{programs} programs of this project'} |",
+        f"| **Running** | {running_now(now)} |",
         f"| **Next** | {NEXT} |",
         "| **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about "
         "20 minutes the first time. Version 2: not measured yet. |", "",
         "| Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |", "|---|---|---|---|",
-        f"| **AI cost** at published prices | {a[0]} | {b[0]} | {cap('AI_USD', '$')} for each AI |",
+        f"| **AI cost** at published prices | {a[0]} | {b[0]} | {cap('AI_USD', '$')} for Claude |",
         f"| **AI tokens** | {a[1]} | {b[1]} | |",
         f"| **AI working time** by reasoning level | {a[2]} | {b[2]} | |",
         f"| **AI account limits** used now | not recorded | {claude_limits()} | |",
-        f"| **CPU** | {one['cpu_hours']:.1f} CPU-hours | {cpu:.1f} CPU-hours | {cap('CPUS')} |",
-        f"| **Memory**, largest | {one['memory_gb']:.1f} GB | {memory:.1f} GB | {cap('RAM_GB')} |",
-        f"| **Disk** | {one['disk_gb']:.1f} GB | {disk:.1f} GB | {cap('DISK_GB')} |",
+        f"| **CPUs in use now** | | {here:.1f} by this project, {everywhere:.1f} by all of the user's programs | "
+        f"{cap('CPUS')} for all of the user's programs |",
+        f"| **CPU time** of finished runs | {one['cpu_hours']:.1f} CPU-hours | {cpu:.1f} CPU-hours | |",
+        f"| **Memory**, largest | {one['memory_gb']:.1f} GB | {memory:.1f} GB | {cap('RAM_GB')} GB for all of the user's programs |",
+        f"| **Disk** | {one['disk_gb']:.1f} GB | {disk:.1f} GB | {cap('DISK_GB')} GB |",
     ]
     rows += ["", "**Questions that need the investigator**", ""] if QUESTIONS else \
             ["", "**Questions that need the investigator:** none"]
@@ -363,6 +385,27 @@ def quiet(now, last_ai):
     return now - max(float(other or 0), last_ai) > 86400
 
 
+def update():
+    """Take over what was changed on GitHub, for example new numbers in USAGE_CAP.txt."""
+    git("fetch", "origin", "main")
+    if git("rev-list", "--count", "HEAD..FETCH_HEAD").strip() != "0":
+        git("checkout", "--", "STATUS.md")
+        if without_status(git("show", "HEAD:README.md")) == without_status((REPO / "README.md").read_text()):
+            git("checkout", "--", "README.md")
+        git("rebase", "FETCH_HEAD")
+
+
+def timer(start):
+    """Start or stop the ten-minute refresh. Linux keeps the time, so nothing of this project has to stay open."""
+    subprocess.run(["systemctl", "--user", "stop", f"{TIMER}.timer"], stderr=subprocess.DEVNULL)
+    if start:
+        log = PROJECT / "logs/status.log"
+        subprocess.run(["systemd-run", "--user", "--quiet", f"--unit={TIMER}", "--on-calendar=*:0/10", "--nice=19", f"--slice={SLICE}",
+                        f"--property=StandardOutput=append:{log}", f"--property=StandardError=append:{log}",
+                        f"--working-directory={REPO}", sys.executable, str(Path(__file__).resolve()), "--publish"], check=True)
+    print("Ten-minute refresh", "started" if start else "stopped")
+
+
 def publish():
     """Commit and push only the status pages, never text of the README that someone is still editing."""
     if without_status(git("show", "HEAD:README.md")) != without_status((REPO / "README.md").read_text()):
@@ -376,6 +419,10 @@ if __name__ == "__main__":
     start = time.time()
     if "--freeze-version1" in sys.argv[1:]:
         sys.exit(freeze_version1())
+    if "--start" in sys.argv[1:] or "--stop" in sys.argv[1:]:
+        sys.exit(timer("--start" in sys.argv[1:]))
+    if "--publish" in sys.argv[1:]:
+        update()
     status, newest_ai = block(start)
     if "--publish" in sys.argv[1:] and quiet(start, newest_ai):
         sys.exit("Nothing else changed for a day: status left as it is")

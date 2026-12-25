@@ -1,7 +1,9 @@
-# Limits for this project. Edit the numbers in place. Blank = no limit set.
-# The computer is shared: at least 20% of it stays free, whatever is written here.
-# AI_USD covers each AI (Codex, Claude) separately. GB is decimal.
-CPUS=
-RAM_GB=
-DISK_GB=
-AI_USD=
+# Limits for this project, set by the investigator on December 25, 2026. Edit the numbers in place.
+# Blank = no limit. They are read before every job and again every ten seconds while it runs.
+# CPUS and RAM_GB count all programs of the user, in every project. If 47 CPUs are busy in other
+# projects, this one gets 1. At least 20% of the computer stays free, whatever is written here.
+# DISK_GB and AI_USD count this project only. AI_USD is for Claude (version 2). GB is decimal.
+CPUS=48
+RAM_GB=100
+DISK_GB=60
+AI_USD=200
