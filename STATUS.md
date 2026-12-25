@@ -1,30 +1,27 @@
 # Status: remaking Hutko et al. (2006)
 
 > [!NOTE]
-> **Status** · 2026-12-25 08:25 UTC · 2026-12-25 00:25 PST
+> **Status** · 2026-12-25 18:39 UTC · 2026-12-25 10:39 PST
 >
 > | | |
 > |---|---|
 > | **Done** | **Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. **Version 2** (Claude, since December 24, 2026): the data set of the 2006 paper was recovered from its Figure 1 (266 of 270 seismograms named, 264 downloaded), the processing was matched to five published seismograms, and the original earthquakes were imaged again. |
-> | **Running** | Nothing. A sample of old and new figures and a written summary are with the investigator for review |
-> | **Next** | After the review, the large download: about 66,700 earthquake-station pairs from 293 earthquakes around the Pacific, recorded by all of USArray (about 13 hours). Then the images of the same region and of the new ones. |
+> | **Running** | Large download: 5,499 of 66,700 earthquake-station pairs asked for, 4,408 received, about 2 h left |
+> | **Next** | Images of the paper's region with all stations, then of the new regions around the Pacific. Then the other figures, the data supplements, the report, and new pages that replace those of version 1. |
 > | **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about 20 minutes the first time. Version 2: not measured yet. |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $34.81 | none set for each AI |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 61.3 million, of which 59.2 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 1.15 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 15% · weekly 2% (whole account, read 2026-12-25 08:25 UTC) | |
-> | **CPU** | 2.0 CPU-hours | 1.9 CPU-hours | none set |
-> | **Memory**, largest | 3.7 GB | 18.6 GB | none set |
-> | **Disk** | 11.2 GB | 0.2 GB | none set |
+> | **AI cost** at published prices | $43.92 | $37.77 | $200 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 64.2 million, of which 61.8 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 1.27 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 18% · weekly 4% (whole account, read 2026-12-25 18:38 UTC) | |
+> | **CPUs in use now** | | 0.1 by this project, 0.1 by all of the user's programs | 48 for all of the user's programs |
+> | **CPU time** of finished runs | 2.0 CPU-hours | 1.9 CPU-hours | |
+> | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
+> | **Disk** | 11.2 GB | 0.4 GB | 60 GB |
 >
-> **Questions that need the investigator**
->
-> 1. **Start the large download with the processing shown in the review sample?** Recommended: yes.
-> 2. **Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. Suggested for version 2: 48 CPUs, 100 GB memory, 60 GB disk, $200 for Claude.
-> 3. **May two panels of Figure 2a of the 2006 paper be shown on these pages, next to the new ones?** Nature Publishing Group holds the copyright. Without permission, only the new images will be shown.
+> **Questions that need the investigator:** none
 
 ## Version 1: does it show the published 100 km step?
 
