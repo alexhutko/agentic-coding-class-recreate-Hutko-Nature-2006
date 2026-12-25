@@ -1,4 +1,27 @@
-
+<!-- status start -->
+> [!NOTE]
+> **Status** · 2026-12-25 05:33 UTC · 2026-12-24 21:33 PST
+>
+> | | |
+> |---|---|
+> | **Done** | Program, 53-page report and three event supplements finished and published in October 2026. The last full run passed all 11 steps. |
+> | **Running** | Nothing |
+> | **Next** | No work is scheduled. The largest known gap is the correction for shear-wave splitting under each station: no table of values was found, so it is not applied. |
+> | **Time for a full run** | About 5 minutes for all 58 earthquakes with the records on disk. About 20 minutes the first time, with 6 minutes of downloading. |
+> | **CPU** | 2.0 CPU-hours used in all. Limit: none set |
+> | **Memory** | 3.7 GB at most. Limit: none set |
+> | **Disk** | 11.2 GB. Limit: none set |
+> | **Codex** | **$43.92** at published prices, for 27.6 million tokens (26.6 million read again from cache). Limit: none set.<br>AI working time by reasoning level: medium (gpt-6-astra) 1.29 h · ultra (gpt-6-astra) 0.06 h · low (gpt-5.6-luna) 0.02 h.<br>Account limits used now: not recorded |
+> | **Claude** | **$1.85** at published prices, for 1.7 million tokens (1.6 million read again from cache). Limit: none set.<br>AI working time by reasoning level: xhigh (claude-opus-5-6) 0.06 h.<br>Account limits used now: 5-hour 14% · weekly 0% (whole account, read 2026-12-25 05:32 UTC) |
+>
+> **Questions that need the investigator**
+>
+> 1. **Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. Suggested: 16 CPUs, 20 GB memory, 20 GB disk, $100 per AI.
+> 2. **Correct the [usage report](usage.pdf)?** It gives 0.69 million tokens and $0.8 to $12. It leaves out text that Codex read again from its cache. The Codex records give the numbers on this page. Suggested: yes.
+> 3. **Did the 2006 paper use 270 seismograms?** The project report says so, but the source was not found in the text of the paper or its supplement.
+>
+> [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)
+<!-- status end -->
 
 This is an independent Python reanalysis of Hutko et al. (2006),
 [Nature 441, 333–336](https://doi.org/10.1038/nature04757), including later USGS
@@ -200,4 +223,3 @@ https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2004JB003270 Shear velocity 
 Also dump out a document named usage.pdf where estimates of token usage are detailed, as well as rough estimates for cost in dollars, power usage in watts, GB of memory, number of CPU and/or GPU hours of your work.  Then estimate or document the actual usage on the local machine that the executable code will get run on.
 <br>
 Try to use miniconda or miniforge to keep things lightweight vs full anaconda, if possible.
-

@@ -1,0 +1,7 @@
+# Limits for this project. Edit the numbers in place. Blank = no limit set.
+# The computer is shared: at least 20% of it stays free, whatever is written here.
+# AI_USD covers each AI (Codex, Claude) separately. GB is decimal.
+CPUS=
+RAM_GB=
+DISK_GB=
+AI_USD=
