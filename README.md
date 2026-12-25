@@ -1,24 +1,27 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-25 05:47 UTC · 2026-12-24 21:47 PST
+> **Status** · 2026-12-25 06:38 UTC · 2026-12-24 22:38 PST
 >
 > | | |
 > |---|---|
-> | **Done** | Program, 53-page report and three event supplements finished and published in October 2026. The last full run passed all 11 steps. |
-> | **Running** | Nothing |
-> | **Next** | No work is scheduled. The largest known gap is the correction for shear-wave splitting under each station: no table of values was found, so it is not applied. |
-> | **Time for a full run** | About 5 minutes for all 58 earthquakes with the records on disk. About 20 minutes the first time, with 6 minutes of downloading. |
-> | **CPU** | 2.0 CPU-hours used in all. Limit: none set |
-> | **Memory** | 3.7 GB at most. Limit: none set |
-> | **Disk** | 11.2 GB. Limit: none set |
-> | **Codex** | **$43.92** at published prices, for 27.6 million tokens (26.6 million read again from cache). Limit: none set.<br>AI working time by reasoning level: medium (gpt-6-astra) 1.29 h · ultra (gpt-6-astra) 0.06 h · low (gpt-5.6-luna) 0.02 h.<br>Account limits used now: not recorded |
-> | **Claude** | **$2.00** at published prices, for 2.1 million tokens (2.0 million read again from cache). Limit: none set.<br>AI working time by reasoning level: xhigh (claude-opus-5-6) 0.07 h.<br>Account limits used now: 5-hour 16% · weekly 1% (whole account, read 2026-12-25 05:47 UTC) |
+> | **Done** | **Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. **Version 2** (Claude, since December 24, 2026): the earthquakes and stations of the 2006 paper were read from its Figure 1, 262 of the 266 seismograms that could be named were downloaded, and the processing was adjusted until it matched five published wiggles. |
+> | **Running** | Version 2: imaging the original data set again |
+> | **Next** | A review of old and new record sections by the investigator, before the large download: earthquakes worldwide, and all of USArray's path across the United States. |
+> | **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about 20 minutes the first time. Version 2: not measured yet. |
+>
+> | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
+> |---|---|---|---|
+> | **AI cost** at published prices | $43.92 | $12.08 | none set for each AI |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 22.5 million, of which 21.8 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | xhigh (claude-opus-5-6): 0.42 h<br>max (claude-opus-5-6): 0.07 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 29% · weekly 2% (whole account, read 2026-12-25 06:37 UTC) | |
+> | **CPU** | 2.0 CPU-hours | 0.7 CPU-hours | none set |
+> | **Memory**, largest | 3.7 GB | 0.0 GB | none set |
+> | **Disk** | 11.2 GB | 0.1 GB | none set |
 >
 > **Questions that need the investigator**
 >
-> 1. **Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. Suggested: 16 CPUs, 20 GB memory, 20 GB disk, $100 per AI.
-> 2. **Correct the [usage report](usage.pdf)?** It gives 0.69 million tokens and $0.8 to $12. It leaves out text that Codex read again from its cache. The Codex records give the numbers on this page. Suggested: yes.
-> 3. **Did the 2006 paper use 270 seismograms?** The project report says so, but the source was not found in the text of the paper or its supplement.
+> 1. **Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. Suggested for version 2: 48 CPUs, 100 GB memory, 60 GB disk, $200 for Claude.
 >
 > [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)
 <!-- status end -->
@@ -189,10 +192,8 @@ sensitivity tests are repeated for every dataset geometry. The final report has
 Every generated numerical panel remains a partial scientific reproduction; the
 implementation does not establish the published discontinuity step.
 
-GitHub publication was attempted but authentication was absent; no remote
-repository was created. After project-local GitHub authentication, run
-`bash scripts/publish.sh`. It first tries authorized SSH, then authenticated
-HTTPS without writing global Git configuration. `python scripts/package.py`
+The repository is now on GitHub.
+`python scripts/package.py`
 creates `deliverables.zip` with code, generated data, figures, and reports;
 raw MiniSEED and environment/cache directories are excluded as above.
 

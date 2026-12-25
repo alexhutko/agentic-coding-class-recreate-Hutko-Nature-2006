@@ -5,10 +5,11 @@
                                        unless nothing else changed for a day
 
 No AI is used. The numbers come from records on the project's own computer:
-  AI use      the session logs of Codex (~/.codex) and Claude Code (~/.claude),
-              counting only sessions started in the project folder
-  computing   logs/usage-summary.json, logs/run-*.json and the disk itself
-  results     report/panels.csv and data/comparison.json
+  version 1   logs/version1-use.json, a fixed record of what Codex and its runs used in October 2026
+              (python3 scripts/status.py --freeze-version1 made it from the Codex session logs)
+  version 2   the session logs of Claude Code (~/.claude), counting only sessions started in the
+              project folder; logs/runs.csv with the time and memory of every run; the disk itself
+  results     report/panels.csv and data/comparison.json of version 1
 Edit the texts below (DONE, RUNNING, NEXT, QUESTIONS) when the work changes.
 """
 from collections import defaultdict
@@ -27,20 +28,19 @@ PROJECT = REPO.parent            # also holds the raw records and Python program
 HOME = Path.home()
 # Readings of the Claude account limits, saved on this computer by the rupture imaging project.
 CLAUDE_LIMITS = HOME / "DATA/RUPTURE_IMAGING/.status/claude-limits.tsv"
+RUNS = PROJECT / "github_copy/logs/runs.csv"          # runs of version 2
+NEW_FOLDERS = ("raw", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
 
-DONE = ("Program, 53-page report and three event supplements finished and "
-        "published in October 2026. The last full run passed all 11 steps.")
-RUNNING = "Nothing"
-NEXT = ("No work is scheduled. The largest known gap is the correction for shear-wave "
-        "splitting under each station: no table of values was found, so it is not applied.")
+DONE = ("**Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. "
+        "**Version 2** (Claude, since December 24, 2026): the earthquakes and stations of the 2006 paper were read "
+        "from its Figure 1, 262 of the 266 seismograms that could be named were downloaded, and the processing was "
+        "adjusted until it matched five published wiggles.")
+RUNNING = "Version 2: imaging the original data set again"
+NEXT = ("A review of old and new record sections by the investigator, "
+        "before the large download: earthquakes worldwide, and all of USArray's path across the United States.")
 QUESTIONS = [
     "**Which limits should [USAGE_CAP.txt](USAGE_CAP.txt) hold?** They are blank. "
-    "Suggested: 16 CPUs, 20 GB memory, 20 GB disk, $100 per AI.",
-    "**Correct the [usage report](usage.pdf)?** It gives 0.69 million tokens and $0.8 to $12. "
-    "It leaves out text that Codex read again from its cache. The Codex records give the "
-    "numbers on this page. Suggested: yes.",
-    "**Did the 2006 paper use 270 seismograms?** The project report says so, but "
-    "the source was not found in the text of the paper or its supplement.",
+    "Suggested for version 2: 48 CPUs, 100 GB memory, 60 GB disk, $200 for Claude.",
 ]
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.
@@ -51,13 +51,20 @@ CODEX_PRICE = {"gpt-6-astra": (10.0, 1.0, 12.5, 50.0),
 # Anthropic: platform.claude.com/docs/en/about-claude/pricing, read December 24, 2026.
 # New input, read from cache, written to cache for 5 minutes, for 1 hour, output.
 CLAUDE_PRICE = {"claude-opus-5-5": (4.0, 0.2, 5.0, 8.0, 20.0),
-                "claude-opus-5-6": (4.0, 0.2, 5.0, 8.0, 20.0)}
+                "claude-opus-5-6": (4.0, 0.2, 5.0, 8.0, 20.0),
+                "claude-haiku-5-5": (0.1, 0.01, 0.125, 0.2, 0.5)}
 
 START, END = "<!-- status start -->", "<!-- status end -->"
 
 
 def seconds(stamp):
     return datetime.fromisoformat(stamp.replace("Z", "+00:00")).timestamp()
+
+
+def old(path):
+    """A file of version 1: in the folder version1, or at the top before it was moved there."""
+    moved = REPO / "version1" / path
+    return moved if moved.exists() else REPO / path
 
 
 def in_project(folder):
@@ -189,19 +196,46 @@ def running_programs():
     for process in Path("/proc").glob("[0-9]*"):
         try:
             command = (process / "cmdline").read_bytes().replace(b"\0", b" ").decode(errors="replace")
-            if "scripts/" in command and "status.py" not in command and in_project(os.readlink(process / "cwd")):
+            if ("scripts/" in command or "programs/" in command) and "status.py" not in command and in_project(os.readlink(process / "cwd")):
                 count += 1
         except OSError:
             continue                       # it ended, or belongs to another user
     return count
 
 
-def ai_row(name, use, limits, cap):
-    hours = " · ".join(f"{level} {h:.2f} h" for level, h in sorted(use["hours"].items(), key=lambda x: -x[1]))
+def ai_cells(use):
+    """Dollars, tokens and hours of one AI, as three table cells."""
+    hours = "<br>".join(f"{level}: {h:.2f} h" for level, h in sorted(use["hours"].items(), key=lambda x: -x[1]))
     left_out = f"; {use['unpriced']} replies without a known price left out" if use["unpriced"] else ""
-    return (f"| **{name}** | **${use['dollars']:.2f}** at published prices, for {use['tokens'] / 1e6:.1f} million tokens "
-            f"({use['cached'] / 1e6:.1f} million read again from cache{left_out}). Limit: {cap}.<br>"
-            f"AI working time by reasoning level: {hours or 'none'}.<br>Account limits used now: {limits} |")
+    return (f"${use['dollars']:.2f}{left_out}",
+            f"{use['tokens'] / 1e6:.1f} million, of which {use['cached'] / 1e6:.1f} million read again from cache", hours or "none")
+
+
+def disk_gb(folder):
+    if not folder.exists():
+        return 0.0
+    return int(subprocess.run(["du", "-s", "--block-size=1MB", str(folder)], capture_output=True, text=True).stdout.split()[0]) / 1000
+
+
+def new_computing():
+    """CPU-hours and largest memory of the runs of version 2."""
+    if not RUNS.is_file():
+        return 0.0, 0.0
+    with open(RUNS, newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    return sum(float(x["cpu_seconds"]) for x in rows) / 3600, max(float(x["peak_memory_gb"]) for x in rows)
+
+
+def freeze_version1():
+    """Write down once what version 1 used, so that it stays known when the Codex logs are gone."""
+    use = codex_use()
+    computing = json.loads(old("logs/usage-summary.json").read_text())
+    new = sum(disk_gb(PROJECT / name) for name in NEW_FOLDERS)
+    record = dict(use, hours=dict(use["hours"]), cpu_hours=computing["accounted_cpu_hours"],
+                  memory_gb=computing["peak_tree_rss_gb"], disk_gb=round(disk_gb(PROJECT) - new, 1),
+                  note="Codex sessions of October 13, 2026. Disk: the whole project just before version 2 began.")
+    (old("logs/usage-summary.json").parent / "version1-use.json").write_text(json.dumps(record, indent=1) + "\n")
+    print("Wrote", record)
 
 
 def block(now):
@@ -209,65 +243,71 @@ def block(now):
     limit = caps()
     def cap(key, unit=""):
         return f"{unit}{limit[key]}" if limit.get(key) else "none set"
-    computing = json.loads((REPO / "logs/usage-summary.json").read_text())
-    disk = int(subprocess.run(["du", "-s", "--block-size=1MB", str(PROJECT)], capture_output=True,
-                              text=True).stdout.split()[0]) / 1000
+    one = json.loads(old("logs/version1-use.json").read_text())
+    claude = claude_use()
+    cpu, memory = new_computing()
+    disk = sum(disk_gb(PROJECT / name) for name in NEW_FOLDERS)
     programs = running_programs()
-    codex, claude = codex_use(), claude_use()
+    a, b = ai_cells(one), ai_cells(claude)
     rows = [
         f"**Status** · {utc(now)} · {local(now)}", "",
         "| | |", "|---|---|",
         f"| **Done** | {DONE} |",
         f"| **Running** | {RUNNING if not programs else f'{programs} programs of this project'} |",
         f"| **Next** | {NEXT} |",
-        "| **Time for a full run** | About 5 minutes for all 58 earthquakes with the records on disk. "
-        "About 20 minutes the first time, with 6 minutes of downloading. |",
-        f"| **CPU** | {computing['accounted_cpu_hours']:.1f} CPU-hours used in all. Limit: {cap('CPUS')} |",
-        f"| **Memory** | {computing['peak_tree_rss_gb']:.1f} GB at most. Limit: {cap('RAM_GB')} |",
-        f"| **Disk** | {disk:.1f} GB. Limit: {cap('DISK_GB')} |",
-        ai_row("Codex", codex, "not recorded", cap("AI_USD", "$")),
-        ai_row("Claude", claude, claude_limits(), cap("AI_USD", "$")),
+        "| **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about "
+        "20 minutes the first time. Version 2: not measured yet. |", "",
+        "| Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |", "|---|---|---|---|",
+        f"| **AI cost** at published prices | {a[0]} | {b[0]} | {cap('AI_USD', '$')} for each AI |",
+        f"| **AI tokens** | {a[1]} | {b[1]} | |",
+        f"| **AI working time** by reasoning level | {a[2]} | {b[2]} | |",
+        f"| **AI account limits** used now | not recorded | {claude_limits()} | |",
+        f"| **CPU** | {one['cpu_hours']:.1f} CPU-hours | {cpu:.1f} CPU-hours | {cap('CPUS')} |",
+        f"| **Memory**, largest | {one['memory_gb']:.1f} GB | {memory:.1f} GB | {cap('RAM_GB')} |",
+        f"| **Disk** | {one['disk_gb']:.1f} GB | {disk:.1f} GB | {cap('DISK_GB')} |",
     ]
     rows += ["", "**Questions that need the investigator**", ""] if QUESTIONS else \
             ["", "**Questions that need the investigator:** none"]
     rows += [f"{i}. {q}" for i, q in enumerate(QUESTIONS, 1)]
-    return "> [!NOTE]\n" + "\n".join(("> " + row).rstrip() for row in rows), max(codex["last"], claude["last"])
+    return "> [!NOTE]\n" + "\n".join(("> " + row).rstrip() for row in rows), claude["last"]
 
 
 def results():
     """Two small tables: the 100 km step, and how many figure panels were remade."""
     names = {"historical": "Original earthquakes (as far as known)",
              "modern_same": "More earthquakes, same region", "expanded": "More earthquakes, wider region"}
-    rows = ["## Does it show the published 100 km step?", "",
-            "**Not confirmed.** The paper reports that the reflector above the core-mantle boundary is about "
+    rows = ["## Version 1: does it show the published 100 km step?", "",
+            "**Not confirmed.** These are the results of October 2026, which version 2 will replace. The paper reports that the reflector above the core-mantle boundary is about "
             "100 km higher in the northwest than in the southeast. The table gives that height difference in this "
             "reconstruction, from the strongest peak in each of the two areas.", "",
             "| Records | Earthquakes | Seismograms | Step, S as reference | Step, ScS as reference |",
-            "|---|---:|---:|---:|---:|", "| [Published (2006)](https://doi.org/10.1038/nature04757) | 15 | see note | about 100 km | about 100 km |"]
+            "|---|---:|---:|---:|---:|", "| [Published (2006)](https://doi.org/10.1038/nature04757) | 15 | 270 | about 100 km | about 100 km |"]
     peaks = clear = 0
-    for d in json.loads((REPO / "data/comparison.json").read_text()):
+    for d in json.loads(old("data/comparison.json").read_text()):
         rows.append(f"| {names[d['dataset']]} | {d['n_events']} | {d['n_traces']} | "
                     f"{d['S_descriptive_peak_offset_km']:.0f} km | {d['ScS_descriptive_peak_offset_km']:.0f} km |")
         peaks += len(d["double_array_peaks"])
         clear += sum(p["positive_95_percent"] for p in d["double_array_peaks"])
     rows += ["", f"**{clear} of the {peaks} peaks behind these numbers stand out from zero at 95% confidence**, "
              "so a value near 100 km is not a confirmation. Several peaks sit at the top of the searched height range.",
-             "", "Note: the project report gives 270 seismograms for the paper. The source of this number was not found "
-             "in the text of the paper or its supplement, so it is left out here.",
-             "", "## Figure panels", "", "| Result | Panels |", "|---|---:|"]
-    with open(REPO / "report/panels.csv", newline="") as stream:
+             "", "The 270 seismograms of the paper are the sum of 54, 180 and 36 in the caption of its "
+             "Supplementary Figure 2.",
+             "", f"The [usage report]({old('usage.pdf').relative_to(REPO)}) of version 1 gives 0.69 million tokens. That is too low: it leaves out the "
+             "text that Codex read again from its cache. The table above counts it.",
+             "", "## Version 1: figure panels", "", "| Result | Panels |", "|---|---:|"]
+    with open(old("report/panels.csv"), newline="") as stream:
         table = list(csv.DictReader(stream))
     counts = defaultdict(int)
     for row in table:
         counts[row["status"]] += 1
     counts.setdefault("independently reproduced", 0)
     rows += [f"| {status.capitalize()} | {n} |" for status, n in sorted(counts.items(), key=lambda x: -x[1])]
-    rows += ["", "Each dataset counts its own copy of a panel. [The list of panels](report/panels.csv) gives the "
+    rows += ["", f"Each dataset counts its own copy of a panel. [The list of panels]({old('report/panels.csv').relative_to(REPO)}) gives the "
              "reason for each one."]
     return "\n".join(rows)
 
 
-TIMELINE = """## Where the time goes
+TIMELINE = """## Version 1: where the time went
 
 | Step | First time | Again, records on disk |
 |---|---:|---:|
@@ -283,11 +323,11 @@ Installing Python is not included."""
 
 def timeline():
     """Times of the last complete run, in minutes."""
-    stages = json.loads((REPO / "logs/run-20261014T001400.json").read_text())["stages"]
+    stages = json.loads((old("logs/run-20261014T001400.json")).read_text())["stages"]
     wall = {s["name"]: s["wall_seconds"] / 60 for s in stages}
     plot = wall["plot"] + wall["report-source"] + wall["compile"]
     image = sum(wall.values()) - plot - wall["process"]
-    earlier = json.loads((REPO / "logs/run-20261014T000025.json").read_text())["stages"]
+    earlier = json.loads((old("logs/run-20261014T000025.json")).read_text())["stages"]
     first = image - wall["migrate"] + next(s["wall_seconds"] for s in earlier if s["name"] == "migrate") / 60
     return TIMELINE.replace("FIRST_IMAGE", f"{first:.1f} min").replace("WARM_IMAGE", f"{image:.1f} min").replace("WARM_PLOT", f"{plot:.1f} min")
 
@@ -302,7 +342,7 @@ def without_status(page):
 def write_pages(text):
     (REPO / "STATUS.md").write_text(
         "# Status: remaking Hutko et al. (2006)\n\n" + text + "\n\n" + results() + "\n\n" + timeline()
-        + "\n\nThis page is written by [a small program](scripts/status.py), without AI.\n")
+        + f"\n\nThis page is written by [a small program]({Path(__file__).resolve().relative_to(REPO)}), without AI.\n")
     readme = REPO / "README.md"
     page = without_status(readme.read_text())
     link = "\n>\n> [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)"
@@ -331,6 +371,8 @@ def publish():
 
 if __name__ == "__main__":
     start = time.time()
+    if "--freeze-version1" in sys.argv[1:]:
+        sys.exit(freeze_version1())
     status, newest_ai = block(start)
     if "--publish" in sys.argv[1:] and quiet(start, newest_ai):
         sys.exit("Nothing else changed for a day: status left as it is")

@@ -1,0 +1,16 @@
+{
+ "tokens": 27644298,
+ "cached": 26558365,
+ "dollars": 43.91501610999996,
+ "unpriced": 0,
+ "hours": {
+  "ultra (gpt-6-astra)": 0.06018916679753199,
+  "medium (gpt-6-astra)": 1.2869897224505735,
+  "low (gpt-5.6-luna)": 0.015035277472601995
+ },
+ "last": 1791949896.68,
+ "cpu_hours": 2.0460089486111115,
+ "memory_gb": 3.691925504,
+ "disk_gb": 11.2,
+ "note": "Codex sessions of October 13, 2026. Disk: the whole project as published on December 25, 2026, 05:47 UTC, just before version 2 began."
+}
