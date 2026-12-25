@@ -241,12 +241,13 @@ def disk_gb(folder):
 
 
 def new_computing():
-    """CPU-hours and largest memory of the runs of version 2."""
+    """CPU-hours of all runs of version 2, and the largest memory among the latest good runs of its steps."""
     if not RUNS.is_file():
         return 0.0, 0.0
     with open(RUNS, newline="") as stream:
         rows = list(csv.DictReader(stream))
-    return sum(float(x["cpu_seconds"]) for x in rows) / 3600, max(float(x["peak_memory_gb"]) for x in rows)
+    latest = {x["label"]: float(x["peak_memory_gb"]) for x in rows if x["exit_code"] == "0"}
+    return sum(float(x["cpu_seconds"]) for x in rows) / 3600, max(latest.values())
 
 
 def freeze_version1():
