@@ -39,8 +39,8 @@ NEW_FOLDERS = ("raw", "processed", "work", "references/papers", "github_copy/dat
 
 DONE = ("**Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. "
         "[Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) \u00b7 [Results of version 1](version1/README.md)")
-RUNNING = "Three kinds of records are still arriving: Canadian ones that EarthScope lacks, some of Northern California (its center does not answer since the evening of 25 December), and earthquakes 100 to 218 km deep for the whole globe"
-NEXT = "Add these records to the maps, and test the red band beneath the central Pacific with waves from Vanuatu, which cross the same place in another direction"
+RUNNING = "Download of the last records: earthquakes 100 to 218 km deep (EarthScope), and Canadian stations. The Northern California center has not answered since 25 December, 21:43 PST; it is asked again every 15 minutes."
+NEXT = "All steps again with the complete records: worldwide map, the red band seen from Vanuatu, supplements. Then the closing check of every page."
 QUESTIONS = []
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.

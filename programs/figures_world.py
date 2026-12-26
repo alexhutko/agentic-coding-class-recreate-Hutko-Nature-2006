@@ -376,7 +376,7 @@ def fig_sections(most=6):
                 bbox=dict(boxstyle="square,pad=0.1", fc="white", ec="none", alpha=0.7))
         row, left, km = slots[n]
         q = fig.add_axes([0.075 + left / WIDTH, (0.5 + 1.12 * (down - 1 - row)) / high, km * inch_per_km / WIDTH, 579 * inch_per_km / high])
-        im = X.one_section(q, la, lo, d, norm, km)
+        im = X.one_section(q, la, lo, d, norm, km, name=f"W{n + 1}")
         panel(q, "bcdefghi"[n], f"W{n + 1}, {name if km > 1000 else name.split(DASH)[0]}")          # a long name does not fit above a short section
         if left == 0:
             q.set_ylabel("Height above\nthe core (km)")
@@ -387,6 +387,7 @@ def fig_sections(most=6):
         stored.append(dict(name=f"W{n + 1}", region=name, start=[lat[a], lon[a]], end=[lat[z], lon[z]], length_km=round(float(d[-1] * M.KM_PER_DEGREE))))
     panel(ax, "a", "Places of the sections")
     R.bars(fig, im, [0.94, 0.5 / high, 0.012, (1.12 * down - 0.42) / high], "Mean amplitude (% of S)", X.MEAN_TICKS)
+    X.strip_key(fig, [0.74, 0.22 / high, 0.16, 0.08 / high])
     save(fig, "world/sections")
     (HERE / "data/world_sections.json").write_text(json.dumps(stored, indent=1))
 

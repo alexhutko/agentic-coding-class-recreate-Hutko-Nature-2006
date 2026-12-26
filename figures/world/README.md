@@ -56,4 +56,12 @@
 
 ![Cross-sections in new regions.](sections.png)
 
-**Cross-sections in new regions.** **a**, Places of the sections; dots: reflection points of ScS. The other panels: mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides. Horizontal and vertical scales are equal. Colors as in the sections of the [expanded data set](../expanded/README.md).
+**Cross-sections in new regions.** **a**, Places of the sections; dots: reflection points of ScS. The other panels: mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides. Horizontal and vertical scales are equal. Colors, white lines and the strip on top as in the sections of the [expanded data set](../expanded/README.md): white strip, a reflection; purple strip, the tail of S.
+
+## Control images: the same sections with mixed times.
+
+*Not a figure of the paper.*
+
+![Control images: the same sections with mixed times.](control.png)
+
+**Control images: the same sections with mixed times.** The sections of the figure before, 90 to 580 km above the core, as stacks for flat reflectors with S as the reference phase (seismograms that reflect within 2.5° of each point; mean amplitude, S peak = 100%). Right times: every seismogram is read at the delays after S that belong to its own distance. Mixed times: at those of another seismogram of the same point, drawn at random (mean of 30 drawings). A reflection disappears in the mixed image, because its delay changes with distance. What stays follows S at a fixed delay: the tail of S. ScS is muted. Gray: too few seismograms.

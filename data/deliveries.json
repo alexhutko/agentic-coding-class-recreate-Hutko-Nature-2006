@@ -19,6 +19,11 @@
   "received": 2439,
   "good": 820
  },
+ "NRCan": {
+  "first": 0,
+  "received": 1421,
+  "good": 0
+ },
  "KOERI": {
   "first": 1972,
   "received": 1350,
@@ -38,11 +43,6 @@
   "first": 1071,
   "received": 866,
   "good": 509
- },
- "NRCan": {
-  "first": 0,
-  "received": 846,
-  "good": 0
  },
  "BGR": {
   "first": 1024,

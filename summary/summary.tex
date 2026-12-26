@@ -209,6 +209,7 @@ A step produced by the migration itself would not behave in this way.
 
 \fig{expanded/map}{\capt{expanded}{map}}{fig:expanded}{\textwidth}
 \fig{expanded/step}{\capt{expanded}{step}}{fig:latitude}{0.95\textwidth}
+\fig{expanded/step_moveout}{\capt{expanded}{step_moveout}}{fig:stepmoveout}{0.88\textwidth}
 
 Earthquakes that the original study did not use give \mqsouthn{} seismograms south of 5°N and \mqnorthn{} north of it, between 92° and 88°W.
 Figure~\ref{fig:latitude} shows the height of the reflector in strips of latitude.
@@ -216,6 +217,15 @@ With S as the reference, the height rises by about 60~km between 5° and 7°N an
 The original data set, processed in the same way, gives the same heights within the uncertainties.
 With ScS as the reference, the rise lies at the same latitude, but the heights north of it scatter, because the reflection there is weak.
 Images from all records in the region show both reflectors too (Supplementary Fig.~\ref{fig:near}).
+
+On both sides the reflection moves away from S as ScS does (Fig.~\ref{fig:stepmoveout}), so it is not the tail of S.
+A test confirms this.
+Every seismogram is read at the delays that belong to another one of the same side.
+This destroys a reflection, but keeps everything that follows S at a fixed delay.
+The peak falls to \mstepnewersouthS{}\% in the south and \mstepnewernorthS{}\% in the north, and it is higher than in at least \mstepLeast{}\% of the mixed stacks, also in the original data.
+Synthetic seismograms without a tail keep \mstepcalculatedsouthS{}\% and \mstepcalculatednorthS{}\%, so about \mstepTailsouth{}\% of the southern and \mstepTailnorth{}\% of the northern amplitude does follow S: the southern reflector is weaker than it looks, but not at another height.
+With ScS as the reference, \mstepnewersouthScS{}\% of the southern peak stays, against \mstepcalculatedsouthScS{}\% in synthetic seismograms, because the stations lie at nearly the same distance.
+The image with ScS alone would therefore not prove the southern reflector; the seismograms do.
 
 \subsection{From apparent to true heights}
 
@@ -267,7 +277,9 @@ The band comes from Tonga–Fiji earthquakes at stations on the coast of British
 Finite-difference seismograms support this: a province 600~km high and 3\% slower raises the level to \mprovinceTall{}\% of S, one 300~km high to \mprovinceLow{}\% (Supplementary Fig.~\ref{fig:province}).
 The northern edge of the province lies here in tomography models and in the travel times of \citet{he2012}.
 A test tells a broadened S wave from a reflection: when every seismogram is read at the delays that belong to the distance of another one, a reflection is lost, but a tail of S stays.
-The red band loses nothing (\mkeptBand{}\% of its amplitude is left), but the reflector beneath the Cocos plate falls to \mkeptCocos{}\% (Supplementary Fig.~\ref{fig:moveout}).
+The red band loses nothing (\mkeptBand{}\% of its amplitude is left), but the reflector beneath the Cocos plate falls to \mkeptCocos{}\% (Supplementary Figs.~\ref{fig:control} and~\ref{fig:moveout}).
+In the other sections, most of the image is the tail of S beneath \mtailRegions{}.
+In the rest \mreflectorShares{}\% stays, as expected for a reflection with some noise.
 
 \subsection{The whole globe}
 
@@ -367,6 +379,7 @@ Neither the authors' programs nor their data files were used.
 \sfig{expanded/avants}{\capt{expanded}{avants}}{fig:avants}{0.8\textwidth}
 \sfig{expanded/edge}{\capt{expanded}{edge}}{fig:edge}{0.88\textwidth}
 \sfig{expanded/province}{\capt{expanded}{province}}{fig:province}{0.95\textwidth}
+\sfig{expanded/control}{\capt{expanded}{control}}{fig:control}{0.95\textwidth}
 \sfig{world/moveout}{\capt{world}{moveout}}{fig:moveout}{0.95\textwidth}
 \sfig{world/map}{\capt{world}{map}}{fig:worldmap}{0.95\textwidth}
 \sfig{world/coverage}{\capt{world}{coverage}}{fig:coverage}{0.95\textwidth}

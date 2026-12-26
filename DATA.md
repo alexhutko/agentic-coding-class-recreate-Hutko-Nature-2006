@@ -76,11 +76,11 @@ Each pair was asked at the first center that lists the station. When that center
 | [Southern California Earthquake Data Center](https://scedc.caltech.edu) | United States | 13,314 | 11,612 | 7,648 |
 | [Northern California Earthquake Data Center](https://ncedc.org) | United States | 6,885 | 6,245 | 3,839 |
 | [GEOFON, GFZ Potsdam](https://geofon.gfz.de) | Germany | 2,201 | 2,439 | 820 |
+| [Natural Resources Canada](https://earthquakescanada.nrcan.gc.ca) | Canada | 0 | 1,421 | 0 |
 | [Kandilli Observatory, Istanbul](https://eida.koeri.boun.edu.tr) | Turkey | 1,972 | 1,350 | 757 |
 | [Istituto Nazionale di Geofisica e Vulcanologia](https://webservices.ingv.it) | Italy | 1,574 | 1,191 | 599 |
 | [ORFEUS Data Center, KNMI](https://www.orfeus-eu.org) | Netherlands | 1,871 | 1,046 | 424 |
 | [EPOS-France seismological data center (Résif)](https://seismology.epos-france.fr) | France | 1,071 | 866 | 509 |
-| [Natural Resources Canada](https://earthquakescanada.nrcan.gc.ca) | Canada | 0 | 846 | 0 |
 | [Federal Institute for Geosciences and Natural Resources](https://eida.bgr.de) | Germany | 1,024 | 820 | 504 |
 | [National Institute for Earth Physics](https://eida-sc3.infp.ro) | Romania | 1,384 | 677 | 353 |
 | [University of Bergen and NORSAR](https://eida.geo.uib.no) | Norway | 847 | 676 | 498 |

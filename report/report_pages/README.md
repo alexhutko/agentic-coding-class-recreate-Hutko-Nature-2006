@@ -2,66 +2,66 @@
 
 The same as [the PDF file](../report.pdf?raw=true), as pictures. [Landing page](../../README.md)
 
-**pages 1–30** · [pages 31–60](part2.md) · [pages 61–62](part3.md)
+**pages 1–30** · [pages 31–60](part2.md) · [pages 61–65](part3.md)
 
-![Full report, page 1 of 62](page-001.png)
+![Full report, page 1 of 65](page-001.png)
 
-![Full report, page 2 of 62](page-002.png)
+![Full report, page 2 of 65](page-002.png)
 
-![Full report, page 3 of 62](page-003.png)
+![Full report, page 3 of 65](page-003.png)
 
-![Full report, page 4 of 62](page-004.png)
+![Full report, page 4 of 65](page-004.png)
 
-![Full report, page 5 of 62](page-005.png)
+![Full report, page 5 of 65](page-005.png)
 
-![Full report, page 6 of 62](page-006.png)
+![Full report, page 6 of 65](page-006.png)
 
-![Full report, page 7 of 62](page-007.png)
+![Full report, page 7 of 65](page-007.png)
 
-![Full report, page 8 of 62](page-008.png)
+![Full report, page 8 of 65](page-008.png)
 
-![Full report, page 9 of 62](page-009.png)
+![Full report, page 9 of 65](page-009.png)
 
-![Full report, page 10 of 62](page-010.png)
+![Full report, page 10 of 65](page-010.png)
 
-![Full report, page 11 of 62](page-011.png)
+![Full report, page 11 of 65](page-011.png)
 
-![Full report, page 12 of 62](page-012.png)
+![Full report, page 12 of 65](page-012.png)
 
-![Full report, page 13 of 62](page-013.png)
+![Full report, page 13 of 65](page-013.png)
 
-![Full report, page 14 of 62](page-014.png)
+![Full report, page 14 of 65](page-014.png)
 
-![Full report, page 15 of 62](page-015.png)
+![Full report, page 15 of 65](page-015.png)
 
-![Full report, page 16 of 62](page-016.png)
+![Full report, page 16 of 65](page-016.png)
 
-![Full report, page 17 of 62](page-017.png)
+![Full report, page 17 of 65](page-017.png)
 
-![Full report, page 18 of 62](page-018.png)
+![Full report, page 18 of 65](page-018.png)
 
-![Full report, page 19 of 62](page-019.png)
+![Full report, page 19 of 65](page-019.png)
 
-![Full report, page 20 of 62](page-020.png)
+![Full report, page 20 of 65](page-020.png)
 
-![Full report, page 21 of 62](page-021.png)
+![Full report, page 21 of 65](page-021.png)
 
-![Full report, page 22 of 62](page-022.png)
+![Full report, page 22 of 65](page-022.png)
 
-![Full report, page 23 of 62](page-023.png)
+![Full report, page 23 of 65](page-023.png)
 
-![Full report, page 24 of 62](page-024.png)
+![Full report, page 24 of 65](page-024.png)
 
-![Full report, page 25 of 62](page-025.png)
+![Full report, page 25 of 65](page-025.png)
 
-![Full report, page 26 of 62](page-026.png)
+![Full report, page 26 of 65](page-026.png)
 
-![Full report, page 27 of 62](page-027.png)
+![Full report, page 27 of 65](page-027.png)
 
-![Full report, page 28 of 62](page-028.png)
+![Full report, page 28 of 65](page-028.png)
 
-![Full report, page 29 of 62](page-029.png)
+![Full report, page 29 of 65](page-029.png)
 
-![Full report, page 30 of 62](page-030.png)
+![Full report, page 30 of 65](page-030.png)
 
-**pages 1–30** · [pages 31–60](part2.md) · [pages 61–62](part3.md)
+**pages 1–30** · [pages 31–60](part2.md) · [pages 61–65](part3.md)

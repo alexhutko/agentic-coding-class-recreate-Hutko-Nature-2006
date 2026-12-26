@@ -29,6 +29,12 @@ The two reference phases disagree because PREM is not the true velocity: ScS com
 
 A weak band follows S by 3 to 5 s at all distances. It is the end of the source pulse. Without it, and with only the readings at least 6 s after S, the step changes by no more than 20 km.
 
+**On both sides the band is a reflection, not the tail of S.** It moves away from S as ScS does (figure). With mixed reading times, which keep the tail of S but not a reflection, its peak falls to 49% in the south and 21% in the north, with S as reference. It is higher than in at least 99% of the mixed stacks, also in the paper's own data. In calculated seismograms without a tail 10% and 8% stay. So about 40% of the southern and 10% of the northern amplitude does follow S. That makes the southern reflector look too strong, but hardly moves it (see the readings at least 6 s after S). One more caution: with ScS as reference, the phase of the paper's images, 82% (paper's data) and 77% (newer data) of the southern peak stay, and 47% in calculated seismograms. The stations of the south lie at nearly one distance. The ScS image alone would not prove the southern reflector. The seismograms do.
+
+![The reflection moves with ScS on both sides of the step](figures/expanded/step_moveout.png)
+
+*[Full caption](figures/expanded/README.md)*
+
 ![From apparent to true heights](figures/expanded/step_size.png)
 
 *[Full caption](figures/expanded/README.md)*
@@ -66,7 +72,7 @@ The measured height jumps within 1° of latitude in every case. The strong south
 
 **Their own data give their result.** 431 of their 442 seismograms could be identified. Processed here, they correlate with the published stacks at 0.5 or better in eight of the nine bins. In bin G the peak at 290 km is 0.63 of ScS in print, 0.79 with the same data, and 0.12 with the newer earthquakes. So the difference comes from the small number of seismograms before 2002, not from the processing. In the newer data most of this amplitude is the tail of S: in six of the nine bins it stays when the reading times are mixed between seismograms, which destroys a reflection. [Figure, tests and list of missing data](questions/2_avants_2006.md)
 
-**The red band beneath the central Pacific is not a reflector.** In section P2–P2′ the image is red at all heights near 500 km. There S is broadened: between S and ScS the seismograms stay at 18% of S, against 1% at neighboring paths. Those waves graze the edge of the Pacific low-velocity province. [Tests](questions/1_red_band.md)
+**The red band beneath the central Pacific is not a reflector.** In section P2–P2′ the image is red at all heights near 500 km. There S is broadened: between S and ScS the seismograms stay at 18% of S, against 1% at neighboring paths. Those waves graze the edge of the Pacific low-velocity province. With reading times mixed between seismograms the band stays, and reflectors elsewhere disappear. The same test for all sections: most of the image is the tail of S beneath the central Pacific (77% and 76% stays), New Guinea (55% stays) and the western Pacific (57% stays). [Tests](questions/1_red_band.md)
 
 ![The nine bins of Avants et al. (2006) with the new records](figures/expanded/central.png)
 

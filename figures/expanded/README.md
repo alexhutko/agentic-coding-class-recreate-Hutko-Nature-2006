@@ -48,7 +48,15 @@
 
 ![Cross-sections through the expanded image.](sections.png)
 
-**Cross-sections through the expanded image.** **a**, Places of the six sections; dots: reflection points of ScS. **b**–**g**, Mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides (one tenth of the earthquakes left out at a time). Purple bar in P2–P2′: the red below it is not a reflector but S waves broadened by the Pacific low-velocity province (see [the tests](../../questions/1_red_band.md)). Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse.
+**Cross-sections through the expanded image.** **a**, Places of the six sections; dots: reflection points of ScS. **b**–**g**, Mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides (one tenth of the earthquakes left out at a time). Strip on top: how much of the strongest amplitude 110 to 450 km above the core stays when every seismogram is read at the delays that belong to another one (mixed times). White: little, as for a reflection. Purple: most, as for the tail of S, which must not be read as a reflector. Gray: too few seismograms, or distances too similar to tell. White lines: 20, 30, 40, … % of S. The red band in P2–P2′ is such a tail (see [the tests](../../questions/1_red_band.md)). Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse.
+
+## Control images: the same sections with mixed times.
+
+*Not a figure of the paper.*
+
+![Control images: the same sections with mixed times.](control.png)
+
+**Control images: the same sections with mixed times.** The sections of the figure before, 90 to 580 km above the core, as stacks for flat reflectors with S as the reference phase (seismograms that reflect within 2.5° of each point; mean amplitude, S peak = 100%). Right times: every seismogram is read at the delays after S that belong to its own distance. Mixed times: at those of another seismogram of the same point, drawn at random (mean of 30 drawings). A reflection disappears in the mixed image, because its delay changes with distance. What stays follows S at a fixed delay: the tail of S. ScS is muted. Gray: too few seismograms.
 
 ## The red band in section P2–P2′ is not a reflector.
 
@@ -97,6 +105,14 @@
 ![The step against latitude.](step.png)
 
 **The step against latitude.** Height of the reflector between 92° and 88°W in strips of latitude, with ScS (**a**) or S (**b**) as the reference phase and PREM travel times. Squares: the paper's 15 earthquakes; circles: only earthquakes that the paper did not use. Bars: 95% range of random resamplings; open symbols: no steady reflector (rules as for the map of heights).
+
+## The reflection moves with ScS on both sides of the step.
+
+*Not a figure of the paper.*
+
+![The reflection moves with ScS on both sides of the step.](step_moveout.png)
+
+**The reflection moves with ScS on both sides of the step.** **a**, **b**, Mean deconvolved seismograms of the newer earthquakes that reflect south (1.5–5°N, 1,035 seismograms) and north (5–14°N, 1,840) of the step, between 92° and 88°W, in steps of 2 s of the time between S and ScS. This time is the vertical axis. Black: data, with their number and 95% range (gray). Dashed: arrival of a reflection from the height found in **e** and **f**. Dotted: ScS. Red: calculated seismograms (not data) for layered models with a reflector 210 km (**a**) and 310 km (**b**) above the core. **c**–**f**, Stacks for flat reflectors with S as the reference phase, for the paper's earthquakes and the newer ones, with the number of seismograms. Black: right reading times. Red: mixed times, mean and 95% range of 100 stacks in which every seismogram is read at the delays of another one. This destroys most of a reflection, but keeps the tail of S.
 
 ## From apparent to true heights of the reflector.
 

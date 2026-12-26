@@ -9,6 +9,7 @@
 from collections import Counter
 import csv
 import json
+from statistics import median
 
 import numpy as np
 
@@ -55,6 +56,20 @@ def crossing():
     return f"- **The same place from another direction.** Vanuatu earthquakes recorded in {q['stations_in']} reflect within {q['within_degrees']:g}\u00b0 of the red band. Their level between S and ScS is {there('Vanuatu')}, against {there('Tonga')} for Tonga\u2013Fiji. {q['meaning']}\n"
 
 
+def section_test():
+    """Table of the mixed-times test for every section: median share of the strongest amplitude that stays."""
+    lines = []
+    for name, q in READ("moveout_sections.json").items():
+        use = [k for k, (true, top) in enumerate(zip(q["reflection_would_keep"], q["strongest_percent_of_S"])) if true <= 0.6 and top >= 3]
+        if not use:
+            continue
+        share, true, top = (median(q[key][k] for k in use) for key in ("share_kept", "reflection_would_keep", "strongest_percent_of_S"))
+        verdict = "a reflection" if share < 0.35 else "a reflection on a tail of S" if share < 0.5 else "**mostly the tail of S**"
+        prime = "" if name.startswith("W") else f"\u2013{name}\u2032"
+        lines.append(f"| {name}{prime} | {q['region']} | {top:.0f}% of S | {100 * share:.0f}% | {100 * true:.0f}% | {verdict} |\n")
+    return "".join(lines)
+
+
 def red_band():
     d = READ("edge.json")
     level = {q["azimuth"]: q for q in d["azimuth"]}
@@ -75,6 +90,10 @@ def red_band():
 
 **Short answer. It is not a reflector. It is the sharp-looking trace of something real: the Pacific low-velocity province.** S waves to the coast of British Columbia graze the province and arrive with a long, slow end. The image takes that end for energy scattered from D\u2033 and paints it red at all heights. Neighboring paths to the interior of Alaska pass outside. The vertical, knife-sharp sides come from the sampling and from the color scale.
 
+![The sections with right and with mixed reading times](../figures/expanded/control.png)
+
+*The direct test. Left: the sections, made from stacks for flat reflectors. Right: the same seismograms, but each one read at the delays that belong to another one of the same place. A reflection is destroyed by this. What stays follows S at a fixed delay. The reflectors beneath the Cocos plate and the North Pacific (a\u2013d, i\u2013l) disappear on the right. The red band and the right end of P2\u2013P2\u2032 (g, h) do not. [Full caption](../figures/expanded/README.md)*
+
 ![Tests of the red band](../figures/expanded/edge.png)
 
 *[Full caption](../figures/expanded/README.md)*
@@ -89,7 +108,7 @@ def red_band():
 | Shape of the seismograms | On the coast the level stays high all the way from S to ScS. A reflector would give a pulse that moves with distance | d |
 | Real change along the line, 200\u2013350 km above the core | {percent(before)} at {before['km']} km, {percent(peak)} at {peak['km']} km, {percent(middle)} at {middle['km']:,} km. The color scale is full red at +9% and full blue at \u22121.2%, so a smooth change of a few percent looks like a wall | e, f |
 | Number of seismograms | It drops to {min(q['seismograms'] for q in line if 300 < q['km'] < 800):,} at the edge between the Alaskan and the coastal stations | g |
-| The stack with mixed times | Every seismogram is read at the delays that belong to another station's distance. The red band loses nothing: its amplitude is {kept('Red band, central Pacific')}% of that with the right times. Where there is a reflector, {kept(COCOS)}% are left (Cocos plate) and {kept('Siberia')}% (Siberia). So the red energy follows S at a fixed delay. A reflection does not | [next figure](../figures/world/moveout.png) |
+| The stack with mixed times | Every seismogram is read at the delays that belong to another station's distance. The red band loses nothing: its amplitude is {kept('Red band, central Pacific')}% of that with the right times. Where there is a reflector, {kept(COCOS)}% are left (Cocos plate) and {kept('Siberia')}% (Siberia). So the red energy follows S at a fixed delay. A reflection does not | [figure above](../figures/expanded/control.png) |
 | Distances of the stations | {reach('blue')} in the blue part at the left end and {reach('red')} in the red band. So the sharp boundary between them does not come from a change of distance. In the middle of the line it is {reach('middle')} | |
 | The right end, beyond {end[0]['km']:,} km | A sampling artifact. Only {end[0]['seismograms']} seismograms reflect near {end[0]['km']:,} km, and {end[-1]['seismograms']} near {end[-1]['km']:,} km. All come from Tonga\u2013Fiji to west Texas and Mexico, at nearly one distance ({reach('end')}), and ScS is unusually large there ({100 * end[0]['scs']:.0f}% of S near {end[0]['km']:,} km). From one distance the image cannot tell heights apart: ScS and its sidelobes are smeared along slanted lines | e, g |
 | Tomography | All three models enter the low-velocity province within the first few hundred kilometers of the line | h |
@@ -97,6 +116,13 @@ def red_band():
 ![The test with mixed times](../figures/world/moveout.png)
 
 *Panel c is the red band: with mixed times (red line) nothing changes. In panels a and b the reflector is lost. [Full caption](../figures/world/README.md)*
+
+## The same test for all sections
+
+| Section | Region | Strongest amplitude, 110\u2013450 km above the core | Stays with mixed times | A true reflection would keep | So the image shows |
+|---|---|---|---|---|---|
+{section_test()}
+Medians along each line. The result is now drawn as a strip on top of every [section of the expanded data set](../figures/expanded/sections.png) and of the [whole globe](../figures/world/sections.png): white for a reflection, purple for the tail of S. [Control images of the other continents](../figures/world/control.png)
 
 ## Can a slow province do this? A calculated test
 
@@ -121,7 +147,7 @@ Seismograms were calculated with finite differences for PREM with a slow provinc
 - Nothing should be read from the colors of the right end of the line. It is now marked with crosses.
 - **The height of the province comes from the shape of S alone.** The test shows that a tall province is needed, and that it explains about half of the effect. The tomography models show slow material here only in the lowest 200 to 300 km. They are smooth, so a tall and narrow margin could be hidden in them. Three-dimensional synthetics would be the next step.
 {crossing()}
-**Changed in the figure:** a purple bar marks the band, and crosses mark every place where the 95% range is wider than 5% of S to both sides. [Cross-sections](../figures/expanded/sections.png)
+**Changed in the figures of the sections:** the strip on top shows the result of the test with mixed times. Crosses mark every place where the 95% range is wider than 5% of S to both sides. White lines show the amplitude where the color scale ends. [Cross-sections](../figures/expanded/sections.png)
 """
 
 

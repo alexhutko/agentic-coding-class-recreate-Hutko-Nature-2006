@@ -30,6 +30,19 @@ def wall(seconds):
     return f"{seconds:.0f} s" if seconds < 90 else f"{seconds / 60:.0f} min" if seconds < 5400 else f"{seconds / 3600:.1f} h"
 
 
+def tails_of_sections():
+    """Sections in which the strongest amplitude stays with mixed times (test_moveout.py), by region, and the range of the others."""
+    kept = {}
+    for q in READ("moveout_sections.json").values():
+        use = [s for s, true, top in zip(q["share_kept"], q["reflection_would_keep"], q["strongest_percent_of_S"]) if true <= 0.6 and top >= 3]
+        if use:
+            kept.setdefault(q["region"], []).append(100 * float(np.median(use)))
+    name = lambda r: "the " + r[0].lower() + r[1:] if r.endswith("Pacific") else r
+    tail = [f"{name(r)} ({' and '.join(f'{x:.0f}%' for x in v)} stays)" for r, v in kept.items() if min(v) >= 50]
+    rest = [x for v in kept.values() if min(v) < 50 for x in v]
+    return dict(tailRegions=", ".join(tail[:-1]) + " and " + tail[-1] if len(tail) > 1 else "".join(tail), reflectorShares=f"{min(rest):.0f} to {max(rest):.0f}")
+
+
 def runs():
     """The last complete run of every step: {label: (seconds, CPU-seconds, GB)}.
 
@@ -150,6 +163,15 @@ def globe_numbers():
     model = READ("province.json")
     n["provinceLow"], n["provinceTall"] = f"{100 * model['top300_slow3.0_edge50']['level']:.0f}", f"{100 * model['top600_slow3.0_edge42']['level']:.0f} to {100 * model['top600_slow3.0_edge50']['level']:.0f}"
     words = ("none", "one", "two", "three", "four", "five", "six", "seven", "eight", "all")
+    n |= tails_of_sections()
+    both = READ("moveout_step.json")
+    for label, side in ((a, b) for a in ("paper", "newer", "calculated") for b in ("south", "north")):
+        for ref in ("S", "ScS"):
+            n[f"step_{label}_{side}_{ref}"] = f"{100 * both[f'{label} {side} {ref}']['share_kept']:.0f}"
+    for side in ("south", "north"):                       # part that follows S: what stays beyond the share of a calculated reflection, to the next 10%
+        seen, true = (both[f"{a} {side} S"]["share_kept"] for a in ("newer", "calculated"))
+        n[f"stepTail_{side}"] = f"{10 * round(10 * max(seen - true, 0) / (1 - true)):.0f}"
+    n["stepLeast"] = f"{100 * min(both[f'{a} {b} {c}']['higher_than_mixed'] for a in ('paper', 'newer') for b in ('south', 'north') for c in ('S', 'ScS')):.0f}"
     n["avantsTail"] = words[sum(q["newer_at_290_km"] <= q["newer_mixed_at_290_km"][2] for q in bins.values())]
     n["avantsLeft"] = f"{max(q['newer_at_290_km'] - q['newer_mixed_at_290_km'][0] for q in bins.values()):.2f}"
     for k in "DGH":
@@ -282,6 +304,12 @@ The two reference phases disagree because PREM is not the true velocity: ScS com
 
 A weak band follows S by 3 to 5 s at all distances. It is the end of the source pulse. Without it, and with only the readings at least 6 s after S, the step changes by no more than {n['tailChange']} km.
 
+**On both sides the band is a reflection, not the tail of S.** It moves away from S as ScS does (figure). With mixed reading times, which keep the tail of S but not a reflection, its peak falls to {n['step_newer_south_S']}% in the south and {n['step_newer_north_S']}% in the north, with S as reference. It is higher than in at least {n['stepLeast']}% of the mixed stacks, also in the paper's own data. In calculated seismograms without a tail {n['step_calculated_south_S']}% and {n['step_calculated_north_S']}% stay. So about {n['stepTail_south']}% of the southern and {n['stepTail_north']}% of the northern amplitude does follow S. That makes the southern reflector look too strong, but hardly moves it (see the readings at least 6 s after S). One more caution: with ScS as reference, the phase of the paper's images, {n['step_paper_south_ScS']}% (paper's data) and {n['step_newer_south_ScS']}% (newer data) of the southern peak stay, and {n['step_calculated_south_ScS']}% in calculated seismograms. The stations of the south lie at nearly one distance. The ScS image alone would not prove the southern reflector. The seismograms do.
+
+![The reflection moves with ScS on both sides of the step](figures/expanded/step_moveout.png)
+
+*[Full caption](figures/expanded/README.md)*
+
 ![From apparent to true heights](figures/expanded/step_size.png)
 
 *[Full caption](figures/expanded/README.md)*
@@ -319,7 +347,7 @@ The measured height jumps within 1° of latitude in every case. The strong south
 
 **Their own data give their result.** {n['avantsFound']} of their 442 seismograms could be identified. Processed here, they correlate with the published stacks at 0.5 or better in {n['avantsAgree']} of the nine bins. In bin G the peak at 290 km is {n['avantsGPublished']} of ScS in print, {n['avantsGSame']} with the same data, and {n['avantsGNewer']} with the newer earthquakes. So the difference comes from the small number of seismograms before 2002, not from the processing. In the newer data most of this amplitude is the tail of S: in {n['avantsTail']} of the nine bins it stays when the reading times are mixed between seismograms, which destroys a reflection. [Figure, tests and list of missing data](questions/2_avants_2006.md)
 
-**The red band beneath the central Pacific is not a reflector.** In section P2\u2013P2\u2032 the image is red at all heights near 500 km. There S is broadened: between S and ScS the seismograms stay at {n['coastLevel']}% of S, against {n['interiorLevel']}% at neighboring paths. Those waves graze the edge of the Pacific low-velocity province. [Tests](questions/1_red_band.md)
+**The red band beneath the central Pacific is not a reflector.** In section P2\u2013P2\u2032 the image is red at all heights near 500 km. There S is broadened: between S and ScS the seismograms stay at {n['coastLevel']}% of S, against {n['interiorLevel']}% at neighboring paths. Those waves graze the edge of the Pacific low-velocity province. With reading times mixed between seismograms the band stays, and reflectors elsewhere disappear. The same test for all sections: most of the image is the tail of S beneath {n['tailRegions']}. [Tests](questions/1_red_band.md)
 
 ![The nine bins of Avants et al. (2006) with the new records](figures/expanded/central.png)
 
@@ -386,7 +414,7 @@ $N$ is the number of seismograms that contribute at the point, and $N_{{\\max}}$
 
 For the newer and wider data sets, a seismogram counts only at points where the scattered wave arrives at most 3 s after a mirror reflection from the same depth. Otherwise, seismograms that reflect far away would blur the image.
 
-**Stacks for flat reflectors.** Seismograms with nearby reflection points are read at the time of a mirror reflection from each height and averaged, as in the double-array stacks of the paper. On the map of heights, a place needs 30 seismograms from at least three earthquakes. A reflector counts there only when 95% of the resamplings give the same height within 30 km, when the stack falls below 70% of its peak on both sides, and when the readings at least 6 s after S, with the end of the S pulse taken off, give the same height and at least half of the strength. How often the tail of S or noise passes these rules is tested with mixed reading times ([test_moveout.py](programs/test_moveout.py), [figure](figures/world/moveout.png)): every seismogram is read at the delays that belong to another station of the same place. A reflection is lost, anything with a fixed delay stays. Then {n['mixedS']} (S as reference) and {n['mixedScS']} (ScS) of {n['globePlaces']} places pass, instead of {n['globeS']} and {n['globeScS']}. Uncertainties are 95% ranges of random resamplings of the seismograms.
+**Stacks for flat reflectors.** Seismograms with nearby reflection points are read at the time of a mirror reflection from each height and averaged, as in the double-array stacks of the paper. On the map of heights, a place needs 30 seismograms from at least three earthquakes. A reflector counts there only when 95% of the resamplings give the same height within 30 km, when the stack falls below 70% of its peak on both sides, and when the readings at least 6 s after S, with the end of the S pulse taken off, give the same height and at least half of the strength. How often the tail of S or noise passes these rules is tested with mixed reading times ([test_moveout.py](programs/test_moveout.py), [figure](figures/world/moveout.png)): every seismogram is read at the delays that belong to another station of the same place. A reflection is lost, anything with a fixed delay stays. Then {n['mixedS']} (S as reference) and {n['mixedScS']} (ScS) of {n['globePlaces']} places pass, instead of {n['globeS']} and {n['globeScS']}. The same test along every cross-section gives the strip on top of it, and [control images](figures/expanded/control.png) of all sections. Uncertainties are 95% ranges of random resamplings of the seismograms.
 
 ## 3. Settings
 

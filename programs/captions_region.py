@@ -111,6 +111,28 @@ def crossing():
                               "**b**, Mean deconvolved seismograms with ScS 12 to 18 s after S. Filled: amplitude between S and ScS. The level is the median over all seismograms in which ScS comes 9 to 20 s after S (S peak = 100%), with the 95% range when the earthquakes are drawn again.")}
 
 
+def step_moveout():
+    """Caption of the figure that shows the reflection moving with ScS on both sides of the step."""
+    path = HERE / "data/moveout_step.json"
+    if not path.is_file():
+        return {}
+    d = json.loads(path.read_text())
+    n = lambda side: f"{d[f'newer {side} S']['seismograms']:,}"
+    return {"step_moveout": ("not in the paper", "The reflection moves with ScS on both sides of the step.",
+                             f"**a**, **b**, Mean deconvolved seismograms of the newer earthquakes that reflect south (1.5\u20135\u00b0N, {n('south')} seismograms) and north (5\u201314\u00b0N, {n('north')}) of the step, between 92\u00b0 and 88\u00b0W, in steps of 2 s of the time between S and ScS. This time is the vertical axis. "
+                             "Black: data, with their number and 95% range (gray). Dashed: arrival of a reflection from the height found in **e** and **f**. Dotted: ScS. Red: calculated seismograms (not data) for layered models with a reflector 210 km (**a**) and 310 km (**b**) above the core. "
+                             "**c**\u2013**f**, Stacks for flat reflectors with S as the reference phase, for the paper's earthquakes and the newer ones, with the number of seismograms. Black: right reading times. Red: mixed times, mean and 95% range of 100 stacks in which every seismogram is read at the delays of another one. This destroys most of a reflection, but keeps the tail of S.")}
+
+
+def control(sections):
+    """Caption of the control images, when they are there."""
+    if not (HERE / "data/control_sections.npz").is_file():
+        return {}
+    return {"control": ("not in the paper", "Control images: the same sections with mixed times.",
+                        f"The sections of {sections}, 90 to 580 km above the core, as stacks for flat reflectors with S as the reference phase (seismograms that reflect within 2.5\u00b0 of each point; mean amplitude, S peak = 100%). Right times: every seismogram is read at the delays after S that belong to its own distance. "
+                        "Mixed times: at those of another seismogram of the same point, drawn at random (mean of 30 drawings). A reflection disappears in the mixed image, because its delay changes with distance. What stays follows S at a fixed delay: the tail of S. ScS is muted. Gray: too few seismograms.")}
+
+
 def expanded():
     """Captions of the expanded data set, or none before it is processed."""
     slope = json.loads((HERE / "data/slope_test.json").read_text())
@@ -141,7 +163,8 @@ def expanded():
                 "**d**, The two heights of every place where both were found; dashed: equal heights."),
         "stacks": ("not in the paper", "Examples of stacks for flat reflectors.", "Mean amplitude of the seismograms that reflect within 2.5\u00b0 of a place, at the time of a reflection from each height (ScS = 1; gray: 95% range of random resamplings), with S and ScS as reference phase. Red, dashed: only readings at least 6 s after S, with the end of the S pulse taken off. Triangles: reflector."),
         "sections": ("not in the paper", "Cross-sections through the expanded image.", "**a**, Places of the six sections; dots: reflection points of ScS. **b**\u2013**g**, Mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. "
-                "Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides (one tenth of the earthquakes left out at a time). Purple bar in P2\u2013P2\u2032: the red below it is not a reflector but S waves broadened by the Pacific low-velocity province (see [the tests](../../questions/1_red_band.md)). Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse."),
+                "Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides (one tenth of the earthquakes left out at a time). Strip on top: how much of the strongest amplitude 110 to 450 km above the core stays when every seismogram is read at the delays that belong to another one (mixed times). White: little, as for a reflection. Purple: most, as for the tail of S, which must not be read as a reflector. Gray: too few seismograms, or distances too similar to tell. White lines: 20, 30, 40, \u2026 % of S. The red band in P2\u2013P2\u2032 is such a tail (see [the tests](../../questions/1_red_band.md)). Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse."),
+        **control("the figure before"),
         "edge": ("not in the paper", "The red band in section P2\u2013P2\u2032 is not a reflector.",
                  f"Tests with the seismograms of Tonga\u2013Fiji earthquakes in which ScS comes {edge['gap_s'][0]} to {edge['gap_s'][1]} s after S. The level is the mean amplitude from 3 s after S to 3 s before ScS (S peak = 100%). "
                  "**a**, Median level in cells of 1\u00b0 at the ScS reflection points, on the low-velocity province of model UT (Grand, 2002; shear velocity 40 km above the core more than 0.5% below the mean). Line: section P2\u2013P2\u2032. "
@@ -172,6 +195,7 @@ def expanded():
                     "**A**, 12\u201314\u00b0N; **B**, **C**, 10\u201312\u00b0N; **D**\u2013**F**, 8\u201310\u00b0N; **G**\u2013**I**, 6\u20138\u00b0N, each from west to east between 156\u00b0 and 147\u00b0W."),
         "step": ("not in the paper", "The step against latitude.", "Height of the reflector between 92\u00b0 and 88\u00b0W in strips of latitude, with ScS (**a**) or S (**b**) as the reference phase and PREM travel times. Squares: the paper's 15 earthquakes; circles: only earthquakes that the paper did not use. Bars: 95% range of random resamplings; "
                 "open symbols: no steady reflector (rules as for the map of heights)."),
+        **step_moveout(),
         "step_size": ("not in the paper", "From apparent to true heights of the reflector.", f"**a**, **b**, South and north side of the step. Lines: height read from stacks of synthetic seismograms with PREM travel times, against the true height in the model, with S (blue) and ScS (red) as the reference phase. The models have a velocity jump of 1.5% (filled) or 2.5% (open) at the reflector and "
                 f"give the observed ScS\u2013S times. Bands: heights read from the data ({main_set}, 95% ranges); stars and dashed lines: the true heights that explain them. Gray line: no correction. **c**, Corrected heights with 95% ranges; filled: new earthquakes; open: the paper's. "
                 f"South: {south['true']['S']['height']} km (S) and {south['true']['ScS']['height']} km (ScS); north: {north['true']['S']['height']} km and {north['true']['ScS']['height']} km."),
@@ -268,7 +292,8 @@ def world():
                    "Red, dashed: only readings at least 6 s after S, with the end of the S pulse taken off. Triangles: reflector."),
         "sections": ("not in the paper", "Cross-sections in new regions.",
                      "**a**, Places of the sections; dots: reflection points of ScS. The other panels: mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. "
-                     "Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides. Horizontal and vertical scales are equal. Colors as in the sections of the [expanded data set](../expanded/README.md)."),
+                     "Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides. Horizontal and vertical scales are equal. Colors, white lines and the strip on top as in the sections of the [expanded data set](../expanded/README.md): white strip, a reflection; purple strip, the tail of S."),
+        **control("the figure before"),
     }
 
 

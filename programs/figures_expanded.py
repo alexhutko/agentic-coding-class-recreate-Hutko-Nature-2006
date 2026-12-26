@@ -406,8 +406,12 @@ def ready(reference="ScS"):
     return M.prepare(data(), reference, aperture=APERTURE)
 
 
-# Part of a section (km) where the S waves are broadened, and the image shows their tail as if it were a reflector (figures_edge.py).
-BROAD_S = {"P2": (400, 900)}
+# Strip on top of each section (test_moveout.py): white where the image moves out like a reflection, purple where it follows S
+# at a fixed delay, like the tail of a broadened S wave, and must not be read as a reflector.
+STAYS_COLORS = LinearSegmentedColormap.from_list("stays", ["#ffffff", "#ffffff", "#c9a3dc", "#8e44ad", "#5b1f78"])
+NOTHING = 3.0                                      # % of S: where the strongest amplitude is smaller, there is nothing to test
+CANNOT_TELL = 0.6                                  # a true reflection would keep more than this share: the test says nothing
+CONTOURS = (20, 30, 40, 50, 60, 70, 80)            # % of S: white lines, so that the image can be read where the color scale ends
 
 
 def section_norm():
@@ -428,8 +432,35 @@ def uncertain(lat, lon, groups=10):
     return 196 * np.sqrt((groups - 1) / groups * ((left - left.mean(0)) ** 2).sum(0))
 
 
-def one_section(q, lat, lon, d, norm, longest=2450):
-    """The image along one line (places at d degrees from its start) in the axes q."""
+def strip(q, name, lat, lon, longest):
+    """Result of the mixed-times test in a strip on top of a section, when it was made for the same line."""
+    path = HERE / "data/moveout_sections.json"
+    t = json.loads(path.read_text()).get(name) if path.is_file() else None
+    away = lambda a, b: R.distance_azimuth(*a, np.array([b[0]]), np.array([b[1]]))[0][0]
+    if t is None or max(away((lat[0], lon[0]), t["start"]), away((lat[-1], lon[-1]), t["end"])) > 0.5:          # degrees
+        return
+    x, share = np.arange(0, longest + 5, 5.0), np.full(int(longest / 5) + 1, np.nan)
+    for km, part, true, top in zip(t["km"], t["share_kept"], t["reflection_would_keep"], t["strongest_percent_of_S"]):
+        if true <= CANNOT_TELL and top >= NOTHING:
+            share[max(round(km / 5) - 3, 0):round(km / 5) + 4] = np.clip(part, 0, 1)
+    q.add_patch(plt.Rectangle((0, 535), longest, 44, fc="#b9b9b4", ec="none", zorder=4))             # gray: no result
+    q.imshow(share[None], extent=(0, longest, 535, 579), cmap=STAYS_COLORS, vmin=0, vmax=1, aspect="auto", interpolation="nearest", zorder=5)
+    q.plot([0, longest], [535, 535], color=INK, lw=0.5, zorder=6)
+
+
+def strip_key(fig, box):
+    """Color key of the strips."""
+    ax = fig.add_axes(box)
+    ax.pcolormesh(np.linspace(0, 1, 101), [0, 1], np.linspace(0.005, 0.995, 100)[None], cmap=STAYS_COLORS, vmin=0, vmax=1, rasterized=True)
+    ax.set_xlim(0, 1)
+    ax.set_yticks([])
+    ax.set_xticks([0, 0.5, 1], ["0", "0.5", "1"])
+    ax.tick_params(length=2)
+    ax.set_xlabel("Strip: share that follows S", labelpad=2)
+
+
+def one_section(q, lat, lon, d, norm, longest=2450, name=None):
+    """The image along one line (places at d degrees from its start) in the axes q. name: of the section, for the strip on top."""
     total, count = M.stack(ready(), lat, lon)
     x, mean = d * M.KM_PER_DEGREE, 100 * M.mean_amplitude(total, count, LEAST)
     im = q.pcolormesh(x, R.HEIGHTS, mean.T, cmap=STACK_COLORS, norm=norm, shading="nearest", rasterized=True)
@@ -437,6 +468,8 @@ def one_section(q, lat, lon, d, norm, longest=2450):
     wide = np.where(np.isfinite(mean), uncertain(lat, lon), 0)             # crosses: the 95% range is wider than 5% of S to both sides
     with plt.rc_context({"hatch.linewidth": 0.35, "hatch.color": "#333333"}):
         q.contourf(x, R.HEIGHTS, (wide > 5).T.astype(float), levels=[0.5, 1.5], colors="none", hatches=["xxxxxx"])
+    q.contour(x, R.HEIGHTS, np.where(np.isfinite(mean) & (R.HEIGHTS[None, :] > 110), mean, np.nan).T, levels=CONTOURS, colors="white", linewidths=0.6)
+    strip(q, name, lat, lon, min(longest, x[-1]))
     q.set_xlim(0, longest)
     q.set_ylim(0, 579)
     q.set_yticks([0, 200, 400])
@@ -459,9 +492,7 @@ def fig_sections():
         for (y, x), text in ((a, name), (z, name + "\u2032")):
             ax.text(x, y + 2.6 * np.sign(y - (a[0] + z[0]) / 2), text, fontsize=6.5, fontweight="bold", ha="center", va="center", transform=FLAT, zorder=5)
         q = fig.add_axes([0.075 + 0.435 * (k % 2), 0.375 - 0.155 * (k // 2), 0.415, 0.118])
-        im = one_section(q, lat, lon, d, norm)
-        if name in BROAD_S:                                # bar on top: the red below it is the broadened S wave, not a reflector
-            q.plot(BROAD_S[name], [545, 545], color="#8e44ad", lw=3, solid_capstyle="butt", zorder=5)
+        im = one_section(q, lat, lon, d, norm, name=name)
         panel(q, "bcdefg"[k], f"{name}\u2013{name}\u2032, {region}")
         if k % 2 == 0:
             q.set_ylabel(F.HEIGHT)
@@ -474,6 +505,7 @@ def fig_sections():
     panel(ax, "a", "Places of the sections")
     distance_scale(ax, -118, -16, 2000, "core")
     R.bars(fig, im, [0.94, 0.08, 0.012, 0.4], "Mean amplitude (% of S)", MEAN_TICKS)
+    strip_key(fig, [0.80, 0.60, 0.16, 0.014])
     save(fig, "expanded/sections")
 
 
