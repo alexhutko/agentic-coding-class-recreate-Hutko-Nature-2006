@@ -1,7 +1,7 @@
 # Status: remaking Hutko et al. (2006)
 
 > [!NOTE]
-> **Status** · 2026-12-26 17:50 UTC · 2026-12-26 09:50 PST
+> **Status** · 2026-12-26 18:00 UTC · 2026-12-26 10:00 PST
 >
 > | | |
 > |---|---|
