@@ -1,31 +1,33 @@
-# The step in the D″ reflector beneath the Cocos plate, made again from public records
-
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-26 04:37 UTC · 2026-12-25 20:37 PST
+> **Status** · 2026-12-26 09:34 UTC · 2026-12-26 01:34 PST
 >
 > | | |
 > |---|---|
 > | **Done** | **Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. [Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) · [Results of version 1](version1/README.md) |
-> | **Running** | Nothing |
-> | **Next** | The approved work is finished. What could follow: how wide the step is, and heights in the new regions corrected for the velocity in D″. [Handoff](HANDOFF.md) |
-> | **Time for a full run** | About 4 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md) |
+> | **Running** | Large download: 25,236 of 32,560 earthquake-station pairs asked for, 17,262 received, about 0 h left |
+> | **Next** | All steps again with the complete records: worldwide map, the red band seen from Vanuatu, supplements. Then the closing check of every page. |
+> | **Time for a full run** | About 7 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md) |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $126.67 | $2,000 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 242.7 million, of which 235.2 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.30 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 4% · weekly 20% (whole account, read 2026-12-26 04:36 UTC) | |
-> | **CPUs in use now** | | 0.0 by this project, 0.1 by all of the user's programs | 48 for all of the user's programs |
-> | **CPU time** of finished runs | 2.0 CPU-hours | 67.5 CPU-hours | |
+> | **AI cost** at published prices | $43.92 | $181.32 | $2,000 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 348.4 million, of which 337.7 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 7.53 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 21% · weekly 30% (whole account, read 2026-12-26 09:33 UTC) | |
+> | **CPUs in use now** | | 0.1 by this project, 0.1 by all of the user's programs | 48 for all of the user's programs |
+> | **CPU time** of finished runs | 2.0 CPU-hours | 78.0 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
-> | **Disk** | 11.2 GB | 5.1 GB | 60 GB |
+> | **Disk** | 11.2 GB | 8.7 GB | 60 GB |
 >
 > **Questions that need the investigator:** none
 >
 > [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)
 <!-- status end -->
+
+# The step in the D″ reflector beneath the Cocos plate, made again from public records
+
+
 
 Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The investigator can change them at any time.
 
