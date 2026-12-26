@@ -37,14 +37,13 @@ TIMER = "hutko2006-status"
 SLICE = "hutko2006.slice"                             # Linux adds up the CPU time of all jobs in it
 NEW_FOLDERS = ("raw", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
 
-DONE = ("**Version 1** (Codex, October 2026) is finished but not good enough, and is being redone from the start. "
-        "**Version 2** (Claude, since December 24, 2026): the data set of the 2006 paper was recovered from its "
-        "Figure 1 (266 of 270 seismograms named, 264 downloaded), the processing was matched to five published "
-        "seismograms, and the original earthquakes were imaged again.")
-RUNNING = "Writing the new pages"
-NEXT = ("Images of the paper's region with all stations, then of the new regions around the Pacific. "
-        "Then the other figures, the data supplements, the report, and new pages that replace those of version 1.")
-QUESTIONS = []
+DONE = ("**Version 1** (Codex, October 2026) is finished but not good enough. "
+        "**Version 2** (Claude, December 2026) was made new from the start and is finished on the project's computer. It is not on these pages yet: "
+        "the paper's data set recovered from its Figure 1 (266 of 270 seismograms named, 264 downloaded), every figure made again, "
+        "and 33,766 seismograms of 242 earthquakes since 1991, recorded in all of North America, imaged in the same way.")
+RUNNING = "Nothing"
+NEXT = "The investigator's review of version 2. After that it replaces version 1 on these pages."
+QUESTIONS = ["May version 2 replace version 1 on these public pages? The review pages are private."]
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.
 # OpenAI: developers.openai.com/api/docs/pricing, read December 24, 2026.
@@ -280,7 +279,7 @@ def block(now):
         f"| **Running** | {running_now(now)} |",
         f"| **Next** | {NEXT} |",
         "| **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about "
-        "20 minutes the first time. Version 2: not measured yet. |", "",
+        "20 minutes the first time. Version 2: about 4 hours for the download of all records, then 24 minutes for everything else. |", "",
         "| Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |", "|---|---|---|---|",
         f"| **AI cost** at published prices | {a[0]} | {b[0]} | {cap('AI_USD', '$')} for Claude |",
         f"| **AI tokens** | {a[1]} | {b[1]} | |",
