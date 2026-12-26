@@ -1,0 +1,46 @@
+# Handoff
+
+For the next session, human or AI: where things are, what runs by itself, and how to go on.
+
+**State.** Version 2 is complete: the paper's data set, all its figures, all records since 1991 in the same region, and the expanded data set. [Results](RESULTS.md) · [Open questions](Open_questions.md) · [Decisions](Working_Decisions.md)
+
+## Where things are on the project computer
+
+Everything is in one folder, `~/DATA/Hutko_Nature_2006`.
+
+| Folder | What it holds |
+|---|---|
+| `github_main` | what is published: branch `main` of this repository |
+| `github_copy` | the working copy. All programs run here |
+| `raw` | records, instrument responses, tomography models |
+| `processed` | deconvolved seismograms, travel-time tables, synthetic seismograms. `rebuild.sh` makes them again |
+| `references` | the paper, its supplement and other papers. Not published: copyright |
+| `envs` | Python and LaTeX, made by `scripts/setup.sh` |
+
+## How to change something
+
+1. Change the program in `github_copy/programs`. Each one says at its top what it does and what it needs.
+2. Run it from `github_copy` with `python3 programs/measure.py "what it is" ../envs/seismo/bin/python programs/NAME.py`. This keeps to the limits and records time and memory. Or run a whole step: `bash rebuild.sh figures`.
+3. Look at the figures. Captions and numbers in all texts come from the result files, by `bash rebuild.sh pages`. Change `pages.py`, `captions.py` or `captions_region.py`, not the pages that they write.
+4. Write the decision and its test into [Working_Decisions.md](Working_Decisions.md).
+5. Copy the change to `github_main` and send it from there.
+
+These pages are written by hand: Working_Decisions.md, Open_questions.md, HANDOFF.md, summary/summary.tex, report/report.tex.
+
+## What runs by itself
+
+The status at the top of the [landing page](README.md) and [STATUS.md](STATUS.md), every ten minutes, by a timer of the computer. `python3 scripts/status.py --start` in `github_main` starts it, `--stop` ends it. **After a restart of the computer it has to be started again.** It sends nothing when nothing else has changed for a day.
+
+## Rules that are easy to miss
+
+- **Limits count all programs of the user**, in every project: [USAGE_CAP.txt](USAGE_CAP.txt). Every job runs at the lowest priority. `measure.py` takes care of both.
+- **At most four requests at a time per data center**, counted over all projects. `download.py` never asks again for what is on disk, or for what a center said it does not have.
+- **Panels copied from the paper are shown only in the private review repository.** The branch `version2` of the working copy holds two of them in its history, so it must never be sent to GitHub.
+- Logins stay in `~/.earthscope_credentials`. They are never copied or printed.
+
+## What could come next
+
+1. **The width of the step.** The newer records allow 100 to 600 km ([test](figures/expanded/slope.png), `programs/test_slope.py`). The test is simple: a straight edge, no noise. Records that cross the transition in other directions, or synthetic seismograms in three dimensions, could narrow this. This is the main open question of the paper.
+2. **The southeast reflector is fainter than in print.** Compare the South earthquakes one by one with other choices of the wavelet.
+3. **The new regions.** Correct the reflector heights for the velocity in D″ there too, as was done beneath the Cocos plate.
+4. **Six hidden symbols** of the paper's Figure 1 still need a station name.

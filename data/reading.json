@@ -1,0 +1,10 @@
+{
+ "event": "us7000ip8h",
+ "date": "2022-11-12",
+ "place": "Fiji region",
+ "magnitude": 7,
+ "records": 508,
+ "first": 167,
+ "chosen": 365,
+ "corner_hz": 0.015
+}

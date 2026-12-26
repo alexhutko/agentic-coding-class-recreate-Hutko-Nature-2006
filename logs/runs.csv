@@ -1,0 +1,225 @@
+start_utc,label,wall_seconds,cpu_seconds,peak_memory_gb,exit_code
+2026-12-25T06:10:00,estimate of all runs before recording began,600,2400,0,0
+2026-12-25T06:41:22,"traces, original",2.3,5.2,0.15,0
+2026-12-25T06:42:46,"traces, original",2.9,8.3,3.14,0
+2026-12-25T06:44:55,earthquake list,22.6,1.1,0.14,0
+2026-12-25T06:45:18,station pairs,244.3,243.6,0.49,0
+2026-12-25T06:50:49,"traces, original",2.3,5.5,0.15,0
+2026-12-25T07:00:39,test: why version 1 was noisy,15.0,93.3,2.69,0
+2026-12-25T07:00:39,test: does the step survive,148.8,1111.8,4.99,0
+2026-12-25T07:39:05,"download, sample of the expanded set",1059.7,4.9,0.16,0
+2026-12-25T07:57:36,"responses, sample",14.8,12.8,0.8,1
+2026-12-25T07:57:50,"traces, sample",5.3,8.5,3.11,0
+2026-12-25T07:55:53,test: does the step survive,175.5,1249.1,5.0,0
+2026-12-25T07:58:39,"responses, sample",17.9,14.5,0.74,0
+2026-12-25T07:58:57,"traces, sample",40.0,64.0,3.43,0
+2026-12-25T08:04:27,"traces, original",3.6,15.2,3.46,0
+2026-12-25T08:04:27,test: why version 1 was noisy,18.2,139.3,2.96,0
+2026-12-25T08:04:27,"traces, sample",43.3,68.4,3.43,0
+2026-12-25T08:05:19,test: does the step survive,42.9,915.5,17.27,0
+2026-12-25T08:21:44,test: noise and missed reflector,22.5,494.6,18.63,0
+2026-12-25T18:36:51,"download, original",1.3,1.1,0.12,0
+2026-12-25T18:37:01,"download, all",556.5,44.1,0.31,-15
+2026-12-25T18:56:59,synthetic seismograms,476.6,5732.1,0.43,0
+2026-12-25T19:05:19,synthetic seismograms,55.7,1569.8,0.42,0
+2026-12-25T18:46:52,instrument responses,1180.1,22.8,0.3,-15
+2026-12-25T18:46:20,"download, all",1212.1,48.0,0.27,-15
+2026-12-25T19:06:34,instrument responses,115.9,16.4,0.33,0
+2026-12-25T19:06:34,instrument responses,161.3,29.9,0.34,0
+2026-12-25T19:08:31,instrument responses,44.2,9.9,0.29,0
+2026-12-25T19:10:30,"first look, South America",60.7,734.9,8.91,0
+2026-12-25T19:13:57,synthetic seismograms,660.7,11589.3,0.48,0
+2026-12-25T19:34:33,layered models north230,547.1,11551.1,0.54,0
+2026-12-25T19:34:33,layered models south130,547.1,11638.9,0.53,0
+2026-12-25T19:43:43,"test, published image",27.5,280.6,6.64,0
+2026-12-25T19:45:00,"seismograms, first look 2",3.8,2.8,0.0,1
+2026-12-25T19:44:29,"test of choices, noise",35.0,605.9,21.07,0
+2026-12-25T19:44:29,"test of choices, step",37.6,859.1,18.46,0
+2026-12-25T19:45:28,"seismograms, first look 2",105.0,1429.6,12.25,0
+2026-12-25T19:49:08,layered model south210fast,140.4,2791.1,0.44,0
+2026-12-25T19:49:08,layered model north310fast,140.5,2849.4,0.45,0
+2026-12-25T19:54:24,"test, published image",28.4,274.0,5.85,0
+2026-12-25T19:55:02,"test of choices, noise",28.2,538.3,21.04,0
+2026-12-25T19:55:02,"test of choices, step",33.3,849.4,19.27,0
+2026-12-25T19:55:56,"seismograms, sample",38.6,60.7,3.57,0
+2026-12-25T19:56:36,"seismograms, first look",117.7,1637.6,12.23,0
+2026-12-25T19:58:35,"step heights, first look",58.1,57.8,0.71,0
+2026-12-25T20:00:35,"data supplement, original",6.6,21.8,4.05,0
+2026-12-25T20:05:50,"supplement, original",10.8,22.1,4.09,0
+2026-12-25T20:05:50,step heights,71.6,60.2,0.67,0
+2026-12-25T20:05:50,"figures, comparison",72.2,73.2,0.53,0
+2026-12-25T20:07:04,"figures, newer earthquakes",61.2,62.6,0.68,0
+2026-12-25T20:07:04,"figures, expanded",90.0,180.5,1.15,0
+2026-12-25T20:07:04,"figures, original",106.9,373.7,2.99,0
+2026-12-25T20:08:52,"supplement, modern",26.3,172.0,6.62,0
+2026-12-25T20:08:52,"supplement, expanded",39.2,271.5,7.28,0
+2026-12-25T20:08:52,"figures, modern",652.8,5264.1,8.17,0
+2026-12-25T20:19:46,captions,2.5,2.2,0.15,0
+2026-12-25T20:19:50,captions of all sets,9.6,9.5,0.54,0
+2026-12-25T20:20:08,"recipe search, weighted",25.2,376.1,8.19,0
+2026-12-25T20:20:44,"test, published image",28.3,297.6,12.16,0
+2026-12-25T20:21:14,bright bands,8.3,8.0,5.91,0
+2026-12-25T20:21:23,"figures, newer earthquakes",2.3,2.0,0.16,1
+2026-12-25T20:21:23,"figures, comparison",9.1,9.1,0.4,1
+2026-12-25T20:21:40,"figures, comparison",22.6,23.6,0.73,0
+2026-12-25T20:21:40,"figures, newer earthquakes",65.0,64.1,0.71,0
+2026-12-25T20:21:23,"figures, original",99.3,376.7,2.83,0
+2026-12-25T20:27:21,travel times against TauP,2.4,2.3,0.24,0
+2026-12-25T20:27:24,"test, published image",68.4,2084.8,26.19,0
+2026-12-25T20:28:43,"test, printed counts",12.0,9.1,0.31,0
+2026-12-25T20:28:34,bright bands,20.9,13.2,5.91,0
+2026-12-25T20:28:34,"test of choices, noise",29.6,585.1,23.06,0
+2026-12-25T20:28:34,"test of choices, step",34.9,931.6,20.0,0
+2026-12-25T20:29:11,"figures, comparison",24.8,25.8,0.74,0
+2026-12-25T20:29:11,step heights,76.5,168.3,7.92,0
+2026-12-25T20:29:11,"figures, original",114.9,403.9,9.83,0
+2026-12-25T20:31:07,"figures, newer earthquakes",62.5,64.5,0.76,0
+2026-12-25T20:31:07,"figures, expanded",99.9,300.7,11.06,0
+2026-12-25T20:31:07,"figures, modern",361.1,5044.5,117.13,-15
+2026-12-25T20:38:50,"figures, comparison",24.6,25.3,0.63,0
+2026-12-25T20:38:50,"figures, original",97.3,334.3,3.19,0
+2026-12-25T20:43:45,synthetic seismograms step_second,99.8,2384.5,0.3,0
+2026-12-25T20:42:03,"figures, modern",446.0,5780.4,11.84,0
+2026-12-25T20:59:51,"seismograms, expanded",175.5,3077.6,9.06,0
+2026-12-25T21:02:48,names of the networks,2.0,1.2,0.07,0
+2026-12-25T21:02:52,"supplement, original",7.0,22.3,0.7,0
+2026-12-25T21:02:52,"figures, comparison",25.1,26.1,0.63,0
+2026-12-25T21:02:52,step heights,66.2,65.9,0.78,0
+2026-12-25T21:03:59,"figures, newer earthquakes",72.3,73.0,0.77,0
+2026-12-25T21:03:59,"figures, original",103.5,391.6,3.16,0
+2026-12-25T21:03:59,"figures, expanded",160.1,464.9,2.53,0
+2026-12-25T21:06:41,"supplement, modern",28.6,188.0,3.23,0
+2026-12-25T21:06:41,"supplement, expanded",81.3,547.5,4.37,0
+2026-12-25T21:06:41,"figures, modern",406.0,5223.1,8.95,0
+2026-12-25T21:13:28,captions,2.0,2.0,0.17,0
+2026-12-25T21:13:31,captions of all sets,17.5,17.4,0.62,0
+2026-12-25T21:13:50,pages,25.1,25.3,0.8,0
+2026-12-25T21:14:17,usage,6.0,6.1,0.14,0
+2026-12-25T21:27:03,"figures, expanded",160.5,166.9,1.48,0
+2026-12-25T21:47:07,test of slopes,195.6,2317.6,1.33,0
+2026-12-25T21:50:30,test of slopes,145.5,1482.1,1.12,0
+2026-12-25T21:59:23,test of slopes,360.9,9248.7,1.27,0
+2026-12-25T22:06:46,test of slopes,145.5,3376.7,0.87,0
+2026-12-25T22:14:45,test of slopes,160.5,3625.4,0.89,0
+2026-12-25T22:36:14,test of slopes,170.5,3843.9,0.96,0
+2026-12-25T22:47:07,"seismograms, expanded",215.7,4186.8,10.76,0
+2026-12-25T22:50:44,names of the networks,2.0,1.1,0.06,0
+2026-12-25T22:50:48,"supplement, original",6.5,22.2,0.71,0
+2026-12-25T22:50:48,"figures, comparison",23.6,24.7,0.63,0
+2026-12-25T22:50:48,step heights,76.3,76.1,1.47,0
+2026-12-25T22:50:48,test of slopes,170.6,3905.3,0.97,0
+2026-12-25T22:53:40,"figures, newer earthquakes",71.8,73.8,0.85,0
+2026-12-25T22:53:40,"figures, original",103.9,369.5,3.25,0
+2026-12-25T22:53:40,"figures, expanded",240.7,333.3,2.37,0
+2026-12-25T22:57:42,"supplement, modern",29.1,193.5,3.27,0
+2026-12-25T22:57:42,"supplement, expanded",95.8,623.0,4.56,0
+2026-12-25T23:00:21,"figures, expanded",200.6,198.6,1.67,0
+2026-12-25T22:57:42,"figures, modern",416.0,5232.0,8.94,0
+2026-12-25T23:04:39,captions,2.0,1.9,0.22,0
+2026-12-25T23:04:42,captions of all sets,19.1,18.9,0.73,0
+2026-12-25T23:05:03,pages,25.6,25.7,0.92,0
+2026-12-25T23:05:30,usage,6.0,5.9,0.14,0
+2026-12-25T19:06:34,"download, all",15600.8,158.6,0.28,0
+2026-12-25T23:20:31,"trial of the second reading of ScS, expanded data set",436.1,4269.2,5.62,0
+2026-12-25T23:28:53,earthquake list,22.6,1.7,0.12,0
+2026-12-25T23:29:17,station pairs,220.6,215.9,0.48,0
+2026-12-25T23:32:59,"download, original",1.5,1.3,0.08,0
+2026-12-25T23:33:02,"download, all",1.5,1.6,0.13,0
+2026-12-25T23:33:05,instrument responses,2.5,2.0,0.15,0
+2026-12-25T23:33:09,travel times against TauP,2.5,2.4,0.22,0
+2026-12-25T23:33:12,"seismograms, original",4.5,24.2,1.99,0
+2026-12-25T23:33:18,"test, numbers of seismograms",10.5,8.1,0.19,0
+2026-12-25T23:33:18,"test of choices, noise",34.1,606.8,11.85,0
+2026-12-25T23:33:18,"test of choices, step",39.6,985.3,10.25,0
+2026-12-25T23:33:18,"test, published image",53.2,377.6,6.74,0
+2026-12-25T23:33:18,bright bands,55.7,115.5,5.78,0
+2026-12-25T23:34:15,"seismograms, expanded",245.8,4821.4,10.77,0
+2026-12-25T23:38:23,names of the networks,1.5,1.2,0.06,0
+2026-12-25T23:38:25,"supplement, original",6.5,22.2,0.73,0
+2026-12-25T23:38:25,"figures, comparison",24.1,25.0,0.63,0
+2026-12-25T23:38:25,step heights,85.8,85.7,1.51,0
+2026-12-25T23:38:26,test of slopes,195.6,4493.1,0.98,0
+2026-12-25T23:41:42,"figures, newer earthquakes",79.3,81.0,0.87,0
+2026-12-25T23:41:42,"figures, original",100.9,361.7,3.23,0
+2026-12-25T23:41:42,"figures, expanded",225.6,252.6,1.95,0
+2026-12-25T23:45:29,"supplement, modern",28.1,196.1,3.35,0
+2026-12-25T23:45:29,"supplement, expanded",90.8,616.4,4.56,0
+2026-12-25T23:48:17,synthetic seismograms south210,170.4,2737.0,0.37,0
+2026-12-25T23:48:17,synthetic seismograms south170,175.4,2782.7,0.32,0
+2026-12-25T23:51:09,synthetic seismograms south250,185.5,3264.9,0.3,0
+2026-12-25T23:51:14,synthetic seismograms south210fast,185.5,3283.9,0.3,0
+2026-12-25T23:49:45,test of slopes,456.0,4097.5,1.03,0
+2026-12-25T23:54:16,synthetic seismograms north230,185.5,3175.3,0.3,0
+2026-12-25T23:54:21,synthetic seismograms north270,180.5,3242.9,0.3,0
+2026-12-25T23:57:24,synthetic seismograms north350,145.4,3265.0,0.29,0
+2026-12-25T23:57:24,synthetic seismograms north310,145.5,3240.5,0.29,0
+2026-12-25T23:45:29,"figures, modern",896.8,6260.4,9.3,0
+2026-12-26T00:00:28,captions,6.5,4.9,0.2,0
+2026-12-26T00:00:36,captions of all sets,50.2,39.6,0.73,0
+2026-12-25T23:59:51,synthetic seismograms north310fast,97.3,2606.4,0.29,0
+2026-12-26T00:01:27,pages,3.0,2.8,0.22,1
+2026-12-26T00:01:32,usage,6.0,6.0,0.14,0
+2026-12-26T00:02:56,step heights,91.3,91.4,1.48,0
+2026-12-26T00:02:56,"figure, nine bins",130.4,129.1,1.75,0
+2026-12-26T00:01:17,test of slopes,255.7,6471.6,1.01,0
+2026-12-26T00:05:47,"figure, slope",3.0,3.1,0.19,0
+2026-12-26T00:18:24,check of the faster sums,38.6,55.4,1.05,0
+2026-12-26T00:19:35,test of slopes,255.8,4516.8,1.13,0
+2026-12-26T00:24:24,"figure, slope",3.0,3.1,0.19,0
+2026-12-26T00:25:09,earthquake list,52.7,1.8,0.12,0
+2026-12-26T00:26:03,station pairs,205.6,203.4,0.47,0
+2026-12-26T00:29:30,"download, original",1.5,1.3,0.08,0
+2026-12-26T00:29:32,"download, all",1.5,1.6,0.13,0
+2026-12-26T00:29:35,instrument responses,2.0,1.9,0.15,0
+2026-12-26T00:29:39,travel times against TauP,2.5,2.4,0.24,0
+2026-12-26T00:29:43,"seismograms, original",4.5,24.5,1.98,0
+2026-12-26T00:29:48,"test, numbers of seismograms",13.5,8.7,0.19,0
+2026-12-26T00:29:48,"test of choices, noise",33.1,616.9,11.73,0
+2026-12-26T00:29:48,"test of choices, step",38.6,989.6,10.62,0
+2026-12-26T00:29:48,"test, published image",54.2,386.3,6.87,0
+2026-12-26T00:29:48,bright bands,54.7,117.1,5.78,0
+2026-12-26T00:30:45,"seismograms, expanded",245.7,4862.8,10.84,0
+2026-12-26T00:34:52,names of the networks,2.0,1.2,0.06,0
+2026-12-26T00:34:55,"supplement, original",6.5,22.4,0.72,0
+2026-12-26T00:34:55,"figures, comparison",24.1,24.9,0.63,0
+2026-12-26T00:34:55,step heights,82.3,82.4,1.48,0
+2026-12-26T00:34:55,test of slopes,260.7,4403.4,1.1,0
+2026-12-26T00:39:17,"figures, newer earthquakes",79.8,81.6,0.86,0
+2026-12-26T00:39:17,"figures, original",99.9,379.6,3.22,0
+2026-12-26T00:39:17,"figures, expanded",245.7,257.2,1.87,0
+2026-12-26T00:43:24,"supplement, modern",27.6,189.4,3.25,0
+2026-12-26T00:43:24,"supplement, expanded",97.4,648.3,4.65,0
+2026-12-26T00:43:24,"figures, modern",416.0,5265.0,9.32,0
+2026-12-26T00:50:22,captions,2.0,2.0,0.2,0
+2026-12-26T00:50:25,captions of all sets,19.1,19.0,0.73,0
+2026-12-26T00:50:45,pages,27.1,27.1,0.93,0
+2026-12-26T00:51:14,usage,6.0,6.0,0.14,0
+2026-12-26T00:52:23,earthquake list,23.6,1.6,0.11,0
+2026-12-26T00:52:48,station pairs,205.6,202.9,0.47,0
+2026-12-26T00:56:14,"download, original",1.0,1.1,0.06,0
+2026-12-26T00:56:17,"download, all",1.5,1.7,0.12,0
+2026-12-26T00:56:20,instrument responses,2.5,2.0,0.15,0
+2026-12-26T00:56:24,travel times against TauP,2.5,2.3,0.26,0
+2026-12-26T00:56:27,"seismograms, original",4.5,25.3,1.99,0
+2026-12-26T00:56:33,"test, numbers of seismograms",11.0,8.2,0.19,0
+2026-12-26T00:56:33,"test of choices, noise",31.6,595.9,10.09,0
+2026-12-26T00:56:33,"test of choices, step",38.6,987.9,10.24,0
+2026-12-26T00:56:33,bright bands,52.2,115.6,5.78,0
+2026-12-26T00:56:33,"test, published image",52.7,370.9,6.95,0
+2026-12-26T00:57:28,"seismograms, expanded",240.7,4850.2,11.03,0
+2026-12-26T01:01:30,names of the networks,1.5,1.1,0.06,0
+2026-12-26T01:01:33,"supplement, original",6.5,22.1,0.75,0
+2026-12-26T01:01:33,"figures, comparison",24.1,25.0,0.61,0
+2026-12-26T01:01:33,step heights,78.3,78.2,1.51,0
+2026-12-26T01:01:33,test of slopes,255.8,4478.3,1.05,0
+2026-12-26T01:05:50,"figures, newer earthquakes",74.7,76.9,0.87,0
+2026-12-26T01:05:50,"figures, original",101.9,370.0,3.03,0
+2026-12-26T01:05:50,"figures, expanded",235.7,243.9,1.86,0
+2026-12-26T01:09:47,"supplement, modern",30.1,203.2,3.21,0
+2026-12-26T01:09:47,"supplement, expanded",114.4,635.1,4.58,0
+2026-12-26T01:09:47,"figures, modern",260.8,1798.9,5.42,0
+2026-12-26T01:09:47,"figures, modern, four models",300.9,4669.8,7.01,0
+2026-12-26T01:14:49,captions,2.0,2.1,0.19,0
+2026-12-26T01:14:52,captions of all sets,20.0,20.0,0.74,0
+2026-12-26T01:15:14,pages,27.6,27.5,0.93,0
+2026-12-26T01:15:43,usage,6.0,6.0,0.14,0

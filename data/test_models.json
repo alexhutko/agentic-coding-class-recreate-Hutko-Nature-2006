@@ -1,0 +1,42 @@
+{
+ "PREM ScS": {
+  "southeast": 181.0,
+  "northwest": 271.0,
+  "step": 90.0
+ },
+ "UT ScS": {
+  "southeast": 211.0,
+  "northwest": 291.0,
+  "step": 80.0
+ },
+ "UCB ScS": {
+  "southeast": 201.0,
+  "northwest": 321.0,
+  "step": 120.0
+ },
+ "CIT ScS": {
+  "southeast": 201.0,
+  "northwest": 281.0,
+  "step": 80.0
+ },
+ "PREM S": {
+  "southeast": 241.0,
+  "northwest": 331.0,
+  "step": 90.0
+ },
+ "UT S": {
+  "southeast": 271.0,
+  "northwest": 291.0,
+  "step": 20.0
+ },
+ "UCB S": {
+  "southeast": 151.0,
+  "northwest": 271.0,
+  "step": 120.0
+ },
+ "CIT S": {
+  "southeast": 171.0,
+  "northwest": 281.0,
+  "step": 110.0
+ }
+}

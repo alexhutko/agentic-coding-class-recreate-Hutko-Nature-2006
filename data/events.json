@@ -1,740 +1,7616 @@
 [
-  {
-    "id": "usp0004taw",
-    "time": "1991-06-23T21:22:28.940000Z",
-    "latitude": -26.802,
-    "longitude": -63.349,
-    "depth_km": 558,
-    "magnitude": 7.3,
-    "magnitude_type": "mw",
-    "historical": true,
-    "catalog_exception": true,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0004taw&format=geojson",
-    "published_date": "1991-06-23",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0005te6",
-    "time": "1993-05-24T23:51:28.240000Z",
-    "latitude": -22.671,
-    "longitude": -66.543,
-    "depth_km": 221,
-    "magnitude": 7,
-    "magnitude_type": "mwb",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0005te6&format=geojson",
-    "published_date": "1993-05-24",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp000628b",
-    "time": "1993-10-19T04:02:21.900000Z",
-    "latitude": -22.378,
-    "longitude": -65.971,
-    "depth_km": 272,
-    "magnitude": 6,
-    "magnitude_type": "mw",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000628b&format=geojson",
-    "published_date": "1993-10-19",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp000669u",
-    "time": "1994-01-10T15:53:50.110000Z",
-    "latitude": -13.339,
-    "longitude": -69.446,
-    "depth_km": 596,
-    "magnitude": 6.9,
-    "magnitude_type": "mwb",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000669u&format=geojson",
-    "published_date": "1994-01-10",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0006bt7",
-    "time": "1994-04-29T07:11:29.680000Z",
-    "latitude": -28.299,
-    "longitude": -63.252,
-    "depth_km": 561.5,
-    "magnitude": 6.9,
-    "magnitude_type": "mwb",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0006bt7&format=geojson",
-    "published_date": "1994-04-29",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0006cbq",
-    "time": "1994-05-10T06:36:28.380000Z",
-    "latitude": -28.501,
-    "longitude": -63.096,
-    "depth_km": 600.5,
-    "magnitude": 6.9,
-    "magnitude_type": "mwb",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0006cbq&format=geojson",
-    "published_date": "1994-05-10",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0006h5m",
-    "time": "1994-08-19T10:02:51.830000Z",
-    "latitude": -26.642,
-    "longitude": -63.421,
-    "depth_km": 563.6,
-    "magnitude": 6.5,
-    "magnitude_type": "mw",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0006h5m&format=geojson",
-    "published_date": "1994-08-19",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0007w7v",
-    "time": "1997-01-23T02:15:22.970000Z",
-    "latitude": -21.999,
-    "longitude": -65.719,
-    "depth_km": 276.2,
-    "magnitude": 7.1,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0007w7v&format=geojson",
-    "published_date": "1997-01-23",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp000853a",
-    "time": "1997-07-20T10:14:22.800000Z",
-    "latitude": -22.982,
-    "longitude": -66.301,
-    "depth_km": 256.1,
-    "magnitude": 6.1,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000853a&format=geojson",
-    "published_date": "1997-07-20",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0008bg2",
-    "time": "1997-11-28T22:53:41.530000Z",
-    "latitude": -13.74,
-    "longitude": -68.788,
-    "depth_km": 586,
-    "magnitude": 6.7,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0008bg2&format=geojson",
-    "published_date": "1997-11-28",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0008u3b",
-    "time": "1998-08-30T07:52:25.320000Z",
-    "latitude": -23.934,
-    "longitude": -66.906,
-    "depth_km": 219.5,
-    "magnitude": 5.7,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": true,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0008u3b&format=geojson",
-    "published_date": "1999-08-30",
-    "date_inference": "1998 event exactly matches published coordinates; inferred year typo"
-  },
-  {
-    "id": "usp0009eex",
-    "time": "1999-09-15T03:01:24.340000Z",
-    "latitude": -20.934,
-    "longitude": -67.275,
-    "depth_km": 218,
-    "magnitude": 6.4,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009eex&format=geojson",
-    "published_date": "1999-09-15",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0009rrz",
-    "time": "2000-04-23T17:01:17.470000Z",
-    "latitude": -28.384,
-    "longitude": -62.943,
-    "depth_km": 609.8,
-    "magnitude": 6.1,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009rrz&format=geojson",
-    "published_date": "2000-04-23",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp0009suu",
-    "time": "2000-05-12T18:43:18.120000Z",
-    "latitude": -23.548,
-    "longitude": -66.452,
-    "depth_km": 225,
-    "magnitude": 7.2,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp0009suu&format=geojson",
-    "published_date": "2000-05-12",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp000ahpv",
-    "time": "2001-06-29T18:35:51.980000Z",
-    "latitude": -19.522,
-    "longitude": -66.254,
-    "depth_km": 273.9,
-    "magnitude": 6.1,
-    "magnitude_type": "mwc",
-    "historical": true,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ahpv&format=geojson",
-    "published_date": "2001-06-29",
-    "date_inference": "same UTC day"
-  },
-  {
-    "id": "usp000bed7",
-    "time": "2002-10-12T20:09:11.460000Z",
-    "latitude": -8.295,
-    "longitude": -71.738,
-    "depth_km": 534.3,
-    "magnitude": 6.9,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bed7&format=geojson"
-  },
-  {
-    "id": "usp000bw3r",
-    "time": "2003-04-27T22:57:44.840000Z",
-    "latitude": -8.195,
-    "longitude": -71.592,
-    "depth_km": 559.9,
-    "magnitude": 6,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000bw3r&format=geojson"
-  },
-  {
-    "id": "usp000c0ag",
-    "time": "2003-06-20T06:19:38.910000Z",
-    "latitude": -7.606,
-    "longitude": -71.722,
-    "depth_km": 558.1,
-    "magnitude": 7.1,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c0ag&format=geojson"
-  },
-  {
-    "id": "usp000c3gh",
-    "time": "2003-07-27T11:41:27.050000Z",
-    "latitude": -20.134,
-    "longitude": -65.185,
-    "depth_km": 345.3,
-    "magnitude": 6,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000c3gh&format=geojson"
-  },
-  {
-    "id": "usp000cq4u",
-    "time": "2004-03-17T03:21:07.910000Z",
-    "latitude": -21.118,
-    "longitude": -65.586,
-    "depth_km": 289.8,
-    "magnitude": 6.1,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000cq4u&format=geojson"
-  },
-  {
-    "id": "usp000d88b",
-    "time": "2004-11-12T06:36:16.760000Z",
-    "latitude": -26.705,
-    "longitude": -63.319,
-    "depth_km": 568.7,
-    "magnitude": 6.1,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000d88b&format=geojson"
-  },
-  {
-    "id": "usp000djqf",
-    "time": "2005-03-21T12:23:54.090000Z",
-    "latitude": -24.983,
-    "longitude": -63.47,
-    "depth_km": 579.1,
-    "magnitude": 6.9,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000djqf&format=geojson"
-  },
-  {
-    "id": "usp000djqg",
-    "time": "2005-03-21T12:43:12.360000Z",
-    "latitude": -24.725,
-    "longitude": -63.507,
-    "depth_km": 570.1,
-    "magnitude": 6.4,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000djqg&format=geojson"
-  },
-  {
-    "id": "usp000etj9",
-    "time": "2006-09-22T02:32:25.640000Z",
-    "latitude": -26.868,
-    "longitude": -63.149,
-    "depth_km": 598.3,
-    "magnitude": 6,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000etj9&format=geojson"
-  },
-  {
-    "id": "usp000ex8r",
-    "time": "2006-11-13T01:26:35.870000Z",
-    "latitude": -26.052,
-    "longitude": -63.283,
-    "depth_km": 572,
-    "magnitude": 6.8,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ex8r&format=geojson"
-  },
-  {
-    "id": "usp000fgt2",
-    "time": "2007-07-21T15:34:52.600000Z",
-    "latitude": -22.151,
-    "longitude": -65.777,
-    "depth_km": 289.5,
-    "magnitude": 6.4,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fgt2&format=geojson"
-  },
-  {
-    "id": "usp000fsu0",
-    "time": "2007-11-18T05:40:12.040000Z",
-    "latitude": -22.643,
-    "longitude": -66.323,
-    "depth_km": 246.4,
-    "magnitude": 6,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000fsu0&format=geojson"
-  },
-  {
-    "id": "usp000ggap",
-    "time": "2008-09-03T11:25:14.450000Z",
-    "latitude": -26.736,
-    "longitude": -63.225,
-    "depth_km": 569.6,
-    "magnitude": 6.3,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000ggap&format=geojson"
-  },
-  {
-    "id": "usp000gk3x",
-    "time": "2008-10-12T20:55:41.460000Z",
-    "latitude": -20.123,
-    "longitude": -64.971,
-    "depth_km": 352.7,
-    "magnitude": 6.2,
-    "magnitude_type": "mwb",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000gk3x&format=geojson"
-  },
-  {
-    "id": "usp000h41w",
-    "time": "2009-11-14T19:44:29.930000Z",
-    "latitude": -22.965,
-    "longitude": -66.641,
-    "depth_km": 220.4,
-    "magnitude": 6.2,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h41w&format=geojson"
-  },
-  {
-    "id": "usp000hd4k",
-    "time": "2010-05-24T16:18:29.090000Z",
-    "latitude": -8.087,
-    "longitude": -71.558,
-    "depth_km": 581.2,
-    "magnitude": 6.5,
-    "magnitude_type": "mwc",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hd4k&format=geojson"
-  },
-  {
-    "id": "usp000hsdc",
-    "time": "2011-01-01T09:56:58.120000Z",
-    "latitude": -26.803,
-    "longitude": -63.136,
-    "depth_km": 576.8,
-    "magnitude": 7,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000hsdc&format=geojson"
-  },
-  {
-    "id": "usp000j7ee",
-    "time": "2011-09-02T13:47:09.620000Z",
-    "latitude": -28.398,
-    "longitude": -63.029,
-    "depth_km": 578.9,
-    "magnitude": 6.7,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000j7ee&format=geojson"
-  },
-  {
-    "id": "usp000jb98",
-    "time": "2011-11-22T18:48:16.300000Z",
-    "latitude": -15.364,
-    "longitude": -65.09,
-    "depth_km": 549.9,
-    "magnitude": 6.6,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jb98&format=geojson"
-  },
-  {
-    "id": "usp000jftj",
-    "time": "2012-03-05T07:46:10.040000Z",
-    "latitude": -28.246,
-    "longitude": -63.294,
-    "depth_km": 553.9,
-    "magnitude": 6.1,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jftj&format=geojson"
-  },
-  {
-    "id": "usp000jm15",
-    "time": "2012-05-28T05:07:23.450000Z",
-    "latitude": -28.043,
-    "longitude": -63.094,
-    "depth_km": 586.9,
-    "magnitude": 6.7,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000jm15&format=geojson"
-  },
-  {
-    "id": "usc000fbl2",
-    "time": "2013-02-22T12:01:58.200000Z",
-    "latitude": -27.932,
-    "longitude": -63.097,
-    "depth_km": 575.2,
-    "magnitude": 6.1,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000fbl2&format=geojson"
-  },
-  {
-    "id": "usb000sfj5",
-    "time": "2014-09-24T11:16:15.010000Z",
-    "latitude": -23.8009,
-    "longitude": -66.6321,
-    "depth_km": 224,
-    "magnitude": 6.2,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usb000sfj5&format=geojson"
-  },
-  {
-    "id": "usc000tp1s",
-    "time": "2015-02-11T18:57:22.460000Z",
-    "latitude": -23.1125,
-    "longitude": -66.688,
-    "depth_km": 223,
-    "magnitude": 6.7,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usc000tp1s&format=geojson"
-  },
-  {
-    "id": "us100041f1",
-    "time": "2015-11-26T05:45:18.400000Z",
-    "latitude": -9.1825,
-    "longitude": -71.2574,
-    "depth_km": 602.75,
-    "magnitude": 6.7,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us100041f1&format=geojson"
-  },
-  {
-    "id": "us10004ebw",
-    "time": "2016-01-14T03:25:28.270000Z",
-    "latitude": -19.7597,
-    "longitude": -63.3288,
-    "depth_km": 582.56,
-    "magnitude": 6.1,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10004ebw&format=geojson"
-  },
-  {
-    "id": "us10006a1d",
-    "time": "2016-08-04T14:15:12.930000Z",
-    "latitude": -22.3343,
-    "longitude": -66.0078,
-    "depth_km": 270,
-    "magnitude": 6.2,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us10006a1d&format=geojson"
-  },
-  {
-    "id": "us20008kn8",
-    "time": "2017-02-18T12:10:17.970000Z",
-    "latitude": -23.8613,
-    "longitude": -66.6592,
-    "depth_km": 222,
-    "magnitude": 6.4,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20008kn8&format=geojson"
-  },
-  {
-    "id": "us20008l41",
-    "time": "2017-02-21T14:09:04.320000Z",
-    "latitude": -19.2814,
-    "longitude": -63.9047,
-    "depth_km": 595.98,
-    "magnitude": 6.5,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20008l41&format=geojson"
-  },
-  {
-    "id": "us1000dce2",
-    "time": "2018-04-02T13:40:34.840000Z",
-    "latitude": -20.6588,
-    "longitude": -63.0058,
-    "depth_km": 559,
-    "magnitude": 6.8,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000dce2&format=geojson"
-  },
-  {
-    "id": "us2000j0ja",
-    "time": "2019-01-05T19:25:38.520000Z",
-    "latitude": -8.144,
-    "longitude": -71.587,
-    "depth_km": 570.41,
-    "magnitude": 6.8,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us2000j0ja&format=geojson"
-  },
-  {
-    "id": "us1000j96d",
-    "time": "2019-03-01T08:50:42.591000Z",
-    "latitude": -14.7131,
-    "longitude": -70.1546,
-    "depth_km": 267,
-    "magnitude": 7,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000j96d&format=geojson"
-  },
-  {
-    "id": "us1000jg5z",
-    "time": "2019-03-15T05:03:50.060000Z",
-    "latitude": -17.8744,
-    "longitude": -65.9072,
-    "depth_km": 359,
-    "magnitude": 6.3,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us1000jg5z&format=geojson"
-  },
-  {
-    "id": "us70006qk4",
-    "time": "2019-12-24T16:43:33.420000Z",
-    "latitude": -26.964,
-    "longitude": -63.3857,
-    "depth_km": 572.44,
-    "magnitude": 6,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70006qk4&format=geojson"
-  },
-  {
-    "id": "us7000gmw3",
-    "time": "2022-02-22T06:12:50.740000Z",
-    "latitude": -22.6664,
-    "longitude": -66.2663,
-    "depth_km": 251,
-    "magnitude": 6,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000gmw3&format=geojson"
-  },
-  {
-    "id": "us7000h8g3",
-    "time": "2022-05-10T23:06:32.368000Z",
-    "latitude": -23.496,
-    "longitude": -66.6519,
-    "depth_km": 220,
-    "magnitude": 6.8,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000h8g3&format=geojson"
-  },
-  {
-    "id": "us7000hcmn",
-    "time": "2022-05-26T12:02:21.110000Z",
-    "latitude": -14.9076,
-    "longitude": -70.2924,
-    "depth_km": 236,
-    "magnitude": 7.2,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000hcmn&format=geojson"
-  },
-  {
-    "id": "us7000j5x2",
-    "time": "2023-01-20T22:09:39.053000Z",
-    "latitude": -26.7506,
-    "longitude": -63.0824,
-    "depth_km": 596.837,
-    "magnitude": 6.8,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000j5x2&format=geojson"
-  },
-  {
-    "id": "us6000jiyj",
-    "time": "2023-01-24T18:36:58.973000Z",
-    "latitude": -26.7196,
-    "longitude": -63.1128,
-    "depth_km": 580,
-    "magnitude": 6.4,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000jiyj&format=geojson"
-  },
-  {
-    "id": "us7000jlxu",
-    "time": "2023-03-22T16:00:34.663000Z",
-    "latitude": -23.4224,
-    "longitude": -66.4954,
-    "depth_km": 228,
-    "magnitude": 6.4,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000jlxu&format=geojson"
-  },
-  {
-    "id": "us6000ky1y",
-    "time": "2023-08-05T07:20:06.009000Z",
-    "latitude": -28.1775,
-    "longitude": -63.1836,
-    "depth_km": 575,
-    "magnitude": 6.2,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ky1y&format=geojson"
-  },
-  {
-    "id": "us7000kqbl",
-    "time": "2023-08-23T14:22:43.170000Z",
-    "latitude": -26.8836,
-    "longitude": -63.2947,
-    "depth_km": 554,
-    "magnitude": 6.2,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000kqbl&format=geojson"
-  },
-  {
-    "id": "us6000legn",
-    "time": "2023-10-10T10:01:31.660000Z",
-    "latitude": -22.9147,
-    "longitude": -66.2547,
-    "depth_km": 253,
-    "magnitude": 6,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000legn&format=geojson"
-  },
-  {
-    "id": "us6000m52p",
-    "time": "2024-01-20T21:31:05.092000Z",
-    "latitude": -7.2879,
-    "longitude": -71.464,
-    "depth_km": 607,
-    "magnitude": 6.6,
-    "magnitude_type": "mww",
-    "historical": false,
-    "catalog_exception": false,
-    "detail_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000m52p&format=geojson"
-  }
+{
+"id": "usp0004qfq",
+"time": "1991-04-18T09:41:20.1",
+"lat": -22.924,
+"lon": -179.342,
+"depth": 470.7,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.9,
+"tensor": [
+5.05,
+2.17,
+-7.22,
+6.043,
+1.541,
+-0.722
+]
+},
+{
+"id": "usp0004r5x",
+"time": "1991-05-03T02:14:14.4",
+"lat": 28.08,
+"lon": 139.585,
+"depth": 433.1,
+"mag": 6.7,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.68,
+"tensor": [
+-0.697,
+0.457,
+0.241,
+0.422,
+-1.021,
+-0.453
+]
+},
+{
+"id": "usp0004smx",
+"time": "1991-06-07T11:51:25.9",
+"lat": -7.204,
+"lon": 122.533,
+"depth": 536.4,
+"mag": 6.9,
+"place": "160 km NNE of Maumere, Indonesia",
+"original": 0,
+"mw": 6.85,
+"tensor": [
+0.195,
+-1.38,
+1.186,
+-1.103,
+1.66,
+0.231
+]
+},
+{
+"id": "usp0004sq2",
+"time": "1991-06-09T07:45:02.1",
+"lat": -20.252,
+"lon": -176.218,
+"depth": 265.5,
+"mag": 7,
+"place": "144 km NW of Nuku\u2018alofa, Tonga",
+"original": 0,
+"mw": 6.93,
+"tensor": [
+-2.481,
+1.471,
+1.009,
+1.235,
+1.585,
+0.942
+]
+},
+{
+"id": "usp0004taw",
+"time": "1991-06-23T21:22:28.9",
+"lat": -26.802,
+"lon": -63.349,
+"depth": 558,
+"mag": 7.3,
+"place": "27 km NNW of El Hoyo, Argentina",
+"original": 1,
+"mw": 7.22,
+"tensor": [
+-5.91,
+-0.482,
+6.392,
+-2.642,
+5.448,
+-0.167
+]
+},
+{
+"id": "usp0004vbg",
+"time": "1991-08-14T12:53:26.0",
+"lat": 54.389,
+"lon": -169.296,
+"depth": 274.8,
+"mag": 6,
+"place": "163 km N of Nikolski, Alaska",
+"original": 0,
+"mw": 5.98,
+"tensor": [
+5.828,
+-5.949,
+0.121,
+3.766,
+-5.0,
+-7.993
+]
+},
+{
+"id": "usp0004x7f",
+"time": "1991-09-30T00:21:46.4",
+"lat": -20.878,
+"lon": -178.591,
+"depth": 566.4,
+"mag": 7,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.93,
+"tensor": [
+-1.497,
+1.028,
+0.469,
+-1.946,
+-2.222,
+-0.298
+]
+},
+{
+"id": "usp0004zz2",
+"time": "1991-12-03T10:33:39.9",
+"lat": -26.483,
+"lon": 178.715,
+"depth": 561,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+0.301,
+0.161,
+-0.462,
+-0.38,
+-3.12,
+0.283
+]
+},
+{
+"id": "usp000520a",
+"time": "1992-01-20T13:37:03.0",
+"lat": 27.983,
+"lon": 139.405,
+"depth": 498.5,
+"mag": 6.7,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.63,
+"tensor": [
+-4.191,
+8.556,
+-4.365,
+5.673,
+-5.588,
+1.908
+]
+},
+{
+"id": "usp00053a4",
+"time": "1992-02-20T15:44:42.3",
+"lat": -15.382,
+"lon": -177.108,
+"depth": 378.9,
+"mag": 6,
+"place": "160 km SE of Alo, Wallis and Futuna",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+-4.006,
+-5.626,
+9.632,
+-1.597,
+4.06,
+3.487
+]
+},
+{
+"id": "usp000596d",
+"time": "1992-06-16T05:51:03.7",
+"lat": 45.704,
+"lon": 142.263,
+"depth": 316.6,
+"mag": 6,
+"place": "50 km NE of Makubetsu, Japan",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-0.186,
+9.309,
+-9.123,
+6.267,
+-2.681,
+-0.631
+]
+},
+{
+"id": "usp0005ap1",
+"time": "1992-07-11T10:44:19.7",
+"lat": -22.483,
+"lon": -178.413,
+"depth": 377.2,
+"mag": 7.2,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 7.19,
+"tensor": [
+-3.83,
+0.07,
+3.76,
+-3.823,
+-5.638,
+0.128
+]
+},
+{
+"id": "usp0005atw",
+"time": "1992-07-14T07:03:09.5",
+"lat": -4.725,
+"lon": 125.455,
+"depth": 465,
+"mag": 6,
+"place": "Banda Sea",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-6.297,
+-1.354,
+7.651,
+5.587,
+-3.237,
+9.482
+]
+},
+{
+"id": "usp0005bvx",
+"time": "1992-08-02T12:03:20.3",
+"lat": -7.126,
+"lon": 121.748,
+"depth": 485.9,
+"mag": 6.6,
+"place": "172 km NNW of Maumere, Indonesia",
+"original": 0,
+"mw": 6.6,
+"tensor": [
+0.171,
+-8.668,
+8.497,
+-3.161,
+4.055,
+-0.421
+]
+},
+{
+"id": "usp0005byn",
+"time": "1992-08-04T06:58:32.5",
+"lat": -21.738,
+"lon": -177.214,
+"depth": 252.9,
+"mag": 6.1,
+"place": "217 km WSW of Haveluloto, Tonga",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+-2.919,
+-2.412,
+5.331,
+-3.923,
+-5.853,
+-8.561
+]
+},
+{
+"id": "usp0005c56",
+"time": "1992-08-08T01:08:05.7",
+"lat": -31.566,
+"lon": -179.997,
+"depth": 392.3,
+"mag": 6.2,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.13,
+"tensor": [
+-0.959,
+-0.766,
+1.726,
+-1.141,
+-0.595,
+0.282
+]
+},
+{
+"id": "usp0005d9b",
+"time": "1992-08-29T19:19:05.5",
+"lat": 33.19,
+"lon": 137.975,
+"depth": 289.4,
+"mag": 6.3,
+"place": "158 km S of ?yama, Japan",
+"original": 0,
+"mw": 6.24,
+"tensor": [
+0.386,
+0.106,
+-0.492,
+-0.324,
+-2.736,
+-0.748
+]
+},
+{
+"id": "usp0005daz",
+"time": "1992-08-30T20:09:05.7",
+"lat": -17.918,
+"lon": -178.71,
+"depth": 565,
+"mag": 6.4,
+"place": "209 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.38,
+"tensor": [
+3.084,
+0.939,
+-4.022,
+2.515,
+-0.087,
+1.437
+]
+},
+{
+"id": "usp0005g1x",
+"time": "1992-10-30T02:49:48.1",
+"lat": 29.941,
+"lon": 138.975,
+"depth": 393.1,
+"mag": 6.5,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.39,
+"tensor": [
+-2.38,
+3.782,
+-1.402,
+2.656,
+-1.991,
+1.351
+]
+},
+{
+"id": "usp0005gt0",
+"time": "1992-11-12T22:28:57.5",
+"lat": -22.401,
+"lon": -178.104,
+"depth": 359.6,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.17,
+"tensor": [
+-1.221,
+0.45,
+0.771,
+-1.055,
+-1.72,
+0.295
+]
+},
+{
+"id": "usp0005jyn",
+"time": "1992-12-27T21:49:04.4",
+"lat": -6.087,
+"lon": 113.05,
+"depth": 600.9,
+"mag": 6,
+"place": "111 km NNE of Bangkalan, Indonesia",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+-5.944,
+7.798,
+-1.854,
+-5.604,
+3.588,
+-0.698
+]
+},
+{
+"id": "usp0005kz3",
+"time": "1993-01-19T14:39:26.1",
+"lat": 38.649,
+"lon": 133.465,
+"depth": 448.3,
+"mag": 6.6,
+"place": "Sea of Japan",
+"original": 0,
+"mw": 6.47,
+"tensor": [
+-1.528,
+5.773,
+-4.246,
+1.508,
+-2.983,
+-1.38
+]
+},
+{
+"id": "usp0005pwd",
+"time": "1993-03-21T05:04:59.1",
+"lat": -18.042,
+"lon": -178.528,
+"depth": 588.9,
+"mag": 6.3,
+"place": "228 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-0.143,
+1.722,
+-1.58,
+1.004,
+-2.259,
+-1.414
+]
+},
+{
+"id": "usp0005r9f",
+"time": "1993-04-16T14:08:38.9",
+"lat": -17.778,
+"lon": -178.864,
+"depth": 565.1,
+"mag": 6.9,
+"place": "195 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.88,
+"tensor": [
+-0.101,
+0.553,
+-0.452,
+-0.086,
+-1.904,
+1.724
+]
+},
+{
+"id": "usp0005rqe",
+"time": "1993-04-24T09:54:21.0",
+"lat": -17.871,
+"lon": 179.849,
+"depth": 599.3,
+"mag": 6.3,
+"place": "60 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.22,
+"tensor": [
+-1.265,
+1.428,
+-0.163,
+0.809,
+-2.04,
+-0.895
+]
+},
+{
+"id": "usp0005saj",
+"time": "1993-05-06T13:03:18.1",
+"lat": -8.472,
+"lon": -71.485,
+"depth": 572.8,
+"mag": 6.1,
+"place": "86 km WSW of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.1,
+"tensor": [
+-1.764,
+0.374,
+1.39,
+-0.417,
+0.028,
+-0.681
+]
+},
+{
+"id": "usp0005te5",
+"time": "1993-05-24T23:51:20.8",
+"lat": -23.238,
+"lon": -66.631,
+"depth": 221,
+"mag": 6.2,
+"place": "97 km W of El Aguilar, Argentina",
+"original": 0,
+"mw": 6.95,
+"tensor": [
+-1.594,
+-0.042,
+1.636,
+0.191,
+-2.903,
+-0.292
+]
+},
+{
+"id": "usp0005te6",
+"time": "1993-05-24T23:51:28.2",
+"lat": -22.671,
+"lon": -66.543,
+"depth": 221,
+"mag": 7,
+"place": "87 km W of Abra Pampa, Argentina",
+"original": 2,
+"mw": 6.95,
+"tensor": [
+-1.594,
+-0.042,
+1.636,
+0.191,
+-2.903,
+-0.292
+]
+},
+{
+"id": "usp0005umf",
+"time": "1993-06-15T13:06:34.2",
+"lat": -4.991,
+"lon": 145.459,
+"depth": 227.2,
+"mag": 6.2,
+"place": "near the north coast of New Guinea, Papua New Guinea",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-0.114,
+1.114,
+-1.0,
+-0.15,
+-0.906,
+-1.287
+]
+},
+{
+"id": "usp0005vvj",
+"time": "1993-07-09T15:37:53.6",
+"lat": -19.782,
+"lon": -177.486,
+"depth": 398.2,
+"mag": 6.1,
+"place": "281 km WNW of Haveluloto, Tonga",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+-0.083,
+-0.206,
+0.289,
+-0.989,
+-1.078,
+-0.061
+]
+},
+{
+"id": "usp0005y2v",
+"time": "1993-08-07T17:53:24.2",
+"lat": -23.866,
+"lon": 179.846,
+"depth": 523.1,
+"mag": 6.7,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.68,
+"tensor": [
+-0.096,
+-0.065,
+0.16,
+-0.111,
+-1.138,
+-0.62
+]
+},
+{
+"id": "usp0005yyc",
+"time": "1993-08-21T09:42:35.9",
+"lat": -21.278,
+"lon": -178.023,
+"depth": 426.9,
+"mag": 6.1,
+"place": "292 km W of Haveluloto, Tonga",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+-1.472,
+0.408,
+1.063,
+-0.339,
+-0.414,
+0.458
+]
+},
+{
+"id": "usp00061tk",
+"time": "1993-10-11T13:07:29.5",
+"lat": -17.845,
+"lon": -178.726,
+"depth": 554.5,
+"mag": 6,
+"place": "208 km E of Levuka, Fiji",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+0.581,
+6.676,
+-7.256,
+7.612,
+-3.801,
+4.821
+]
+},
+{
+"id": "usp00061tu",
+"time": "1993-10-11T15:54:21.2",
+"lat": 32.02,
+"lon": 137.832,
+"depth": 350.7,
+"mag": 6.9,
+"place": "256 km SE of Shing?, Japan",
+"original": 0,
+"mw": 6.86,
+"tensor": [
+-0.043,
+0.042,
+0.001,
+-0.092,
+-2.417,
+-0.391
+]
+},
+{
+"id": "usp000628b",
+"time": "1993-10-19T04:02:21.9",
+"lat": -22.378,
+"lon": -65.971,
+"depth": 272,
+"mag": 6,
+"place": "47 km NW of Abra Pampa, Argentina",
+"original": 3,
+"mw": 6.0,
+"tensor": [
+-0.018,
+-0.086,
+0.104,
+0.112,
+-1.249,
+0.099
+]
+},
+{
+"id": "usp000669u",
+"time": "1994-01-10T15:53:50.1",
+"lat": -13.339,
+"lon": -69.446,
+"depth": 596,
+"mag": 6.9,
+"place": "74 km S of Tambopata, Peru",
+"original": 4,
+"mw": 6.87,
+"tensor": [
+-1.331,
+0.984,
+0.348,
+-2.17,
+0.477,
+0.174
+]
+},
+{
+"id": "usp00066zb",
+"time": "1994-01-19T16:26:48.0",
+"lat": -17.584,
+"lon": -178.495,
+"depth": 533.3,
+"mag": 6.1,
+"place": "238 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.03,
+"tensor": [
+0.098,
+0.329,
+-0.427,
+-0.364,
+-1.142,
+0.598
+]
+},
+{
+"id": "usp00069fn",
+"time": "1994-03-09T23:50:24.2",
+"lat": -17.985,
+"lon": -178.257,
+"depth": 590.9,
+"mag": 6,
+"place": "257 km E of Levuka, Fiji",
+"original": 0
+},
+{
+"id": "usp0006aew",
+"time": "1994-03-31T22:40:52.1",
+"lat": -22.057,
+"lon": -179.533,
+"depth": 579.8,
+"mag": 6.5,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.48,
+"tensor": [
+-0.674,
+-1.001,
+1.675,
+-1.975,
+-5.922,
+-1.399
+]
+},
+{
+"id": "usp0006bt7",
+"time": "1994-04-29T07:11:29.6",
+"lat": -28.299,
+"lon": -63.252,
+"depth": 561.5,
+"mag": 6.9,
+"place": "44 km SSE of Suncho Corral, Argentina",
+"original": 5,
+"mw": 6.87,
+"tensor": [
+-1.503,
+-0.108,
+1.611,
+-0.488,
+1.947,
+0.118
+]
+},
+{
+"id": "usp0006cbq",
+"time": "1994-05-10T06:36:28.3",
+"lat": -28.501,
+"lon": -63.096,
+"depth": 600.5,
+"mag": 6.9,
+"place": "18 km NW of Colonia Dora, Argentina",
+"original": 6,
+"mw": 6.89,
+"tensor": [
+-0.416,
+0.947,
+-0.531,
+-0.56,
+2.678,
+-0.102
+]
+},
+{
+"id": "usp0006f08",
+"time": "1994-06-30T09:23:21.3",
+"lat": 36.326,
+"lon": 71.13,
+"depth": 226.6,
+"mag": 6.3,
+"place": "Afghanistan-Tajikistan-Pakistan region",
+"original": 0,
+"mw": 6.26,
+"tensor": [
+3.298,
+-1.134,
+-2.164,
+0.046,
+0.682,
+-1.021
+]
+},
+{
+"id": "usp0006h5m",
+"time": "1994-08-19T10:02:51.8",
+"lat": -26.642,
+"lon": -63.421,
+"depth": 563.6,
+"mag": 6.5,
+"place": "46 km NNW of El Hoyo, Argentina",
+"original": 7,
+"mw": 6.43,
+"tensor": [
+-2.941,
+-0.716,
+3.658,
+-1.996,
+3.96,
+0.198
+]
+},
+{
+"id": "usp0006hqe",
+"time": "1994-08-30T19:42:46.5",
+"lat": -6.965,
+"lon": 124.111,
+"depth": 595.6,
+"mag": 6.2,
+"place": "218 km NNW of Maubara, Timor Leste",
+"original": 0,
+"mw": 6.15,
+"tensor": [
+-1.932,
+0.052,
+1.88,
+-0.545,
+-0.315,
+0.589
+]
+},
+{
+"id": "usp0006mnt",
+"time": "1994-10-25T00:54:34.3",
+"lat": 36.359,
+"lon": 70.957,
+"depth": 238.7,
+"mag": 6,
+"place": "57 km S of Jurm, Afghanistan",
+"original": 0,
+"mw": 5.86,
+"tensor": [
+7.961,
+-6.491,
+-1.469,
+1.234,
+2.538,
+-0.85
+]
+},
+{
+"id": "usp0006mtj",
+"time": "1994-10-27T22:20:28.5",
+"lat": -25.778,
+"lon": 179.339,
+"depth": 518.7,
+"mag": 6.7,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.64,
+"tensor": [
+3.101,
+-3.704,
+0.603,
+-3.202,
+-9.801,
+-3.254
+]
+},
+{
+"id": "usp0006n3b",
+"time": "1994-11-04T01:13:20.1",
+"lat": -9.379,
+"lon": -71.334,
+"depth": 591.3,
+"mag": 6.1,
+"place": "148 km SSW of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+-1.485,
+0.117,
+1.368,
+-0.109,
+0.404,
+-0.217
+]
+},
+{
+"id": "usp0006npt",
+"time": "1994-11-15T20:18:11.3",
+"lat": -5.589,
+"lon": 110.186,
+"depth": 560.6,
+"mag": 6.5,
+"place": "114 km NNW of Batang, Indonesia",
+"original": 0,
+"mw": 6.47,
+"tensor": [
+-5.861,
+5.235,
+0.626,
+-1.13,
+-2.068,
+-2.29
+]
+},
+{
+"id": "usp0006prp",
+"time": "1994-12-07T03:37:54.8",
+"lat": -23.422,
+"lon": -66.639,
+"depth": 235,
+"mag": 6,
+"place": "94 km NNW of San Antonio de los Cobres, Argentina",
+"original": 0,
+"mw": 5.91,
+"tensor": [
+-3.837,
+-0.411,
+4.247,
+-0.308,
+-7.013,
+4.233
+]
+},
+{
+"id": "usp0006qmz",
+"time": "1994-12-30T15:12:25.2",
+"lat": 18.552,
+"lon": 145.363,
+"depth": 219.2,
+"mag": 6.3,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.26,
+"tensor": [
+1.84,
+0.323,
+-2.162,
+-1.984,
+0.541,
+1.264
+]
+},
+{
+"id": "usp0006uz0",
+"time": "1995-03-31T14:01:40.0",
+"lat": 38.212,
+"lon": 135.012,
+"depth": 354.4,
+"mag": 6.2,
+"place": "215 km NW of Hakui, Japan",
+"original": 0,
+"mw": 6.15,
+"tensor": [
+-0.157,
+0.377,
+-0.22,
+-0.304,
+-2.043,
+-0.408
+]
+},
+{
+"id": "usp0006vch",
+"time": "1995-04-08T17:45:12.9",
+"lat": 21.833,
+"lon": 142.691,
+"depth": 267.4,
+"mag": 6.2,
+"place": "Mariana Islands region",
+"original": 0,
+"mw": 6.2,
+"tensor": [
+1.615,
+-2.141,
+0.526,
+1.174,
+1.048,
+0.227
+]
+},
+{
+"id": "usp0006w67",
+"time": "1995-04-23T06:38:11.2",
+"lat": 5.954,
+"lon": 123.818,
+"depth": 530.5,
+"mag": 6.1,
+"place": "49 km SW of Palimbang, Philippines",
+"original": 0,
+"mw": 6.07,
+"tensor": [
+-1.506,
+0.716,
+0.79,
+-0.523,
+-0.315,
+-0.772
+]
+},
+{
+"id": "usp0006zmh",
+"time": "1995-06-24T06:58:06.6",
+"lat": -3.959,
+"lon": 153.93,
+"depth": 386,
+"mag": 6.8,
+"place": "189 km ENE of Kokopo, Papua New Guinea",
+"original": 0,
+"mw": 6.78,
+"tensor": [
+-1.647,
+0.176,
+1.47,
+0.375,
+0.803,
+-0.437
+]
+},
+{
+"id": "usp00070a7",
+"time": "1995-07-07T21:15:19.7",
+"lat": 33.972,
+"lon": 137.127,
+"depth": 333.3,
+"mag": 6,
+"place": "62 km SSE of Toba, Japan",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+4.5,
+-0.358,
+-4.142,
+2.291,
+-7.997,
+2.048
+]
+},
+{
+"id": "usp00072a1",
+"time": "1995-08-23T07:06:02.7",
+"lat": 18.856,
+"lon": 145.218,
+"depth": 594.9,
+"mag": 7.1,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 7.03,
+"tensor": [
+-4.003,
+0.748,
+3.254,
+-1.006,
+-1.372,
+-1.699
+]
+},
+{
+"id": "usp00072b9",
+"time": "1995-08-24T01:55:34.6",
+"lat": 18.902,
+"lon": 145.047,
+"depth": 587.7,
+"mag": 6.2,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+-2.021,
+1.032,
+0.989,
+-0.396,
+-0.614,
+-1.131
+]
+},
+{
+"id": "usp00072bk",
+"time": "1995-08-24T07:55:26.2",
+"lat": 18.849,
+"lon": 145.089,
+"depth": 585.8,
+"mag": 6.2,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.08,
+"tensor": [
+-0.702,
+0.302,
+0.4,
+-0.72,
+-0.6,
+-1.253
+]
+},
+{
+"id": "usp00072e2",
+"time": "1995-08-25T16:51:46.6",
+"lat": -18.686,
+"lon": -175.409,
+"depth": 224.5,
+"mag": 6,
+"place": "150 km W of Neiafu, Tonga",
+"original": 0,
+"mw": 5.98,
+"tensor": [
+-4.184,
+3.565,
+0.619,
+-2.531,
+-9.909,
+4.018
+]
+},
+{
+"id": "usp000749g",
+"time": "1995-10-01T17:06:03.4",
+"lat": 29.311,
+"lon": 139.04,
+"depth": 430.8,
+"mag": 6.1,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.08,
+"tensor": [
+0.08,
+0.263,
+-0.343,
+0.333,
+-1.549,
+-0.464
+]
+},
+{
+"id": "usp00075ba",
+"time": "1995-10-18T09:30:38.5",
+"lat": 36.43,
+"lon": 70.387,
+"depth": 222.7,
+"mag": 6.3,
+"place": "49 km ESE of Farkh?r, Afghanistan",
+"original": 0,
+"mw": 6.17,
+"tensor": [
+1.624,
+-1.804,
+0.18,
+-1.388,
+-0.256,
+-0.224
+]
+},
+{
+"id": "usp00075g6",
+"time": "1995-10-20T19:21:28.7",
+"lat": 18.708,
+"lon": 145.544,
+"depth": 224.8,
+"mag": 6.1,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+7.646,
+1.872,
+-9.518,
+-8.632,
+-0.764,
+8.269
+]
+},
+{
+"id": "usp00078s9",
+"time": "1995-12-10T23:46:59.6",
+"lat": -21.513,
+"lon": -178.077,
+"depth": 412.5,
+"mag": 6.2,
+"place": "299 km W of Haveluloto, Tonga",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-1.455,
+0.127,
+1.327,
+-0.2,
+-1.101,
+0.646
+]
+},
+{
+"id": "usp0007evx",
+"time": "1996-03-16T22:04:06.2",
+"lat": 28.983,
+"lon": 138.944,
+"depth": 477.2,
+"mag": 6.7,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.61,
+"tensor": [
+-2.663,
+4.981,
+-2.318,
+4.825,
+-8.352,
+-1.055
+]
+},
+{
+"id": "usp0007gvt",
+"time": "1996-05-02T13:34:28.9",
+"lat": -4.548,
+"lon": 154.833,
+"depth": 500,
+"mag": 6.6,
+"place": "202 km NNW of Arawa, Papua New Guinea",
+"original": 0,
+"mw": 6.6,
+"tensor": [
+-4.747,
+7.278,
+-2.531,
+7.143,
+3.138,
+-0.684
+]
+},
+{
+"id": "usp0007k9q",
+"time": "1996-06-26T03:22:03.1",
+"lat": 27.727,
+"lon": 139.747,
+"depth": 468.5,
+"mag": 6.3,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.22,
+"tensor": [
+-1.546,
+0.907,
+0.638,
+0.413,
+-2.056,
+-0.932
+]
+},
+{
+"id": "usp0007ksz",
+"time": "1996-07-06T21:36:28.7",
+"lat": 21.968,
+"lon": 142.83,
+"depth": 241.1,
+"mag": 6.2,
+"place": "Mariana Islands region",
+"original": 0,
+"mw": 6.21,
+"tensor": [
+1.659,
+-2.568,
+0.908,
+0.08,
+1.308,
+0.302
+]
+},
+{
+"id": "usp0007nwu",
+"time": "1996-08-22T05:35:42.0",
+"lat": -7.124,
+"lon": 123.275,
+"depth": 595.7,
+"mag": 6,
+"place": "202 km NE of Maumere, Indonesia",
+"original": 0,
+"mw": 5.91,
+"tensor": [
+-9.275,
+2.739,
+6.536,
+-1.873,
+1.695,
+3.448
+]
+},
+{
+"id": "usp0007qmz",
+"time": "1996-09-28T14:10:42.4",
+"lat": 10.038,
+"lon": 125.369,
+"depth": 234.8,
+"mag": 6.3,
+"place": "22 km E of San Francisco, Philippines",
+"original": 0,
+"mw": 6.3,
+"tensor": [
+-0.299,
+2.494,
+-2.194,
+-0.165,
+-0.534,
+2.557
+]
+},
+{
+"id": "usp0007rp1",
+"time": "1996-10-19T14:53:48.7",
+"lat": -20.412,
+"lon": -178.51,
+"depth": 590.8,
+"mag": 6.9,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.87,
+"tensor": [
+-1.932,
+0.157,
+1.774,
+-0.721,
+-1.633,
+-0.137
+]
+},
+{
+"id": "usp0007sfm",
+"time": "1996-11-05T09:41:34.7",
+"lat": -31.16,
+"lon": 179.998,
+"depth": 369.4,
+"mag": 6.8,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.72,
+"tensor": [
+-1.141,
+-0.244,
+1.385,
+-0.668,
+0.333,
+0.337
+]
+},
+{
+"id": "usp0007t5h",
+"time": "1996-11-17T21:11:20.2",
+"lat": -22.196,
+"lon": -179.704,
+"depth": 591.6,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.98,
+"tensor": [
+0.199,
+0.826,
+-1.025,
+0.263,
+-0.775,
+0.11
+]
+},
+{
+"id": "usp0007tur",
+"time": "1996-12-01T23:09:40.5",
+"lat": -30.522,
+"lon": -179.675,
+"depth": 355.8,
+"mag": 6.2,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+-0.853,
+-0.756,
+1.609,
+-0.988,
+-0.658,
+-0.257
+]
+},
+{
+"id": "usp0007uuh",
+"time": "1996-12-22T14:53:27.6",
+"lat": 43.207,
+"lon": 138.92,
+"depth": 226.5,
+"mag": 6.5,
+"place": "131 km W of Iwanai, Japan",
+"original": 0,
+"mw": 6.49,
+"tensor": [
+-3.324,
+4.341,
+-1.017,
+5.015,
+1.979,
+-1.275
+]
+},
+{
+"id": "usp0007w7v",
+"time": "1997-01-23T02:15:22.9",
+"lat": -21.999,
+"lon": -65.719,
+"depth": 276.2,
+"mag": 7.1,
+"place": "16 km NW of Villaz\u00f3n, Bolivia",
+"original": 8,
+"mw": 7.11,
+"tensor": [
+-0.013,
+0.032,
+-0.019,
+0.955,
+-5.703,
+-0.369
+]
+},
+{
+"id": "usp0007z73",
+"time": "1997-03-21T12:07:17.6",
+"lat": -31.163,
+"lon": 179.624,
+"depth": 448.7,
+"mag": 6.3,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+-0.285,
+-2.305,
+2.59,
+-0.874,
+-1.645,
+-0.953
+]
+},
+{
+"id": "usp0007zdt",
+"time": "1997-03-25T16:44:32.6",
+"lat": -9.063,
+"lon": -71.295,
+"depth": 602.6,
+"mag": 6.1,
+"place": "115 km SSW of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+-1.105,
+0.261,
+0.844,
+-0.091,
+0.647,
+-0.398
+]
+},
+{
+"id": "usp00082uf",
+"time": "1997-05-25T23:22:33.1",
+"lat": -32.115,
+"lon": 179.791,
+"depth": 332.7,
+"mag": 7.1,
+"place": "south of the Kermadec Islands",
+"original": 0,
+"mw": 7.07,
+"tensor": [
+1.857,
+1.409,
+-3.265,
+-2.475,
+2.857,
+-2.168
+]
+},
+{
+"id": "usp00084q6",
+"time": "1997-07-11T09:55:12.5",
+"lat": -5.697,
+"lon": 110.796,
+"depth": 574.4,
+"mag": 6,
+"place": "87 km N of Batang, Indonesia",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+-3.448,
+7.235,
+-3.787,
+1.835,
+-6.035,
+-3.504
+]
+},
+{
+"id": "usp000853a",
+"time": "1997-07-20T10:14:22.8",
+"lat": -22.982,
+"lon": -66.301,
+"depth": 256.1,
+"mag": 6.1,
+"place": "68 km WSW of Abra Pampa, Argentina",
+"original": 9,
+"mw": 6.06,
+"tensor": [
+-6.844,
+9.392,
+-2.548,
+-9.934,
+-7.946,
+2.083
+]
+},
+{
+"id": "usp000882g",
+"time": "1997-09-26T15:48:34.2",
+"lat": -5.385,
+"lon": 128.994,
+"depth": 253.8,
+"mag": 6,
+"place": "207 km SSE of Ambon, Indonesia",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+0.96,
+-1.174,
+0.214,
+-0.204,
+-0.639,
+-0.431
+]
+},
+{
+"id": "usp00088kn",
+"time": "1997-10-05T18:04:30.0",
+"lat": -59.739,
+"lon": -29.198,
+"depth": 273.9,
+"mag": 6.3,
+"place": "South Sandwich Islands region",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-3.481,
+1.02,
+2.461,
+-1.236,
+0.885,
+-0.374
+]
+},
+{
+"id": "usp000897m",
+"time": "1997-10-17T15:02:00.4",
+"lat": -20.888,
+"lon": -178.839,
+"depth": 578.9,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+-1.407,
+1.558,
+-0.151,
+-7.904,
+-8.966,
+-0.095
+]
+},
+{
+"id": "usp0008bg2",
+"time": "1997-11-28T22:53:41.5",
+"lat": -13.74,
+"lon": -68.788,
+"depth": 586,
+"mag": 6.7,
+"place": "97 km NE of Sandia, Peru",
+"original": 10,
+"mw": 6.62,
+"tensor": [
+-1.109,
+1.888,
+-0.778,
+-9.093,
+5.197,
+1.141
+]
+},
+{
+"id": "usp0008fke",
+"time": "1998-02-07T01:18:59.5",
+"lat": 24.821,
+"lon": 141.746,
+"depth": 525.3,
+"mag": 6.4,
+"place": "Volcano Islands, Japan region",
+"original": 0,
+"mw": 6.39,
+"tensor": [
+-2.52,
+1.447,
+1.073,
+0.476,
+-3.157,
+-2.875
+]
+},
+{
+"id": "usp0008gan",
+"time": "1998-02-20T12:18:06.2",
+"lat": 36.479,
+"lon": 71.086,
+"depth": 235.6,
+"mag": 6.4,
+"place": "46 km WSW of Ashk?sham, Afghanistan",
+"original": 0,
+"mw": 6.33,
+"tensor": [
+2.068,
+-0.098,
+-1.97,
+-0.408,
+3.384,
+0.018
+]
+},
+{
+"id": "usp0008j7s",
+"time": "1998-03-29T19:48:16.2",
+"lat": -17.552,
+"lon": -179.092,
+"depth": 537.2,
+"mag": 7.2,
+"place": "178 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 7.14,
+"tensor": [
+2.472,
+-0.195,
+-2.276,
+3.523,
+0.744,
+4.729
+]
+},
+{
+"id": "usp0008k6r",
+"time": "1998-04-14T03:41:22.3",
+"lat": -23.821,
+"lon": -179.871,
+"depth": 498.6,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.06,
+"tensor": [
+-0.46,
+0.047,
+0.413,
+0.741,
+-1.289,
+-0.051
+]
+},
+{
+"id": "usp0008n5q",
+"time": "1998-05-16T02:22:03.2",
+"lat": -22.227,
+"lon": -179.519,
+"depth": 586.1,
+"mag": 6.9,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.84,
+"tensor": [
+-0.415,
+-0.123,
+0.537,
+-0.832,
+-2.094,
+-0.009
+]
+},
+{
+"id": "usp0008tje",
+"time": "1998-08-20T06:40:55.8",
+"lat": 28.932,
+"lon": 139.329,
+"depth": 440.5,
+"mag": 7.1,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 7.05,
+"tensor": [
+-1.33,
+2.022,
+-0.693,
+0.953,
+-4.097,
+-1.412
+]
+},
+{
+"id": "usp0008u3b",
+"time": "1998-08-30T07:52:25.3",
+"lat": -23.934,
+"lon": -66.906,
+"depth": 219.5,
+"mag": 5.7,
+"place": "67 km WNW of San Antonio de los Cobres, Argentina",
+"original": 11,
+"mw": 5.62,
+"tensor": [
+-0.389,
+-0.323,
+0.712,
+0.171,
+-3.309,
+0.37
+]
+},
+{
+"id": "usp0008vxm",
+"time": "1998-10-03T11:15:42.6",
+"lat": 28.505,
+"lon": 127.615,
+"depth": 226.6,
+"mag": 6.2,
+"place": "183 km W of Naze, Japan",
+"original": 0,
+"mw": 6.08,
+"tensor": [
+0.889,
+-0.171,
+-0.719,
+1.002,
+0.975,
+-0.455
+]
+},
+{
+"id": "usp0008ypt",
+"time": "1998-11-24T23:54:46.1",
+"lat": -16.515,
+"lon": -174.751,
+"depth": 223.2,
+"mag": 6.1,
+"place": "119 km WSW of Hihifo, Tonga",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+-1.019,
+0.197,
+0.823,
+-0.131,
+-0.651,
+0.488
+]
+},
+{
+"id": "usp00095z9",
+"time": "1999-04-08T13:10:34.0",
+"lat": 43.607,
+"lon": 130.35,
+"depth": 565.7,
+"mag": 7.1,
+"place": "57 km ENE of Wangqing, China",
+"original": 0,
+"mw": 7.07,
+"tensor": [
+1.488,
+-1.16,
+-0.327,
+-0.066,
+-4.547,
+-1.892
+]
+},
+{
+"id": "usp0009am3",
+"time": "1999-06-26T22:05:28.9",
+"lat": -17.956,
+"lon": -178.187,
+"depth": 590.4,
+"mag": 6,
+"place": "264 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-9.883,
+0.499,
+9.385,
+0.318,
+-7.769,
+5.426
+]
+},
+{
+"id": "usp0009azh",
+"time": "1999-07-03T05:30:10.0",
+"lat": 26.323,
+"lon": 140.482,
+"depth": 430.6,
+"mag": 6.1,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-0.95,
+-0.194,
+1.143,
+-0.796,
+0.174,
+-0.276
+]
+},
+{
+"id": "usp0009bt3",
+"time": "1999-07-18T10:34:03.2",
+"lat": -22.546,
+"lon": 179.412,
+"depth": 590.9,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.91,
+"tensor": [
+-2.749,
+-6.056,
+8.805,
+2.581,
+4.538,
+1.057
+]
+},
+{
+"id": "usp0009eex",
+"time": "1999-09-15T03:01:24.3",
+"lat": -20.934,
+"lon": -67.275,
+"depth": 218,
+"mag": 6.4,
+"place": "70 km SW of Uyuni, Bolivia",
+"original": 12,
+"mw": 6.37,
+"tensor": [
+-1.251,
+0.833,
+0.418,
+0.19,
+-4.102,
+-1.47
+]
+},
+{
+"id": "usp0009h97",
+"time": "1999-11-08T16:45:43.0",
+"lat": 36.522,
+"lon": 71.24,
+"depth": 228.4,
+"mag": 6.5,
+"place": "31 km SW of Ashk?sham, Afghanistan",
+"original": 0,
+"mw": 6.47,
+"tensor": [
+5.054,
+-0.524,
+-4.53,
+0.873,
+3.751,
+-1.587
+]
+},
+{
+"id": "usp0009m3d",
+"time": "2000-01-13T20:07:14.4",
+"lat": -17.61,
+"lon": -178.742,
+"depth": 535,
+"mag": 6.2,
+"place": "211 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.21,
+"tensor": [
+-1.17,
+0.682,
+0.488,
+0.52,
+-1.155,
+2.025
+]
+},
+{
+"id": "usp0009nd9",
+"time": "2000-02-13T02:57:08.7",
+"lat": 42.853,
+"lon": 131.572,
+"depth": 513.6,
+"mag": 6,
+"place": "15 km E of Slavyanka, Russia",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+-1.036,
+8.391,
+-7.355,
+-1.012,
+-5.342,
+-5.501
+]
+},
+{
+"id": "usp0009p2v",
+"time": "2000-02-28T22:15:20.1",
+"lat": -17.588,
+"lon": -178.984,
+"depth": 538,
+"mag": 6,
+"place": "187 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 5.93,
+"tensor": [
+-2.56,
+0.966,
+1.593,
+0.88,
+-4.803,
+8.443
+]
+},
+{
+"id": "usp0009rgg",
+"time": "2000-04-18T17:28:12.3",
+"lat": -20.664,
+"lon": -176.469,
+"depth": 220.7,
+"mag": 6,
+"place": "141 km WNW of Haveluloto, Tonga",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+-0.21,
+0.053,
+0.157,
+-4.93,
+-8.21,
+1.694
+]
+},
+{
+"id": "usp0009rrc",
+"time": "2000-04-23T09:27:23.3",
+"lat": -28.307,
+"lon": -62.99,
+"depth": 608.5,
+"mag": 7,
+"place": "22 km NW of A\u00f1atuya, Argentina",
+"original": 0,
+"mw": 6.93,
+"tensor": [
+-0.222,
+0.044,
+0.179,
+-0.493,
+3.027,
+-0.245
+]
+},
+{
+"id": "usp0009rrz",
+"time": "2000-04-23T17:01:17.4",
+"lat": -28.384,
+"lon": -62.943,
+"depth": 609.8,
+"mag": 6.1,
+"place": "13 km NW of A\u00f1atuya, Argentina",
+"original": 13,
+"mw": 6.05,
+"tensor": [
+0.05,
+-0.481,
+0.431,
+-0.222,
+1.472,
+-0.051
+]
+},
+{
+"id": "usp0009sd5",
+"time": "2000-05-04T20:36:32.4",
+"lat": -17.914,
+"lon": -178.522,
+"depth": 515.8,
+"mag": 6.5,
+"place": "229 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.44,
+"tensor": [
+1.433,
+4.078,
+-5.511,
+-2.126,
+-1.229,
+1.849
+]
+},
+{
+"id": "usp0009smd",
+"time": "2000-05-08T10:28:25.2",
+"lat": -4.457,
+"lon": 150.004,
+"depth": 502,
+"mag": 6.1,
+"place": "121 km N of Kimbe, Papua New Guinea",
+"original": 0,
+"mw": 6.07,
+"tensor": [
+-1.108,
+0.475,
+0.632,
+-0.797,
+-0.029,
+1.034
+]
+},
+{
+"id": "usp0009suu",
+"time": "2000-05-12T18:43:18.1",
+"lat": -23.548,
+"lon": -66.452,
+"depth": 225,
+"mag": 7.2,
+"place": "75 km N of San Antonio de los Cobres, Argentina",
+"original": 14,
+"mw": 7.15,
+"tensor": [
+-2.153,
+-0.151,
+2.304,
+-0.485,
+-6.164,
+0.872
+]
+},
+{
+"id": "usp0009ub9",
+"time": "2000-06-09T23:31:45.2",
+"lat": 30.491,
+"lon": 137.73,
+"depth": 485.3,
+"mag": 6.3,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.21,
+"tensor": [
+-2.023,
+1.713,
+0.31,
+-0.589,
+-0.627,
+1.71
+]
+},
+{
+"id": "usp0009uhx",
+"time": "2000-06-14T02:15:25.8",
+"lat": -25.516,
+"lon": 178.046,
+"depth": 604.6,
+"mag": 6.4,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.42,
+"tensor": [
+-2.323,
+-0.517,
+2.84,
+-0.748,
+-3.812,
+-2.531
+]
+},
+{
+"id": "usp0009yfk",
+"time": "2000-08-15T04:30:08.8",
+"lat": -31.511,
+"lon": 179.725,
+"depth": 357.7,
+"mag": 6.6,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.57,
+"tensor": [
+-4.004,
+-2.829,
+6.833,
+-3.36,
+-5.71,
+-1.859
+]
+},
+{
+"id": "usp000a25g",
+"time": "2000-10-21T05:25:14.8",
+"lat": -17.286,
+"lon": -175.176,
+"depth": 291.8,
+"mag": 6.3,
+"place": "196 km NW of Neiafu, Tonga",
+"original": 0,
+"mw": 6.22,
+"tensor": [
+-1.354,
+0.236,
+1.119,
+0.719,
+2.167,
+0.585
+]
+},
+{
+"id": "usp000a2g0",
+"time": "2000-10-27T04:21:51.6",
+"lat": 26.266,
+"lon": 140.46,
+"depth": 388,
+"mag": 6.1,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.03,
+"tensor": [
+0.775,
+-0.342,
+-0.433,
+-1.155,
+-0.591,
+0.435
+]
+},
+{
+"id": "usp000a6fp",
+"time": "2000-12-21T02:41:23.1",
+"lat": -5.354,
+"lon": 154.133,
+"depth": 386.7,
+"mag": 6,
+"place": "183 km NW of Panguna, Papua New Guinea",
+"original": 0,
+"mw": 5.95,
+"tensor": [
+-1.045,
+0.134,
+0.911,
+0.054,
+-0.032,
+-0.361
+]
+},
+{
+"id": "usp000a9qk",
+"time": "2001-02-16T05:59:09.4",
+"lat": -7.161,
+"lon": 117.488,
+"depth": 521,
+"mag": 6.1,
+"place": "138 km N of Pototano, Indonesia",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+-1.295,
+1.148,
+0.148,
+0.638,
+-0.51,
+0.335
+]
+},
+{
+"id": "usp000aadp",
+"time": "2001-02-26T05:58:22.4",
+"lat": 46.815,
+"lon": 144.525,
+"depth": 392,
+"mag": 6.1,
+"place": "135 km E of Korsakov, Russia",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+0.572,
+0.479,
+-1.051,
+1.091,
+-0.109,
+-0.564
+]
+},
+{
+"id": "usp000ae2r",
+"time": "2001-04-28T04:49:53.4",
+"lat": -18.064,
+"lon": -176.937,
+"depth": 351.8,
+"mag": 6.9,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.81,
+"tensor": [
+0.149,
+-0.397,
+0.248,
+-1.225,
+-1.539,
+-0.668
+]
+},
+{
+"id": "usp000af6x",
+"time": "2001-05-19T17:36:25.5",
+"lat": -19.903,
+"lon": -177.515,
+"depth": 368.7,
+"mag": 6,
+"place": "277 km WNW of Haveluloto, Tonga",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+-5.909,
+-0.428,
+6.337,
+-2.814,
+-6.92,
+-0.829
+]
+},
+{
+"id": "usp000afk5",
+"time": "2001-05-26T10:57:26.1",
+"lat": -20.292,
+"lon": -177.842,
+"depth": 406.5,
+"mag": 6.4,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.35,
+"tensor": [
+0.236,
+-3.921,
+3.684,
+-1.513,
+-0.785,
+-0.263
+]
+},
+{
+"id": "usp000ahpv",
+"time": "2001-06-29T18:35:51.9",
+"lat": -19.522,
+"lon": -66.254,
+"depth": 273.9,
+"mag": 6.1,
+"place": "53 km W of Potos\u00ed, Bolivia",
+"original": 15,
+"mw": 6.05,
+"tensor": [
+-0.783,
+-0.171,
+0.954,
+0.513,
+-1.089,
+-0.049
+]
+},
+{
+"id": "usp000ahx8",
+"time": "2001-07-03T13:10:42.6",
+"lat": 21.641,
+"lon": 142.984,
+"depth": 290,
+"mag": 6.5,
+"place": "Mariana Islands region",
+"original": 0,
+"mw": 6.42,
+"tensor": [
+5.38,
+-2.527,
+-2.853,
+-0.224,
+2.094,
+-2.006
+]
+},
+{
+"id": "usp000ap1d",
+"time": "2001-09-12T08:48:37.2",
+"lat": -20.993,
+"lon": -179.109,
+"depth": 608.1,
+"mag": 6.5,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.44,
+"tensor": [
+-2.227,
+0.111,
+2.116,
+-3.384,
+-3.977,
+0.877
+]
+},
+{
+"id": "usp000asac",
+"time": "2001-11-05T23:07:11.7",
+"lat": -17.289,
+"lon": -179.251,
+"depth": 564.1,
+"mag": 6.3,
+"place": "174 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.22,
+"tensor": [
+-1.58,
+2.53,
+-0.95,
+0.955,
+-0.334,
+1.453
+]
+},
+{
+"id": "usp000b96v",
+"time": "2002-08-02T23:11:39.1",
+"lat": 29.28,
+"lon": 138.97,
+"depth": 426.1,
+"mag": 6.3,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.21,
+"tensor": [
+-0.473,
+1.091,
+-0.618,
+0.837,
+-2.165,
+-0.613
+]
+},
+{
+"id": "usp000b9k6",
+"time": "2002-08-09T13:31:05.2",
+"lat": -16.309,
+"lon": -176.172,
+"depth": 364.1,
+"mag": 6.1,
+"place": "257 km W of Hihifo, Tonga",
+"original": 0,
+"mw": 6.07,
+"tensor": [
+-0.604,
+0.63,
+-0.027,
+0.32,
+-0.675,
+1.263
+]
+},
+{
+"id": "usp000bc9t",
+"time": "2002-09-15T08:39:32.7",
+"lat": 44.833,
+"lon": 129.923,
+"depth": 586.3,
+"mag": 6.4,
+"place": "21 km ENE of Chaihe, China",
+"original": 0,
+"mw": 6.35,
+"tensor": [
+0.769,
+-1.126,
+0.357,
+-1.458,
+-3.682,
+-1.131
+]
+},
+{
+"id": "usp000bdr7",
+"time": "2002-10-03T19:05:10.6",
+"lat": -7.526,
+"lon": 115.663,
+"depth": 315.8,
+"mag": 6,
+"place": "90 km NE of Singaraja, Indonesia",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+5.706,
+-5.552,
+-0.155,
+8.031,
+2.37,
+4.815
+]
+},
+{
+"id": "usp000bed7",
+"time": "2002-10-12T20:09:11.4",
+"lat": -8.295,
+"lon": -71.738,
+"depth": 534.3,
+"mag": 6.9,
+"place": "108 km W of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.85,
+"tensor": [
+-2.491,
+0.528,
+1.963,
+-0.639,
+0.267,
+-0.468
+]
+},
+{
+"id": "usp000bf0r",
+"time": "2002-10-22T11:39:04.2",
+"lat": -20.633,
+"lon": -178.391,
+"depth": 549,
+"mag": 6.2,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+-0.731,
+0.476,
+0.255,
+-1.52,
+-0.881,
+-0.022
+]
+},
+{
+"id": "usp000bke7",
+"time": "2002-12-10T04:27:54.6",
+"lat": -24.139,
+"lon": 179.24,
+"depth": 530.6,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-1.012,
+0.386,
+0.625,
+0.104,
+-0.398,
+-0.542
+]
+},
+{
+"id": "usp000bn1f",
+"time": "2003-01-04T05:15:03.8",
+"lat": -20.57,
+"lon": -177.661,
+"depth": 378,
+"mag": 6.5,
+"place": "262 km WNW of Haveluloto, Tonga",
+"original": 0,
+"mw": 6.45,
+"tensor": [
+-3.55,
+0.355,
+3.2,
+-2.43,
+-3.98,
+1.54
+]
+},
+{
+"id": "usp000bsmq",
+"time": "2003-03-14T12:54:12.1",
+"lat": -17.416,
+"lon": -175.183,
+"depth": 274.9,
+"mag": 6.4,
+"place": "186 km NW of Neiafu, Tonga",
+"original": 0,
+"mw": 6.33,
+"tensor": [
+-0.261,
+1.2,
+-0.935,
+-1.21,
+-3.28,
+1.32
+]
+},
+{
+"id": "usp000bw3r",
+"time": "2003-04-27T22:57:44.8",
+"lat": -8.195,
+"lon": -71.592,
+"depth": 559.9,
+"mag": 6,
+"place": "91 km W of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 5.86,
+"tensor": [
+-0.784,
+0.096,
+0.688,
+-0.022,
+-0.074,
+-0.193
+]
+},
+{
+"id": "usp000bxh2",
+"time": "2003-05-19T10:43:22.6",
+"lat": -18.044,
+"lon": -178.67,
+"depth": 563.8,
+"mag": 6,
+"place": "213 km E of Levuka, Fiji",
+"original": 0,
+"mw": 5.91,
+"tensor": [
+0.819,
+-0.407,
+-0.412,
+0.258,
+-0.515,
+0.248
+]
+},
+{
+"id": "usp000by7z",
+"time": "2003-05-26T23:13:29.7",
+"lat": 6.761,
+"lon": 123.707,
+"depth": 565.8,
+"mag": 6.9,
+"place": "34 km W of Gadung, Philippines",
+"original": 0,
+"mw": 6.84,
+"tensor": [
+-0.638,
+-0.374,
+1.01,
+1.16,
+-1.69,
+0.506
+]
+},
+{
+"id": "usp000c0ag",
+"time": "2003-06-20T06:19:38.9",
+"lat": -7.606,
+"lon": -71.722,
+"depth": 558.1,
+"mag": 7.1,
+"place": "105 km E of Cruzeiro do Sul, Brazil",
+"original": 0,
+"mw": 7.03,
+"tensor": [
+-4.04,
+0.462,
+3.57,
+-1.28,
+-0.407,
+-1.74
+]
+},
+{
+"id": "usp000c3fr",
+"time": "2003-07-27T06:25:31.9",
+"lat": 47.151,
+"lon": 139.248,
+"depth": 470.3,
+"mag": 6.8,
+"place": "97 km NE of Svetlaya, Russia",
+"original": 0,
+"mw": 6.71,
+"tensor": [
+0.579,
+0.468,
+-1.05,
+0.292,
+-0.857,
+-0.723
+]
+},
+{
+"id": "usp000c3gh",
+"time": "2003-07-27T11:41:27.0",
+"lat": -20.134,
+"lon": -65.185,
+"depth": 345.3,
+"mag": 6,
+"place": "56 km N of Camargo, Bolivia",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+-0.398,
+0.165,
+0.234,
+0.409,
+-0.92,
+-0.206
+]
+},
+{
+"id": "usp000c63v",
+"time": "2003-08-28T06:38:11.6",
+"lat": -7.324,
+"lon": 126.051,
+"depth": 409.2,
+"mag": 6,
+"place": "131 km N of Manatutu, Timor Leste",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+0.502,
+-0.091,
+-0.411,
+0.025,
+0.745,
+0.416
+]
+},
+{
+"id": "usp000c6dn",
+"time": "2003-08-31T23:08:00.2",
+"lat": 43.393,
+"lon": 132.267,
+"depth": 481.1,
+"mag": 6.2,
+"place": "6 km E of Knevichi, Russia",
+"original": 0,
+"mw": 6.1,
+"tensor": [
+0.015,
+0.603,
+-0.618,
+0.154,
+-1.24,
+-1.07
+]
+},
+{
+"id": "usp000cadd",
+"time": "2003-10-15T02:19:43.9",
+"lat": -17.822,
+"lon": -178.704,
+"depth": 582.6,
+"mag": 6,
+"place": "211 km E of Levuka, Fiji",
+"original": 0,
+"mw": 5.93,
+"tensor": [
+-0.28,
+0.623,
+-0.343,
+0.526,
+-0.631,
+-0.134
+]
+},
+{
+"id": "usp000ccpg",
+"time": "2003-11-12T08:26:43.7",
+"lat": 33.171,
+"lon": 137.072,
+"depth": 384.9,
+"mag": 6.4,
+"place": "118 km ESE of Shing?, Japan",
+"original": 0,
+"mw": 6.34,
+"tensor": [
+1.52,
+1.17,
+-2.69,
+1.44,
+-2.72,
+-1.06
+]
+},
+{
+"id": "usp000cpsp",
+"time": "2004-03-12T22:13:13.8",
+"lat": -15.579,
+"lon": -175.096,
+"depth": 271.5,
+"mag": 6,
+"place": "145 km WNW of Hihifo, Tonga",
+"original": 0,
+"mw": 5.94,
+"tensor": [
+0.026,
+-0.095,
+0.07,
+-0.12,
+-0.929,
+-0.389
+]
+},
+{
+"id": "usp000cq4u",
+"time": "2004-03-17T03:21:07.9",
+"lat": -21.118,
+"lon": -65.586,
+"depth": 289.8,
+"mag": 6.1,
+"place": "38 km NNE of Tupiza, Bolivia",
+"original": 0,
+"mw": 6.07,
+"tensor": [
+-0.413,
+0.775,
+-0.362,
+-0.65,
+-1.22,
+0.504
+]
+},
+{
+"id": "usp000cs2y",
+"time": "2004-04-09T15:23:35.0",
+"lat": -13.174,
+"lon": 167.198,
+"depth": 228.4,
+"mag": 6.5,
+"place": "86 km NNW of Sola, Vanuatu",
+"original": 0,
+"mw": 6.4,
+"tensor": [
+4.66,
+-1.26,
+-3.41,
+-0.144,
+-2.22,
+1.74
+]
+},
+{
+"id": "usp000d06s",
+"time": "2004-07-15T04:27:14.7",
+"lat": -17.656,
+"lon": -178.76,
+"depth": 565.5,
+"mag": 7.1,
+"place": "208 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 7.05,
+"tensor": [
+3.28,
+-1.42,
+-1.87,
+2.49,
+0.542,
+2.9
+]
+},
+{
+"id": "usp000d7ut",
+"time": "2004-11-07T02:02:26.1",
+"lat": 47.948,
+"lon": 144.477,
+"depth": 474,
+"mag": 6.2,
+"place": "144 km ENE of Dolinsk, Russia",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+0.673,
+0.95,
+-1.62,
+-0.871,
+0.388,
+-0.623
+]
+},
+{
+"id": "usp000d88b",
+"time": "2004-11-12T06:36:16.7",
+"lat": -26.705,
+"lon": -63.319,
+"depth": 568.7,
+"mag": 6.1,
+"place": "36 km NNW of El Hoyo, Argentina",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-1.12,
+-0.09,
+1.21,
+-0.249,
+0.585,
+0.324
+]
+},
+{
+"id": "usp000d8w1",
+"time": "2004-11-21T11:07:13.6",
+"lat": -15.403,
+"lon": -174.908,
+"depth": 256.1,
+"mag": 6,
+"place": "133 km WNW of Hihifo, Tonga",
+"original": 0,
+"mw": 5.9,
+"tensor": [
+-0.513,
+-0.001,
+0.514,
+-0.027,
+-0.731,
+0.101
+]
+},
+{
+"id": "usp000da6v",
+"time": "2004-12-06T16:26:28.9",
+"lat": -18.481,
+"lon": -178.076,
+"depth": 439.2,
+"mag": 6.1,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.06,
+"tensor": [
+0.589,
+0.072,
+-0.661,
+-0.887,
+0.689,
+-0.947
+]
+},
+{
+"id": "usp000dfj2",
+"time": "2005-02-05T12:23:18.9",
+"lat": 5.293,
+"lon": 123.337,
+"depth": 525,
+"mag": 7.1,
+"place": "138 km SW of Palimbang, Philippines",
+"original": 0,
+"mw": 7.08,
+"tensor": [
+-2.35,
+0.094,
+2.26,
+-0.38,
+-4.66,
+-0.423
+]
+},
+{
+"id": "usp000djjx",
+"time": "2005-03-19T17:34:46.1",
+"lat": -21.893,
+"lon": -179.547,
+"depth": 598.7,
+"mag": 6.3,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.29,
+"tensor": [
+0.485,
+-0.714,
+0.229,
+-1.43,
+-2.96,
+-0.858
+]
+},
+{
+"id": "usp000djqf",
+"time": "2005-03-21T12:23:54.0",
+"lat": -24.983,
+"lon": -63.47,
+"depth": 579.1,
+"mag": 6.9,
+"place": "67 km ENE of Joaqu\u00edn V. Gonz\u00e1lez, Argentina",
+"original": 0,
+"mw": 6.84,
+"tensor": [
+-0.197,
+-0.366,
+0.563,
+-0.74,
+2.04,
+0.501
+]
+},
+{
+"id": "usp000djqg",
+"time": "2005-03-21T12:43:12.3",
+"lat": -24.725,
+"lon": -63.507,
+"depth": 570.1,
+"mag": 6.4,
+"place": "59 km ESE of Apolinario Saravia, Argentina",
+"original": 0,
+"mw": 6.38,
+"tensor": [
+-0.073,
+-0.639,
+0.712,
+-2.19,
+4.04,
+0.766
+]
+},
+{
+"id": "usp000dkpk",
+"time": "2005-03-30T17:41:57.1",
+"lat": -22.459,
+"lon": -179.754,
+"depth": 588.7,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.13,
+"tensor": [
+-0.28,
+-0.294,
+0.574,
+-0.24,
+-1.82,
+-0.598
+]
+},
+{
+"id": "usp000dr7g",
+"time": "2005-05-20T12:40:42.4",
+"lat": -24.529,
+"lon": 178.84,
+"depth": 565.3,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.94,
+"tensor": [
+0.453,
+0.123,
+-0.576,
+-0.558,
+-0.668,
+-0.029
+]
+},
+{
+"id": "usp000dysk",
+"time": "2005-09-04T23:58:34.8",
+"lat": 3.004,
+"lon": 123.073,
+"depth": 443.9,
+"mag": 6,
+"place": "259 km NW of Manado, Indonesia",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+0.205,
+0.81,
+-1.01,
+0.513,
+-0.126,
+-0.308
+]
+},
+{
+"id": "usp000e61s",
+"time": "2005-12-12T21:47:46.0",
+"lat": 36.357,
+"lon": 71.093,
+"depth": 224.6,
+"mag": 6.5,
+"place": "53 km SW of Ashk?sham, Afghanistan",
+"original": 0,
+"mw": 6.54,
+"tensor": [
+0.761,
+-0.821,
+0.06,
+0.166,
+0.134,
+-0.009
+]
+},
+{
+"id": "usp000e7f0",
+"time": "2006-01-02T22:13:40.4",
+"lat": -19.926,
+"lon": -178.178,
+"depth": 582.9,
+"mag": 7.2,
+"place": "Fiji region",
+"original": 0,
+"mw": 7.16,
+"tensor": [
+-3.93,
+3.71,
+0.227,
+-3.53,
+-5.0,
+-0.277
+]
+},
+{
+"id": "usp000e896",
+"time": "2006-01-15T11:58:29.1",
+"lat": -7.826,
+"lon": 122.597,
+"depth": 264.8,
+"mag": 6.1,
+"place": "97 km NNE of Maumere, Indonesia",
+"original": 0,
+"mw": 6.14,
+"tensor": [
+-0.45,
+1.2,
+-0.748,
+-1.32,
+-0.692,
+-0.955
+]
+},
+{
+"id": "usp000e9aq",
+"time": "2006-02-02T12:48:43.4",
+"lat": -17.747,
+"lon": -178.39,
+"depth": 597.5,
+"mag": 6.7,
+"place": "245 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.71,
+"tensor": [
+-0.893,
+0.156,
+0.736,
+0.152,
+-0.916,
+0.796
+]
+},
+{
+"id": "usp000eavw",
+"time": "2006-02-26T03:08:27.8",
+"lat": -23.607,
+"lon": -179.989,
+"depth": 535.2,
+"mag": 6.4,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.37,
+"tensor": [
+3.22,
+-1.09,
+-2.13,
+0.216,
+-2.82,
+-2.18
+]
+},
+{
+"id": "usp000ejh4",
+"time": "2006-06-02T07:31:36.4",
+"lat": -20.837,
+"lon": -178.701,
+"depth": 591.6,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+-0.461,
+0.251,
+0.21,
+-0.423,
+-1.03,
+-0.453
+]
+},
+{
+"id": "usp000ek01",
+"time": "2006-06-09T05:58:27.7",
+"lat": -17.531,
+"lon": -178.747,
+"depth": 564.4,
+"mag": 6.1,
+"place": "213 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.1,
+"tensor": [
+-0.335,
+0.647,
+-0.313,
+0.622,
+-1.22,
+1.17
+]
+},
+{
+"id": "usp000emcc",
+"time": "2006-06-27T02:59:15.3",
+"lat": -19.865,
+"lon": -178.287,
+"depth": 569.9,
+"mag": 6.3,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.25,
+"tensor": [
+-1.4,
+1.63,
+-0.231,
+-2.24,
+-1.37,
+-0.2
+]
+},
+{
+"id": "usp000esrb",
+"time": "2006-09-09T04:13:12.0",
+"lat": -7.219,
+"lon": 120.106,
+"depth": 572,
+"mag": 6.3,
+"place": "143 km N of Labuan Bajo, Indonesia",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-2.32,
+2.29,
+0.029,
+-2.26,
+-0.897,
+-0.402
+]
+},
+{
+"id": "usp000etj9",
+"time": "2006-09-22T02:32:25.6",
+"lat": -26.868,
+"lon": -63.149,
+"depth": 598.3,
+"mag": 6,
+"place": "19 km NNE of El Hoyo, Argentina",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+-0.79,
+-0.043,
+0.833,
+-0.445,
+0.545,
+-0.143
+]
+},
+{
+"id": "usp000ex8r",
+"time": "2006-11-13T01:26:35.8",
+"lat": -26.052,
+"lon": -63.283,
+"depth": 572,
+"mag": 6.8,
+"place": "48 km S of Taco Pozo, Argentina",
+"original": 0,
+"mw": 6.84,
+"tensor": [
+-0.413,
+-0.222,
+0.635,
+-0.739,
+2.06,
+-0.331
+]
+},
+{
+"id": "usp000exd5",
+"time": "2006-11-14T14:21:01.3",
+"lat": -6.39,
+"lon": 127.998,
+"depth": 345,
+"mag": 6.1,
+"place": "260 km NNE of Lospalos, Timor Leste",
+"original": 0,
+"mw": 6.09,
+"tensor": [
+0.758,
+-0.707,
+-0.052,
+-1.35,
+0.27,
+0.8
+]
+},
+{
+"id": "usp000f14z",
+"time": "2006-12-27T20:15:38.6",
+"lat": -5.724,
+"lon": 154.424,
+"depth": 355,
+"mag": 6,
+"place": "134 km WNW of Panguna, Papua New Guinea",
+"original": 0,
+"mw": 6.01,
+"tensor": [
+-0.976,
+0.199,
+0.777,
+-0.01,
+-0.72,
+-0.57
+]
+},
+{
+"id": "usp000f202",
+"time": "2007-01-08T20:52:20.6",
+"lat": -18.58,
+"lon": -177.847,
+"depth": 406.8,
+"mag": 6.3,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+1.48,
+-2.52,
+1.05,
+-0.9,
+1.46,
+-1.53
+]
+},
+{
+"id": "usp000f6bx",
+"time": "2007-03-09T03:22:42.7",
+"lat": 43.224,
+"lon": 133.526,
+"depth": 441.2,
+"mag": 6,
+"place": "19 km SE of Sergeyevka, Russia",
+"original": 0,
+"mw": 6.03,
+"tensor": [
+0.369,
+0.162,
+-0.531,
+-0.531,
+-1.19,
+-0.207
+]
+},
+{
+"id": "usp000f8dk",
+"time": "2007-04-03T03:35:07.2",
+"lat": 36.451,
+"lon": 70.688,
+"depth": 222.1,
+"mag": 6.2,
+"place": "47 km SSW of Jurm, Afghanistan",
+"original": 0,
+"mw": 6.25,
+"tensor": [
+1.71,
+0.477,
+-2.19,
+1.39,
+-1.66,
+-0.187
+]
+},
+{
+"id": "usp000fa89",
+"time": "2007-04-21T07:12:48.0",
+"lat": -3.548,
+"lon": 151.266,
+"depth": 407.4,
+"mag": 6.1,
+"place": "119 km SSE of Kavieng, Papua New Guinea",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+0.808,
+-1.26,
+0.449,
+0.937,
+-0.79,
+-0.875
+]
+},
+{
+"id": "usp000fgc3",
+"time": "2007-07-16T14:17:37.3",
+"lat": 36.808,
+"lon": 134.85,
+"depth": 350.4,
+"mag": 6.8,
+"place": "133 km WNW of Mikuni, Japan",
+"original": 0,
+"mw": 6.81,
+"tensor": [
+-0.326,
+1.27,
+-0.942,
+-0.389,
+-1.4,
+0.997
+]
+},
+{
+"id": "usp000fgt2",
+"time": "2007-07-21T15:34:52.6",
+"lat": -22.151,
+"lon": -65.777,
+"depth": 289.5,
+"mag": 6.4,
+"place": "19 km WSW of La Quiaca, Argentina",
+"original": 0,
+"mw": 6.42,
+"tensor": [
+-0.159,
+-0.164,
+0.323,
+0.607,
+-5.34,
+0.193
+]
+},
+{
+"id": "usp000fj6j",
+"time": "2007-08-08T17:04:57.8",
+"lat": -5.926,
+"lon": 107.681,
+"depth": 291.2,
+"mag": 6.1,
+"place": "42 km NNW of Pamanukan, Indonesia",
+"original": 0,
+"mw": 7.54,
+"tensor": [
+0.956,
+-1.15,
+0.194,
+2.0,
+0.651,
+0.995
+]
+},
+{
+"id": "usp000fp2e",
+"time": "2007-09-25T05:16:01.1",
+"lat": -30.965,
+"lon": 179.998,
+"depth": 416.7,
+"mag": 6.2,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.17,
+"tensor": [
+-0.636,
+-1.36,
+1.99,
+-1.1,
+-0.911,
+-0.111
+]
+},
+{
+"id": "usp000fpxf",
+"time": "2007-10-05T07:17:52.8",
+"lat": -25.189,
+"lon": 179.459,
+"depth": 509.4,
+"mag": 6.5,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.49,
+"tensor": [
+3.54,
+-4.61,
+1.07,
+-0.251,
+-4.07,
+-3.46
+]
+},
+{
+"id": "usp000fqqn",
+"time": "2007-10-16T21:05:43.2",
+"lat": -25.775,
+"lon": 179.53,
+"depth": 509.3,
+"mag": 6.6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.6,
+"tensor": [
+0.264,
+-0.461,
+0.197,
+-0.179,
+-0.726,
+-0.499
+]
+},
+{
+"id": "usp000fsu0",
+"time": "2007-11-18T05:40:12.0",
+"lat": -22.643,
+"lon": -66.323,
+"depth": 246.4,
+"mag": 6,
+"place": "Jujuy, Argentina",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-0.674,
+0.027,
+0.647,
+0.244,
+-1.14,
+-0.062
+]
+},
+{
+"id": "usp000fsvq",
+"time": "2007-11-19T00:52:12.5",
+"lat": -21.185,
+"lon": -178.752,
+"depth": 558.3,
+"mag": 6.3,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-2.91,
+3.01,
+-0.097,
+-1.02,
+-0.781,
+-0.497
+]
+},
+{
+"id": "usp000fwsh",
+"time": "2008-01-15T17:52:15.6",
+"lat": -21.984,
+"lon": -179.535,
+"depth": 597.6,
+"mag": 6.5,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.51,
+"tensor": [
+0.948,
+-2.02,
+1.07,
+-2.66,
+-6.29,
+-1.92
+]
+},
+{
+"id": "usp000fxxh",
+"time": "2008-02-01T12:10:06.4",
+"lat": -21.495,
+"lon": -179.352,
+"depth": 604.2,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+0.046,
+-0.107,
+0.061,
+-0.991,
+-0.783,
+-0.015
+]
+},
+{
+"id": "usp000g48y",
+"time": "2008-04-18T20:39:07.1",
+"lat": -17.342,
+"lon": -179.022,
+"depth": 553.8,
+"mag": 6.3,
+"place": "193 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.31,
+"tensor": [
+-2.19,
+2.94,
+-0.755,
+-0.308,
+-1.63,
+2.08
+]
+},
+{
+"id": "usp000gaz0",
+"time": "2008-06-29T20:53:04.8",
+"lat": 45.156,
+"lon": 137.446,
+"depth": 326,
+"mag": 6,
+"place": "66 km E of Terney, Russia",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+-0.182,
+0.389,
+-0.207,
+0.849,
+-0.042,
+-0.639
+]
+},
+{
+"id": "usp000gb6n",
+"time": "2008-07-03T03:02:37.5",
+"lat": -23.37,
+"lon": -179.778,
+"depth": 581.2,
+"mag": 6.2,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.23,
+"tensor": [
+-1.27,
+2.79,
+-1.52,
+1.6,
+0.476,
+-0.378
+]
+},
+{
+"id": "usp000gcnf",
+"time": "2008-07-19T22:39:52.7",
+"lat": -17.337,
+"lon": -177.312,
+"depth": 391,
+"mag": 6.4,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.41,
+"tensor": [
+-3.5,
+3.72,
+-0.216,
+-0.772,
+2.02,
+-3.19
+]
+},
+{
+"id": "usp000ggap",
+"time": "2008-09-03T11:25:14.4",
+"lat": -26.736,
+"lon": -63.225,
+"depth": 569.6,
+"mag": 6.3,
+"place": "32 km N of El Hoyo, Argentina",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-1.31,
+-0.54,
+1.85,
+-1.6,
+2.39,
+-0.088
+]
+},
+{
+"id": "usp000gk3x",
+"time": "2008-10-12T20:55:41.4",
+"lat": -20.123,
+"lon": -64.971,
+"depth": 352.7,
+"mag": 6.2,
+"place": "62 km NNE of Camargo, Bolivia",
+"original": 0,
+"mw": 6.17,
+"tensor": [
+-0.021,
+-0.33,
+0.351,
+0.385,
+-2.13,
+0.617
+]
+},
+{
+"id": "usp000gkta",
+"time": "2008-10-22T12:55:57.3",
+"lat": -18.414,
+"lon": -175.351,
+"depth": 233.4,
+"mag": 6.4,
+"place": "146 km W of Neiafu, Tonga",
+"original": 0,
+"mw": 6.36,
+"tensor": [
+-1.77,
+1.07,
+0.7,
+-1.7,
+-3.51,
+1.28
+]
+},
+{
+"id": "usp000gpn6",
+"time": "2008-11-29T05:59:16.5",
+"lat": -18.701,
+"lon": -177.716,
+"depth": 386,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 5.98,
+"tensor": [
+0.319,
+-0.692,
+0.373,
+-0.714,
+0.457,
+-0.518
+]
+},
+{
+"id": "usp000gq1h",
+"time": "2008-12-06T10:55:26.3",
+"lat": -7.393,
+"lon": 124.745,
+"depth": 398,
+"mag": 6.4,
+"place": "144 km NNW of Maubara, Timor Leste",
+"original": 0,
+"mw": 6.41,
+"tensor": [
+-4.83,
+3.5,
+1.33,
+-0.922,
+3.79,
+0.12
+]
+},
+{
+"id": "usp000gq9d",
+"time": "2008-12-09T17:28:58.6",
+"lat": -15.929,
+"lon": 168.173,
+"depth": 224.1,
+"mag": 6.1,
+"place": "83 km ENE of Lakatoro, Vanuatu",
+"original": 0,
+"mw": 6.04,
+"tensor": [
+0.56,
+-0.802,
+0.242,
+-1.01,
+-0.458,
+0.6
+]
+},
+{
+"id": "usp000h04j",
+"time": "2009-08-09T10:55:55.1",
+"lat": 33.167,
+"lon": 137.944,
+"depth": 292,
+"mag": 7.1,
+"place": "161 km S of ?yama, Japan",
+"original": 0,
+"mw": 7.06,
+"tensor": [
+0.341,
+0.159,
+-0.5,
+-0.769,
+-4.57,
+-1.58
+]
+},
+{
+"id": "usp000h0m7",
+"time": "2009-08-18T21:20:47.5",
+"lat": -26.064,
+"lon": -178.391,
+"depth": 269.8,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.31,
+"tensor": [
+-0.481,
+-3.06,
+3.54,
+-1.29,
+-0.401,
+0.386
+]
+},
+{
+"id": "usp000h15r",
+"time": "2009-09-02T18:00:09.3",
+"lat": -29.395,
+"lon": -178.956,
+"depth": 257,
+"mag": 6.2,
+"place": "Kermadec Islands, New Zealand",
+"original": 0,
+"mw": 6.15,
+"tensor": [
+-1.44,
+-0.428,
+1.87,
+-0.926,
+0.371,
+0.724
+]
+},
+{
+"id": "usp000h2g6",
+"time": "2009-10-07T21:41:13.2",
+"lat": 4.079,
+"lon": 122.371,
+"depth": 574,
+"mag": 6.8,
+"place": "221 km SSE of Tabiauan, Philippines",
+"original": 0,
+"mw": 6.77,
+"tensor": [
+-0.626,
+0.072,
+0.554,
+-0.64,
+-1.56,
+0.061
+]
+},
+{
+"id": "usp000h3cv",
+"time": "2009-10-25T07:53:52.1",
+"lat": -23.091,
+"lon": -179.205,
+"depth": 417.9,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+0.42,
+0.782,
+-1.2,
+0.273,
+0.3,
+-0.14
+]
+},
+{
+"id": "usp000h41w",
+"time": "2009-11-14T19:44:29.9",
+"lat": -22.965,
+"lon": -66.641,
+"depth": 220.4,
+"mag": 6.2,
+"place": "100 km WSW of Abra Pampa, Argentina",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+-0.661,
+-0.267,
+0.928,
+0.37,
+-2.02,
+-0.142
+]
+},
+{
+"id": "usp000h4ab",
+"time": "2009-11-22T07:48:20.6",
+"lat": -17.794,
+"lon": -178.425,
+"depth": 522.6,
+"mag": 6.4,
+"place": "241 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.32,
+"tensor": [
+-1.61,
+2.29,
+-0.674,
+-1.89,
+-2.56,
+0.615
+]
+},
+{
+"id": "usp000h4b3",
+"time": "2009-11-22T22:47:27.4",
+"lat": -31.569,
+"lon": 179.467,
+"depth": 435.7,
+"mag": 6.2,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+-0.832,
+-0.866,
+1.7,
+-1.38,
+-0.747,
+0.369
+]
+},
+{
+"id": "usp000h5a9",
+"time": "2009-12-24T00:23:31.7",
+"lat": 42.245,
+"lon": 134.719,
+"depth": 392,
+"mag": 6.3,
+"place": "98 km SE of Preobrazheniye, Russia",
+"original": 0,
+"mw": 6.32,
+"tensor": [
+0.552,
+0.048,
+-0.6,
+-0.201,
+-3.49,
+-1.55
+]
+},
+{
+"id": "usp000h7dn",
+"time": "2010-02-18T01:13:19.5",
+"lat": 42.587,
+"lon": 130.703,
+"depth": 577.7,
+"mag": 6.9,
+"place": "15 km SSW of Kraskino, Russia",
+"original": 0,
+"mw": 6.88,
+"tensor": [
+0.267,
+0.192,
+-0.459,
+0.234,
+-2.5,
+-0.591
+]
+},
+{
+"id": "usp000h8xu",
+"time": "2010-03-08T09:47:08.8",
+"lat": 19.348,
+"lon": 144.743,
+"depth": 427,
+"mag": 6.1,
+"place": "Maug Islands region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.08,
+"tensor": [
+-1.53,
+0.471,
+1.05,
+-0.368,
+0.169,
+-0.875
+]
+},
+{
+"id": "usp000h9ra",
+"time": "2010-03-20T14:00:49.9",
+"lat": -3.361,
+"lon": 152.245,
+"depth": 414.6,
+"mag": 6.6,
+"place": "New Ireland region, Papua New Guinea",
+"original": 0,
+"mw": 6.58,
+"tensor": [
+-0.814,
+0.646,
+0.169,
+0.447,
+0.16,
+0.262
+]
+},
+{
+"id": "usp000hb4q",
+"time": "2010-04-10T16:54:24.2",
+"lat": -20.114,
+"lon": -176.223,
+"depth": 273.2,
+"mag": 6,
+"place": "155 km NW of Nuku\u2018alofa, Tonga",
+"original": 0,
+"mw": 5.92,
+"tensor": [
+-0.137,
+1.72,
+-1.59,
+1.79,
+9.06,
+2.55
+]
+},
+{
+"id": "usp000hb7n",
+"time": "2010-04-11T22:08:12.7",
+"lat": 36.965,
+"lon": -3.542,
+"depth": 609.8,
+"mag": 6.3,
+"place": "1 km S of Nig\u00fcelas, Spain",
+"original": 0,
+"mw": 6.35,
+"tensor": [
+-2.16,
+0.536,
+1.62,
+0.013,
+3.23,
+1.75
+]
+},
+{
+"id": "usp000hd4k",
+"time": "2010-05-24T16:18:29.0",
+"lat": -8.087,
+"lon": -71.558,
+"depth": 581.2,
+"mag": 6.5,
+"place": "87 km W of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.44,
+"tensor": [
+-5.9,
+1.05,
+4.86,
+-1.07,
+1.49,
+-1.16
+]
+},
+{
+"id": "usp000heqb",
+"time": "2010-06-30T04:31:02.1",
+"lat": -23.307,
+"lon": 179.116,
+"depth": 581.4,
+"mag": 6.4,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.37,
+"tensor": [
+-2.86,
+2.94,
+-0.073,
+-1.44,
+-1.49,
+-2.7
+]
+},
+{
+"id": "usp000hgnj",
+"time": "2010-07-24T05:35:01.0",
+"lat": 6.218,
+"lon": 123.519,
+"depth": 553,
+"mag": 6.6,
+"place": "63 km WSW of Sangay, Philippines",
+"original": 0,
+"mw": 6.56,
+"tensor": [
+-4.31,
+1.94,
+2.37,
+-0.731,
+-7.72,
+2.31
+]
+},
+{
+"id": "usp000hhfk",
+"time": "2010-08-04T07:15:33.5",
+"lat": -5.486,
+"lon": 146.822,
+"depth": 220,
+"mag": 6.5,
+"place": "118 km ESE of Madang, Papua New Guinea",
+"original": 0,
+"mw": 6.47,
+"tensor": [
+3.59,
+-5.72,
+2.12,
+3.1,
+-2.53,
+-0.776
+]
+},
+{
+"id": "usp000hjaf",
+"time": "2010-08-16T19:35:49.0",
+"lat": -20.799,
+"lon": -178.826,
+"depth": 603.2,
+"mag": 6.2,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+-1.39,
+1.14,
+0.244,
+-0.903,
+-1.19,
+-1.06
+]
+},
+{
+"id": "usp000hkv7",
+"time": "2010-09-17T19:21:15.0",
+"lat": 36.443,
+"lon": 70.774,
+"depth": 220.1,
+"mag": 6.3,
+"place": "47 km S of Jurm, Afghanistan",
+"original": 0,
+"mw": 6.25,
+"tensor": [
+2.55,
+-2.08,
+-0.468,
+0.864,
+1.39,
+-0.812
+]
+},
+{
+"id": "usp000hqaw",
+"time": "2010-11-30T03:24:40.1",
+"lat": 28.349,
+"lon": 139.187,
+"depth": 470,
+"mag": 6.8,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.79,
+"tensor": [
+-0.666,
+1.07,
+-0.4,
+0.638,
+-1.42,
+-0.582
+]
+},
+{
+"id": "usp000hs6h",
+"time": "2010-12-28T08:34:17.5",
+"lat": -23.407,
+"lon": -179.802,
+"depth": 551,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.29,
+"tensor": [
+-1.25,
+1.73,
+-0.484,
+2.5,
+0.014,
+-1.78
+]
+},
+{
+"id": "usp000hsdc",
+"time": "2011-01-01T09:56:58.1",
+"lat": -26.803,
+"lon": -63.136,
+"depth": 576.8,
+"mag": 7,
+"place": "26 km NNE of El Hoyo, Argentina",
+"original": 0,
+"mw": 7.03,
+"tensor": [
+-2.47,
+-0.125,
+2.59,
+-1.76,
+2.98,
+-0.774
+]
+},
+{
+"id": "usp000hszr",
+"time": "2011-01-12T21:32:53.8",
+"lat": 26.973,
+"lon": 139.882,
+"depth": 512,
+"mag": 6.4,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.51,
+"tensor": [
+-3.56,
+4.17,
+-0.613,
+2.32,
+-5.22,
+-2.61
+]
+},
+{
+"id": "usp000hu76",
+"time": "2011-02-07T19:53:42.9",
+"lat": -7.154,
+"lon": 155.184,
+"depth": 415,
+"mag": 6.4,
+"place": "98 km SSW of Panguna, Papua New Guinea",
+"original": 0,
+"mw": 6.45,
+"tensor": [
+0.923,
+2.94,
+-3.86,
+2.23,
+-4.63,
+0.685
+]
+},
+{
+"id": "usp000huab",
+"time": "2011-02-10T14:39:27.7",
+"lat": 4.195,
+"lon": 122.974,
+"depth": 523.2,
+"mag": 6.5,
+"place": "235 km SSE of Tabiauan, Philippines",
+"original": 0,
+"mw": 6.52,
+"tensor": [
+-5.05,
+1.49,
+3.56,
+-2.21,
+-5.52,
+2.0
+]
+},
+{
+"id": "usp000huac",
+"time": "2011-02-10T14:41:58.8",
+"lat": 4.077,
+"lon": 123.039,
+"depth": 525,
+"mag": 6.6,
+"place": "250 km SSE of Tabiauan, Philippines",
+"original": 0,
+"mw": 6.51,
+"tensor": [
+0.617,
+0.83,
+-1.45,
+-1.47,
+-7.01,
+-0.125
+]
+},
+{
+"id": "usp000huus",
+"time": "2011-02-21T10:57:52.4",
+"lat": -26.142,
+"lon": 178.394,
+"depth": 558.1,
+"mag": 6.5,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.53,
+"tensor": [
+-2.61,
+1.5,
+1.11,
+-1.95,
+6.71,
+-2.87
+]
+},
+{
+"id": "usp000hvn3",
+"time": "2011-03-10T17:08:36.8",
+"lat": -6.873,
+"lon": 116.72,
+"depth": 510.6,
+"mag": 6.5,
+"place": "178 km NNE of Gili Air, Indonesia",
+"original": 0,
+"mw": 6.59,
+"tensor": [
+-0.915,
+0.943,
+-0.028,
+-0.192,
+-0.183,
+-0.105
+]
+},
+{
+"id": "usp000hz6z",
+"time": "2011-04-03T14:07:09.3",
+"lat": -17.642,
+"lon": -178.585,
+"depth": 551.7,
+"mag": 6.4,
+"place": "227 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.4,
+"tensor": [
+0.524,
+0.089,
+-0.613,
+-1.05,
+-4.79,
+-0.04
+]
+},
+{
+"id": "usp000j5nv",
+"time": "2011-07-29T07:42:23.4",
+"lat": -23.801,
+"lon": 179.751,
+"depth": 532,
+"mag": 6.7,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.72,
+"tensor": [
+1.19,
+-1.36,
+0.175,
+-0.64,
+-0.514,
+-0.221
+]
+},
+{
+"id": "usp000j6nt",
+"time": "2011-08-19T03:54:26.7",
+"lat": -16.522,
+"lon": -177.004,
+"depth": 407.9,
+"mag": 6.2,
+"place": "271 km SSE of Alo, Wallis and Futuna",
+"original": 0,
+"mw": 6.24,
+"tensor": [
+1.37,
+-1.57,
+0.199,
+-0.045,
+-1.85,
+1.71
+]
+},
+{
+"id": "usp000j78h",
+"time": "2011-08-30T06:57:41.6",
+"lat": -6.362,
+"lon": 126.752,
+"depth": 469.8,
+"mag": 6.9,
+"place": "236 km N of Baukau, Timor Leste",
+"original": 0,
+"mw": 6.88,
+"tensor": [
+-0.941,
+0.325,
+0.616,
+0.713,
+2.44,
+-0.093
+]
+},
+{
+"id": "usp000j7ee",
+"time": "2011-09-02T13:47:09.6",
+"lat": -28.398,
+"lon": -63.029,
+"depth": 578.9,
+"mag": 6.7,
+"place": "20 km WNW of A\u00f1atuya, Argentina",
+"original": 0,
+"mw": 6.69,
+"tensor": [
+-1.08,
+0.737,
+0.342,
+-0.247,
+1.06,
+0.336
+]
+},
+{
+"id": "usp000j9yn",
+"time": "2011-10-27T00:15:24.5",
+"lat": -17.941,
+"lon": -179.531,
+"depth": 602.9,
+"mag": 6,
+"place": "122 km E of Levuka, Fiji",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-0.403,
+0.462,
+-0.059,
+0.501,
+-0.848,
+-0.369
+]
+},
+{
+"id": "usp000jajd",
+"time": "2011-11-08T02:59:08.5",
+"lat": 27.324,
+"lon": 125.621,
+"depth": 224.9,
+"mag": 6.9,
+"place": "238 km WNW of Naha, Japan",
+"original": 0,
+"mw": 6.91,
+"tensor": [
+-2.65,
+0.123,
+2.53,
+-0.842,
+-1.07,
+-0.55
+]
+},
+{
+"id": "usp000jb98",
+"time": "2011-11-22T18:48:16.3",
+"lat": -15.364,
+"lon": -65.09,
+"depth": 549.9,
+"mag": 6.6,
+"place": "62 km SSW of Trinidad, Bolivia",
+"original": 0,
+"mw": 6.57,
+"tensor": [
+3.18,
+-0.217,
+-2.97,
+-4.01,
+7.18,
+1.51
+]
+},
+{
+"id": "usp000jcws",
+"time": "2012-01-01T05:27:55.9",
+"lat": 31.456,
+"lon": 138.072,
+"depth": 365.3,
+"mag": 6.8,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.79,
+"tensor": [
+-0.373,
+-0.111,
+0.484,
+-0.262,
+-1.77,
+-0.519
+]
+},
+{
+"id": "usp000jdwh",
+"time": "2012-01-24T00:52:05.2",
+"lat": -24.977,
+"lon": 178.52,
+"depth": 580.3,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.35,
+"tensor": [
+0.126,
+-0.337,
+0.211,
+-1.29,
+-3.54,
+-1.93
+]
+},
+{
+"id": "usp000jftj",
+"time": "2012-03-05T07:46:10.0",
+"lat": -28.246,
+"lon": -63.294,
+"depth": 553.9,
+"mag": 6.1,
+"place": "37 km SSE of Suncho Corral, Argentina",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-1.48,
+1.05,
+0.424,
+-1.12,
+0.551,
+-0.534
+]
+},
+{
+"id": "usp000jkyu",
+"time": "2012-05-26T21:48:10.1",
+"lat": 26.91,
+"lon": 140.055,
+"depth": 487.4,
+"mag": 6,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 5.96,
+"tensor": [
+-0.743,
+0.338,
+0.406,
+-0.326,
+-0.353,
+-0.734
+]
+},
+{
+"id": "usp000jm15",
+"time": "2012-05-28T05:07:23.4",
+"lat": -28.043,
+"lon": -63.094,
+"depth": 586.9,
+"mag": 6.7,
+"place": "35 km ESE of Suncho Corral, Argentina",
+"original": 0,
+"mw": 6.68,
+"tensor": [
+-0.702,
+-0.074,
+0.776,
+-0.5,
+0.964,
+0.109
+]
+},
+{
+"id": "usp000jnj4",
+"time": "2012-07-03T10:36:15.5",
+"lat": -40.023,
+"lon": 173.756,
+"depth": 229.8,
+"mag": 6.3,
+"place": "63 km S of Opunake, New Zealand",
+"original": 0,
+"mw": 6.31,
+"tensor": [
+0.365,
+0.881,
+-1.25,
+2.8,
+-2.07,
+0.31
+]
+},
+{
+"id": "usp000ju30",
+"time": "2012-10-17T04:42:30.4",
+"lat": 4.232,
+"lon": 124.52,
+"depth": 326,
+"mag": 6,
+"place": "166 km SW of Sarangani, Philippines",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+-0.939,
+-0.103,
+1.04,
+-0.844,
+-0.214,
+-0.162
+]
+},
+{
+"id": "usc000fbl2",
+"time": "2013-02-22T12:01:58.2",
+"lat": -27.932,
+"lon": -63.097,
+"depth": 575.2,
+"mag": 6.1,
+"place": "32 km E of Suncho Corral, Argentina",
+"original": 0,
+"mw": 6.1,
+"tensor": [
+-0.655,
+-0.465,
+1.12,
+-0.837,
+1.17,
+-0.542
+]
+},
+{
+"id": "usb000g0cq",
+"time": "2013-04-05T13:00:02.1",
+"lat": 42.736,
+"lon": 131.003,
+"depth": 563.3,
+"mag": 6.3,
+"place": "13 km NNW of Zarubino, Russia",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+0.656,
+-0.25,
+-0.407,
+0.103,
+-3.09,
+0.451
+]
+},
+{
+"id": "usb000g6it",
+"time": "2013-04-13T22:49:50.5",
+"lat": -19.141,
+"lon": 169.535,
+"depth": 280.2,
+"mag": 6,
+"place": "51 km NNE of Isangel, Vanuatu",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+0.514,
+-0.374,
+-0.14,
+0.202,
+-0.767,
+-1.0
+]
+},
+{
+"id": "usb000gczl",
+"time": "2013-04-21T03:22:16.2",
+"lat": 29.933,
+"lon": 138.887,
+"depth": 421.9,
+"mag": 6.1,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-1.34,
+1.58,
+-0.245,
+0.148,
+-1.02,
+0.564
+]
+},
+{
+"id": "us2013plai",
+"time": "2013-04-26T06:53:28.9",
+"lat": -28.681,
+"lon": -178.916,
+"depth": 351,
+"mag": 6.1,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.15,
+"tensor": [
+0.365,
+-1.3,
+0.939,
+-1.05,
+-1.36,
+-0.483
+]
+},
+{
+"id": "usc000gw27",
+"time": "2013-05-14T00:32:25.8",
+"lat": 18.728,
+"lon": 145.288,
+"depth": 602.2,
+"mag": 6.8,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.82,
+"tensor": [
+-1.04,
+-0.578,
+1.62,
+-1.28,
+0.078,
+-0.972
+]
+},
+{
+"id": "usb000j0yl",
+"time": "2013-08-12T04:16:47.8",
+"lat": -30.6285,
+"lon": -179.678,
+"depth": 340.6,
+"mag": 6.1,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.15,
+"tensor": [
+-1.23,
+-0.814,
+2.04,
+-1.05,
+-0.108,
+0.4
+]
+},
+{
+"id": "usb000jcfu",
+"time": "2013-08-28T02:54:41.2",
+"lat": -27.7829,
+"lon": 179.6335,
+"depth": 478,
+"mag": 6.2,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.24,
+"tensor": [
+0.625,
+-1.24,
+0.619,
+1.02,
+-0.461,
+-2.41
+]
+},
+{
+"id": "usb000jgfc",
+"time": "2013-09-04T00:18:23.3",
+"lat": 29.9377,
+"lon": 138.8325,
+"depth": 402,
+"mag": 6.5,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.51,
+"tensor": [
+-2.8,
+2.56,
+0.234,
+2.41,
+-6.17,
+-1.64
+]
+},
+{
+"id": "usb000jx0m",
+"time": "2013-09-21T01:39:15.5",
+"lat": -7.3308,
+"lon": 120.0106,
+"depth": 549.92,
+"mag": 6.1,
+"place": "129 km N of Labuan Bajo, Indonesia",
+"original": 0,
+"mw": 6.06,
+"tensor": [
+-0.997,
+1.34,
+-0.341,
+0.529,
+0.817,
+0.09
+]
+},
+{
+"id": "usb000k3c1",
+"time": "2013-10-01T03:38:21.7",
+"lat": 53.1995,
+"lon": 152.7864,
+"depth": 573,
+"mag": 6.7,
+"place": "Sea of Okhotsk",
+"original": 0,
+"mw": 6.72,
+"tensor": [
+-1.07,
+1.25,
+-0.184,
+-0.443,
+-0.866,
+0.039
+]
+},
+{
+"id": "usb000l25i",
+"time": "2013-11-19T17:00:44.1",
+"lat": 18.4753,
+"lon": 145.2041,
+"depth": 511,
+"mag": 6,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+-1.26,
+0.227,
+1.03,
+-0.008,
+0.475,
+0.272
+]
+},
+{
+"id": "usb000l51g",
+"time": "2013-11-23T07:48:32.1",
+"lat": -17.1171,
+"lon": -176.5449,
+"depth": 371,
+"mag": 6.5,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.5,
+"tensor": [
+2.5,
+-0.108,
+-2.39,
+-2.75,
+-5.9,
+-0.508
+]
+},
+{
+"id": "usc000myqq",
+"time": "2014-02-26T21:13:40.1",
+"lat": 53.6047,
+"lon": -171.821,
+"depth": 265,
+"mag": 6.1,
+"place": "210 km WNW of Nikolski, Alaska",
+"original": 0,
+"mw": 6.13,
+"tensor": [
+0.303,
+-0.591,
+0.288,
+1.47,
+-1.11,
+-0.587
+]
+},
+{
+"id": "usc000nqnq",
+"time": "2014-03-26T03:29:35.7",
+"lat": -26.1692,
+"lon": 179.2877,
+"depth": 495,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.36,
+"tensor": [
+1.82,
+-1.26,
+-0.552,
+1.22,
+-1.98,
+-3.3
+]
+},
+{
+"id": "usb000q98a",
+"time": "2014-05-04T09:15:52.8",
+"lat": -24.6108,
+"lon": 179.0856,
+"depth": 527,
+"mag": 6.6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.57,
+"tensor": [
+-0.752,
+0.123,
+0.629,
+-0.287,
+-0.177,
+-0.46
+]
+},
+{
+"id": "usc000rnx0",
+"time": "2014-06-30T19:55:32.3",
+"lat": 28.3404,
+"lon": 138.8441,
+"depth": 511,
+"mag": 6.2,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.23,
+"tensor": [
+0.631,
+0.915,
+-1.55,
+1.67,
+-1.68,
+0.361
+]
+},
+{
+"id": "usb000rujq",
+"time": "2014-07-19T12:27:10.0",
+"lat": -15.8239,
+"lon": -174.4517,
+"depth": 227.27,
+"mag": 6.2,
+"place": "71 km WNW of Hihifo, Tonga",
+"original": 0,
+"mw": 6.21,
+"tensor": [
+0.409,
+-0.122,
+-0.287,
+-0.409,
+2.44,
+-0.759
+]
+},
+{
+"id": "usb000sfj5",
+"time": "2014-09-24T11:16:15.0",
+"lat": -23.8009,
+"lon": -66.6321,
+"depth": 224,
+"mag": 6.2,
+"place": "56 km NW of San Antonio de los Cobres, Argentina",
+"original": 0,
+"mw": 6.22,
+"tensor": [
+-2.27,
+-0.214,
+2.48,
+-0.192,
+-1.28,
+0.067
+]
+},
+{
+"id": "usc000stdc",
+"time": "2014-11-01T18:57:22.3",
+"lat": -19.6903,
+"lon": -177.7587,
+"depth": 434,
+"mag": 7.1,
+"place": "Fiji region",
+"original": 0,
+"mw": 7.11,
+"tensor": [
+1.63,
+-3.04,
+1.4,
+-4.89,
+-1.59,
+0.371
+]
+},
+{
+"id": "usc000t5bu",
+"time": "2014-12-10T21:03:39.2",
+"lat": 25.5403,
+"lon": 122.4503,
+"depth": 256,
+"mag": 6.1,
+"place": "77 km NE of Jiufen, Taiwan",
+"original": 0,
+"mw": 6.14,
+"tensor": [
+-1.19,
+0.976,
+0.216,
+-1.71,
+-0.186,
+-0.133
+]
+},
+{
+"id": "usc000tauh",
+"time": "2014-12-30T21:17:23.9",
+"lat": -20.3263,
+"lon": -178.5639,
+"depth": 599.28,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-0.706,
+-0.029,
+0.734,
+-0.751,
+-0.77,
+0.298
+]
+},
+{
+"id": "usc000tihy",
+"time": "2015-01-23T03:47:27.0",
+"lat": -17.0309,
+"lon": 168.52,
+"depth": 219.96,
+"mag": 6.8,
+"place": "81 km NNE of Port-Vila, Vanuatu",
+"original": 0,
+"mw": 6.78,
+"tensor": [
+1.02,
+-1.69,
+0.669,
+0.121,
+-0.744,
+-0.867
+]
+},
+{
+"id": "usb000tism",
+"time": "2015-01-28T02:43:19.3",
+"lat": -20.9665,
+"lon": -178.3032,
+"depth": 484.12,
+"mag": 6.2,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+-1.51,
+-0.15,
+1.66,
+-1.32,
+-0.768,
+-0.617
+]
+},
+{
+"id": "usc000tp1s",
+"time": "2015-02-11T18:57:22.4",
+"lat": -23.1125,
+"lon": -66.688,
+"depth": 223,
+"mag": 6.7,
+"place": "103 km W of El Aguilar, Argentina",
+"original": 0,
+"mw": 6.69,
+"tensor": [
+-0.803,
+-0.012,
+0.815,
+-0.09,
+-1.07,
+-0.067
+]
+},
+{
+"id": "usc000ttkd",
+"time": "2015-02-27T13:45:05.3",
+"lat": -7.2968,
+"lon": 122.5348,
+"depth": 552.06,
+"mag": 7,
+"place": "150 km NNE of Maumere, Indonesia",
+"original": 0,
+"mw": 6.97,
+"tensor": [
+-0.72,
+-2.34,
+3.06,
+-2.05,
+1.07,
+-0.172
+]
+},
+{
+"id": "us200029x8",
+"time": "2015-04-28T16:39:39.1",
+"lat": -20.8865,
+"lon": -178.6329,
+"depth": 581,
+"mag": 6.1,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.08,
+"tensor": [
+-0.964,
+0.855,
+0.11,
+-1.05,
+-1.0,
+-0.136
+]
+},
+{
+"id": "us10002kra",
+"time": "2015-06-21T21:28:16.2",
+"lat": -20.4307,
+"lon": -178.3276,
+"depth": 562.61,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+-0.812,
+-0.303,
+1.12,
+-0.421,
+-0.477,
+-0.288
+]
+},
+{
+"id": "us10002l37",
+"time": "2015-06-23T12:18:30.2",
+"lat": 27.7375,
+"lon": 139.7254,
+"depth": 460,
+"mag": 6.5,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.51,
+"tensor": [
+-4.56,
+2.2,
+2.36,
+-0.482,
+-4.83,
+-4.06
+]
+},
+{
+"id": "us10002zz0",
+"time": "2015-08-06T23:59:46.2",
+"lat": -26.4576,
+"lon": -178.2511,
+"depth": 269,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-0.654,
+-0.668,
+1.32,
+-0.698,
+-0.06,
+0.048
+]
+},
+{
+"id": "us100034fl",
+"time": "2015-08-24T09:41:26.6",
+"lat": -30.6502,
+"lon": -178.7298,
+"depth": 228,
+"mag": 6,
+"place": "Kermadec Islands, New Zealand",
+"original": 0,
+"mw": 6.01,
+"tensor": [
+-0.345,
+-0.44,
+0.785,
+-1.06,
+0.521,
+0.35
+]
+},
+{
+"id": "us20003h2i",
+"time": "2015-09-07T08:46:09.0",
+"lat": -24.2427,
+"lon": 179.1278,
+"depth": 535,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.84,
+"tensor": [
+-0.518,
+0.023,
+0.495,
+-4.25,
+-5.92,
+-0.787
+]
+},
+{
+"id": "us100040q8",
+"time": "2015-11-24T13:21:35.7",
+"lat": 18.7787,
+"lon": 145.2659,
+"depth": 586.88,
+"mag": 6,
+"place": "Pagan region, Northern Mariana Islands",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-0.878,
+-0.255,
+1.13,
+-0.504,
+-0.099,
+-0.103
+]
+},
+{
+"id": "us100041f1",
+"time": "2015-11-26T05:45:18.4",
+"lat": -9.1825,
+"lon": -71.2574,
+"depth": 602.75,
+"mag": 6.7,
+"place": "125 km SSW of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.68,
+"tensor": [
+-1.09,
+0.086,
+1.01,
+-0.102,
+0.786,
+-0.221
+]
+},
+{
+"id": "us10004djn",
+"time": "2016-01-11T17:08:03.9",
+"lat": 44.4761,
+"lon": 141.0867,
+"depth": 238.81,
+"mag": 6.2,
+"place": "74 km NW of Rumoi, Japan",
+"original": 0,
+"mw": 6.26,
+"tensor": [
+-2.07,
+0.931,
+1.14,
+1.69,
+0.244,
+-1.8
+]
+},
+{
+"id": "us10004ebw",
+"time": "2016-01-14T03:25:28.2",
+"lat": -19.7597,
+"lon": -63.3288,
+"depth": 582.56,
+"mag": 6.1,
+"place": "14 km WNW of Charagua, Bolivia",
+"original": 0,
+"mw": 6.14,
+"tensor": [
+-0.89,
+-0.59,
+1.48,
+-0.394,
+1.29,
+0.834
+]
+},
+{
+"id": "us20004wck",
+"time": "2016-02-01T19:00:46.2",
+"lat": -30.7539,
+"lon": -179.9504,
+"depth": 391,
+"mag": 6.2,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.25,
+"tensor": [
+-1.21,
+-1.04,
+2.25,
+-1.07,
+-1.91,
+-0.599
+]
+},
+{
+"id": "us20005yd7",
+"time": "2016-05-27T04:08:43.9",
+"lat": -20.8101,
+"lon": -178.6481,
+"depth": 567.48,
+"mag": 6.4,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.45,
+"tensor": [
+-2.28,
+1.92,
+0.354,
+-1.31,
+-4.24,
+-3.43
+]
+},
+{
+"id": "us20005yqp",
+"time": "2016-05-28T05:38:50.5",
+"lat": -21.9724,
+"lon": -178.2038,
+"depth": 405.69,
+"mag": 6.9,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.92,
+"tensor": [
+-1.91,
+0.538,
+1.37,
+-1.64,
+-1.77,
+0.468
+]
+},
+{
+"id": "us20005zay",
+"time": "2016-05-31T05:23:47.3",
+"lat": 25.5615,
+"lon": 122.5458,
+"depth": 246.4,
+"mag": 6.4,
+"place": "Taiwan region",
+"original": 0,
+"mw": 6.36,
+"tensor": [
+-3.7,
+0.036,
+3.67,
+-0.463,
+2.03,
+-0.961
+]
+},
+{
+"id": "us2000626m",
+"time": "2016-06-05T16:25:33.5",
+"lat": -4.587,
+"lon": 125.6264,
+"depth": 429.62,
+"mag": 6.3,
+"place": "Banda Sea",
+"original": 0,
+"mw": 6.3,
+"tensor": [
+-2.47,
+0.974,
+1.5,
+-1.72,
+-1.85,
+1.25
+]
+},
+{
+"id": "us200065sc",
+"time": "2016-06-21T17:12:07.3",
+"lat": -3.4199,
+"lon": 151.8796,
+"depth": 354,
+"mag": 6.3,
+"place": "91 km NNW of Rabaul, Papua New Guinea",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+-3.22,
+0.866,
+2.35,
+1.35,
+-1.01,
+0.039
+]
+},
+{
+"id": "us10006a1d",
+"time": "2016-08-04T14:15:12.9",
+"lat": -22.3343,
+"lon": -66.0078,
+"depth": 270,
+"mag": 6.2,
+"place": "49 km WSW of La Quiaca, Argentina",
+"original": 0,
+"mw": 6.14,
+"tensor": [
+0.366,
+-0.148,
+-0.218,
+0.344,
+-1.99,
+-0.003
+]
+},
+{
+"id": "us10006a2k",
+"time": "2016-08-04T16:24:33.5",
+"lat": 24.9447,
+"lon": 142.0141,
+"depth": 510,
+"mag": 6.3,
+"place": "Volcano Islands, Japan region",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+-1.27,
+0.502,
+0.768,
+-0.504,
+-2.64,
+-1.37
+]
+},
+{
+"id": "us10006g2n",
+"time": "2016-08-23T19:39:44.5",
+"lat": -7.2872,
+"lon": 122.4345,
+"depth": 533,
+"mag": 6,
+"place": "149 km N of Maumere, Indonesia",
+"original": 0,
+"mw": 6.06,
+"tensor": [
+0.23,
+-0.693,
+0.463,
+-0.076,
+1.01,
+1.01
+]
+},
+{
+"id": "us10006iy0",
+"time": "2016-08-31T03:11:34.4",
+"lat": -3.6849,
+"lon": 152.7915,
+"depth": 476,
+"mag": 6.8,
+"place": "90 km NE of Rabaul, Papua New Guinea",
+"original": 0,
+"mw": 6.78,
+"tensor": [
+-0.492,
+0.466,
+0.026,
+0.881,
+1.49,
+0.42
+]
+},
+{
+"id": "us10006scr",
+"time": "2016-09-24T21:28:41.7",
+"lat": -19.7819,
+"lon": -178.2443,
+"depth": 596.4,
+"mag": 6.9,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.92,
+"tensor": [
+0.121,
+-0.026,
+-0.094,
+-2.39,
+-1.74,
+-0.579
+]
+},
+{
+"id": "us20007ebu",
+"time": "2016-10-15T08:03:38.1",
+"lat": -4.2735,
+"lon": 150.3606,
+"depth": 442,
+"mag": 6.3,
+"place": "143 km N of Kimbe, Papua New Guinea",
+"original": 0,
+"mw": 6.32,
+"tensor": [
+-3.02,
+0.556,
+2.46,
+-1.97,
+-0.109,
+1.82
+]
+},
+{
+"id": "us10007ev8",
+"time": "2016-12-05T01:13:04.8",
+"lat": -7.3158,
+"lon": 123.3802,
+"depth": 526,
+"mag": 6.3,
+"place": "193 km NE of Maumere, Indonesia",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-0.582,
+-2.14,
+2.72,
+-1.38,
+1.62,
+0.611
+]
+},
+{
+"id": "us10007p7m",
+"time": "2017-01-02T13:14:02.8",
+"lat": -23.2513,
+"lon": 179.2383,
+"depth": 551.62,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.32,
+"tensor": [
+-0.977,
+2.6,
+-1.62,
+-0.812,
+-2.29,
+-1.88
+]
+},
+{
+"id": "us20008kn8",
+"time": "2017-02-18T12:10:17.9",
+"lat": -23.8613,
+"lon": -66.6592,
+"depth": 222,
+"mag": 6.4,
+"place": "52 km NW of San Antonio de los Cobres, Argentina",
+"original": 0,
+"mw": 6.38,
+"tensor": [
+-0.823,
+-0.364,
+1.19,
+-0.36,
+-4.59,
+0.116
+]
+},
+{
+"id": "us20008l41",
+"time": "2017-02-21T14:09:04.3",
+"lat": -19.2814,
+"lon": -63.9047,
+"depth": 595.98,
+"mag": 6.5,
+"place": "41 km E of Padilla, Bolivia",
+"original": 0,
+"mw": 6.5,
+"tensor": [
+-3.18,
+-0.775,
+3.96,
+-2.34,
+5.52,
+0.026
+]
+},
+{
+"id": "us20008m3t",
+"time": "2017-02-24T17:28:44.8",
+"lat": -23.2593,
+"lon": -178.8036,
+"depth": 414.5,
+"mag": 6.9,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.95,
+"tensor": [
+-1.01,
+0.121,
+0.885,
+-1.01,
+-3.0,
+-0.438
+]
+},
+{
+"id": "us10008tp0",
+"time": "2017-05-20T01:06:14.2",
+"lat": 9.3818,
+"lon": 123.9537,
+"depth": 533,
+"mag": 6,
+"place": "25 km S of Alburquerque, Philippines",
+"original": 0,
+"mw": 5.98,
+"tensor": [
+-0.21,
+-0.465,
+0.675,
+-0.875,
+0.385,
+-0.36
+]
+},
+{
+"id": "us20009nc2",
+"time": "2017-06-17T22:26:02.0",
+"lat": -24.0927,
+"lon": 179.6041,
+"depth": 511,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.09,
+"tensor": [
+0.415,
+-0.793,
+0.379,
+-0.812,
+-1.22,
+-0.488
+]
+},
+{
+"id": "us1000954z",
+"time": "2017-06-29T07:03:11.0",
+"lat": -31.1253,
+"lon": 179.9257,
+"depth": 404.82,
+"mag": 6,
+"place": "Kermadec Islands region",
+"original": 0,
+"mw": 6.04,
+"tensor": [
+-0.456,
+-0.772,
+1.23,
+-0.738,
+-0.65,
+-0.058
+]
+},
+{
+"id": "us2000a9n1",
+"time": "2017-08-19T02:00:52.5",
+"lat": -17.9609,
+"lon": -178.8406,
+"depth": 544,
+"mag": 6.4,
+"place": "195 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.48,
+"tensor": [
+-1.45,
+6.41,
+-4.95,
+2.35,
+-2.41,
+0.325
+]
+},
+{
+"id": "us2000ahlq",
+"time": "2017-09-07T17:26:49.3",
+"lat": 27.7829,
+"lon": 139.8041,
+"depth": 451,
+"mag": 6.1,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.04,
+"tensor": [
+-0.836,
+0.392,
+0.444,
+0.159,
+-1.02,
+-0.654
+]
+},
+{
+"id": "us1000aw8q",
+"time": "2017-10-24T10:47:47.8",
+"lat": -7.2168,
+"lon": 123.0735,
+"depth": 553.81,
+"mag": 6.7,
+"place": "181 km NNE of Maumere, Indonesia",
+"original": 0,
+"mw": 6.72,
+"tensor": [
+-1.23,
+1.23,
+0.004,
+0.062,
+0.747,
+0.504
+]
+},
+{
+"id": "us2000czgc",
+"time": "2018-02-09T11:43:56.7",
+"lat": -17.8709,
+"lon": -178.6605,
+"depth": 556.91,
+"mag": 6,
+"place": "215 km E of Levuka, Fiji",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+0.356,
+0.419,
+-0.775,
+0.84,
+-0.48,
+0.368
+]
+},
+{
+"id": "us1000dce2",
+"time": "2018-04-02T13:40:34.8",
+"lat": -20.6588,
+"lon": -63.0058,
+"depth": 559,
+"mag": 6.8,
+"place": "38 km SE of Boyuibe, Bolivia",
+"original": 0,
+"mw": 6.83,
+"tensor": [
+-1.9,
+-0.118,
+2.01,
+0.153,
+0.79,
+-0.622
+]
+},
+{
+"id": "us2000gg76",
+"time": "2018-07-28T17:07:23.3",
+"lat": -7.1039,
+"lon": 122.7263,
+"depth": 578.16,
+"mag": 6,
+"place": "177 km NNE of Maumere, Indonesia",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-1.17,
+1.42,
+-0.253,
+0.412,
+0.045,
+0.084
+]
+},
+{
+"id": "us1000gbi4",
+"time": "2018-08-17T15:35:01.8",
+"lat": -7.3718,
+"lon": 119.8017,
+"depth": 529,
+"mag": 6.5,
+"place": "124 km N of Labuan Bajo, Indonesia",
+"original": 0,
+"mw": 6.51,
+"tensor": [
+1.68,
+-0.909,
+-0.766,
+4.12,
+5.65,
+-1.78
+]
+},
+{
+"id": "us1000gcnc",
+"time": "2018-08-19T00:23:06.1",
+"lat": -18.4447,
+"lon": -177.6404,
+"depth": 575.76,
+"mag": 6.3,
+"place": "Fiji region",
+"original": 0
+},
+{
+"id": "us1000gcwt",
+"time": "2018-08-19T04:28:58.7",
+"lat": -16.9783,
+"lon": -178.0332,
+"depth": 415.6,
+"mag": 6.4,
+"place": "284 km ESE of Labasa, Fiji",
+"original": 0
+},
+{
+"id": "us2000hfjk",
+"time": "2018-09-16T21:11:48.8",
+"lat": -25.415,
+"lon": 178.1991,
+"depth": 576,
+"mag": 6.5,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.47,
+"tensor": [
+-1.52,
+3.55,
+-2.04,
+-3.36,
+3.9,
+-2.68
+]
+},
+{
+"id": "us1000h4l1",
+"time": "2018-09-30T10:52:23.0",
+"lat": -18.3604,
+"lon": -178.0633,
+"depth": 550,
+"mag": 6.7,
+"place": "279 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.67,
+"tensor": [
+-0.559,
+0.308,
+0.251,
+-0.305,
+-1.02,
+0.505
+]
+},
+{
+"id": "us1000hbkz",
+"time": "2018-10-13T11:10:22.4",
+"lat": 52.8549,
+"lon": 153.2429,
+"depth": 461,
+"mag": 6.7,
+"place": "269 km WNW of Ozernovskiy, Russia",
+"original": 0,
+"mw": 6.69,
+"tensor": [
+-0.543,
+0.25,
+0.293,
+-0.093,
+-0.907,
+-0.885
+]
+},
+{
+"id": "us1000hiup",
+"time": "2018-10-30T02:13:39.4",
+"lat": -39.057,
+"lon": 174.9584,
+"depth": 225.48,
+"mag": 6.1,
+"place": "62 km E of Waitara, New Zealand",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+1.08,
+0.081,
+-1.16,
+1.39,
+-0.032,
+-0.715
+]
+},
+{
+"id": "us2000i5tk",
+"time": "2018-11-02T11:01:15.8",
+"lat": 47.8334,
+"lon": 146.6972,
+"depth": 433,
+"mag": 6,
+"place": "298 km E of Dolinsk, Russia",
+"original": 0,
+"mw": 6.03,
+"tensor": [
+0.705,
+0.24,
+-0.946,
+-0.148,
+-1.1,
+0.141
+]
+},
+{
+"id": "us2000i6mv",
+"time": "2018-11-04T07:55:29.2",
+"lat": 7.7599,
+"lon": 123.867,
+"depth": 600.71,
+"mag": 6,
+"place": "10 km SSE of Sapad, Philippines",
+"original": 0,
+"mw": 5.99,
+"tensor": [
+-0.956,
+0.044,
+0.912,
+0.342,
+-0.628,
+-0.274
+]
+},
+{
+"id": "us1000htm5",
+"time": "2018-11-18T20:25:46.5",
+"lat": -17.8735,
+"lon": -178.9273,
+"depth": 540,
+"mag": 6.8,
+"place": "187 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.76,
+"tensor": [
+-0.157,
+1.51,
+-1.35,
+0.743,
+-0.523,
+0.285
+]
+},
+{
+"id": "us2000j0ja",
+"time": "2019-01-05T19:25:38.5",
+"lat": -8.144,
+"lon": -71.587,
+"depth": 570.41,
+"mag": 6.8,
+"place": "90 km W of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.77,
+"tensor": [
+-1.65,
+0.127,
+1.52,
+-0.406,
+0.471,
+-0.529
+]
+},
+{
+"id": "us2000j92w",
+"time": "2019-01-26T03:51:37.8",
+"lat": -7.0089,
+"lon": 156.3207,
+"depth": 355,
+"mag": 6.2,
+"place": "116 km SE of Kieta, Papua New Guinea",
+"original": 0,
+"mw": 6.21,
+"tensor": [
+1.44,
+-0.476,
+-0.965,
+-1.99,
+-0.862,
+-0.717
+]
+},
+{
+"id": "us2000j98z",
+"time": "2019-01-26T19:56:44.0",
+"lat": -21.0475,
+"lon": -178.9592,
+"depth": 588,
+"mag": 6.2,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.17,
+"tensor": [
+-1.2,
+0.622,
+0.58,
+-1.82,
+-1.0,
+0.106
+]
+},
+{
+"id": "us2000jj68",
+"time": "2019-02-17T14:35:55.8",
+"lat": -3.3412,
+"lon": 152.1319,
+"depth": 368.12,
+"mag": 6.4,
+"place": "95 km N of Rabaul, Papua New Guinea",
+"original": 0,
+"mw": 6.38,
+"tensor": [
+-4.72,
+3.88,
+0.837,
+1.65,
+-0.223,
+0.757
+]
+},
+{
+"id": "us1000j96d",
+"time": "2019-03-01T08:50:42.5",
+"lat": -14.7131,
+"lon": -70.1546,
+"depth": 267,
+"mag": 7,
+"place": "22 km NNE of Az\u00e1ngaro, Peru",
+"original": 0,
+"mw": 7.02,
+"tensor": [
+-1.26,
+2.47,
+-1.22,
+3.48,
+-0.946,
+-1.86
+]
+},
+{
+"id": "us1000jd55",
+"time": "2019-03-10T08:12:26.4",
+"lat": -17.8915,
+"lon": -178.6034,
+"depth": 578.19,
+"mag": 6.2,
+"place": "221 km E of Levuka, Fiji",
+"original": 0,
+"mw": 6.27,
+"tensor": [
+-1.28,
+2.21,
+-0.935,
+2.01,
+-0.966,
+1.2
+]
+},
+{
+"id": "us1000jg5z",
+"time": "2019-03-15T05:03:50.0",
+"lat": -17.8744,
+"lon": -65.9072,
+"depth": 359,
+"mag": 6.3,
+"place": "31 km SSE of Tarata, Bolivia",
+"original": 0,
+"mw": 6.35,
+"tensor": [
+2.06,
+-2.34,
+0.287,
+-1.87,
+-1.36,
+2.7
+]
+},
+{
+"id": "us2000kbi1",
+"time": "2019-04-06T21:55:01.6",
+"lat": -6.8285,
+"lon": 125.0416,
+"depth": 539,
+"mag": 6.3,
+"place": "197 km N of Likis\u00e1, Timor Leste",
+"original": 0,
+"mw": 6.28,
+"tensor": [
+-0.818,
+-0.857,
+1.67,
+-2.43,
+-1.07,
+1.35
+]
+},
+{
+"id": "us70003an0",
+"time": "2019-04-23T14:20:17.8",
+"lat": -24.7059,
+"lon": -178.7639,
+"depth": 385.58,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-0.391,
+-0.039,
+0.43,
+-0.086,
+-1.04,
+-0.144
+]
+},
+{
+"id": "us70003v3j",
+"time": "2019-06-04T04:39:16.9",
+"lat": 29.0665,
+"lon": 139.289,
+"depth": 422,
+"mag": 6.4,
+"place": "Izu Islands, Japan region",
+"original": 0,
+"mw": 6.4,
+"tensor": [
+-0.457,
+0.687,
+-0.23,
+0.817,
+-4.8,
+-0.985
+]
+},
+{
+"id": "us700046la",
+"time": "2019-06-28T15:51:31.3",
+"lat": 19.8515,
+"lon": 144.3477,
+"depth": 410,
+"mag": 6.4,
+"place": "Maug Islands region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.44,
+"tensor": [
+-2.74,
+2.36,
+0.386,
+-2.86,
+-1.46,
+-3.98
+]
+},
+{
+"id": "us70004icj",
+"time": "2019-07-11T17:08:37.9",
+"lat": -4.6408,
+"lon": 155.2241,
+"depth": 495.17,
+"mag": 6,
+"place": "179 km NNW of Arawa, Papua New Guinea",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+-1.11,
+1.16,
+-0.054,
+0.386,
+-0.21,
+0.303
+]
+},
+{
+"id": "us70004jea",
+"time": "2019-07-13T00:57:44.3",
+"lat": 29.3533,
+"lon": 128.1534,
+"depth": 251,
+"mag": 6.1,
+"place": "169 km NW of Naze, Japan",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-1.67,
+-0.066,
+1.74,
+-0.482,
+-0.67,
+-0.322
+]
+},
+{
+"id": "us60004wjb",
+"time": "2019-07-27T18:31:07.5",
+"lat": 33.1492,
+"lon": 137.3029,
+"depth": 367,
+"mag": 6.3,
+"place": "138 km ESE of Shing?, Japan",
+"original": 0,
+"mw": 6.33,
+"tensor": [
+1.27,
+1.33,
+-2.6,
+0.915,
+-3.15,
+-0.719
+]
+},
+{
+"id": "us70005axg",
+"time": "2019-09-01T15:54:20.3",
+"lat": -20.3641,
+"lon": -178.5701,
+"depth": 591,
+"mag": 6.6,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.67,
+"tensor": [
+-0.75,
+0.415,
+0.335,
+-0.684,
+-0.839,
+0.193
+]
+},
+{
+"id": "us60005kta",
+"time": "2019-09-19T07:06:33.2",
+"lat": -6.0708,
+"lon": 111.8422,
+"depth": 610,
+"mag": 6.1,
+"place": "81 km NNE of Lasem, Indonesia",
+"original": 0,
+"mw": 6.14,
+"tensor": [
+-2.06,
+1.85,
+0.202,
+0.054,
+-0.29,
+-0.459
+]
+},
+{
+"id": "us70005wj6",
+"time": "2019-10-21T02:52:29.6",
+"lat": -19.0184,
+"lon": 169.4883,
+"depth": 231,
+"mag": 6.4,
+"place": "61 km NNE of Isangel, Vanuatu",
+"original": 0,
+"mw": 6.44,
+"tensor": [
+4.58,
+0.062,
+-4.64,
+1.93,
+-2.4,
+-1.63
+]
+},
+{
+"id": "us6000693m",
+"time": "2019-11-08T10:44:44.3",
+"lat": -21.9449,
+"lon": -179.5113,
+"depth": 577,
+"mag": 6.5,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.55,
+"tensor": [
+-0.705,
+-1.14,
+1.85,
+-2.39,
+-7.61,
+-1.94
+]
+},
+{
+"id": "us70006a9e",
+"time": "2019-11-20T08:26:08.0",
+"lat": 53.128,
+"lon": 153.6799,
+"depth": 496,
+"mag": 6.3,
+"place": "264 km NW of Ozernovskiy, Russia",
+"original": 0,
+"mw": 6.3,
+"tensor": [
+-1.02,
+-0.186,
+1.2,
+0.429,
+-2.25,
+2.54
+]
+},
+{
+"id": "us60006m2j",
+"time": "2019-12-04T20:10:03.5",
+"lat": -19.0677,
+"lon": 169.5748,
+"depth": 266,
+"mag": 6,
+"place": "60 km NNE of Isangel, Vanuatu",
+"original": 0,
+"mw": 6.03,
+"tensor": [
+0.487,
+-0.419,
+-0.068,
+0.142,
+-0.949,
+-0.929
+]
+},
+{
+"id": "us70006qk4",
+"time": "2019-12-24T16:43:33.4",
+"lat": -26.964,
+"lon": -63.3857,
+"depth": 572.44,
+"mag": 6,
+"place": "16 km WNW of El Hoyo, Argentina",
+"original": 0,
+"mw": 6.01,
+"tensor": [
+-1.12,
+-0.093,
+1.22,
+-0.404,
+0.356,
+-0.118
+]
+},
+{
+"id": "us70007j6z",
+"time": "2020-02-05T18:12:37.7",
+"lat": -6.0817,
+"lon": 113.0778,
+"depth": 592.42,
+"mag": 6.2,
+"place": "113 km NNE of Bangkalan, Indonesia",
+"original": 0,
+"mw": 6.23,
+"tensor": [
+-1.78,
+1.65,
+0.134,
+-1.96,
+0.755,
+-0.474
+]
+},
+{
+"id": "us70008z89",
+"time": "2020-04-18T08:25:37.0",
+"lat": 27.1264,
+"lon": 140.1349,
+"depth": 453,
+"mag": 6.6,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.59,
+"tensor": [
+-0.682,
+-0.024,
+0.705,
+-0.429,
+-0.24,
+-0.468
+]
+},
+{
+"id": "us70009bn4",
+"time": "2020-05-07T11:21:20.1",
+"lat": -4.4643,
+"lon": 154.741,
+"depth": 471.17,
+"mag": 6.1,
+"place": "215 km NNW of Arawa, Papua New Guinea",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+-1.07,
+1.15,
+-0.077,
+1.24,
+-0.638,
+-0.372
+]
+},
+{
+"id": "us7000aj3w",
+"time": "2020-07-06T22:54:47.5",
+"lat": -5.6023,
+"lon": 110.6893,
+"depth": 533.76,
+"mag": 6.6,
+"place": "Java Sea",
+"original": 0,
+"mw": 6.68,
+"tensor": [
+-1.03,
+0.998,
+0.029,
+0.264,
+-0.588,
+-0.489
+]
+},
+{
+"id": "us7000asms",
+"time": "2020-07-21T20:56:25.1",
+"lat": -20.8045,
+"lon": -178.6325,
+"depth": 605.2,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.04,
+"tensor": [
+-0.734,
+1.06,
+-0.327,
+-0.833,
+-0.695,
+0.048
+]
+},
+{
+"id": "us6000b80p",
+"time": "2020-08-01T17:09:01.9",
+"lat": 7.2932,
+"lon": 124.1331,
+"depth": 483,
+"mag": 6.4,
+"place": "11 km SW of Polloc, Philippines",
+"original": 0,
+"mw": 6.38,
+"tensor": [
+-3.46,
+-0.638,
+4.1,
+-1.37,
+-2.3,
+-0.685
+]
+},
+{
+"id": "us7000bnd1",
+"time": "2020-09-15T03:41:28.0",
+"lat": 55.9733,
+"lon": 158.3783,
+"depth": 344,
+"mag": 6.4,
+"place": "21 km WNW of Esso, Russia",
+"original": 0,
+"mw": 6.46,
+"tensor": [
+0.66,
+-1.35,
+0.688,
+-5.11,
+3.34,
+-0.335
+]
+},
+{
+"id": "us6000cbx8",
+"time": "2020-10-23T07:04:30.9",
+"lat": -25.634,
+"lon": -179.9621,
+"depth": 454,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+0.04,
+0.128,
+-0.168,
+0.063,
+-1.87,
+-0.207
+]
+},
+{
+"id": "us7000cd6e",
+"time": "2020-11-11T00:48:44.1",
+"lat": -19.7177,
+"lon": -177.561,
+"depth": 417,
+"mag": 6,
+"place": "291 km WNW of Haveluloto, Tonga",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-0.808,
+-0.103,
+0.911,
+-0.441,
+-0.439,
+-0.372
+]
+},
+{
+"id": "us7000clbu",
+"time": "2020-11-30T22:54:34.6",
+"lat": 48.2521,
+"lon": 140.7971,
+"depth": 589,
+"mag": 6.4,
+"place": "88 km SSE of Sovetskaya Gavan\u2019, Russia",
+"original": 0,
+"mw": 6.41,
+"tensor": [
+-3.04,
+0.663,
+2.38,
+-3.52,
+-0.708,
+2.44
+]
+},
+{
+"id": "us6000d6lg",
+"time": "2021-01-08T00:28:50.0",
+"lat": -29.4295,
+"lon": -178.744,
+"depth": 224,
+"mag": 6.3,
+"place": "Kermadec Islands, New Zealand",
+"original": 0,
+"mw": 6.26,
+"tensor": [
+-2.52,
+0.022,
+2.5,
+-0.802,
+-1.3,
+0.844
+]
+},
+{
+"id": "us6000dy9x",
+"time": "2021-04-01T15:11:18.2",
+"lat": -21.8006,
+"lon": -179.3796,
+"depth": 595,
+"mag": 6,
+"place": "Fiji region",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+-0.429,
+-0.117,
+0.546,
+-0.378,
+-0.957,
+-0.105
+]
+},
+{
+"id": "us6000e0k5",
+"time": "2021-04-10T09:30:43.3",
+"lat": 4.1322,
+"lon": 124.6443,
+"depth": 300,
+"mag": 6.1,
+"place": "167 km SSW of Sarangani, Philippines",
+"original": 0,
+"mw": 6.07,
+"tensor": [
+-0.885,
+-0.332,
+1.22,
+-0.923,
+-0.591,
+0.353
+]
+},
+{
+"id": "us6000e47c",
+"time": "2021-04-24T00:23:38.1",
+"lat": -18.9036,
+"lon": -176.2702,
+"depth": 301,
+"mag": 6.5,
+"place": "225 km WNW of Pangai, Tonga",
+"original": 0,
+"mw": 6.53,
+"tensor": [
+1.48,
+-2.94,
+1.46,
+-5.78,
+-3.68,
+-4.8
+]
+},
+{
+"id": "us6000e4rl",
+"time": "2021-04-25T22:28:02.1",
+"lat": -21.6097,
+"lon": -177.1526,
+"depth": 246,
+"mag": 6.5,
+"place": "207 km WSW of Haveluloto, Tonga",
+"original": 0,
+"mw": 6.5,
+"tensor": [
+0.411,
+-3.1,
+2.69,
+-2.61,
+-5.29,
+-2.86
+]
+},
+{
+"id": "us7000e175",
+"time": "2021-05-07T23:35:14.9",
+"lat": -18.7443,
+"lon": -177.5658,
+"depth": 384,
+"mag": 6.1,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.09,
+"tensor": [
+0.437,
+-0.261,
+-0.176,
+-1.05,
+-0.007,
+-1.35
+]
+},
+{
+"id": "us7000eicj",
+"time": "2021-07-02T20:14:37.6",
+"lat": -21.8116,
+"lon": -179.416,
+"depth": 599.56,
+"mag": 6.1,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.1,
+"tensor": [
+0.082,
+-0.371,
+0.289,
+-0.956,
+-1.48,
+-0.186
+]
+},
+{
+"id": "us6000fq2d",
+"time": "2021-09-29T08:37:05.6",
+"lat": 38.8893,
+"lon": 135.4527,
+"depth": 364,
+"mag": 6.1,
+"place": "243 km NNW of Nanao, Japan",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+-0.65,
+0.264,
+0.386,
+-0.644,
+-1.92,
+0.647
+]
+},
+{
+"id": "us6000ft9g",
+"time": "2021-10-09T10:58:31.9",
+"lat": -21.1889,
+"lon": 174.5221,
+"depth": 535,
+"mag": 6.9,
+"place": "Vanuatu region",
+"original": 0,
+"mw": 6.91,
+"tensor": [
+0.251,
+-1.99,
+1.73,
+-0.347,
+-1.32,
+1.8
+]
+},
+{
+"id": "us6000fwd5",
+"time": "2021-10-21T08:10:43.0",
+"lat": -25.316,
+"lon": 179.604,
+"depth": 487,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+0.442,
+-0.56,
+0.119,
+-0.507,
+-1.5,
+-0.783
+]
+},
+{
+"id": "us7000g90c",
+"time": "2022-01-04T20:55:46.8",
+"lat": -4.8065,
+"lon": 125.0808,
+"depth": 544,
+"mag": 6,
+"place": "284 km E of Katabu, Indonesia",
+"original": 0,
+"mw": 6.05,
+"tensor": [
+-1.05,
+0.806,
+0.245,
+0.935,
+-0.673,
+-0.259
+]
+},
+{
+"id": "us7000gcfv",
+"time": "2022-01-16T12:52:08.0",
+"lat": -6.4492,
+"lon": 154.8224,
+"depth": 379,
+"mag": 6.1,
+"place": "74 km WSW of Panguna, Papua New Guinea",
+"original": 0,
+"mw": 6.09,
+"tensor": [
+-1.61,
+1.2,
+0.419,
+0.033,
+-0.803,
+-0.546
+]
+},
+{
+"id": "us7000glex",
+"time": "2022-02-16T20:21:06.7",
+"lat": -23.7682,
+"lon": 179.9981,
+"depth": 535,
+"mag": 6.8,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.9,
+"tensor": [
+-0.614,
+-0.233,
+0.847,
+-0.33,
+-2.48,
+-1.04
+]
+},
+{
+"id": "us7000gmw3",
+"time": "2022-02-22T06:12:50.7",
+"lat": -22.6664,
+"lon": -66.2663,
+"depth": 251,
+"mag": 6,
+"place": "58 km W of Abra Pampa, Argentina",
+"original": 0,
+"mw": 6.0,
+"tensor": [
+0.658,
+-0.302,
+-0.356,
+0.447,
+-0.99,
+0.342
+]
+},
+{
+"id": "us6000h2nu",
+"time": "2022-03-07T05:34:18.5",
+"lat": -20.3752,
+"lon": -178.4045,
+"depth": 581.83,
+"mag": 6.1,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-1.4,
+-0.076,
+1.48,
+-0.939,
+-0.608,
+-0.68
+]
+},
+{
+"id": "us7000h8g3",
+"time": "2022-05-10T23:06:32.3",
+"lat": -23.496,
+"lon": -66.6519,
+"depth": 220,
+"mag": 6.8,
+"place": "86 km NNW of San Antonio de los Cobres, Argentina",
+"original": 0,
+"mw": 6.73,
+"tensor": [
+-0.596,
+-0.061,
+0.657,
+0.243,
+-1.43,
+-0.188
+]
+},
+{
+"id": "us6000hn1e",
+"time": "2022-05-22T07:06:28.4",
+"lat": -26.2125,
+"lon": 178.4501,
+"depth": 603.79,
+"mag": 6.3,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.34,
+"tensor": [
+0.663,
+-0.312,
+-0.352,
+-2.45,
+-2.64,
+-2.5
+]
+},
+{
+"id": "us7000hcmn",
+"time": "2022-05-26T12:02:21.1",
+"lat": -14.9076,
+"lon": -70.2924,
+"depth": 236,
+"mag": 7.2,
+"place": "10 km W of Az\u00e1ngaro, Peru",
+"original": 0,
+"mw": 7.17,
+"tensor": [
+-1.01,
+0.502,
+0.509,
+3.33,
+1.15,
+-6.2
+]
+},
+{
+"id": "us7000hexp",
+"time": "2022-06-04T13:07:25.9",
+"lat": -17.9601,
+"lon": -174.9679,
+"depth": 237,
+"mag": 6.3,
+"place": "129 km NW of Neiafu, Tonga",
+"original": 0,
+"mw": 6.31,
+"tensor": [
+-2.22,
+2.58,
+-0.359,
+0.049,
+-2.21,
+1.77
+]
+},
+{
+"id": "us7000ip8h",
+"time": "2022-11-12T07:09:13.5",
+"lat": -20.1112,
+"lon": -178.3453,
+"depth": 579,
+"mag": 7,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.96,
+"tensor": [
+-1.47,
+1.22,
+0.248,
+-2.56,
+-1.9,
+0.392
+]
+},
+{
+"id": "us7000ipkm",
+"time": "2022-11-14T08:08:26.1",
+"lat": 33.8139,
+"lon": 137.3055,
+"depth": 346,
+"mag": 6.1,
+"place": "85 km SSE of Toba, Japan",
+"original": 0,
+"mw": 6.12,
+"tensor": [
+-0.474,
+1.57,
+-1.1,
+-0.071,
+-1.0,
+-0.838
+]
+},
+{
+"id": "us7000j4mj",
+"time": "2023-01-16T04:49:51.9",
+"lat": 28.9804,
+"lon": 139.3452,
+"depth": 405,
+"mag": 6.3,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.38,
+"tensor": [
+-2.08,
+0.582,
+1.5,
+0.299,
+-4.02,
+-1.3
+]
+},
+{
+"id": "us7000j5x2",
+"time": "2023-01-20T22:09:39.0",
+"lat": -26.7506,
+"lon": -63.0824,
+"depth": 596.837,
+"mag": 6.8,
+"place": "29 km SW of Campo Gallo, Argentina",
+"original": 0,
+"mw": 6.73,
+"tensor": [
+-0.663,
+-0.231,
+0.894,
+-0.928,
+0.979,
+-0.138
+]
+},
+{
+"id": "us6000jiyj",
+"time": "2023-01-24T18:36:58.9",
+"lat": -26.7196,
+"lon": -63.1128,
+"depth": 580,
+"mag": 6.4,
+"place": "Santiago del Estero, Argentina",
+"original": 0,
+"mw": 6.33,
+"tensor": [
+-1.89,
+-0.294,
+2.18,
+-2.12,
+2.58,
+-0.412
+]
+},
+{
+"id": "us6000jnk5",
+"time": "2023-02-13T09:18:12.5",
+"lat": -29.3698,
+"lon": -178.9718,
+"depth": 354,
+"mag": 6.1,
+"place": "Kermadec Islands, New Zealand",
+"original": 0,
+"mw": 6.15,
+"tensor": [
+-0.151,
+1.09,
+-0.944,
+-0.418,
+1.9,
+-0.236
+]
+},
+{
+"id": "us7000jgfd",
+"time": "2023-03-01T05:36:14.8",
+"lat": -4.8255,
+"lon": 149.5041,
+"depth": 600.933,
+"mag": 6.6,
+"place": "106 km NW of Kimbe, Papua New Guinea",
+"original": 0,
+"mw": 6.58,
+"tensor": [
+-0.529,
+0.16,
+0.369,
+0.669,
+0.075,
+0.439
+]
+},
+{
+"id": "us7000jlxu",
+"time": "2023-03-22T16:00:34.6",
+"lat": -23.4224,
+"lon": -66.4954,
+"depth": 228,
+"mag": 6.4,
+"place": "86 km WSW of El Aguilar, Argentina",
+"original": 0,
+"mw": 6.45,
+"tensor": [
+-2.94,
+-0.691,
+3.63,
+0.227,
+-4.74,
+-1.46
+]
+},
+{
+"id": "us6000k49j",
+"time": "2023-04-14T09:55:45.2",
+"lat": -6.0413,
+"lon": 112.0478,
+"depth": 597,
+"mag": 7,
+"place": "Java, Indonesia",
+"original": 0,
+"mw": 7.07,
+"tensor": [
+-4.3,
+4.07,
+0.228,
+2.19,
+-1.52,
+-1.06
+]
+},
+{
+"id": "us6000k587",
+"time": "2023-04-18T04:31:42.2",
+"lat": -22.3188,
+"lon": 179.4509,
+"depth": 580,
+"mag": 6.7,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.6,
+"tensor": [
+-0.591,
+0.183,
+0.408,
+-0.098,
+-0.081,
+-0.939
+]
+},
+{
+"id": "us7000jwhc",
+"time": "2023-04-28T03:13:44.4",
+"lat": -25.1471,
+"lon": 178.5065,
+"depth": 587.56,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.6,
+"tensor": [
+-0.003,
+-0.428,
+0.431,
+-0.225,
+-0.704,
+-0.496
+]
+},
+{
+"id": "us7000jwhe",
+"time": "2023-04-28T03:13:48.4",
+"lat": -25.1498,
+"lon": 178.4274,
+"depth": 563,
+"mag": 6.6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.6,
+"tensor": [
+-0.003,
+-0.428,
+0.431,
+-0.225,
+-0.704,
+-0.496
+]
+},
+{
+"id": "us6000kcnb",
+"time": "2023-05-17T23:01:59.9",
+"lat": 15.1066,
+"lon": -90.8052,
+"depth": 252,
+"mag": 6.4,
+"place": "8 km SE of Canill\u00e1, Guatemala",
+"original": 0,
+"mw": 6.4,
+"tensor": [
+2.2,
+-2.41,
+0.211,
+2.3,
+-3.77,
+0.906
+]
+},
+{
+"id": "us7000k4dc",
+"time": "2023-05-27T00:11:00.8",
+"lat": -18.4836,
+"lon": -175.1849,
+"depth": 222,
+"mag": 6,
+"place": "Tonga",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-0.509,
+0.443,
+0.067,
+-0.497,
+-1.09,
+0.46
+]
+},
+{
+"id": "us6000kpls",
+"time": "2023-07-02T10:27:43.7",
+"lat": -17.881,
+"lon": -174.9484,
+"depth": 229,
+"mag": 6.9,
+"place": "132 km NW of Neiafu, Tonga",
+"original": 0,
+"mw": 6.89,
+"tensor": [
+-1.25,
+1.05,
+0.202,
+-0.652,
+-2.17,
+1.07
+]
+},
+{
+"id": "us7000khw8",
+"time": "2023-07-24T02:49:56.1",
+"lat": -24.0956,
+"lon": 178.7423,
+"depth": 523,
+"mag": 6,
+"place": "665 km S of Suva, Fiji",
+"original": 0,
+"mw": 6.03,
+"tensor": [
+-0.959,
+0.471,
+0.488,
+-0.055,
+0.905,
+-0.661
+]
+},
+{
+"id": "us6000ky1y",
+"time": "2023-08-05T07:20:06.0",
+"lat": -28.1775,
+"lon": -63.1836,
+"depth": 575,
+"mag": 6.2,
+"place": "Santiago del Estero, Argentina",
+"original": 0,
+"mw": 6.17,
+"tensor": [
+-1.42,
+1.02,
+0.405,
+-1.19,
+1.35,
+-0.508
+]
+},
+{
+"id": "us7000kqbl",
+"time": "2023-08-23T14:22:43.1",
+"lat": -26.8836,
+"lon": -63.2947,
+"depth": 554,
+"mag": 6.2,
+"place": "17 km NNW of El Hoyo, Argentina",
+"original": 0,
+"mw": 6.13,
+"tensor": [
+-1.07,
+-0.027,
+1.09,
+-0.238,
+1.62,
+0.355
+]
+},
+{
+"id": "us7000krjx",
+"time": "2023-08-28T19:55:30.8",
+"lat": -6.7888,
+"lon": 116.5211,
+"depth": 500,
+"mag": 7.1,
+"place": "180 km NNE of Gili Air, Indonesia",
+"original": 0,
+"mw": 7.1,
+"tensor": [
+-5.72,
+5.22,
+0.503,
+-0.673,
+-0.139,
+-1.12
+]
+},
+{
+"id": "us6000legn",
+"time": "2023-10-10T10:01:31.6",
+"lat": -22.9147,
+"lon": -66.2547,
+"depth": 253,
+"mag": 6,
+"place": "61 km WSW of Abra Pampa, Argentina",
+"original": 0,
+"mw": 5.98,
+"tensor": [
+0.059,
+-0.523,
+0.464,
+0.051,
+-0.911,
+0.599
+]
+},
+{
+"id": "us7000l7qy",
+"time": "2023-10-31T11:10:56.9",
+"lat": -17.5412,
+"lon": -179.0263,
+"depth": 560,
+"mag": 6.5,
+"place": "185 km ENE of Levuka, Fiji",
+"original": 0,
+"mw": 6.48,
+"tensor": [
+-2.09,
+3.28,
+-1.19,
+2.07,
+-2.36,
+5.19
+]
+},
+{
+"id": "us7000li15",
+"time": "2023-12-11T06:33:32.4",
+"lat": -18.8139,
+"lon": -175.6541,
+"depth": 248,
+"mag": 6.2,
+"place": "174 km NW of Fangale\u2019ounga, Tonga",
+"original": 0,
+"mw": 6.19,
+"tensor": [
+-1.19,
+0.571,
+0.623,
+-0.809,
+-1.9,
+0.705
+]
+},
+{
+"id": "us6000m52p",
+"time": "2024-01-20T21:31:05.0",
+"lat": -7.2879,
+"lon": -71.464,
+"depth": 607,
+"mag": 6.6,
+"place": "123 km NW of Tarauac\u00e1, Brazil",
+"original": 0,
+"mw": 6.71,
+"tensor": [
+-0.241,
+-0.078,
+0.319,
+-0.527,
+1.31,
+0.034
+]
+},
+{
+"id": "us7000lym6",
+"time": "2024-02-12T11:19:34.8",
+"lat": 22.0086,
+"lon": 142.7919,
+"depth": 236,
+"mag": 6.1,
+"place": "Volcano Islands, Japan region",
+"original": 0,
+"mw": 6.14,
+"tensor": [
+1.41,
+-1.86,
+0.453,
+-0.004,
+0.962,
+0.533
+]
+},
+{
+"id": "us7000ma2w",
+"time": "2024-04-05T11:03:16.3",
+"lat": 19.1103,
+"lon": 145.3659,
+"depth": 222,
+"mag": 6.8,
+"place": "Maug Islands region, Northern Mariana Islands",
+"original": 0,
+"mw": 6.83,
+"tensor": [
+1.71,
+-0.201,
+-1.51,
+-1.01,
+-0.24,
+1.08
+]
+},
+{
+"id": "us6000mu8k",
+"time": "2024-04-27T08:35:34.2",
+"lat": 27.8209,
+"lon": 139.6186,
+"depth": 496,
+"mag": 6.5,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.57,
+"tensor": [
+-0.227,
+0.572,
+-0.345,
+0.566,
+-0.5,
+0.07
+]
+},
+{
+"id": "us7000mxmu",
+"time": "2024-07-07T20:01:12.2",
+"lat": 26.8957,
+"lon": 138.8289,
+"depth": 546,
+"mag": 6.2,
+"place": "Bonin Islands, Japan region",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+0.28,
+0.922,
+-1.2,
+0.336,
+0.151,
+1.91
+]
+},
+{
+"id": "us7000n0ka",
+"time": "2024-07-21T02:53:48.9",
+"lat": 14.6445,
+"lon": -89.9316,
+"depth": 272,
+"mag": 6.2,
+"place": "6 km E of Jalapa, Guatemala",
+"original": 0,
+"mw": 6.22,
+"tensor": [
+1.08,
+-1.2,
+0.116,
+1.68,
+-1.81,
+0.165
+]
+},
+{
+"id": "us6000nj9s",
+"time": "2024-08-10T03:28:32.6",
+"lat": 47.223,
+"lon": 144.7915,
+"depth": 402.166,
+"mag": 6.5,
+"place": "151 km E of Dolinsk, Russia",
+"original": 0,
+"mw": 6.55,
+"tensor": [
+-0.398,
+2.7,
+-2.3,
+-6.26,
+-4.75,
+-1.18
+]
+},
+{
+"id": "us7000nhex",
+"time": "2024-10-01T09:28:05.3",
+"lat": -5.9828,
+"lon": 124.8988,
+"depth": 576,
+"mag": 6.1,
+"place": "260 km ESE of Baubau, Indonesia",
+"original": 0,
+"mw": 6.11,
+"tensor": [
+0.559,
+-1.72,
+1.16,
+0.274,
+0.878,
+0.479
+]
+},
+{
+"id": "us7000nnz9",
+"time": "2024-10-30T12:18:51.6",
+"lat": -4.4064,
+"lon": 150.0827,
+"depth": 509,
+"mag": 6,
+"place": "126 km N of Kimbe, Papua New Guinea",
+"original": 0,
+"mw": 6.02,
+"tensor": [
+-1.02,
+0.345,
+0.677,
+-0.482,
+0.344,
+0.837
+]
+},
+{
+"id": "us6000q5tp",
+"time": "2025-04-13T20:03:22.8",
+"lat": -25.9815,
+"lon": -178.3309,
+"depth": 271,
+"mag": 6.5,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.47,
+"tensor": [
+-0.4,
+-5.37,
+5.77,
+-2.35,
+-2.18,
+-0.682
+]
+},
+{
+"id": "us7000pz41",
+"time": "2025-05-14T04:15:40.5",
+"lat": -18.7126,
+"lon": -175.3343,
+"depth": 260,
+"mag": 6.4,
+"place": "142 km W of Neiafu, Tonga",
+"original": 0,
+"mw": 6.42,
+"tensor": [
+-1.44,
+4.55,
+-3.1,
+1.98,
+2.82,
+0.875
+]
+},
+{
+"id": "us6000quy1",
+"time": "2025-07-24T23:37:56.6",
+"lat": -14.9093,
+"lon": -175.7016,
+"depth": 314.151,
+"mag": 6.6,
+"place": "187 km SSE of Mata-Utu, Wallis and Futuna",
+"original": 0,
+"mw": 6.64,
+"tensor": [
+0.375,
+-0.249,
+-0.126,
+-0.952,
+-0.183,
+0.573
+]
+},
+{
+"id": "us6000qw1a",
+"time": "2025-07-29T17:53:40.9",
+"lat": -23.4497,
+"lon": 178.858,
+"depth": 553,
+"mag": 6.6,
+"place": "south of the Fiji Islands",
+"original": 0,
+"mw": 6.59,
+"tensor": [
+-0.886,
+0.529,
+0.356,
+-0.171,
+0.424,
+-0.387
+]
+},
+{
+"id": "us6000s7p7",
+"time": "2026-02-10T20:44:52.8",
+"lat": -21.0263,
+"lon": -178.3783,
+"depth": 513,
+"mag": 6.2,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.2,
+"tensor": [
+-0.672,
+0.575,
+0.096,
+-2.07,
+-1.22,
+0.175
+]
+},
+{
+"id": "us7000s16b",
+"time": "2026-03-01T05:44:41.9",
+"lat": -21.8035,
+"lon": -179.4529,
+"depth": 579,
+"mag": 6.3,
+"place": "Fiji region",
+"original": 0,
+"mw": 6.35,
+"tensor": [
+0.595,
+-1.0,
+0.408,
+-1.73,
+-3.66,
+-1.05
+]
+},
+{
+"id": "us7000s39n",
+"time": "2026-03-09T23:03:54.0",
+"lat": 40.57,
+"lon": 13.9841,
+"depth": 375,
+"mag": 6,
+"place": "16 km SSE of Sant'Angelo, Italy",
+"original": 0,
+"mw": 5.97,
+"tensor": [
+0.473,
+-0.863,
+0.39,
+-0.01,
+-0.546,
+-0.637
+]
+},
+{
+"id": "us7000spxm",
+"time": "2026-06-01T22:12:36.0",
+"lat": 39.2548,
+"lon": 15.7869,
+"depth": 243,
+"mag": 6.2,
+"place": "23 km WSW of San Lucido, Italy",
+"original": 0,
+"mw": 6.16,
+"tensor": [
+0.082,
+0.892,
+-0.973,
+1.86,
+-0.148,
+-1.02
+]
+},
+{
+"id": "us7000tgrk",
+"time": "2026-09-11T21:23:55.8",
+"lat": -5.0312,
+"lon": 106.8889,
+"depth": 372,
+"mag": 6.5,
+"place": "121 km NNE of Teluknaga, Indonesia",
+"original": 0
+},
+{
+"id": "us6000u4r9",
+"time": "2026-10-25T02:09:22.3",
+"lat": 27.8093,
+"lon": 139.7102,
+"depth": 475,
+"mag": 6.5,
+"place": "Bonin Islands, Japan region",
+"original": 0
+},
+{
+"id": "us7000tw0y",
+"time": "2026-10-25T02:09:44.0",
+"lat": 27.7325,
+"lon": 139.8079,
+"depth": 472.952,
+"mag": 6,
+"place": "Bonin Islands, Japan region",
+"original": 0
+},
+{
+"id": "us7000tuku",
+"time": "2026-10-31T22:15:02.6",
+"lat": 33.7792,
+"lon": 137.0372,
+"depth": 348,
+"mag": 6,
+"place": "64 km SSE of Shima, Japan",
+"original": 0
+},
+{
+"id": "us7000tw8r",
+"time": "2026-11-05T17:21:45.3",
+"lat": -21.1407,
+"lon": -178.6552,
+"depth": 535,
+"mag": 6.1,
+"place": "Fiji region",
+"original": 0
+},
+{
+"id": "us6000ucvm",
+"time": "2026-11-23T02:40:58.2",
+"lat": -13.6656,
+"lon": 172.2494,
+"depth": 598,
+"mag": 6.5,
+"place": "Vanuatu region",
+"original": 0
+}
 ]

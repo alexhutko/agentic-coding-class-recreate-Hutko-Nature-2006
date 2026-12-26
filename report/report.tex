@@ -1,583 +1,188 @@
-\documentclass[10pt]{article}
-\usepackage[margin=0.75in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{graphicx,amsmath,amssymb,booktabs,longtable,array,xcolor}
-\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
-\setlength{\parskip}{5pt}
-\setlength{\parindent}{0pt}
-\setlength{\emergencystretch}{2em}
-\newcommand{\Dpp}{D$^{\prime\prime}$}
+% The full report of version 2. bash rebuild.sh pages  makes the PDF.
+% Numbers and captions come from the result files, through programs/captions.py, captions_region.py and pages.py.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{fontspec}
+\setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.92]
+\usepackage{amsmath,graphicx,microtype,xcolor,booktabs,longtable,array,natbib,fancyhdr,titlesec}
+\usepackage[font={small,sf},labelfont=bf,labelsep=none,justification=raggedright,singlelinecheck=false,skip=6pt]{caption}
+\usepackage[hidelinks]{hyperref}
+\definecolor{link}{HTML}{1F4E9E}
+\hypersetup{colorlinks=true,citecolor=link,linkcolor=link,urlcolor=link,pdftitle={Seismic detection of folded, subducted lithosphere at the core-mantle boundary, made again from public records},pdfauthor={Claude (Anthropic), directed by Alexander R. Hutko}}
+\titleformat{\section}{\sffamily\bfseries\Large}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\sffamily\bfseries\normalsize}{\thesubsection}{0.6em}{}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}\setlength{\bibsep}{3pt}
+\renewcommand{\figurename}{Fig.}
+\usepackage{newunicodechar}
+\newunicodechar{″}{\ensuremath{^{\prime\prime}}}
+\newunicodechar{′}{\ensuremath{^{\prime}}}
+\newunicodechar{−}{\ensuremath{-}}
+\graphicspath{{../figures/}}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0.3pt}
+\fancyhead[L]{\sffamily\footnotesize Hutko et al. (2006), made again from public records: report}
+\fancyhead[R]{\sffamily\footnotesize December 2026}
+\fancyfoot[C]{\sffamily\footnotesize\thepage}
+\renewcommand{\topfraction}{0.95}\renewcommand{\textfraction}{0.05}\renewcommand{\floatpagefraction}{0.6}
+\input{../summary/numbers}
+\input{../summary/captions}
+\input{numbers_all}
+\input{captions_region}
+\newcommand{\file}[1]{\href{https://github.com/alexhutko/agentic-coding-class-recreate-Hutko-Nature-2006/blob/main/#1}{\nolinkurl{#1}}}
+% \rfig{set}{file}{width}: a figure of the original, modern or expanded data set with its caption
+\newcommand{\rfig}[3]{\begin{figure}[!htbp]\centering\includegraphics[width=#3,height=0.84\textheight,keepaspectratio]{#1/#2}\caption{\ \textbf{\csname title #1 #2\endcsname} \textit{\csname remakes #1 #2\endcsname} \csname text #1 #2\endcsname}\label{#1:#2}\end{figure}}
+\newcommand{\cfig}[4]{\begin{figure}[!htbp]\centering\includegraphics[width=#4]{compare/#1}\caption{\ \textbf{#2} #3}\label{compare:#1}\end{figure}}
+
 \begin{document}
-\title{Independent diffraction-stack reanalysis of the Cocos Plate lowermost mantle}
-\author{Python implementation and public-archive reconstruction of Hutko et al. (2006)}
-\date{13 October 2026}\maketitle
-\begin{abstract}
-We implement spherical single-scattering migration of transverse S--ScS waveforms
-and repeat it with historical and later public-archive observations. Event information
-comes from USGS; station responses and waveforms come from EarthScope, NCEDC, and
-SCEDC. The reconstruction produces independent numerical images but does not
-establish a repeat of the published 100 km discontinuity step. Differences in
-event and station membership, phase selection, and unavailable receiver splitting
-corrections limit comparison. PREM migration, two reference phases, phase censorship,
-source deconvolution, double-array stacks, and point/source-location tests are
-implemented. Three-dimensional tomography corrections and published full-wave
-synthetic panels remain incomplete. We distinguish calculations from interpretations
-and give a panel-level record of both successful computations and failed attempts.
-\end{abstract}
-\section{Scope and principal results}
-The main publication is \href{https://doi.org/10.1038/nature04757}{Hutko et al. (2006),
-Nature 441, 333--336}. The four comparison sets are (1) the published reference,
-(2) independently processed historical observations, (3) an expanded event set
-in the same Cocos imaging region, and (4) expanded observations and a wider image
-domain. The published reference is visually distinguished from generated results;
-it contributes no amplitudes, model grid values, or digitized input data.
+{\sffamily\bfseries\LARGE\raggedright Seismic detection of folded, subducted lithosphere at the core–mantle boundary, made again from public records\par}
+\vspace{4pt}{\sffamily\Large Report on methods, checks and figures\par}
+\vspace{8pt}{\sffamily\small Programs, figures and text: Claude Opus 5.6 (Anthropic). Direction: Alexander R. Hutko, first author of the 2006 study. A short paper about the results: \file{summary/summary.pdf}.\par}
+\vspace{6pt}\hrule height 0.5pt\vspace{8pt}
 
-\begin{center}\begin{tabular}{lrrrr}\toprule
-Dataset & Used events & Used traces & Historical traces & Covered area (km$^2$)\\\midrule
-Published & 15 & 270 & 270 & not tabulated\\
-historical & 9 & 80 & 80 & 1968798 \\
-modern\_same & 34 & 531 & 80 & 2377736 \\
-expanded & 36 & 913 & 80 & 4507582 \\
-\bottomrule\end{tabular}\end{center}
-Covered area is measured on the spherical shell at 2650 km depth, using at least
-20 valid paths from three events. It is an illumination measure. Limited azimuthal
-coverage can still produce broad migration smiles even where this count is high.
-The expanded same-region subset includes every retained historical observation;
-its bounce-point bounds apply only to newly added observations; the wider subset retains all accepted paths. Both use the
-same magnitude, depth, distance, filtering, and automated quality criteria.
-The historical source clusters contain 4 southern, 53 central, and 23 northern
-traces under our stated latitude-bin assumption, compared with the published
-54, 180, and 36. Southern illumination is especially depleted. Consequently,
-failure to recover the step in this reconstruction is not a falsification of
-the published interpretation with its more complete, differently processed data.
+\section{What was done, and what came out}
 
-The publication reports an approximately 100 km vertical offset, a southeast
-reflector 160--190 km above the CMB, and a northwest reflector 250--290 km above
-the CMB. We compare those written scales with independently calculated stacks.
-We do not infer agreement from using a similar colour scale. The automated peaks
-below are maxima searched over 100--400 km height and may represent sidelobes or
-noise. They are not estimates of a slab boundary unless their waveform coherence,
-location, and uncertainty warrant that interpretation.
-The published display extends above a weighted stack value of 17. Our display
-uses a sum divided by the maximum hitcount, with colour saturation at 0.15.
-The written specification does not uniquely define the original weight
-normalization, so these amplitude scales are not directly comparable. We retain
-both mean amplitude and hitcounts to make alternative normalizations explicit.
-\begin{center}\begin{tabular}{llrrrr}\toprule
-Dataset & Reference & South peak km & North peak km & Offset km & Offset minus 100 km\\\midrule
-historical & ScS & 391 & 391 & 0 & -100 \\
-historical & S & 211 & 301 & 90 & -10 \\
-modern\_same & ScS & 181 & 391 & 210 & 110 \\
-modern\_same & S & 221 & 301 & 80 & -20 \\
-expanded & ScS & 181 & 391 & 210 & 110 \\
-expanded & S & 211 & 391 & 180 & 80 \\
-\bottomrule\end{tabular}\end{center}
-Only 0 of 12 selected maxima have a positive lower pointwise 95\% event-bootstrap bound. Several maxima lie at 391 km, near the upper edge of the search interval. The historical S-reference offset of roughly 90 km is therefore not evidence that the published 100 km step has been reproduced: it is reference-dependent and lacks a positively resolved peak pair.
-The median measured minus PREM ScS--S residuals are historical -2.79 s, modern\_same -2.07 s, expanded -1.93 s. The fitted residual-versus-bounce-latitude slopes are historical -0.297 s/degree, modern\_same -0.008 s/degree, expanded -0.133 s/degree. These fits describe this accepted sample; they do not isolate lower-mantle velocity from phase-picking and path effects.
+\citet{hutko2006} stacked 270 seismograms of South American earthquakes and found that the D″ reflector steps by 100~km beneath the Cocos plate.
+This project makes every figure of that paper again, from public seismograms and with new programs.
+The authors' programs, data files and figure files were not used.
+Published figures served two purposes only: to find out which earthquakes, stations and settings were used, and to judge the agreement.
 
-\input{report/methods.tex}
-\section{Validation and numerical efficiency}
-Across nine source-depth/distance cases, independently integrated ScS times differ from TauP by at most 0.00170 s. A homogeneous spherical-shell test has maximum travel-time error 0.00718 s and angular error 0.000774 degrees, including nearly grazing rays. The zero-distance integral differs from independent radial quadrature by -1.77e-06 s.
-A known negative impulse of amplitude -0.3 relative to a positive impulse is recovered with ratio -0.29998; both peak times agree within one 0.2 s sample. Zero input remains zero. A splitting correction followed by its inverse has relative error 8.15e-16 for the chosen integer-shift test. The tomography segment operator gives the expected -0.3 s perturbation for a 1\% anomaly over 30 s reference travel time.
-These checks validate units, signs, elementary timing, and indexing. They do not
-validate automatic picks on interfering real phases or the omitted receiver
-corrections. The point-scatterer test uses the same kinematics for synthesis and
-migration, so it is an operator/illumination check rather than independent
-validation of the Born approximation. The initial near-grazing quadrature failed
-the homogeneous-shell test; the final variable transformation and 16-point rule
-resolve that failure. All validation assertions are rerun by the rebuild command.
+There are four sets of figures: the published originals, which are not shown here because Nature Publishing Group holds their copyright; the \textbf{original data set}, recovered from the paper (\nused{} seismograms, Section~\ref{sec:original}); \textbf{all records since 1991 that sample the same region} (\mmodern{} seismograms, Section~\ref{sec:modern}); and the \textbf{expanded data set}, which reaches new regions (\mbigUsed{} seismograms, Section~\ref{sec:expanded}).
 
-Runtime improvements are confined to substantial costs: six concurrent archive
-requests, event-level preprocessing workers, vectorized radial quadrature,
-travel-time tables, parallel independent datasets/events, restartable event checkpoints,
-and reuse of response and waveform downloads. Plain functions
-and NumPy arrays keep the seismological calculations readable. No GPU is used.
-The separate \texttt{usage.pdf} reports measured local CPU time, wall time, and
-process-tree memory alongside explicit assumptions for unobserved remote usage.
-An earlier long foreground build was terminated by the execution environment
-(exit 143) during the wider migration. Event checkpoints and event-level
-parallelism were then added. The historical and same-region weighted amplitudes,
-means, trace counts, and event counts were bit-for-bit identical to the saved
-serial results before the final dataset-membership correction (\texttt{logs/parallel-consistency.json}). The final documented
-rebuild reruns numerical checks and figure generation before compiling the PDFs;
-its stage outcomes are retained in \texttt{logs/latest-run.json}. A final membership
-audit found that the same-region filter had excluded six historical traces. The
-filter was corrected to retain the entire historical subset, then that dataset
-and its figures were regenerated.
-
-\section{Figures and comparison with the published reference}
-The generated sections have no vertical exaggeration and retain signed amplitudes.
-White regions fail the stated coverage threshold. Sidelobes and broad negative
-regions should not be interpreted automatically as low-velocity material. The
-receiver-correction omission, altered source wavelets, and strict use of current
-USGS radiation coefficients remove some originally contributing paths and can
-change the balance between northern and southern illumination. A failed or
-unstable peak is retained as a failed comparison, not replaced by a synthetic
-reflector. The four figure sets follow; published panels are reference images
-only and are not counted as reproduced results.
-\clearpage\subsection*{Set 1: published reference only}
-The definitive original panels and captions are at
-\url{https://www.nature.com/articles/nature04757}. The reference plate below is
-cropped from the published PDF solely for visual comparison. It is not generated
-by this implementation. Copyright Nature Publishing Group (2006).
-\begin{figure}[p]\centering
-\fcolorbox{red}{white}{\includegraphics[page=2,trim=55 145 345 305,clip,width=.46\linewidth]{references/hutko2006.pdf}}
-\fcolorbox{red}{white}{\includegraphics[page=2,trim=320 105 80 350,clip,width=.46\linewidth]{references/hutko2006.pdf}}
-\caption{PUBLISHED REFERENCE ONLY: manuscript Figures 2 and 3. Red borders distinguish published images from every computed image in this report. Neither image supplies numerical input.}
-\end{figure}
-\begin{figure}[p]\centering
-\fcolorbox{red}{white}{\includegraphics[page=1,trim=320 155 65 400,clip,width=.46\linewidth]{references/hutko2006.pdf}}
-\fcolorbox{red}{white}{\includegraphics[page=3,trim=330 115 75 450,clip,width=.46\linewidth]{references/hutko2006.pdf}}
-\caption{PUBLISHED REFERENCE ONLY: manuscript Figures 1 and 4. Figure 4 includes an interpretive slab schematic. These red-bordered published panels are visually distinct from the three independently generated dataset series.}
-\end{figure}
-\clearpage\subsection*{Set 2: historical}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/historical/figure1.pdf}
-\caption{historical; manuscript Figure 1 counterpart: Independently retrieved event and station geometry and calculated ScS bounce points. The two selected section directions are shown. Coastlines are Natural Earth geographic context.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/historical/figure2.pdf}
-\caption{historical; manuscript Figure 2 counterpart: Independent PREM migration. Top: ScS retained; bottom: ScS censored. Left: profile A; right: profile B. Both use ScS as reference and suppress S. Colour is the signed S-normalized stack weighted by relative hitcount, saturated at plus/minus 0.15. White regions fail the 20-trace/three-event display rule.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/historical/figure3.pdf}
-\caption{historical; manuscript Figure 3 counterpart: Velocity-model comparison attempt. Only PREM is calculated. Blank, explicitly labelled UT, UCB and CIT panels identify unreproduced results; they are not filled with surrogate models.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/historical/figure4.pdf}
-\caption{historical; manuscript Figure 4 counterpart: Upper: an explicitly labelled conceptual schematic, with an imposed step and no calculated flow or temperature field. Lower: the independent observational profile A. The schematic is not evidence for a fold.}\end{figure}
-\clearpage\subsection*{Set 3: modern\_same}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/modern_same/figure1.pdf}
-\caption{modern\_same; manuscript Figure 1 counterpart: Independently retrieved event and station geometry and calculated ScS bounce points. The two selected section directions are shown. Coastlines are Natural Earth geographic context.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/modern_same/figure2.pdf}
-\caption{modern\_same; manuscript Figure 2 counterpart: Independent PREM migration. Top: ScS retained; bottom: ScS censored. Left: profile A; right: profile B. Both use ScS as reference and suppress S. Colour is the signed S-normalized stack weighted by relative hitcount, saturated at plus/minus 0.15. White regions fail the 20-trace/three-event display rule.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/modern_same/figure3.pdf}
-\caption{modern\_same; manuscript Figure 3 counterpart: Velocity-model comparison attempt. Only PREM is calculated. Blank, explicitly labelled UT, UCB and CIT panels identify unreproduced results; they are not filled with surrogate models.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/modern_same/figure4.pdf}
-\caption{modern\_same; manuscript Figure 4 counterpart: Upper: an explicitly labelled conceptual schematic, with an imposed step and no calculated flow or temperature field. Lower: the independent observational profile A. The schematic is not evidence for a fold.}\end{figure}
-\clearpage\subsection*{Set 4: expanded}
-The wider calculation covers 10 degrees S--25 degrees N and 110--70 degrees W. Profiles A and B are retained for direct comparison; the horizontal slices in supplementary Figure 5 show the additional imaged region, with the same coverage threshold.
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/expanded/figure1.pdf}
-\caption{expanded; manuscript Figure 1 counterpart: Independently retrieved event and station geometry and calculated ScS bounce points. The two selected section directions are shown. Coastlines are Natural Earth geographic context.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/expanded/figure2.pdf}
-\caption{expanded; manuscript Figure 2 counterpart: Independent PREM migration. Top: ScS retained; bottom: ScS censored. Left: profile A; right: profile B. Both use ScS as reference and suppress S. Colour is the signed S-normalized stack weighted by relative hitcount, saturated at plus/minus 0.15. White regions fail the 20-trace/three-event display rule.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/expanded/figure3.pdf}
-\caption{expanded; manuscript Figure 3 counterpart: Velocity-model comparison attempt. Only PREM is calculated. Blank, explicitly labelled UT, UCB and CIT panels identify unreproduced results; they are not filled with surrogate models.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/expanded/figure4.pdf}
-\caption{expanded; manuscript Figure 4 counterpart: Upper: an explicitly labelled conceptual schematic, with an imposed step and no calculated flow or temperature field. Lower: the independent observational profile A. The schematic is not evidence for a fold.}\end{figure}
-\clearpage\section{Supplementary calculations}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/validation.pdf}
-\caption{Synthetic deconvolution consistency test. The input consists of two known signed impulses convolved with the displayed wavelet. This is a validation signal, not Earth data.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/figure1-rays.pdf}
-\caption{Independently calculated S and ScS paths for a 558 km source at 78 degrees. This is a numerical ray diagram; the publication does not specify the exact illustrative source used in its inset.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/figure1-triplication-schematic.pdf}
-\caption{Redrawn conceptual companion to the Figure 1 triplication inset. The curves only distinguish reflection above the jump from turning below it. They do not satisfy a calculated ray equation and are not reproduced numerical results.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/supplement7bc.pdf}
-\caption{Partial attempt at supplementary Figure 7b,c: local SH reflection coefficients and explicitly assumed layered velocity profiles. There is no refracted Scd branch or full-wave reflectivity calculation; these curves cannot reproduce the published triplication amplitudes.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth]{figures/step-model.pdf}
-\caption{Numerical input-model illustration for supplementary Figures 8 and 9a. The stated 170/270 km heights and 1.5 percent jump are imposed on PREM. No full-wave propagation has been performed.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement2.pdf}
-\caption{historical; independent supplementary figure 2 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement3a.pdf}
-\caption{historical; independent supplementary figure 3a counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement3b.pdf}
-\caption{historical; independent supplementary figure 3b counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement5.pdf}
-\caption{historical; independent supplementary figure 5 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement6.pdf}
-\caption{historical; independent supplementary figure 6 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement10.pdf}
-\caption{historical; independent supplementary figure 10 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/historical/supplement11.pdf}
-\caption{historical; independent supplementary figure 11 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement2.pdf}
-\caption{modern\_same; independent supplementary figure 2 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement3a.pdf}
-\caption{modern\_same; independent supplementary figure 3a counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement3b.pdf}
-\caption{modern\_same; independent supplementary figure 3b counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement5.pdf}
-\caption{modern\_same; independent supplementary figure 5 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement6.pdf}
-\caption{modern\_same; independent supplementary figure 6 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement10.pdf}
-\caption{modern\_same; independent supplementary figure 10 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/modern_same/supplement11.pdf}
-\caption{modern\_same; independent supplementary figure 11 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement2.pdf}
-\caption{expanded; independent supplementary figure 2 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement3a.pdf}
-\caption{expanded; independent supplementary figure 3a counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement3b.pdf}
-\caption{expanded; independent supplementary figure 3b counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement5.pdf}
-\caption{expanded; independent supplementary figure 5 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement6.pdf}
-\caption{expanded; independent supplementary figure 6 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement10.pdf}
-\caption{expanded; independent supplementary figure 10 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\begin{figure}[p]\centering
-\includegraphics[width=.96\linewidth,height=.87\textheight,keepaspectratio]{figures/expanded/supplement11.pdf}
-\caption{expanded; independent supplementary figure 11 counterpart. Definitions, assumptions, and panel status are given in the panel record. All numerical values come from saved arrays.}\end{figure}
-\clearpage\section{Panel-by-panel provenance and status}
-The complete machine-readable records are \texttt{report/panels.csv} and
-\texttt{report/panels.json}. Every row gives its quantity, documentation,
-parameters, data command, plot command, status, and limitation. The listing below
-includes every identified main and supplementary subpanel. The same status applies
-to each of the three generated dataset series unless a row explicitly names
-a separate schematic or unavailable calculation. Point-source resolution and
-source-location sensitivity are recomputed for each dataset geometry. In command strings,
-\texttt{DATASET} means \texttt{historical}, \texttt{modern\_same}, or
-\texttt{expanded}. Parameters are fixed in \texttt{config.json} and described
-in the methods; no image-based tuning is used. ``Partially reproduced'' means
-independently generated but incomplete in inputs, method, or comparison, not a
-copied or digitized result. ``Not reproduced'' has no substituted numerical plot.
-
-Command key (run from the project root):
-\begin{center}\begin{tabular}{ll}
-A & \texttt{python scripts/acquire.py}\\
-  & \texttt{python scripts/process.py --workers 16}\\
-M & \texttt{python scripts/migrate.py --dataset DATASET}\\
-E & \texttt{python scripts/experiments.py --dataset DATASET}\\
-V & \texttt{python scripts/validate.py --points --dataset DATASET}\\
-L & \texttt{python scripts/sensitivity.py DATASET}\\
-P & \texttt{python scripts/plot.py --dataset DATASET}\\
+\begin{center}\small\begin{tabular}{lccc}\toprule
+Height of the reflector above the core & Southeast & Northwest & Step\\\midrule
+Printed image, middle of the bright bands & \nbandPaperSoutheast{} km & \nbandPaperNorthwest{} km & \nbandStepPaper{} km\\
+New image, same earthquakes, measured in the same way & \nbandNewSoutheast{} km & \nbandNewNorthwest{} km & \textbf{\nbandStepNew{} km}\\
+Newer earthquakes, corrected for the velocity in D″, S as reference & \mqsouthStrue{} km & \mqnorthStrue{} km & \textbf{\mqstepS{} km}\\
+The same, ScS as reference & \mqsouthScStrue{} km & \mqnorthScStrue{} km & \textbf{\mqstepScS{} km}\\\bottomrule
 \end{tabular}\end{center}
- All E-only input-model and
-ray examples can be generated with \texttt{--synthetics-only}. Rows sharing
-a command still have separate entries in the accompanying complete CSV.
-\small
-\begin{longtable}{p{.23\linewidth}p{.25\linewidth}p{.19\linewidth}p{.22\linewidth}}
-\toprule Panel & Quantity & Status & Data / plot commands\\\midrule\endhead
-1 map & Event/station locations, ScS bounce points, profiles & partially reproduced & A, M / P \\
-1 ray inset & S and ScS paths & partially reproduced & E / P \\
-1 triplication inset & Sbc and Scd branch geometry & schematic redrawn & schematic / P \\
-1 waveform inset & S, Scd+Sbc and ScS waveforms & partially reproduced & E / P \\
-2a A & Signed migration amplitude, profile A; ScS retained & partially reproduced & A, M / P \\
-2a B & Signed migration amplitude, profile B; ScS retained & partially reproduced & A, M / P \\
-2b A & Signed migration amplitude, profile A; ScS censored & partially reproduced & A, M / P \\
-2b B & Signed migration amplitude, profile B; ScS censored & partially reproduced & A, M / P \\
-3 PREM & ScS-reference profile A in PREM & partially reproduced & A, M / P \\
-3 UT & ScS-reference profile A in UT & not reproduced & unavailable / no substitute \\
-3 UCB & ScS-reference profile A in UCB & not reproduced & unavailable / no substitute \\
-3 CIT & ScS-reference profile A in CIT & not reproduced & unavailable / no substitute \\
-4 upper & Folded slab and phase-boundary interpretation & schematic redrawn & schematic / P \\
-4 lower & Profile A migration image & partially reproduced & A, M / P \\
-S1 map & Geometry, mechanisms, Fresnel ellipses & partially reproduced & A, M / P \\
-S2 ScS North & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 ScS Central & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 ScS South & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 ScS All & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 ScS hitcount & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 S North & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 S Central & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 S South & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 S All & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S2 S hitcount & Clustered profile or contributing ray count & partially reproduced & A, M / P \\
-S3a A ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a A ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a A S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a A S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a B ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a B ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a B S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a B S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a C ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a C ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a C S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a C S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a D ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a D ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a D S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a D S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a E ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a E ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a E S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a E S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a F ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a F ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a F S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3a F S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b U ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b U ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b U S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b U S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b V ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b V ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b V S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b V S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b W ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b W ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b W S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b W S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b X ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b X ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b X S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b X S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Y ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Y ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Y S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Y S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Z ScS retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Z ScS censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Z S retained & Parallel vertical migration section & partially reproduced & A, M / P \\
-S3b Z S censored & Parallel vertical migration section & partially reproduced & A, M / P \\
-S4a A PREM & Velocity-model sensitivity: ScS retained & partially reproduced & A, M / P \\
-S4a A UT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a A UCB & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a A CIT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a B PREM & Velocity-model sensitivity: ScS retained & partially reproduced & A, M / P \\
-S4a B UT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a B UCB & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a B CIT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a C PREM & Velocity-model sensitivity: ScS retained & partially reproduced & A, M / P \\
-S4a C UT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a C UCB & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a C CIT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a D PREM & Velocity-model sensitivity: ScS retained & partially reproduced & A, M / P \\
-S4a D UT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a D UCB & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a D CIT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a E PREM & Velocity-model sensitivity: ScS retained & partially reproduced & A, M / P \\
-S4a E UT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a E UCB & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a E CIT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a F PREM & Velocity-model sensitivity: ScS retained & partially reproduced & A, M / P \\
-S4a F UT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a F UCB & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4a F CIT & Velocity-model sensitivity: ScS retained & not reproduced & unavailable / no substitute \\
-S4b A PREM & Velocity-model sensitivity: ScS censored & partially reproduced & A, M / P \\
-S4b A UT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b A UCB & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b A CIT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b B PREM & Velocity-model sensitivity: ScS censored & partially reproduced & A, M / P \\
-S4b B UT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b B UCB & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b B CIT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b C PREM & Velocity-model sensitivity: ScS censored & partially reproduced & A, M / P \\
-S4b C UT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b C UCB & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b C CIT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b D PREM & Velocity-model sensitivity: ScS censored & partially reproduced & A, M / P \\
-S4b D UT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b D UCB & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b D CIT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b E PREM & Velocity-model sensitivity: ScS censored & partially reproduced & A, M / P \\
-S4b E UT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b E UCB & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b E CIT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b F PREM & Velocity-model sensitivity: ScS censored & partially reproduced & A, M / P \\
-S4b F UT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b F UCB & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4b F CIT & Velocity-model sensitivity: ScS censored & not reproduced & unavailable / no substitute \\
-S4c A PREM & Velocity-model sensitivity: S reference, ScS retained & partially reproduced & A, M / P \\
-S4c A UT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c A UCB & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c A CIT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c B PREM & Velocity-model sensitivity: S reference, ScS retained & partially reproduced & A, M / P \\
-S4c B UT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c B UCB & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c B CIT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c C PREM & Velocity-model sensitivity: S reference, ScS retained & partially reproduced & A, M / P \\
-S4c C UT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c C UCB & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c C CIT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c D PREM & Velocity-model sensitivity: S reference, ScS retained & partially reproduced & A, M / P \\
-S4c D UT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c D UCB & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c D CIT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c E PREM & Velocity-model sensitivity: S reference, ScS retained & partially reproduced & A, M / P \\
-S4c E UT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c E UCB & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c E CIT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c F PREM & Velocity-model sensitivity: S reference, ScS retained & partially reproduced & A, M / P \\
-S4c F UT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c F UCB & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4c F CIT & Velocity-model sensitivity: S reference, ScS retained & not reproduced & unavailable / no substitute \\
-S4d A PREM & Velocity-model sensitivity: S reference, ScS censored & partially reproduced & A, M / P \\
-S4d A UT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d A UCB & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d A CIT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d B PREM & Velocity-model sensitivity: S reference, ScS censored & partially reproduced & A, M / P \\
-S4d B UT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d B UCB & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d B CIT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d C PREM & Velocity-model sensitivity: S reference, ScS censored & partially reproduced & A, M / P \\
-S4d C UT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d C UCB & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d C CIT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d D PREM & Velocity-model sensitivity: S reference, ScS censored & partially reproduced & A, M / P \\
-S4d D UT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d D UCB & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d D CIT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d E PREM & Velocity-model sensitivity: S reference, ScS censored & partially reproduced & A, M / P \\
-S4d E UT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d E UCB & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d E CIT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d F PREM & Velocity-model sensitivity: S reference, ScS censored & partially reproduced & A, M / P \\
-S4d F UT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d F UCB & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S4d F CIT & Velocity-model sensitivity: S reference, ScS censored & not reproduced & unavailable / no substitute \\
-S5a 400km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5a 350km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5a 300km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5a 250km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5a 200km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5a 100km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5a 0km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 400km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 350km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 300km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 250km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 200km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 100km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5b 0km & Horizontal migration amplitude & partially reproduced & A, M / P \\
-S5c 400km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5c 350km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5c 300km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5c 250km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5c 200km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5c 100km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5c 0km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 400km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 350km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 300km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 250km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 200km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 100km & Valid ray hitcount & partially reproduced & A, M / P \\
-S5d 0km & Valid ray hitcount & partially reproduced & A, M / P \\
-S6a South amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a South hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a Central amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a Central hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a North amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a North hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a All amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6a All hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b South amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b South hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b Central amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b Central hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b North amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b North hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b All amplitude & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S6b All hitcount & Two-point synthetic migration resolution & partially reproduced & V / P \\
-S7a & Observed deconvolved record section & partially reproduced & A / P \\
-S7b & Layered-model synthetic waveforms & partially reproduced & E / P \\
-S7c & Layered shear velocity profiles & partially reproduced & E / P \\
-S8 model & Shear velocity step model & partially reproduced & E / P \\
-S9a & Shear velocity step model & partially reproduced & E / P \\
-S8 waveform 1 & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S8 waveform 2 & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S8 1D waveform & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9b North & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9b Central & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9b South & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9b All & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9c North & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9c Central & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9c South & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S9c All & Axisymmetric 2.5-D full-wave synthetics or their migration & not reproduced & unavailable / no substitute \\
-S10 ScS unchanged & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 ScS shallower & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 ScS deeper & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 ScS closer & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 ScS farther & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 S unchanged & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 S shallower & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 S deeper & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 S closer & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S10 S farther & Profile A under 40 km source perturbations & partially reproduced & L / P \\
-S11 ScS North & One-dimensional double-array depth stack & partially reproduced & E / P \\
-S11 ScS South & One-dimensional double-array depth stack & partially reproduced & E / P \\
-S11 S North & One-dimensional double-array depth stack & partially reproduced & E / P \\
-S11 S South & One-dimensional double-array depth stack & partially reproduced & E / P \\
-S11 map & Double-array membership map & partially reproduced & A, M / P \\
-S12 globe & UT2 tomography geometry and Vs cross-sections & not reproduced & unavailable / no substitute \\
-S12 A & UT2 tomography geometry and Vs cross-sections & not reproduced & unavailable / no substitute \\
-S12 B & UT2 tomography geometry and Vs cross-sections & not reproduced & unavailable / no substitute \\
-S12 C & UT2 tomography geometry and Vs cross-sections & not reproduced & unavailable / no substitute \\
-\bottomrule\end{longtable}\normalsize
-The ledger documentation is Hutko et al.'s main text and supplementary captions,
-with the processing papers cited above. Important family-specific differences
-are: independently selected parallel profile coordinates in S3/S4; assumed slice
-heights in S5; assumed point coordinates and profile endpoints in S6; incomplete station
-matching in S7a; no 2.5-D waveform solver in S8/S9; and no UT2 numerical tomography
-in S12. PREM S4 counterparts are displayed in S3 rather than duplicated under
-four different model headings. The full per-row explanatory notes are in the CSV.
 
-\section{Rebuilding, availability, and interpretation}
-From the project root, run \texttt{bash scripts/bootstrap.sh} once, then
-\texttt{bash rebuild.sh --online}. With the downloaded archive cache present,
-\texttt{bash rebuild.sh} runs without acquisition. Both procedures regenerate
-numerical figures and compile this report plus one event supplement per dataset.
-The build exits on a failed validation or LaTeX command. Execution logs and
-resource measurements are in \texttt{logs/}. The \texttt{README.md} documents
-fresh-output removal, file formats, exclusions, and publication commands.
+\section{Data}
 
-The calculations do not independently establish the published step or the folded
-slab interpretation. The retained signal population and omitted receiver corrections
-are sufficient reasons to expect differences, but do not prove which discrepancy
-dominates. A stronger reconstruction requires confirming the inferred historical
-event membership, recovering station-specific splitting values, and verifying phase
-and wavelet selections, followed by full-wave tests. Expanded sampling adds useful
-observations but does not by itself remove these systematic uncertainties.
+The paper does not list its seismograms.
+The symbols of its Figure~1 are drawn one earthquake at a time, so their order shows which stations belong to which earthquake.
+Matched with the earthquake catalog and the station lists, they name \nearthquakes{} earthquakes and \npairs{} earthquake–station pairs; the paper counts 270.
+All \nearthquakes{} earthquakes are in Table~2 of \citet{thomas2004}.
+The data centers hold \nreceived{} of the records, \nusable{} are usable, and \nused{} pass the checks: \nsouth{} from the South earthquakes, \ncentral{} from the Central and \nnorth{} from the North ones, where the paper has 54, 180 and 36.
 
-\section*{References}
-Hutko, A. R., Lay, T., Garnero, E. J., and Revenaugh, J. (2006).
-Seismic detection of folded, subducted lithosphere at the core--mantle boundary.
-Nature 441, 333--336. \url{https://doi.org/10.1038/nature04757}.
+The expanded data set keeps the ranges printed in the paper: magnitudes 6.0 to 7.2, depths 218 to 610~km, distances 65 to 85°.
+It holds \mbigWantedEvents{} earthquakes worldwide since 1991 and all permanent broadband stations of North America with the USArray Transportable Array \citep{net_ta}, one station in every 0.3°.
+Of \mbigWanted{} seismograms wanted, \mbigReceived{} were received and \mbigUsed{} pass the checks.
+Lists of all earthquakes, stations and rejected seismograms, with the reason for each: \file{DATA.md}.
 
-Lay, T., Garnero, E. J., and Russell, S. A. (2004). Lateral variation of the
-D$^{\prime\prime}$ discontinuity beneath the Cocos Plate.
-\url{https://doi.org/10.1029/2004GL020300}.
+Records came from EarthScope Data Services, the Northern California Earthquake Data Center \citep{ncedc} and the Southern California Earthquake Data Center \citep{scedc}; most of the original ones from networks CI, BK, IU and II \citep{net_ci,net_bk,net_iu,net_ii}.
+Moment tensors are those of the Global CMT project \citep{gcmt1981,gcmt2012}.
+The download needs a free EarthScope account, and the user must add their own login.
 
-Thomas, C., Garnero, E. J., and Lay, T. (2004). High-resolution imaging of lowermost
-mantle structure under the Cocos plate. \url{https://doi.org/10.1029/2004JB003013}.
+\section{Implementation}
 
-Avants, M., Lay, T., Russell, S. A., and Garnero, E. J. (2006). Shear velocity
-variation within the D$^{\prime\prime}$ region beneath the central Pacific.
-\url{https://doi.org/10.1029/2004JB003270}.
+All programs are in Python and use ObsPy \citep{obspy} to read records.
+\file{METHODS.md} gives the equations and all settings. In short:
 
-Avants, M., Lay, T., and Garnero, E. J. (2006). A new probe of ULVZ S-wave
-velocity structure: Array stacking of ScS waveforms.
-\url{https://doi.org/10.1029/2005GL024989}.
+\textbf{Seismograms} (\file{programs/process.py}, \file{programs/make_traces.py}).
+The preparation follows \citet{lay2004} and \citet{avants2006}.
+Records are turned into ground displacement, shear-wave splitting below the station is removed \citep{splitdb}, and the horizontal components are rotated to SH.
+The original studies used splitting values of \citet{silver1996} and \citet{polet2002}.
+The source wavelet of each earthquake is the average of its 3 to 10 clearest ScS arrivals, cropped to one positive pulse.
+The ScS times are read twice, the second time from the deconvolved seismograms, and of up to six wavelets the one with which most seismograms pass the checks is kept.
+In the expanded data set \mbigUsed{} seismograms pass, against \mbigFirst{} with the first wavelets.
+All seismograms are divided by its spectrum with a water level of \nwater{} of the peak power and a low-pass at \nlowpass{}~Hz.
+Automatic checks look at the noise and ringing ahead of S, the width of S, the height of ScS and the ringing after it, and never at the time between S and ScS.
 
-Polet, J., and Kanamori, H. (2002). Anisotropy beneath California: shear wave
-splitting measurements using a dense broadband array.
-\url{https://doi.org/10.1046/j.1365-246X.2002.01630.x}.
+\textbf{Migration} (\file{programs/migrate.py}).
+Every point of a grid above the core is treated as a scatterer.
+Each seismogram is read at the time at which a wave scattered there would arrive in PREM \citep{prem}, counted from the observed S or ScS.
+The readings are summed, and the sum is weighted by the number of seismograms that contribute, relative to the largest number in the image.
+Legs are at most 45° long.
+S, sS and SS are removed first; a reading in a removed part is not counted.
+For the newer data sets, a seismogram counts only near its reflection point.
 
-Dziewonski, A. M., and Anderson, D. L. (1981). Preliminary reference Earth model.
-Physics of the Earth and Planetary Interiors 25, 297--356.
-\url{https://doi.org/10.1016/0031-9201(81)90046-7}.
+\textbf{Tomography} (\file{programs/tomography.py}).
+Travel times are corrected along PREM rays with the models of \citet{grand2002}, \citet{ritsema2000} and \citet{megnin2000}.
+
+\textbf{Synthetic seismograms} (\file{programs/wavefield.py}).
+Finite differences for SH waves in a slice through the mantle that is turned around the axis through the source.
+They replace the reflectivity and finite-difference programs of the authors, which are not public.
+
+\textbf{Flat-reflector stacks} follow the double-array method of \citet{revenaugh1997} as used in the paper.
+
+\section{Validation}
+
+\begin{center}\small\begin{tabular}{p{0.46\textwidth}p{0.46\textwidth}}\toprule
+Check & Result\\\midrule
+Travel times against the TauP program \citep{taup} & agree within 0.002~s\\
+Number of seismograms at each image point against the printed number (Fig.~\ref{compare:hit_counts}) & rms difference \nhitsOff{} of 270 at all heights and for both reference phases\\
+Five published deconvolved seismograms (Fig.~\ref{compare:published_wiggles}) & rms difference \nmisfitTwo{} of the S peak\\
+Printed cross-sections A–A′ and B–B′ of Figure~2a & correlation \ncorrelationTwoA{} and \ncorrelationTwoB{}; rms difference \nimageTwo{} of the length of the color scale\\
+Point scatterers at known places (Fig.~\ref{original:supplementary6}) & found at the right place, smeared along the paths as in the paper\\
+Synthetic S and ScS times against PREM & agree within 0.25~s from 62° to 88°\\
+Only readings at least 6~s after S, with the end of the S pulse taken off & the step changes by no more than \mtailChange{}~km\\
+Boundaries that rise over different widths, at the real earthquakes and stations (Fig.~\ref{expanded:slope}) & widths of \mtiltedRange{}~km fit (misfit \mtiltedBest{} at best). Rises of 60, 80 and 100~km within 100~km: misfit \mwithinSixty{}, \mwithinEighty{} and \mwithinHundred{}\\
+Nine bins beneath the central Pacific against \citet{avants2006} (Fig.~\ref{expanded:central}) & the strong reflectors of bins D and G are not confirmed: \mbinDClear{} and \mbinGClear{} of ScS at the expected heights, with the end of S taken off. The weak one of bin H appears at \mbinHNear{}~km (expected: \mbinHSeen{}~km)\\
+Synthetic seismograms of a 100~km step (Fig.~\ref{original:supplementary9}) & step found but underestimated, as in the paper\\\bottomrule
+\end{tabular}\end{center}
+
+The settings that the papers do not print were chosen with the two comparisons in the middle of this table (Fig.~\ref{compare:recipe}).
+These comparisons are therefore no independent proof that the settings are right.
+The newer earthquakes are: they were not used for any choice.
+
+\section{What could be reproduced, and what could not}
+
+\textbf{Reproduced.}
+The two reflectors, their heights in PREM, the step between them, the ends of both reflectors, the negative arrivals below them, and the effect of tomography models, of shifted earthquakes and of the reference phase.
+The step is \nstepS{}~km with S as the reference phase (95\% range \nstepRangeS{}~km) and \nstepScS{}~km with ScS (\nstepRangeScS{}~km).
+
+\textbf{Reproduced in part.}
+Figure~1 of the paper draws 272 station symbols, two more than the 270 seismograms counted in its supplement. Six of them have no station name yet, because they are hidden under others. Of the records, \nused{} of the \nusable{} usable seismograms pass the automatic checks.
+The image is not as quiet as the printed one above the reflectors.
+At station BKS, the arrival printed 8~s after S on 1997-01-23 is weaker, and at MHC the negative arrival S*2 is weaker.
+
+\textbf{Not reproduced, or replaced.}
+The programs that made the synthetic seismograms of the paper are not public, so its Figure~1d and Supplementary Figures 7 to 9 were made with a new one.
+In the paper's stacks with S as the reference phase, ScS lies at the core. In the new ones it lies 30 to 45~km above it, and the reason is not known.
+The outlines of slab folds that the paper draws on a tomography section (Supplementary Figure~12) were drawn by eye and were left out.
+The drawing in Figure~4 carries no data.
+
+\textbf{What remains uncertain.}
+The width of the step is not known. The paper's supplement gives less than about 100~km. Newer records agree with a rise over \mtiltedRange{}~km (Fig.~\ref{expanded:slope}).
+True heights depend on the velocity in D″: the correction for it assumes flat layers and one velocity jump.
+More: \file{Open_questions.md}.
+
+\section{Figure-by-figure record}
+
+``Independently reproduced'': made from raw records or new calculations, and the features that the paper names are there.
+``Partially reproduced'': something had to be assumed, or part of the figure differs.
+
+{\small\begin{longtable}{>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}p{0.58\textwidth}}\toprule
+Figure of the paper & Record & What agrees and what differs\\\midrule\endhead
+\input{record}
+\end{longtable}}
+
+\section{How to make everything again}
+
+\texttt{bash scripts/setup.sh} installs Python and LaTeX, and \texttt{bash rebuild.sh} makes the rest: records, seismograms, tests, synthetic seismograms, figures, data supplements, pages and this report.
+\texttt{bash rebuild.sh figures} starts at a later step.
+Records that are on disk are not asked for again.
+The download takes \mtimedownloadAll{}, and everything after it \mtimerest{} on the computer used here.
+Outcome and time of the last complete run: \file{TIMELINE.md}.
+
+{\small\bibliographystyle{plainnat}\bibliography{../summary/references}}
+
+\clearpage
+\section{Figures used for the checks}
+These figures compare the new seismograms and images with the printed ones. They were used to find the settings that the paper does not give.
+\cfig{published_wiggles}{\figtitlepublishedwiggles}{\figtextpublishedwiggles}{0.92\textwidth}
+\cfig{hit_counts}{\figtitlehitcounts}{\figtexthitcounts}{0.98\textwidth}
+\cfig{recipe}{\figtitlerecipe}{\figtextrecipe}{0.95\textwidth}
+\clearpage
+\section{Figures of the paper from the original data set}\label{sec:original}
+The order, the parts and the color scales are those of the paper. Data: the \nused{} seismograms of the paper's own earthquakes that pass the checks.
+\input{figures_original}
+\clearpage
+\section{Figures of the paper from all records since 1991 in the same region}\label{sec:modern}
+The same figures again, now from \mmodern{} seismograms of \mmodernEvents{} earthquakes. Figure~4 and Supplementary Figures~7, 8 and 12 of the paper do not depend on the data set and are not repeated.
+\input{figures_modern}
+\clearpage
+\section{Figures of the expanded data set}\label{sec:expanded}
+These figures have no counterpart in the paper. They show all places that the \mbigUsed{} seismograms of the expanded data set reach.
+\input{figures_expanded}
 \end{document}

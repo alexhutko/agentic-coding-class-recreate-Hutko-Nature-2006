@@ -12,7 +12,7 @@ No AI is used. The numbers come from records on the project's own computer:
               (python3 scripts/status.py --freeze-version1 made it from the Codex session logs)
   version 2   the session logs of Claude Code (~/.claude), counting only sessions started in the
               project folder; logs/runs.csv with the time and memory of every run; the disk itself
-  results     report/panels.csv and data/comparison.json of version 1
+  results     data/status_results.md, written by programs/pages.py from the result files
 Edit the texts below (DONE, RUNNING, NEXT, QUESTIONS) when the work changes.
 """
 from collections import defaultdict
@@ -35,15 +35,13 @@ RUNS = PROJECT / "github_copy/logs/runs.csv"          # runs of version 2
 PROGRESS = PROJECT / "raw/waves/progress.json"         # written by the download program
 TIMER = "hutko2006-status"
 SLICE = "hutko2006.slice"                             # Linux adds up the CPU time of all jobs in it
-NEW_FOLDERS = ("raw", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
+NEW_FOLDERS = ("raw", "processed", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
 
-DONE = ("**Version 1** (Codex, October 2026) is finished but not good enough. "
-        "**Version 2** (Claude, December 2026) was made new from the start and is finished on the project's computer. It is not on these pages yet: "
-        "the paper's data set recovered from its Figure 1 (266 of 270 seismograms named, 264 downloaded), every figure made again, "
-        "and 33,766 seismograms of 242 earthquakes since 1991, recorded in all of North America, imaged in the same way.")
+DONE = ("**Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. "
+        "[Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) \u00b7 [Results of version 1](version1/README.md)")
 RUNNING = "Nothing"
-NEXT = "The investigator's review of version 2. After that it replaces version 1 on these pages."
-QUESTIONS = ["May version 2 replace version 1 on these public pages? The review pages are private."]
+NEXT = "The approved work is finished. What could follow: how wide the step is, and heights in the new regions corrected for the velocity in D\u2033. [Handoff](HANDOFF.md)"
+QUESTIONS = []
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.
 # OpenAI: developers.openai.com/api/docs/pricing, read December 24, 2026.
@@ -278,8 +276,7 @@ def block(now):
         f"| **Done** | {DONE} |",
         f"| **Running** | {running_now(now)} |",
         f"| **Next** | {NEXT} |",
-        "| **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about "
-        "20 minutes the first time. Version 2: about 4 hours for the download of all records, then 24 minutes for everything else. |", "",
+        f"| **Time for a full run** | {full_run()} |", "",
         "| Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |", "|---|---|---|---|",
         f"| **AI cost** at published prices | {a[0]} | {b[0]} | {cap('AI_USD', '$')} for Claude |",
         f"| **AI tokens** | {a[1]} | {b[1]} | |",
@@ -298,63 +295,15 @@ def block(now):
 
 
 def results():
-    """Two small tables: the 100 km step, and how many figure panels were remade."""
-    names = {"historical": "Original earthquakes (as far as known)",
-             "modern_same": "More earthquakes, same region", "expanded": "More earthquakes, wider region"}
-    rows = ["## Version 1: does it show the published 100 km step?", "",
-            "**Not confirmed.** These are the results of October 2026, which version 2 will replace. The paper reports that the reflector above the core-mantle boundary is about "
-            "100 km higher in the northwest than in the southeast. The table gives that height difference in this "
-            "reconstruction, from the strongest peak in each of the two areas.", "",
-            "| Records | Earthquakes | Seismograms | Step, S as reference | Step, ScS as reference |",
-            "|---|---:|---:|---:|---:|", "| [Published (2006)](https://doi.org/10.1038/nature04757) | 15 | 270 | about 100 km | about 100 km |"]
-    peaks = clear = 0
-    for d in json.loads(old("data/comparison.json").read_text()):
-        rows.append(f"| {names[d['dataset']]} | {d['n_events']} | {d['n_traces']} | "
-                    f"{d['S_descriptive_peak_offset_km']:.0f} km | {d['ScS_descriptive_peak_offset_km']:.0f} km |")
-        peaks += len(d["double_array_peaks"])
-        clear += sum(p["positive_95_percent"] for p in d["double_array_peaks"])
-    rows += ["", f"**{clear} of the {peaks} peaks behind these numbers stand out from zero at 95% confidence**, "
-             "so a value near 100 km is not a confirmation. Several peaks sit at the top of the searched height range.",
-             "", "The 270 seismograms of the paper are the sum of 54, 180 and 36 in the caption of its "
-             "Supplementary Figure 2.",
-             "", f"The [usage report]({old('usage.pdf').relative_to(REPO)}) of version 1 gives 0.69 million tokens. That is too low: it leaves out the "
-             "text that Codex read again from its cache. The table above counts it.",
-             "", "## Version 1: figure panels", "", "| Result | Panels |", "|---|---:|"]
-    with open(old("report/panels.csv"), newline="") as stream:
-        table = list(csv.DictReader(stream))
-    counts = defaultdict(int)
-    for row in table:
-        counts[row["status"]] += 1
-    counts.setdefault("independently reproduced", 0)
-    rows += [f"| {status.capitalize()} | {n} |" for status, n in sorted(counts.items(), key=lambda x: -x[1])]
-    rows += ["", f"Each dataset counts its own copy of a panel. [The list of panels]({old('report/panels.csv').relative_to(REPO)}) gives the "
-             "reason for each one."]
-    return "\n".join(rows)
+    """The main results, as programs/pages.py wrote them down."""
+    page = REPO / "data/status_results.md"
+    return page.read_text().split("\n", 1)[1].strip() if page.is_file() else ""
 
 
-TIMELINE = """## Version 1: where the time went
-
-| Step | First time | Again, records on disk |
-|---|---:|---:|
-| Download the records of 58 earthquakes | 6 min | 0 |
-| Prepare the seismograms (16 CPUs) | 5.5 min | 0.4 min |
-| Image, tests and comparison | FIRST_IMAGE | WARM_IMAGE |
-| Figures and report | WARM_PLOT | WARM_PLOT |
-
-Measured on October 13, 2026, on a computer with 96 CPUs. The first column is put together from separate
-runs: the first download, the first preparation, the longest imaging run (3 minutes) and the last full run.
-Installing Python is not included."""
-
-
-def timeline():
-    """Times of the last complete run, in minutes."""
-    stages = json.loads((old("logs/run-20261014T001400.json")).read_text())["stages"]
-    wall = {s["name"]: s["wall_seconds"] / 60 for s in stages}
-    plot = wall["plot"] + wall["report-source"] + wall["compile"]
-    image = sum(wall.values()) - plot - wall["process"]
-    earlier = json.loads((old("logs/run-20261014T000025.json")).read_text())["stages"]
-    first = image - wall["migrate"] + next(s["wall_seconds"] for s in earlier if s["name"] == "migrate") / 60
-    return TIMELINE.replace("FIRST_IMAGE", f"{first:.1f} min").replace("WARM_IMAGE", f"{image:.1f} min").replace("WARM_PLOT", f"{plot:.1f} min")
+def full_run():
+    """Time of a full run: the first line of the same file."""
+    page = REPO / "data/status_results.md"
+    return page.read_text().split("\n", 1)[0].strip() if page.is_file() else "not measured yet"
 
 
 def without_status(page):
@@ -366,7 +315,7 @@ def without_status(page):
 
 def write_pages(text):
     (REPO / "STATUS.md").write_text(
-        "# Status: remaking Hutko et al. (2006)\n\n" + text + "\n\n" + results() + "\n\n" + timeline()
+        "# Status: remaking Hutko et al. (2006)\n\n" + text + "\n\n" + results()
         + f"\n\nThis page is written by [a small program]({Path(__file__).resolve().relative_to(REPO)}), without AI.\n")
     readme = REPO / "README.md"
     page = without_status(readme.read_text())

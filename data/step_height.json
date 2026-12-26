@@ -1,0 +1,233 @@
+{
+ "sets": {
+  "paper's 15 earthquakes": {
+   "south": {
+    "seismograms": 35,
+    "scs_minus_s": -1.84,
+    "clear_of_s": {
+     "S": 220.0,
+     "ScS": 175.0
+    },
+    "S": {
+     "height": 225.0,
+     "amplitude": 1.2124667958704303,
+     "low": 220.0,
+     "high": 240.0,
+     "same": 1.0,
+     "found": true
+    },
+    "ScS": {
+     "height": 170.0,
+     "amplitude": 0.807747450757003,
+     "low": 165.0,
+     "high": 210.0,
+     "same": 0.65,
+     "found": false
+    },
+    "true": {
+     "S": {
+      "height": 205,
+      "low": 200,
+      "high": 220,
+      "correction": -20
+     }
+    }
+   },
+   "north": {
+    "seismograms": 159,
+    "scs_minus_s": -2.93,
+    "clear_of_s": {
+     "S": 310.0,
+     "ScS": 240.0
+    },
+    "S": {
+     "height": 315.0,
+     "amplitude": 0.4088732329586403,
+     "low": 305.0,
+     "high": 320.0,
+     "same": 1.0,
+     "found": true
+    },
+    "ScS": {
+     "height": 250.0,
+     "amplitude": 0.21386265081130248,
+     "low": 235.0,
+     "high": 435.0,
+     "same": 0.73,
+     "found": false
+    },
+    "true": {
+     "S": {
+      "height": 308,
+      "low": 298,
+      "high": 312,
+      "correction": -8
+     }
+    }
+   },
+   "step": {
+    "S": 103
+   }
+  },
+  "other earthquakes": {
+   "south": {
+    "seismograms": 1035,
+    "scs_minus_s": -1.39,
+    "clear_of_s": {
+     "S": 215.0,
+     "ScS": 185.0
+    },
+    "S": {
+     "height": 230.0,
+     "amplitude": 0.997502330221872,
+     "low": 225.0,
+     "high": 235.0,
+     "same": 1.0,
+     "found": true
+    },
+    "ScS": {
+     "height": 195.0,
+     "amplitude": 0.5952512806493113,
+     "low": 190.0,
+     "high": 205.0,
+     "same": 1.0,
+     "found": true
+    },
+    "true": {
+     "S": {
+      "height": 210,
+      "low": 205,
+      "high": 215,
+      "correction": -20
+     },
+     "ScS": {
+      "height": 222,
+      "low": 217,
+      "high": 232,
+      "correction": 27
+     }
+    }
+   },
+   "north": {
+    "seismograms": 1840,
+    "scs_minus_s": -2.48,
+    "clear_of_s": {
+     "S": 305.0,
+     "ScS": 245.0
+    },
+    "S": {
+     "height": 300.0,
+     "amplitude": 0.2729631845138094,
+     "low": 295.0,
+     "high": 310.0,
+     "same": 1.0,
+     "found": true
+    },
+    "ScS": {
+     "height": 245.0,
+     "amplitude": 0.1619439433118059,
+     "low": 240.0,
+     "high": 250.0,
+     "same": 1.0,
+     "found": true
+    },
+    "true": {
+     "S": {
+      "height": 292,
+      "low": 288,
+      "high": 302,
+      "correction": -8
+     },
+     "ScS": {
+      "height": 295,
+      "low": 290,
+      "high": 300,
+      "correction": 50
+     }
+    }
+   },
+   "step": {
+    "S": 82,
+    "ScS": 73
+   }
+  }
+ },
+ "models": {
+  "south": [
+   {
+    "model": "south170",
+    "true": 170,
+    "jump_percent": 1.5,
+    "scs_minus_s": -1.4,
+    "S": 190.0,
+    "ScS": 145.0
+   },
+   {
+    "model": "south210",
+    "true": 210,
+    "jump_percent": 1.5,
+    "scs_minus_s": -1.41,
+    "S": 230.0,
+    "ScS": 185.0
+   },
+   {
+    "model": "south250",
+    "true": 250,
+    "jump_percent": 1.5,
+    "scs_minus_s": -1.42,
+    "S": 270.0,
+    "ScS": 220.0
+   },
+   {
+    "model": "south210fast",
+    "true": 210,
+    "jump_percent": 2.5,
+    "scs_minus_s": -1.4,
+    "S": 240.0,
+    "ScS": 195.0
+   }
+  ],
+  "north": [
+   {
+    "model": "north230",
+    "true": 230,
+    "jump_percent": 1.5,
+    "scs_minus_s": -2.45,
+    "S": 235.0,
+    "ScS": 180.0
+   },
+   {
+    "model": "north270",
+    "true": 270,
+    "jump_percent": 1.5,
+    "scs_minus_s": -2.45,
+    "S": 275.0,
+    "ScS": 220.0
+   },
+   {
+    "model": "north310",
+    "true": 310,
+    "jump_percent": 1.5,
+    "scs_minus_s": -2.45,
+    "S": 320.0,
+    "ScS": 260.0
+   },
+   {
+    "model": "north350",
+    "true": 350,
+    "jump_percent": 1.5,
+    "scs_minus_s": -2.44,
+    "S": 360.0,
+    "ScS": 300.0
+   },
+   {
+    "model": "north310fast",
+    "true": 310,
+    "jump_percent": 2.5,
+    "scs_minus_s": -2.45,
+    "S": 325.0,
+    "ScS": 270.0
+   }
+  ]
+ }
+}

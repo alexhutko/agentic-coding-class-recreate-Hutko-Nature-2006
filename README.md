@@ -1,227 +1,97 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-26 04:30 UTC · 2026-12-25 20:30 PST
+> **Status** · 2026-12-26 04:35 UTC · 2026-12-25 20:35 PST
 >
 > | | |
 > |---|---|
-> | **Done** | **Version 1** (Codex, October 2026) is finished but not good enough. **Version 2** (Claude, December 2026) was made new from the start and is finished on the project's computer. It is not on these pages yet: the paper's data set recovered from its Figure 1 (266 of 270 seismograms named, 264 downloaded), every figure made again, and 33,766 seismograms of 242 earthquakes since 1991, recorded in all of North America, imaged in the same way. |
+> | **Done** | **Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. [Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) · [Results of version 1](version1/README.md) |
 > | **Running** | Nothing |
-> | **Next** | The investigator's review of version 2. After that it replaces version 1 on these pages. |
-> | **Time for a full run** | Version 1: about 5 minutes for 58 earthquakes with the records on disk, about 20 minutes the first time. Version 2: about 4 hours for the download of all records, then 24 minutes for everything else. |
+> | **Next** | The approved work is finished. What could follow: how wide the step is, and heights in the new regions corrected for the velocity in D″. [Handoff](HANDOFF.md) |
+> | **Time for a full run** | About 4 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md) |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $125.20 | $2000 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 239.4 million, of which 232.0 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.24 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 2% · weekly 20% (whole account, read 2026-12-26 04:29 UTC) | |
-> | **CPUs in use now** | | 0.0 by this project, 0.0 by all of the user's programs | 48 for all of the user's programs |
+> | **AI cost** at published prices | $43.92 | $126.16 | $2000 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 241.6 million, of which 234.1 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.28 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 4% · weekly 20% (whole account, read 2026-12-26 04:35 UTC) | |
+> | **CPUs in use now** | | 0.0 by this project, 0.1 by all of the user's programs | 48 for all of the user's programs |
 > | **CPU time** of finished runs | 2.0 CPU-hours | 67.5 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
-> | **Disk** | 11.2 GB | 3.6 GB | 60 GB |
+> | **Disk** | 11.2 GB | 5.1 GB | 60 GB |
 >
-> **Questions that need the investigator**
->
-> 1. May version 2 replace version 1 on these public pages? The review pages are private.
+> **Questions that need the investigator:** none
 >
 > [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)
 <!-- status end -->
 
-This is an independent Python reanalysis of Hutko et al. (2006),
-[Nature 441, 333–336](https://doi.org/10.1038/nature04757), including later USGS
-events through 2026-10-01. **It is a partial scientific reconstruction, not a
-confirmed reproduction of the reported 100 km step.** Read
-[the PDF report](report/report.pdf), [LaTeX source](report/report.tex), and
-[panel ledger](report/panels.csv) before interpreting an image.
+# The step in the D″ reflector beneath the Cocos plate, made again from public records
 
-Four comparison sets are present: clearly marked published reference panels,
-independently processed historical records, the expanded event population in
-the same imaging region, and an expanded domain with illumination masks.
-The three independent datasets have separate event-table/waveform supplements:
 
-* [Historical](report/supplement-historical.pdf)
-* [Expanded data, original region](report/supplement-modern_same.pdf)
-* [Expanded data and region](report/supplement-expanded.pdf)
 
-The [usage report](usage.pdf) distinguishes measured local computing from
-unobserved remote inference usage and explicitly assumed dollar/power scenarios.
+Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The investigator can change them at any time.
 
-<br>Model: gpt-6-astra
-<br>Reasoning effort: medium
-<br>Reasoning time: 1.3 hours
-<br>Run time today: ~5 minutes
-<br>Run time in 2005 on a Sun Sparc 5: ~overnight.
-<br>Prompt is at bottom.
+## What this is
 
-## Rebuild
+[Hutko et al. (2006)](https://doi.org/10.1038/nature04757) stacked 270 seismograms of South American earthquakes and found that a reflector near the base of the mantle steps by 100 km beneath the Cocos plate. A folded slab lying on the core would explain the step. This project makes the study again from public seismograms, figure by figure, with new Python programs. Then it repeats the study with 293 earthquakes since 1991 and all sites of USArray, in the same region and in new ones. The authors' programs and data files were not used.
 
-Run all commands from this directory. Python, package caches, temporary files,
-Matplotlib configuration, optional GitHub configuration, and local Git metadata
-stay **inside this project**, without reassigning `HOME`.
+## Result
 
-```bash
-bash scripts/bootstrap.sh
-bash rebuild.sh --online       # download permitted archives, compute, plot, compile
-# With the downloaded raw cache present:
-bash rebuild.sh                # repeat computations and compile without acquisition
+**The step is confirmed, with the paper's earthquakes and with newer ones that the paper did not have.**
+
+![Cross-sections through the new image of the paper's data set](figures/original/figure2.png)
+
+*Images of the core–mantle boundary region along lines A–A′ and B–B′ of the paper, from 228 of its 270 seismograms. Red and yellow: positive reflections. Dashed boxes: reflector heights printed in the paper. [All figures of the paper, made again](figures/original/README.md)*
+
+| Height of the reflector above the core | Southeast | Northwest | Step |
+|---|---|---|---|
+| Printed image (Figure 2a), middle of the bright bands | 171 km | 269 km | 98 km |
+| New image, same earthquakes, measured in the same way | 181 km | 276 km | **95 km** |
+| Newer earthquakes only (1,035 and 1,840 seismograms), corrected for the velocity in D″, S as reference | 210 km | 292 km | **82 km** |
+| The same, ScS as reference | 222 km | 295 km | **73 km** |
+
+- **The width of the step is open.** A rise over 100 to 600 km fits the newer records. The paper gave less than about 100 km. [Test](figures/expanded/slope.png)
+- **New regions.** The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, and beneath northern Japan. Beneath the central Pacific it is weak. [Map](figures/expanded/heights.png)
+
+[More results](RESULTS.md) · [What is uncertain](Open_questions.md)
+
+## To do this → open this
+
+| To do this | Open this |
+|---|---|
+| Read a short paper about the results | [summary/summary.pdf](summary/summary.pdf) |
+| See every figure of the 2006 paper, made again | [Original data set](figures/original/README.md) · [all records since 1991, same region](figures/modern/README.md) |
+| See new regions of the core–mantle boundary | [Expanded data set](figures/expanded/README.md) |
+| Check, figure by figure, what agrees with the paper | [Figure-by-figure record](Figure_record.md) |
+| Look at the seismograms of every earthquake | Data supplements: [original](supplements/data_original.pdf) · [same region](supplements/data_modern.pdf) · [expanded](supplements/data_expanded.pdf) |
+| Learn how it works: equations, settings, assumptions, checks | [Methods](METHODS.md) |
+| Find out which earthquakes and stations were used, and which are missing | [Data](DATA.md) |
+| See what changed since the first attempt | [Version 1 and version 2](DIFFERENCES.md) |
+| See the results of version 1 (Codex, October 2026), which did not confirm the step | [All its figures](version1/README.md) · [its report](version1/report/report.pdf) |
+| Run it | [Below](#run-it) |
+| Know how long each step takes | [Timeline](TIMELINE.md) |
+| Read everything in one document | [report/report.pdf](report/report.pdf) |
+| Follow the decisions, or continue the work | [Decisions](Working_Decisions.md) · [Open questions](Open_questions.md) · [Handoff](HANDOFF.md) |
+| See what the AI work cost, in dollars, tokens and power | [usage.pdf](usage.pdf) |
+| Look up a reference | [References](REFERENCES.md) |
+
+## Time
+
+**One new earthquake takes about half an hour, most of it waiting for the waves.** ScS has been recorded everywhere about 25 minutes after the origin time. The download then takes less than a minute for 20 stations and about 3 min for 700. Processing takes about 51 s on one CPU, and a new image with its figures about 4 min. Some stations send their records only hours or days later.
+
+The whole project: about 4 hours to download, then about 24 minutes for everything else. [Timeline](TIMELINE.md)
+
+## Run it
+
+```
+bash scripts/setup.sh      # once: Python packages and LaTeX, inside this folder's parent
+bash rebuild.sh            # everything: records, seismograms, tests, figures, pages, PDF files
 ```
 
-The bootstrap uses a small project-local Miniconda installation, a Python 3.11
-environment, and pinned Python dependencies. It deliberately disables installer
-registration in `~/.conda`. System TeX Live/pdflatex is used. The code was run on
-Linux; all paths are relative to the project. Six download threads and up to
-16 preprocessing processes are the defaults; migration uses three event workers
-per independently processed dataset (up to nine workers); `bash rebuild.sh --workers 4`
-reduces CPU use. No GPU is needed. NumPy/BLAS threading is fixed to one thread
-per process. `logs/latest-run.json` and `logs/run-*.json` contain actual timings,
-CPU seconds, sampled process-tree memory, and exit status.
+The download needs a free EarthScope account. **The user must add their own login**: a file `~/.earthscope_credentials` with the two lines `username=...` and `password=...`. NCEDC and SCEDC need no account. `bash rebuild.sh figures` starts at a later step, and records that are on disk are not asked for again.
 
-To rebuild all numerical products from raw files, remove only the generated
-`data/processed`, `data/images`, and `data/validation` directories and
-`data/rays-*.npz` and `.cache/migration`, then run `bash rebuild.sh`. Keep `data/raw` and `data/catalog`.
-The default preprocess cache also checks the processing code, configuration,
-and receiver-correction file hashes. Migration checkpoints each event, keyed by input and implementation hashes, so
-interrupted runs can resume. Successful downloads are immutable caches.
-To retry a failed request, remove its adjacent `*.failed.json` file and rerun
-acquisition. Raw MiniSEED is retained locally and deliberately excluded from Git;
-the repository includes retrieval manifests, StationXML, processed numerical
-traces, and generated data. From a Git checkout, use `--online` first.
+## Who did what
 
-Individual commands, in dependency order:
+Programs, figures and text of version 2: Claude Opus 5.6 (Anthropic), December 2026. Direction, decisions and review: Alexander R. Hutko, first author of the 2006 paper. Version 1 was made by Codex (OpenAI) in October 2026 and is kept in [version1](version1/README.md).
 
-```bash
-source scripts/env.sh
-python scripts/acquire.py
-python scripts/process.py --workers 16
-python scripts/validate.py
-python scripts/migrate.py
-python scripts/experiments.py
-python scripts/sensitivity.py historical modern_same expanded
-python scripts/validate.py --points
-python scripts/compare.py
-python scripts/panels.py
-python scripts/plot.py
-python scripts/report.py
-bash scripts/compile.sh
-python scripts/usage.py
-```
-
-## What is implemented
-
-Archive response removal to displacement; metadata-based sensor orientation;
-optional receiver splitting correction; SH rotation; fixed filtering and SNR
-screening; USGS moment-tensor radiation screening; ScS event source stacking;
-water-level deconvolution; S normalization; symmetric phase mutes; independent
-spherical upgoing-ray quadrature; S/ScS-reference three-dimensional Kirchhoff
-migration; hitcount weighting; wider-region illumination masks; event bootstrap
-double-array stacks; source-location perturbations; and synthetic operator checks.
-
-No authors' code, processed waveform collection, simulation outputs, plotting
-scripts, or separate figure assets are used. No published plot is digitized.
-The article PDF is downloaded for reading and explicitly labelled reference
-comparisons only. It is not a computational input. Numerical panels in `figures/`
-are generated by `scripts/plot.py` from saved NPZ/JSON arrays. Conceptual slab
-diagrams are labelled schematics. Natural Earth coastlines are context only.
-
-## Scientific limitations
-
-The complete numerical receiver splitting corrections were not recovered; the
-correction file is empty and **no observed trace has this correction applied**.
-The operator itself is implemented and tested. Current USGS tensors, catalog
-magnitude revisions, automatic phase picks, and approximate historical station
-membership produce a different accepted trace set. One printed event year is
-inferred to be a typo: the 1999-08-30 entry matches the 1998-08-30 USGS event's
-coordinates and depth. The ledger and supplements retain this assumption and
-all processing failures.
-
-The full-wave Scd triplication/reflectivity and 2.5-D finite-difference solver
-are not implemented. Their supplementary panels are partial or unreproduced;
-kinematic examples are not substituted for full-wave results. UT/UCB/CIT numerical
-tomography coefficients are absent from the permitted written specifications.
-Only the perturbation operator is implemented; those model panels and UT2
-cross-sections are not reproduced. Nothing in the reconstruction proves a
-folded slab or a 700 K temperature contrast.
-
-## Saved data
-
-* `data/catalog`: USGS queries/details and station query; `events.json` is the
-  canonical event table (coordinates/depths always from USGS).
-* `data/raw/EVENT`: requested station lists, MiniSEED, StationXML, retrieval
-  manifests and failures. Only permitted waveform/metadata providers are used.
-* `data/processed/EVENT.npz`: time in seconds from USGS origin, S-normalized
-  processed/deconvolved traces, ScS source wavelet and its relative time, trace
-  metadata, event record, and processing fingerprint. The adjacent audit JSON
-  lists rejected records. No numerical trace is clipped.
-* `data/images/DATASET.npz`: latitude/longitude/depth axes; mean and weighted
-  amplitudes; valid trace and event counts. Order is
-  `(variant, depth, latitude, longitude)` with variants stored in the file.
-  No stack is a recovered absolute velocity perturbation.
-* Profile NPZ files: CMB-scale distance, amplitudes and per-event sums.
-  Double-array files include event-bootstrap intervals and event counts.
-* `data/validation`: saved independent tests and explicitly simplified synthetics.
-* `data/comparison.json`: numerical comparison to written published scales.
-* `report/panels.csv`: a separate record for every identified panel and subpanel,
-  including commands, assumptions, and unsuccessful attempts.
-
-## GitHub publication
-
-`bash scripts/publish.sh` creates a new public repository in the authenticated
-account and pushes this project. It uses project-local Git metadata to coexist
-with the workspace's protected `.git` directory. GitHub CLI authentication must
-be available at `$PWD/.config/gh` or via an existing environment credential.
-Authorized SSH access can push, but GitHub's API still requires authentication
-to create a new repository. No credentials are committed.
-
-The required research guidance is archived in `references/AGENTS.md` and
-`references/academic-style.md`; these were the only files read from that GitHub
-repository. See `references/README.md` for the scientific specification sources.
-
-## Executed outcome
-
-The documented `bash rebuild.sh` completed all 11 stages with exit status zero
-on 13 October 2026 (the final log is dated 14 October in UTC). The final run
-used 315.4 seconds of summed stage wall time, 733.2 CPU-seconds, and a
-maximum sampled process-tree RSS of 3.109 GB. This run reused downloaded
-waveforms and preprocessing/migration caches; it is not a fresh-install timing.
-The full execution record is `logs/run-20261014T001400.json`.
-
-The historical, same-region expanded, and wider expanded datasets contain
-80 traces / 9 events, 531 traces / 34 events, and 913 traces / 36 events.
-Both expanded datasets retain all historical traces. Resolution and source-location
-sensitivity tests are repeated for every dataset geometry. The final report has
-53 pages; `logs/deliverable-checks.json` records numerical/PDF checks.
-Every generated numerical panel remains a partial scientific reproduction; the
-implementation does not establish the published discontinuity step.
-
-The repository is now on GitHub.
-`python scripts/package.py`
-creates `deliverables.zip` with code, generated data, figures, and reports;
-raw MiniSEED and environment/cache directories are excluded as above.
-
-## ChatGPT prompt
-
-Model: gpt-6-astra
-<br>Reasoning effort: medium
-<br>Reasoning time: 1.3 hours
-<br>Run time: 5 minutes
-<br>
-The goal of this project is to independently recreate the results of Hutko et al., "Seismic detection of folded, subducted lithosphere at the core–mantle boundary": https://www.nature.com/articles/nature04757
-Implement the complete described preprocessing and algorithm in Python with a focus on readability for an audience of seismologists and practical computational efficiency, i.e. only on things that add significant (more than 10s of seconds) wall clock time, ObsPy may be used, gmt may be used for figures with a map, then generate the manuscript figures from numerical results produced by your implementation. Use the published paper, its supplementary materials, and other written descriptions of the model as scientific specifications. Do not consult or use the authors' original codebase, simulation outputs, plotting scripts, source data, or figure files. Do not digitize published plots to create input data. You may inspect published figures only to assess how well your independently generated results agree with them.  You may read the figures to infer which stations and earthquakes were used.  All waveform and station metadata should be downloaded from Earthscope, NCEDC or SCEDC.  Download event data from the USGS.
-Document the equations, parameter values, initial and boundary conditions, numerical methods, and any assumptions required where the written description is incomplete. Implement the model, verify it against appropriate limiting cases or consistency checks, and record the commands needed to build and run it.
-Attempt every figure and panel in the main manuscript, then the supplementary figures where the documentation permits. Generate each numerical panel from saved output of your model using plotting scripts you write. Treat conceptual diagrams separately: redraw them if useful, but label them as schematics and do not count them as reproduced model results. Never substitute a copied manuscript figure for a generated result.
-Create a figure-by-figure record stating, for each panel, the scientific quantity shown, the documentation and parameters used, the command that generates its data, the command that creates its plot, and whether it is independently reproduced, partially reproduced, or not reproduced. Compare your results with the publication using numerical measures where possible, including relevant scales, timing, and spatial patterns. Explain discrepancies and failed attempts plainly. Only call a panel "reproduced" if its plotted data came from your implementation.
-The final deliverable is a compiled PDF report and its LaTeX source. Include your generated figures, the figure-by-figure record, a brief account of the implementation and validation, and a candid assessment of what could and could not be reproduced. If you show an image from the paper for comparison, label it clearly as a published reference and keep it visually distinct from your generated figure.
-<br>
-Provide a clean, documented procedure that rebuilds the model, regenerates the data and figures, and compiles the report. Run that procedure and report its outcome. Upload the code, configuration, plotting scripts, generated data, LaTeX source, and compiled PDF to a new GitHub repository in the account currently logged in; you are authorized to use the workspace's available SSH credentials for this purpose. Follow the AGENTS.md instructions at https://github.com/bradlipovsky/vdv-damage/blob/main/AGENTS.md and the academic style guide at https://github.com/bradlipovsky/vdv-damage/blob/main/brad-lipovsky-academic-style-guide.md. These two guidance files are permitted; they are not permission to use any original model code or outputs.
-In your final response, link to the repository and PDF, identify which panels were generated independently, and list every panel that remains partial or unreproduced.
-For this project don't save anything to the home directory. Keep all the project files in ~/DATA/Hutko_Nature_2006.
-<br>
-Finally, repeat the analysis with an updated data set that includes more modern data as well as the original data.  Revisit the same imaging region.  So this series of figures should include 4 sets: the original from publication, your reproduced with the original data set (as best you can deduce what it would be) and the modern expanded data set same imaging region, expanded data set to expanded regions where coverage is good.  For the expanded data set, keep the parameters the same: source-receiver distance range, source characteristics (magnitude range, depth range).  Create a supplement for each dataset where a table lists the events and one plot per event is generated that shows the processed and processed+source deconvolved traces used.  Make sure enough of the seismogram is present to be able to eyeball a SNR.  There can be a break between the S and ScS in order to preserve space while maintaing detail.
-<br>
-You may use these papers for guidance on processing, data selection, algorithm:
-https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005GL024989 A new probe of ULVZ S-wave velocity structure: Array stacking of ScS waveforms. Megan Avants, Thorne Lay, Edward J. Garnero
-https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2004JB003270 Shear velocity variation within the D″ region beneath the central Pacific. Megan Avants, Thorne Lay, Sara A. Russell, Edward J. Garnero
-<br>
-Also dump out a document named usage.pdf where estimates of token usage are detailed, as well as rough estimates for cost in dollars, power usage in watts, GB of memory, number of CPU and/or GPU hours of your work.  Then estimate or document the actual usage on the local machine that the executable code will get run on.
-<br>
-Try to use miniconda or miniforge to keep things lightweight vs full anaconda, if possible.
+Records: EarthScope Data Services, the Northern California Earthquake Data Center and the Southern California Earthquake Data Center. Earthquakes: U.S. Geological Survey and the Global CMT project. [Networks and credits](DATA.md#credits)

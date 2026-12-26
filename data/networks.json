@@ -1,0 +1,450 @@
+{
+ "AE": {
+  "name": "Arizona Broadband Seismic Network",
+  "doi": "10.7914/SN/AE"
+ },
+ "AG": {
+  "name": "Arkansas Seismic Network",
+  "doi": "10.7914/2eyr-kd92"
+ },
+ "AK": {
+  "name": "Alaska Geophysical Network",
+  "doi": "10.7914/SN/AK"
+ },
+ "AO": {
+  "name": "Arkansas Seismic Observatory",
+  "doi": ""
+ },
+ "AR": {
+  "name": "Northern Arizona Network",
+  "doi": ""
+ },
+ "AT": {
+  "name": "National Tsunami Warning Center Alaska Seismic Network",
+  "doi": "10.7914/SN/AT"
+ },
+ "AV": {
+  "name": "Alaska Volcano Observatory",
+  "doi": "10.7914/SN/AV"
+ },
+ "AY": {
+  "name": "Haitian Seismic Network",
+  "doi": ""
+ },
+ "AZ": {
+  "name": "ANZA Regional Network",
+  "doi": "10.7914/SN/AZ"
+ },
+ "BC": {
+  "name": "Red Sísmica del Noroeste de México",
+  "doi": "10.7914/SN/BC"
+ },
+ "BK": {
+  "name": "Berkeley Digital Seismograph Network",
+  "doi": "10.7932/BDSN"
+ },
+ "C0": {
+  "name": "Colorado Geological Survey Seismic Network",
+  "doi": "10.7914/SN/C0"
+ },
+ "C8": {
+  "name": "Canadian Seismic Research Network",
+  "doi": "10.7914/601s-ak68"
+ },
+ "CC": {
+  "name": "Cascade Chain Volcano Monitoring",
+  "doi": "10.7914/SN/CC"
+ },
+ "CI": {
+  "name": "Southern California Seismic Network",
+  "doi": "10.7914/SN/CI"
+ },
+ "CM": {
+  "name": "Red Sismológica Nacional de Colombia",
+  "doi": "10.7914/SN/CM"
+ },
+ "CN": {
+  "name": "Canadian National Seismograph Network",
+  "doi": "10.7914/SN/CN"
+ },
+ "CO": {
+  "name": "South Carolina Seismic Network",
+  "doi": "10.7914/SN/CO"
+ },
+ "CT": {
+  "name": "California Transect Network",
+  "doi": ""
+ },
+ "CU": {
+  "name": "Caribbean Network",
+  "doi": "10.7914/SN/CU"
+ },
+ "CW": {
+  "name": "Servicio Sismologico Nacional de Cuba",
+  "doi": "10.7914/SN/CW"
+ },
+ "CY": {
+  "name": "Cayman Islands",
+  "doi": ""
+ },
+ "DK": {
+  "name": "Danish Seismological Network",
+  "doi": "10.7914/nw3x-df02"
+ },
+ "DR": {
+  "name": "Centro Nacional de Sismologia",
+  "doi": "10.7914/SN/DR"
+ },
+ "DT": {
+  "name": "Carnegie Analog Broadband Seismograph Network",
+  "doi": "10.7914/SN/DT"
+ },
+ "EO": {
+  "name": "EON-ROSE",
+  "doi": "10.7914/SN/EO"
+ },
+ "EP": {
+  "name": "UTEP Seismic Network",
+  "doi": ""
+ },
+ "ET": {
+  "name": "CERI Southern Appalachian Seismic Network",
+  "doi": "10.7914/878r-3059"
+ },
+ "G": {
+  "name": "GEOSCOPE - French Global Network of Seismological Broadband Stations",
+  "doi": "10.18715/GEOSCOPE.G"
+ },
+ "GE": {
+  "name": "GEOFON",
+  "doi": "10.14470/TR560404"
+ },
+ "GI": {
+  "name": "Red Sismologica Nacional",
+  "doi": "10.7914/SN/GI"
+ },
+ "GM": {
+  "name": "U.S. Geological Survey Networks",
+  "doi": "10.7914/SN/GM"
+ },
+ "GS": {
+  "name": "US Geological Survey Networks",
+  "doi": "10.7914/SN/GS"
+ },
+ "H2": {
+  "name": "Hawaii 2 Observatory",
+  "doi": ""
+ },
+ "HV": {
+  "name": "Hawaiian Volcano Observatory Network",
+  "doi": "10.7914/SN/HV"
+ },
+ "HW": {
+  "name": "Hanford Washington Seismic Network",
+  "doi": ""
+ },
+ "HZ": {
+  "name": "Hasting Micro-Seismic Consulting",
+  "doi": "10.7914/kha2-md06"
+ },
+ "I0": {
+  "name": "The Scientific Induced Seismicity Monitoring Network",
+  "doi": "10.7914/eeh3-2y80"
+ },
+ "IE": {
+  "name": "INL Seismic Monitoring Program",
+  "doi": "10.7914/SN/IE"
+ },
+ "II": {
+  "name": "Global Seismograph Network - II",
+  "doi": "10.7914/SN/II"
+ },
+ "IM": {
+  "name": "International Miscellaneous Stations",
+  "doi": "10.7914/vefq-vh75"
+ },
+ "IU": {
+  "name": "Global Seismograph Network (GSN - IRIS/USGS)",
+  "doi": "10.7914/SN/IU"
+ },
+ "IW": {
+  "name": "Intermountain West Seismic Network",
+  "doi": "10.7914/SN/IW"
+ },
+ "JM": {
+  "name": "Jamaica Seismograph Network",
+  "doi": ""
+ },
+ "JW": {
+  "name": "Lake Valley",
+  "doi": ""
+ },
+ "KP": {
+  "name": "Korea Polar Observation Network",
+  "doi": "10.7914/SN/KP"
+ },
+ "KY": {
+  "name": "Kentucky Seismic and Strong Motion Network",
+  "doi": "10.7914/SN/KY"
+ },
+ "LB": {
+  "name": "Leo Brady Network",
+  "doi": ""
+ },
+ "LD": {
+  "name": "Lamont-Doherty Cooperative Seismographic Network",
+  "doi": "10.7914/SN/LD"
+ },
+ "LI": {
+  "name": "Laser Interferometer Gravitational-Wave Experiment",
+  "doi": "10.7914/SN/LI"
+ },
+ "LM": {
+  "name": "Michigan Seismic Network",
+  "doi": "10.7914/SN/LM"
+ },
+ "MB": {
+  "name": "Montana Regional Seismic Network",
+  "doi": "10.7914/SN/MB"
+ },
+ "MC": {
+  "name": "Montserrat CALIPSO Borehole Network",
+  "doi": ""
+ },
+ "MG": {
+  "name": "Permanent Seismic Network of Queretaro State, Mexico",
+  "doi": "10.7914/SN/MG"
+ },
+ "MU": {
+  "name": "Miami University Seismic Network",
+  "doi": ""
+ },
+ "MX": {
+  "name": "Mexican National Seismic Network",
+  "doi": "10.21766/SSNMX/SN/MX"
+ },
+ "N4": {
+  "name": "Central and Eastern US Network",
+  "doi": "10.7914/SN/N4"
+ },
+ "NA": {
+  "name": "Caribbean Netherlands Seismic Network",
+  "doi": "10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f"
+ },
+ "NC": {
+  "name": "USGS Northern California Seismic Network",
+  "doi": "10.7914/SN/NC"
+ },
+ "NE": {
+  "name": "New England Seismic Network",
+  "doi": "10.7914/SN/NE"
+ },
+ "NM": {
+  "name": "Cooperative New Madrid Seismic Network",
+  "doi": "10.7914/8q4p-eq15"
+ },
+ "NN": {
+  "name": "Nevada Seismic Network",
+  "doi": "10.7914/SN/NN"
+ },
+ "NP": {
+  "name": "United States National Strong-Motion Network",
+  "doi": "10.7914/SN/NP"
+ },
+ "NR": {
+  "name": "NARS",
+  "doi": "10.7914/SN/NR"
+ },
+ "NU": {
+  "name": "Nicaraguan Seismic Network",
+  "doi": "10.7914/SN/NU"
+ },
+ "NV": {
+  "name": "NEPTUNE",
+  "doi": "10.7914/SN/NV"
+ },
+ "NW": {
+  "name": "Northwestern University Distributed Seismometers",
+  "doi": "10.7914/bbsy-k258"
+ },
+ "NX": {
+  "name": "Nanometrics Research Network",
+  "doi": "10.7914/SN/NX"
+ },
+ "NY": {
+  "name": "Yukon-Northwest Seismic Network",
+  "doi": "10.7914/SN/NY"
+ },
+ "O2": {
+  "name": "Oklahoma Consolidated Temporary Seismic Networks",
+  "doi": "10.7914/SN/O2"
+ },
+ "OH": {
+  "name": "Ohio Seismic Network",
+  "doi": "10.7914/SN/OH"
+ },
+ "OK": {
+  "name": "Oklahoma Seismic Network",
+  "doi": "10.7914/SN/OK"
+ },
+ "OO": {
+  "name": "Ocean Observatories Initiative",
+  "doi": "10.7914/SN/OO"
+ },
+ "OV": {
+  "name": "Observatorio Vulcanológico y Sismológico de Costa Rica",
+  "doi": "10.7914/SN/OV"
+ },
+ "PB": {
+  "name": "Plate Boundary Observatory Borehole Seismic Network",
+  "doi": ""
+ },
+ "PE": {
+  "name": "Pennsylvania State Seismic Network",
+  "doi": "10.7914/SN/PE"
+ },
+ "PI": {
+  "name": "PASSCAL Pier Test Data",
+  "doi": ""
+ },
+ "PN": {
+  "name": "PEPP-Indiana",
+  "doi": ""
+ },
+ "PO": {
+  "name": "Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity",
+  "doi": "10.7914/h981-v432"
+ },
+ "PQ": {
+  "name": "Public Safety Geoscience Program Canadian Research Network",
+  "doi": "10.7914/SN/PQ"
+ },
+ "PR": {
+  "name": "Puerto Rico Seismic Network & Puerto Rico Strong Motion Program",
+  "doi": "10.7914/SN/PR"
+ },
+ "PT": {
+  "name": "Pacific Tsunami Warning Seismic System",
+  "doi": "10.7914/SN/PT"
+ },
+ "QN": {
+  "name": "Community Environmental Monitoring Program (CEMP) Seismic Network, Nevada, USA",
+  "doi": "10.7914/83nm-ra17"
+ },
+ "RB": {
+  "name": "Red Sísmica de Banda Ancha",
+  "doi": ""
+ },
+ "RC": {
+  "name": "BYU-Idaho Network",
+  "doi": "10.7914/SN/RC"
+ },
+ "RE": {
+  "name": "US Bureau of Reclamation Seismic Networks",
+  "doi": ""
+ },
+ "RV": {
+  "name": "Regional Alberta Observatory for Earthquake Studies Network",
+  "doi": "10.7914/SN/RV"
+ },
+ "S8": {
+  "name": "SensorEra Seismic Network",
+  "doi": "10.7914/t44k-8820"
+ },
+ "SB": {
+  "name": "UC Santa Barbara Engineering Seismology Network",
+  "doi": "10.7914/SN/SB"
+ },
+ "SC": {
+  "name": "New Mexico Tech Seismic Network",
+  "doi": "10.7914/0abk-1345"
+ },
+ "SE": {
+  "name": "Southeastern Appalachian Cooperative Seismic Network",
+  "doi": ""
+ },
+ "SH": {
+  "name": "Shumagin-East Aleutian Network",
+  "doi": "10.7914/SN/SH"
+ },
+ "SN": {
+  "name": "Southern Great Basin Network",
+  "doi": "10.7914/SN/SN"
+ },
+ "SS": {
+  "name": "SINGLE STATION",
+  "doi": "10.7914/SN/SS"
+ },
+ "SV": {
+  "name": "Servicio Nacional de Estudios Territoriales (SNET), El Salvador",
+  "doi": ""
+ },
+ "TA": {
+  "name": "USArray Transportable Array",
+  "doi": "10.7914/SN/TA"
+ },
+ "TD": {
+  "name": "TransAlta Monitoring Network",
+  "doi": ""
+ },
+ "TO": {
+  "name": "Tectonic Observatory - MASE, VEOX , PeruSE, CCSE",
+  "doi": "10.7909/C3RN35SP"
+ },
+ "TR": {
+  "name": "Eastern Caribbean Seismograph Network",
+  "doi": ""
+ },
+ "TX": {
+  "name": "Texas Seismological Network",
+  "doi": "10.7914/SN/TX"
+ },
+ "UI": {
+  "name": "North Idaho Seismic Network",
+  "doi": ""
+ },
+ "UM": {
+  "name": "University of Montana Seismic Network",
+  "doi": "10.7914/SN/UM"
+ },
+ "UO": {
+  "name": "Pacific Northwest Seismic Network - University of Oregon",
+  "doi": "10.7914/SN/UO"
+ },
+ "US": {
+  "name": "United States National Seismic Network",
+  "doi": "10.7914/SN/US"
+ },
+ "UU": {
+  "name": "University of Utah Regional Seismic Network",
+  "doi": "10.7914/SN/UU"
+ },
+ "UW": {
+  "name": "Pacific Northwest Seismic Network - University of Washington",
+  "doi": "10.7914/SN/UW"
+ },
+ "VE": {
+  "name": "Red Sismológica Satelital Nacional",
+  "doi": "10.7914/SN/VE"
+ },
+ "WC": {
+  "name": "Curacao Seismic Network",
+  "doi": ""
+ },
+ "WI": {
+  "name": "West Indies French Seismic Network",
+  "doi": "10.18715/antilles.WI"
+ },
+ "WU": {
+  "name": "The Southern Ontario Seismic Network",
+  "doi": ""
+ },
+ "WW": {
+  "name": "Idaho Seismic Network",
+  "doi": "10.7914/SN/WW"
+ },
+ "WY": {
+  "name": "Yellowstone National Park Seismograph Network",
+  "doi": "10.7914/SN/WY"
+ }
+}

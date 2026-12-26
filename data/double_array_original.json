@@ -1,0 +1,34 @@
+{
+ "North S": {
+  "seismograms": 159,
+  "height_km": 315.0,
+  "scs_km": 45.0,
+  "amplitude": 0.409,
+  "low": 0.335,
+  "high": 0.5
+ },
+ "North ScS": {
+  "seismograms": 159,
+  "height_km": 250.0,
+  "scs_km": 0.0,
+  "amplitude": 0.214,
+  "low": 0.151,
+  "high": 0.264
+ },
+ "South S": {
+  "seismograms": 35,
+  "height_km": 225.0,
+  "scs_km": 30.0,
+  "amplitude": 1.212,
+  "low": 0.94,
+  "high": 1.456
+ },
+ "South ScS": {
+  "seismograms": 35,
+  "height_km": 170.0,
+  "scs_km": 0.0,
+  "amplitude": 0.808,
+  "low": 0.637,
+  "high": 0.976
+ }
+}

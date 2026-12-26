@@ -1,0 +1,28 @@
+{
+ "published": {
+  "southeast": {
+   "middle": 171.25382262996942,
+   "width": 77.06422018348624,
+   "largest": 14.647058823529411
+  },
+  "northwest": {
+   "middle": 269.1131498470948,
+   "width": 101.52905198776762,
+   "largest": 17.0
+  },
+  "step": 97.85932721712538
+ },
+ "version 2": {
+  "southeast": {
+   "middle": 181.0,
+   "width": 90.0,
+   "largest": 11.819363819700968
+  },
+  "northwest": {
+   "middle": 276.0,
+   "width": 130.0,
+   "largest": 18.373649382355968
+  },
+  "step": 95.0
+ }
+}

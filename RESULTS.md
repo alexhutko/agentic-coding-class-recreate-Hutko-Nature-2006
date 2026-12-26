@@ -1,0 +1,77 @@
+# Results
+
+The method and its sources are described in [Methods](METHODS.md). "The paper" is [Hutko et al. (2006)](https://doi.org/10.1038/nature04757). Heights are above the core–mantle boundary.
+
+## 1. The paper's data set gives the paper's image
+
+The printed map has 272 station symbols for the paper's 270 seismograms. 266 of them could be named, and 228 seismograms pass the checks. Both reflectors appear in the printed places. The correlation with the printed cross-sections is 0.90 (A–A′) and 0.91 (B–B′).
+
+![Version 1 and version 2](figures/compare/images_original.png)
+
+*Upper row: version 1. Lower row: version 2. Compare with Figure 2a of the paper. [Full caption](figures/compare/README.md)*
+
+Every figure of the paper: [Figure-by-figure record](Figure_record.md).
+
+## 2. The step does not depend on the processing choices
+
+| Reference phase | Below the South earthquakes | Below the Central earthquakes | Step (95% range) | Step for other choices |
+|---|---|---|---|---|
+| S | 241 km | 331 km | **90 km** (70 to 100) | 80–100 km |
+| ScS | 181 km | 261 km | **80 km** (30 to 120) | 20–80 km |
+
+![The step for all choices](figures/compare/step_choices.png)
+
+## 3. Newer earthquakes show the same step
+
+Earthquakes that the paper did not use give 1,035 seismograms south of 5°N and 1,840 north of it, between 92° and 88°W. Their stacks for flat reflectors have peaks at 230 and 300 km with S as reference, and at 195 and 245 km with ScS.
+
+The two reference phases disagree because PREM is not the true velocity: ScS comes 1.4 s (south) and 2.5 s (north) earlier after S than in PREM. Synthetic seismograms for layered models with these times show how far each height is off. After this correction the reflector lies at 210 to 222 km in the south and at 292 to 295 km in the north. **The step is 73 to 82 km.**
+
+A weak band follows S by 3 to 5 s at all distances. It is the end of the source pulse. Without it, and with only the readings at least 6 s after S, the step changes by no more than 20 km.
+
+![From apparent to true heights](figures/expanded/step_size.png)
+
+*[Full caption](figures/expanded/README.md)*
+
+## 4. The width of the step is still open
+
+**The newer records allow a wide rise.** Reflections were calculated for boundaries that rise over different widths, at the real earthquakes and stations, and measured like the data. If the boundary is level on both sides, a rise over 300 to 600 km fits best (misfit 2.2, for an abrupt step 5.5). If each side may also tilt, widths of 100 to 600 km fit (misfit 1.5 at best, for 300 km). A rise within 100 km, the limit in the paper's supplement, then fits well only if it is lower than in the paper: the misfit is 1.9 for a rise of 60 km, 2.6 for 80 km and 3.7 for 100 km. The rest of the difference in height would be a slope. The rise is in the same place as the step of the paper.
+
+The measured height jumps within 1° of latitude in every case. The strong southern reflection hides the slope: the highest peak changes from one side to the other. The test is simple. It leaves out noise, bends of the edge and the wave that turns below the boundary, so it does not rule out the step of the paper.
+
+![Heights and strengths against latitude, observed and calculated](figures/expanded/slope.png)
+
+*[Full caption](figures/expanded/README.md)*
+
+## 5. All records in the paper's region
+
+8,898 seismograms of 51 earthquakes since 1991 reflect inside the paper's imaging grid. They spread over a much larger part of it than the paper's 270, so each point is imaged only from seismograms that can reflect near it.
+
+![Images of the paper's region from all records](figures/modern/figure2_near.png)
+
+*[All figures of the paper from this data set](figures/modern/README.md)*
+
+## 6. New regions
+
+33,766 seismograms from 242 earthquakes pass the checks. They sample the core–mantle boundary from Japan and the southwest Pacific to the Caribbean. The table counts places with at least 30 seismograms from at least three earthquakes that reflect within 2.5°. Heights are read with PREM and not corrected.
+
+| Region | Places | With a reflector: S / ScS as reference | Median height: S / ScS |
+|---|---|---|---|
+| Cocos plate to the Caribbean | 230 | 140 / 160 | 228 / 200 km |
+| North Pacific to Alaska | 192 | 128 / 81 | 260 / 280 km |
+| Northern Japan | 25 | 13 / 16 | 240 / 198 km |
+| Central Pacific | 184 | 10 / 3 | 288 / – km |
+
+**Comparison with earlier studies.** Beneath Alaska, [Young & Lay (1990)](https://doi.org/10.1029/JB095iB11p17385) placed the reflector 243 km above the core, close to the heights found here. Beneath the central Pacific, [Avants et al. (2006)](https://doi.org/10.1029/2004JB003270) found a strong reflector in the southwest of their region, 339 and 401 km above the core in their bins D and G. The new records do not confirm it. In stacks with PREM their models should appear at 342 and 315 km. The readings there that come at least 6 s after S average 0.08 and 0.14 of ScS, and nothing is left when the end of the S pulse is taken off (−0.01 and 0.02, both within their errors of zero). The weak reflector of bin H does appear, at 285 km (expected: 295 km). In all, five of the nine bins have a peak within 30 km of the expected height; chance alone would give about 4.
+
+![The nine bins of Avants et al. (2006) with the new records](figures/expanded/central.png)
+
+![Height of the reflector](figures/expanded/heights.png)
+
+*[All figures of the expanded data set](figures/expanded/README.md)*
+
+## What needs care
+
+[Open questions](Open_questions.md) lists what is uncertain. The main points: the heights depend on the velocity in D″, the width of the step is not known, and automatic checks replace the authors' judgment by eye.
+
+[Landing page](README.md) · [Decisions](Working_Decisions.md) · [Open questions](Open_questions.md) · [References](REFERENCES.md)

@@ -1,0 +1,12 @@
+{
+ "Version 1": {
+  "seismograms": 913,
+  "earthquakes": 36,
+  "cells": 55
+ },
+ "Version 2": {
+  "seismograms": 33766,
+  "earthquakes": 242,
+  "cells": 1095
+ }
+}
