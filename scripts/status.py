@@ -12,7 +12,7 @@ No AI is used. The numbers come from records on the project's own computer:
               (python3 scripts/status.py --freeze-version1 made it from the Codex session logs)
   version 2   the session logs of Claude Code (~/.claude), counting only sessions started in the
               project folder; logs/runs.csv with the time and memory of every run; the disk itself
-  results     data/status_results.md, written by programs/pages.py from the result files
+  results     data/status_results.txt, written by programs/pages.py from the result files
 Edit the texts below (DONE, RUNNING, NEXT, QUESTIONS) when the work changes.
 """
 from collections import defaultdict
@@ -263,7 +263,7 @@ def block(now):
     """The shaded status block, the same on both pages."""
     limit = caps()
     def cap(key, unit=""):
-        return f"{unit}{limit[key]}" if limit.get(key) else "none set"
+        return f"{unit}{float(limit[key]):,.10g}" if limit.get(key) else "none set"
     one = json.loads(old("logs/version1-use.json").read_text())
     claude = claude_use()
     cpu, memory = new_computing()
@@ -296,13 +296,13 @@ def block(now):
 
 def results():
     """The main results, as programs/pages.py wrote them down."""
-    page = REPO / "data/status_results.md"
+    page = REPO / "data/status_results.txt"
     return page.read_text().split("\n", 1)[1].strip() if page.is_file() else ""
 
 
 def full_run():
     """Time of a full run: the first line of the same file."""
-    page = REPO / "data/status_results.md"
+    page = REPO / "data/status_results.txt"
     return page.read_text().split("\n", 1)[0].strip() if page.is_file() else "not measured yet"
 
 

@@ -23,7 +23,7 @@ Everything is in one folder, `~/DATA/Hutko_Nature_2006`.
 2. Run it from `github_copy` with `python3 programs/measure.py "what it is" ../envs/seismo/bin/python programs/NAME.py`. This keeps to the limits and records time and memory. Or run a whole step: `bash rebuild.sh figures`.
 3. Look at the figures. Captions and numbers in all texts come from the result files, by `bash rebuild.sh pages`. Change `pages.py`, `captions.py` or `captions_region.py`, not the pages that they write.
 4. Write the decision and its test into [Working_Decisions.md](Working_Decisions.md).
-5. Copy the change to `github_main` and send it from there.
+5. Commit it in `github_copy`. Then `bash ~/DATA/Hutko_Nature_2006/upload_to_github.sh "what changed"` puts it online. This program looks for logins and copied figures first, and checks all pages online at the end.
 
 These pages are written by hand: Working_Decisions.md, Open_questions.md, HANDOFF.md, summary/summary.tex, report/report.tex.
 

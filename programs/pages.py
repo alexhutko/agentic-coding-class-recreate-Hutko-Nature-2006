@@ -750,7 +750,7 @@ def macros(n, t):
 
 def status_results(n, t):
     """Main results for the status page. The first line is the time of a full run."""
-    write("data/status_results.md", f"""{t['downloadAll'].capitalize()} for the download of all records, then {t['rest']} for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md)
+    write("data/status_results.txt", f"""{t['downloadAll'].capitalize()} for the download of all records, then {t['rest']} for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md)
 
 ## Results of version 2
 
