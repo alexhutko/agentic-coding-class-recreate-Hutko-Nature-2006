@@ -2,9 +2,13 @@
 
   python3 programs/make_traces.py original data/pairs_original.csv
   python3 programs/make_traces.py expanded data/pairs_all.csv
+  python3 programs/make_traces.py world data/pairs_world.csv
+  python3 programs/make_traces.py middle data/pairs_middle.csv
 
 Writes ../processed/NAME/EVENT.npz (displacement and deconvolved SH) and data/traces_NAME.csv (one
 line per earthquake-station pair, with the quality numbers and the reason when it is left out).
+In the lists "world" and "middle" an earthquake has one group of stations, one wavelet and one file for each part
+of the world (EVENT__ARRAY.npz): S leaves towards Europe in another direction than towards Australia.
 
 Avants et al. (2006) graded every deconvolved seismogram by eye: ScS had to be a clear spike, and
 ringing led to rejection. The numbers below stand in for that eye. Their limits were set so that
@@ -39,10 +43,10 @@ LIMITS = dict(noise=0.15, ringing=0.60, s_width=6.0, scs_height=0.10, scs_snr=2.
 SETS = ((0, 10), (0, 5), (0, 3), (10, 20), (20, 30))     # sets of clear ScS arrivals tried for the wavelet; 0 is the clearest
 WORKERS = min(24, int(os.environ.get("PROJECT_CPUS", 24)))
 FIELDS = ("event station lat lon distance azimuth used reason noise ringing s_width scs_height scs_snr drift coda "
-          "s_late scs_late scs_minus_s in_wavelet highpass_hz passes_first").split()
+          "s_late scs_late scs_minus_s in_wavelet highpass_hz passes_first array").split()
 
 
-def quality(d, s, scs, zero_level=True):
+def quality(d, s, scs, zero_level=True, until=85.0):
     """Numbers that describe one deconvolved seismogram, scaled to its S peak.
 
     The mean level from 60 to 12 s ahead of S is set to zero first (zero_level). The high-pass removes
@@ -54,7 +58,8 @@ def quality(d, s, scs, zero_level=True):
     s_width    width of S at half its height, s
     scs_height height of ScS; 0 when there is no peak within 3 s of the expected time
     drift      level from 8 s after ScS to 85 s after S, minus the level ahead of S (medians). No D''
-               signal arrives there, so this check cannot favor or remove a reflector.
+               signal arrives there, so this check cannot favor or remove a reflector. For earthquakes less
+               than 218 km deep the stretch ends 6 s ahead of sS (until, s after S).
     coda       rms in the same stretch: a trace that rings after ScS also rings before it
     """
     t = P.DT * np.arange(len(d))
@@ -77,7 +82,7 @@ def quality(d, s, scs, zero_level=True):
     part = d[j - 30:j + 31]
     n = int(np.argmax(part))
     height = float(part[n]) if 0 < n < len(part) - 1 else 0.0
-    late, early = (t > t[a] + 8 + scs - s) & (t < t[a] + 85), (t > t[a] - 60) & (t < t[a] - 12)
+    late, early = (t > t[a] + 8 + scs - s) & (t < t[a] + until), (t > t[a] - 60) & (t < t[a] - 12)
     drift = abs(np.median(d[late]) - np.median(d[early])) if late.sum() > 50 else 0.0
     coda = np.std(d[late]) if late.sum() > 50 else 0.0
     return dict(noise=noise, ringing=ringing, drift=drift, coda=coda, s_width=(right - left) * P.DT, scs_height=height,
@@ -106,8 +111,9 @@ def deconvolve_all(records, s, scs, pulse, corner, water=WATER, low_poles=2, fil
     """Quality numbers (with the deconvolved seismogram) of every record of an earthquake for one source wavelet."""
     if pulse.max() <= 0:                # no positive pulse in the average ScS: there is nothing to divide by
         return [None] * len(records)
-    return [quality(P.deconvolve(r["sh"], pulse, water, P.LOWPASS, low_poles, highpass=corner if filtered else None), a, b, level)
-            for r, a, b in zip(records, s, scs)]
+    until = [min(85.0, float(r["t_sS"]) - float(r["t_S"]) - 6) if r.get("t_sS") else 85.0 for r in records]
+    return [quality(P.deconvolve(r["sh"], pulse, water, P.LOWPASS, low_poles, highpass=corner if filtered else None), a, b, level, u)
+            for r, a, b, u in zip(records, s, scs, until)]
 
 
 def best_wavelet(records, corner, crop_first=False, **recipe):
@@ -138,6 +144,17 @@ def best_wavelet(records, corner, crop_first=False, **recipe):
     return best
 
 
+def divisor(pulse, corner):
+    """For figures: the trace that divides the records (the average ScS pulse after the high-pass), with its peak at BEFORE on the time
+    axis of the saved seismograms, and the same trace divided by itself with the same water level and filters."""
+    x = np.zeros(int(P.LENGTH / P.DT))
+    a = int(round(P.BEFORE / P.DT)) - int(np.argmax(pulse))
+    x[a:a + len(pulse)] = pulse
+    size = 2 * len(x)
+    x = np.fft.irfft(np.fft.rfft(x, size) * P.highpass_gain(np.fft.rfftfreq(size, P.DT), corner), size)[:len(x)]
+    return x / x.max(), P.deconvolve(x, pulse, WATER, P.LOWPASS, 2, highpass=corner)
+
+
 def passed(made):
     return sum(not why_not(q) for q in made)
 
@@ -158,14 +175,14 @@ def try_corner(event, rows, table, split, corner):
 
 
 def one_event(job):
-    event, rows, name, split = job
+    group, event, rows, name, split = job
     table = responses.by_channel() if one_event.table is None else one_event.table
     one_event.table = table
     tries = [try_corner(event, rows, table, split, c) for c in CORNERS]
     lines, keep = [], []
     for r in rows:
         station = f"{r['net']}.{r['sta']}"
-        x = dict(event=event["id"], station=station, lat=r["lat"], lon=r["lon"], distance=r["distance"], azimuth=r["azimuth"], used=0)
+        x = dict(event=event["id"], station=station, lat=r["lat"], lon=r["lon"], distance=r["distance"], azimuth=r["azimuth"], used=0, array=r.get("array", "North America"))
         lines.append(x)
         made = [t["made"][station] for t in tries if station in t["made"]]
         if not made:
@@ -187,7 +204,7 @@ def one_event(job):
         folder.mkdir(parents=True, exist_ok=True)
         full = [t for t in tries if t["made"]]
         np.savez_compressed(
-            folder / f"{event['id']}.npz", station=[s for _, s, _ in keep], used=[int(not m["reason"]) for _, _, m in keep],
+            folder / f"{group}.npz", station=[s for _, s, _ in keep], used=[int(not m["reason"]) for _, _, m in keep],
             **{k: [float(r[k]) for r, _, _ in keep] for k in ("lat", "lon", "distance", "azimuth")},
             s=[m["q"]["s"] for _, _, m in keep], scs=[m["q"]["scs"] for _, _, m in keep], highpass=[m["corner"] for _, _, m in keep],
             corners=[t["corner"] for t in full], wavelets=[t["pulse"] for t in full], wavelet_stations=full[0]["makers"],
@@ -202,7 +219,10 @@ one_event.table = None
 def main():
     name, pairs = sys.argv[1], P.load_pairs(sys.argv[2])
     events, split = P.load_events(), splitting.load()
-    jobs = [(events[e], rows, name, split) for e, rows in pairs.items()]
+    jobs = [(g, events[P.event_of(g)], rows, name, split) for g, rows in pairs.items()]
+    for old in (RAW.parent / "processed" / name).glob("*.npz"):       # results of an earlier list of earthquakes
+        if old.stem not in pairs:
+            old.unlink()
     with ProcessPoolExecutor(WORKERS) as pool:
         lines = [x for part in pool.map(one_event, jobs) for x in part]
     with open(HERE / f"data/traces_{name}.csv", "w", newline="") as f:

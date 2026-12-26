@@ -1,450 +1,2770 @@
+[
 {
- "AE": {
-  "name": "Arizona Broadband Seismic Network",
-  "doi": "10.7914/SN/AE"
- },
- "AG": {
-  "name": "Arkansas Seismic Network",
-  "doi": "10.7914/2eyr-kd92"
- },
- "AK": {
-  "name": "Alaska Geophysical Network",
-  "doi": "10.7914/SN/AK"
- },
- "AO": {
-  "name": "Arkansas Seismic Observatory",
-  "doi": ""
- },
- "AR": {
-  "name": "Northern Arizona Network",
-  "doi": ""
- },
- "AT": {
-  "name": "National Tsunami Warning Center Alaska Seismic Network",
-  "doi": "10.7914/SN/AT"
- },
- "AV": {
-  "name": "Alaska Volcano Observatory",
-  "doi": "10.7914/SN/AV"
- },
- "AY": {
-  "name": "Haitian Seismic Network",
-  "doi": ""
- },
- "AZ": {
-  "name": "ANZA Regional Network",
-  "doi": "10.7914/SN/AZ"
- },
- "BC": {
-  "name": "Red Sísmica del Noroeste de México",
-  "doi": "10.7914/SN/BC"
- },
- "BK": {
-  "name": "Berkeley Digital Seismograph Network",
-  "doi": "10.7932/BDSN"
- },
- "C0": {
-  "name": "Colorado Geological Survey Seismic Network",
-  "doi": "10.7914/SN/C0"
- },
- "C8": {
-  "name": "Canadian Seismic Research Network",
-  "doi": "10.7914/601s-ak68"
- },
- "CC": {
-  "name": "Cascade Chain Volcano Monitoring",
-  "doi": "10.7914/SN/CC"
- },
- "CI": {
-  "name": "Southern California Seismic Network",
-  "doi": "10.7914/SN/CI"
- },
- "CM": {
-  "name": "Red Sismológica Nacional de Colombia",
-  "doi": "10.7914/SN/CM"
- },
- "CN": {
-  "name": "Canadian National Seismograph Network",
-  "doi": "10.7914/SN/CN"
- },
- "CO": {
-  "name": "South Carolina Seismic Network",
-  "doi": "10.7914/SN/CO"
- },
- "CT": {
-  "name": "California Transect Network",
-  "doi": ""
- },
- "CU": {
-  "name": "Caribbean Network",
-  "doi": "10.7914/SN/CU"
- },
- "CW": {
-  "name": "Servicio Sismologico Nacional de Cuba",
-  "doi": "10.7914/SN/CW"
- },
- "CY": {
-  "name": "Cayman Islands",
-  "doi": ""
- },
- "DK": {
-  "name": "Danish Seismological Network",
-  "doi": "10.7914/nw3x-df02"
- },
- "DR": {
-  "name": "Centro Nacional de Sismologia",
-  "doi": "10.7914/SN/DR"
- },
- "DT": {
-  "name": "Carnegie Analog Broadband Seismograph Network",
-  "doi": "10.7914/SN/DT"
- },
- "EO": {
-  "name": "EON-ROSE",
-  "doi": "10.7914/SN/EO"
- },
- "EP": {
-  "name": "UTEP Seismic Network",
-  "doi": ""
- },
- "ET": {
-  "name": "CERI Southern Appalachian Seismic Network",
-  "doi": "10.7914/878r-3059"
- },
- "G": {
-  "name": "GEOSCOPE - French Global Network of Seismological Broadband Stations",
-  "doi": "10.18715/GEOSCOPE.G"
- },
- "GE": {
-  "name": "GEOFON",
-  "doi": "10.14470/TR560404"
- },
- "GI": {
-  "name": "Red Sismologica Nacional",
-  "doi": "10.7914/SN/GI"
- },
- "GM": {
-  "name": "U.S. Geological Survey Networks",
-  "doi": "10.7914/SN/GM"
- },
- "GS": {
-  "name": "US Geological Survey Networks",
-  "doi": "10.7914/SN/GS"
- },
- "H2": {
-  "name": "Hawaii 2 Observatory",
-  "doi": ""
- },
- "HV": {
-  "name": "Hawaiian Volcano Observatory Network",
-  "doi": "10.7914/SN/HV"
- },
- "HW": {
-  "name": "Hanford Washington Seismic Network",
-  "doi": ""
- },
- "HZ": {
-  "name": "Hasting Micro-Seismic Consulting",
-  "doi": "10.7914/kha2-md06"
- },
- "I0": {
-  "name": "The Scientific Induced Seismicity Monitoring Network",
-  "doi": "10.7914/eeh3-2y80"
- },
- "IE": {
-  "name": "INL Seismic Monitoring Program",
-  "doi": "10.7914/SN/IE"
- },
- "II": {
-  "name": "Global Seismograph Network - II",
-  "doi": "10.7914/SN/II"
- },
- "IM": {
-  "name": "International Miscellaneous Stations",
-  "doi": "10.7914/vefq-vh75"
- },
- "IU": {
-  "name": "Global Seismograph Network (GSN - IRIS/USGS)",
-  "doi": "10.7914/SN/IU"
- },
- "IW": {
-  "name": "Intermountain West Seismic Network",
-  "doi": "10.7914/SN/IW"
- },
- "JM": {
-  "name": "Jamaica Seismograph Network",
-  "doi": ""
- },
- "JW": {
-  "name": "Lake Valley",
-  "doi": ""
- },
- "KP": {
-  "name": "Korea Polar Observation Network",
-  "doi": "10.7914/SN/KP"
- },
- "KY": {
-  "name": "Kentucky Seismic and Strong Motion Network",
-  "doi": "10.7914/SN/KY"
- },
- "LB": {
-  "name": "Leo Brady Network",
-  "doi": ""
- },
- "LD": {
-  "name": "Lamont-Doherty Cooperative Seismographic Network",
-  "doi": "10.7914/SN/LD"
- },
- "LI": {
-  "name": "Laser Interferometer Gravitational-Wave Experiment",
-  "doi": "10.7914/SN/LI"
- },
- "LM": {
-  "name": "Michigan Seismic Network",
-  "doi": "10.7914/SN/LM"
- },
- "MB": {
-  "name": "Montana Regional Seismic Network",
-  "doi": "10.7914/SN/MB"
- },
- "MC": {
-  "name": "Montserrat CALIPSO Borehole Network",
-  "doi": ""
- },
- "MG": {
-  "name": "Permanent Seismic Network of Queretaro State, Mexico",
-  "doi": "10.7914/SN/MG"
- },
- "MU": {
-  "name": "Miami University Seismic Network",
-  "doi": ""
- },
- "MX": {
-  "name": "Mexican National Seismic Network",
-  "doi": "10.21766/SSNMX/SN/MX"
- },
- "N4": {
-  "name": "Central and Eastern US Network",
-  "doi": "10.7914/SN/N4"
- },
- "NA": {
-  "name": "Caribbean Netherlands Seismic Network",
-  "doi": "10.21944/dffa7a3f-7e3a-3b33-a436-516a01b6af3f"
- },
- "NC": {
-  "name": "USGS Northern California Seismic Network",
-  "doi": "10.7914/SN/NC"
- },
- "NE": {
-  "name": "New England Seismic Network",
-  "doi": "10.7914/SN/NE"
- },
- "NM": {
-  "name": "Cooperative New Madrid Seismic Network",
-  "doi": "10.7914/8q4p-eq15"
- },
- "NN": {
-  "name": "Nevada Seismic Network",
-  "doi": "10.7914/SN/NN"
- },
- "NP": {
-  "name": "United States National Strong-Motion Network",
-  "doi": "10.7914/SN/NP"
- },
- "NR": {
-  "name": "NARS",
-  "doi": "10.7914/SN/NR"
- },
- "NU": {
-  "name": "Nicaraguan Seismic Network",
-  "doi": "10.7914/SN/NU"
- },
- "NV": {
-  "name": "NEPTUNE",
-  "doi": "10.7914/SN/NV"
- },
- "NW": {
-  "name": "Northwestern University Distributed Seismometers",
-  "doi": "10.7914/bbsy-k258"
- },
- "NX": {
-  "name": "Nanometrics Research Network",
-  "doi": "10.7914/SN/NX"
- },
- "NY": {
-  "name": "Yukon-Northwest Seismic Network",
-  "doi": "10.7914/SN/NY"
- },
- "O2": {
-  "name": "Oklahoma Consolidated Temporary Seismic Networks",
-  "doi": "10.7914/SN/O2"
- },
- "OH": {
-  "name": "Ohio Seismic Network",
-  "doi": "10.7914/SN/OH"
- },
- "OK": {
-  "name": "Oklahoma Seismic Network",
-  "doi": "10.7914/SN/OK"
- },
- "OO": {
-  "name": "Ocean Observatories Initiative",
-  "doi": "10.7914/SN/OO"
- },
- "OV": {
-  "name": "Observatorio Vulcanológico y Sismológico de Costa Rica",
-  "doi": "10.7914/SN/OV"
- },
- "PB": {
-  "name": "Plate Boundary Observatory Borehole Seismic Network",
-  "doi": ""
- },
- "PE": {
-  "name": "Pennsylvania State Seismic Network",
-  "doi": "10.7914/SN/PE"
- },
- "PI": {
-  "name": "PASSCAL Pier Test Data",
-  "doi": ""
- },
- "PN": {
-  "name": "PEPP-Indiana",
-  "doi": ""
- },
- "PO": {
-  "name": "Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity",
-  "doi": "10.7914/h981-v432"
- },
- "PQ": {
-  "name": "Public Safety Geoscience Program Canadian Research Network",
-  "doi": "10.7914/SN/PQ"
- },
- "PR": {
-  "name": "Puerto Rico Seismic Network & Puerto Rico Strong Motion Program",
-  "doi": "10.7914/SN/PR"
- },
- "PT": {
-  "name": "Pacific Tsunami Warning Seismic System",
-  "doi": "10.7914/SN/PT"
- },
- "QN": {
-  "name": "Community Environmental Monitoring Program (CEMP) Seismic Network, Nevada, USA",
-  "doi": "10.7914/83nm-ra17"
- },
- "RB": {
-  "name": "Red Sísmica de Banda Ancha",
-  "doi": ""
- },
- "RC": {
-  "name": "BYU-Idaho Network",
-  "doi": "10.7914/SN/RC"
- },
- "RE": {
-  "name": "US Bureau of Reclamation Seismic Networks",
-  "doi": ""
- },
- "RV": {
-  "name": "Regional Alberta Observatory for Earthquake Studies Network",
-  "doi": "10.7914/SN/RV"
- },
- "S8": {
-  "name": "SensorEra Seismic Network",
-  "doi": "10.7914/t44k-8820"
- },
- "SB": {
-  "name": "UC Santa Barbara Engineering Seismology Network",
-  "doi": "10.7914/SN/SB"
- },
- "SC": {
-  "name": "New Mexico Tech Seismic Network",
-  "doi": "10.7914/0abk-1345"
- },
- "SE": {
-  "name": "Southeastern Appalachian Cooperative Seismic Network",
-  "doi": ""
- },
- "SH": {
-  "name": "Shumagin-East Aleutian Network",
-  "doi": "10.7914/SN/SH"
- },
- "SN": {
-  "name": "Southern Great Basin Network",
-  "doi": "10.7914/SN/SN"
- },
- "SS": {
-  "name": "SINGLE STATION",
-  "doi": "10.7914/SN/SS"
- },
- "SV": {
-  "name": "Servicio Nacional de Estudios Territoriales (SNET), El Salvador",
-  "doi": ""
- },
- "TA": {
-  "name": "USArray Transportable Array",
-  "doi": "10.7914/SN/TA"
- },
- "TD": {
-  "name": "TransAlta Monitoring Network",
-  "doi": ""
- },
- "TO": {
-  "name": "Tectonic Observatory - MASE, VEOX , PeruSE, CCSE",
-  "doi": "10.7909/C3RN35SP"
- },
- "TR": {
-  "name": "Eastern Caribbean Seismograph Network",
-  "doi": ""
- },
- "TX": {
-  "name": "Texas Seismological Network",
-  "doi": "10.7914/SN/TX"
- },
- "UI": {
-  "name": "North Idaho Seismic Network",
-  "doi": ""
- },
- "UM": {
-  "name": "University of Montana Seismic Network",
-  "doi": "10.7914/SN/UM"
- },
- "UO": {
-  "name": "Pacific Northwest Seismic Network - University of Oregon",
-  "doi": "10.7914/SN/UO"
- },
- "US": {
-  "name": "United States National Seismic Network",
-  "doi": "10.7914/SN/US"
- },
- "UU": {
-  "name": "University of Utah Regional Seismic Network",
-  "doi": "10.7914/SN/UU"
- },
- "UW": {
-  "name": "Pacific Northwest Seismic Network - University of Washington",
-  "doi": "10.7914/SN/UW"
- },
- "VE": {
-  "name": "Red Sismológica Satelital Nacional",
-  "doi": "10.7914/SN/VE"
- },
- "WC": {
-  "name": "Curacao Seismic Network",
-  "doi": ""
- },
- "WI": {
-  "name": "West Indies French Seismic Network",
-  "doi": "10.18715/antilles.WI"
- },
- "WU": {
-  "name": "The Southern Ontario Seismic Network",
-  "doi": ""
- },
- "WW": {
-  "name": "Idaho Seismic Network",
-  "doi": "10.7914/SN/WW"
- },
- "WY": {
-  "name": "Yellowstone National Park Seismograph Network",
-  "doi": "10.7914/SN/WY"
- }
+"code": "CI",
+"start": "1926",
+"end": "2599",
+"name": "Southern California Seismic Network",
+"doi": "10.7914/SN/CI",
+"seismograms": 8031
+},
+{
+"code": "TA",
+"start": "2003",
+"end": "",
+"name": "USArray Transportable Array",
+"doi": "10.7914/SN/TA",
+"seismograms": 6116
+},
+{
+"code": "BK",
+"start": "1980",
+"end": "",
+"name": "Berkeley Digital Seismograph Network",
+"doi": "10.7932/BDSN",
+"seismograms": 3256
+},
+{
+"code": "UW",
+"start": "1963",
+"end": "",
+"name": "Pacific Northwest Seismic Network - University of Washington",
+"doi": "10.7914/SN/UW",
+"seismograms": 1716
+},
+{
+"code": "CN",
+"start": "1902",
+"end": "",
+"name": "Canadian National Seismograph Network",
+"doi": "10.7914/SN/CN",
+"seismograms": 1543
+},
+{
+"code": "US",
+"start": "1990",
+"end": "",
+"name": "United States National Seismic Network",
+"doi": "10.7914/SN/US",
+"seismograms": 1526
+},
+{
+"code": "AK",
+"start": "1987",
+"end": "",
+"name": "Alaska Geophysical Network",
+"doi": "10.7914/SN/AK",
+"seismograms": 1421
+},
+{
+"code": "N4",
+"start": "2013",
+"end": "2599",
+"name": "Central and Eastern US Network",
+"doi": "10.7914/SN/N4",
+"seismograms": 1019
+},
+{
+"code": "UU",
+"start": "1962",
+"end": "",
+"name": "University of Utah Regional Seismic Network",
+"doi": "10.7914/SN/UU",
+"seismograms": 992
+},
+{
+"code": "IU",
+"start": "1988",
+"end": "",
+"name": "Global Seismograph Network (GSN - IRIS/USGS)",
+"doi": "10.7914/SN/IU",
+"seismograms": 860
+},
+{
+"code": "NN",
+"start": "1971",
+"end": "",
+"name": "Nevada Seismic Network",
+"doi": "10.7914/SN/NN",
+"seismograms": 836
+},
+{
+"code": "KO",
+"start": "1971",
+"end": "",
+"name": "Kandilli Observatory And Earthquake Research Institute (KOERI)",
+"doi": "10.7914/SN/KO",
+"seismograms": 822
+},
+{
+"code": "UO",
+"start": "1990",
+"end": "",
+"name": "Pacific Northwest Seismic Network - University of Oregon",
+"doi": "10.7914/SN/UO",
+"seismograms": 759
+},
+{
+"code": "AV",
+"start": "1988",
+"end": "",
+"name": "Alaska Volcano Observatory",
+"doi": "10.7914/SN/AV",
+"seismograms": 626
+},
+{
+"code": "NC",
+"start": "1966",
+"end": "",
+"name": "USGS Northern California Seismic Network",
+"doi": "10.7914/SN/NC",
+"seismograms": 586
+},
+{
+"code": "IV",
+"start": "1988",
+"end": "",
+"name": "Italian National Seismic Network",
+"doi": "10.13127/sd/x0fxnh7qfy",
+"seismograms": 455
+},
+{
+"code": "AE",
+"start": "2007",
+"end": "",
+"name": "Arizona Broadband Seismic Network",
+"doi": "10.7914/SN/AE",
+"seismograms": 429
+},
+{
+"code": "GR",
+"start": "1976",
+"end": "",
+"name": "German Regional Seismic Network",
+"doi": "10.25928/mbx6-hr74",
+"seismograms": 415
+},
+{
+"code": "II",
+"start": "1986",
+"end": "",
+"name": "Global Seismograph Network - II",
+"doi": "10.7914/SN/II",
+"seismograms": 384
+},
+{
+"code": "YT",
+"start": "2007",
+"end": "2028",
+"name": "IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets",
+"doi": "10.7914/SN/YT_2007",
+"seismograms": 384
+},
+{
+"code": "TX",
+"start": "2016",
+"end": "",
+"name": "Texas Seismological Network",
+"doi": "10.7914/SN/TX",
+"seismograms": 377
+},
+{
+"code": "Z3",
+"start": "2015",
+"end": "2022",
+"name": "AlpArray",
+"doi": "10.12686/alparray/z3_2015",
+"seismograms": 313
+},
+{
+"code": "IW",
+"start": "2003",
+"end": "",
+"name": "Intermountain West Seismic Network",
+"doi": "10.7914/SN/IW",
+"seismograms": 308
+},
+{
+"code": "NS",
+"start": "1982",
+"end": "",
+"name": "University of Bergen Seismic Network",
+"doi": "10.7914/SN/NS",
+"seismograms": 303
+},
+{
+"code": "RO",
+"start": "1994",
+"end": "",
+"name": "Romanian Seismic Network",
+"doi": "10.7914/SN/RO",
+"seismograms": 302
+},
+{
+"code": "FR",
+"start": "1962",
+"end": "",
+"name": "RESIF and other broad-band and accelerometric permanent networks in metropolitan France",
+"doi": "10.15778/RESIF.FR",
+"seismograms": 293
+},
+{
+"code": "CC",
+"start": "2001",
+"end": "",
+"name": "Cascade Chain Volcano Monitoring",
+"doi": "10.7914/SN/CC",
+"seismograms": 273
+},
+{
+"code": "GE",
+"start": "1991",
+"end": "",
+"name": "GEOFON",
+"doi": "10.14470/TR560404",
+"seismograms": 273
+},
+{
+"code": "ES",
+"start": "1999",
+"end": "",
+"name": "Spanish Digital Seismic Network",
+"doi": "10.7914/SN/ES",
+"seismograms": 271
+},
+{
+"code": "LD",
+"start": "1970",
+"end": "",
+"name": "Lamont-Doherty Cooperative Seismographic Network",
+"doi": "10.7914/SN/LD",
+"seismograms": 265
+},
+{
+"code": "CH",
+"start": "1986",
+"end": "",
+"name": "Switzerland Seismological Network",
+"doi": "10.12686/sed/networks/ch",
+"seismograms": 239
+},
+{
+"code": "NZ",
+"start": "1916",
+"end": "",
+"name": "New Zealand National Seismograph Network",
+"doi": "10.21420/G19Y-9D40",
+"seismograms": 238
+},
+{
+"code": "O2",
+"start": "2018",
+"end": "",
+"name": "Oklahoma Consolidated Temporary Seismic Networks",
+"doi": "10.7914/SN/O2",
+"seismograms": 211
+},
+{
+"code": "NM",
+"start": "1977",
+"end": "",
+"name": "Cooperative New Madrid Seismic Network",
+"doi": "10.7914/8q4p-eq15",
+"seismograms": 197
+},
+{
+"code": "AU",
+"start": "1994",
+"end": "",
+"name": "Australian National Seismograph Network",
+"doi": "10.26186/144675",
+"seismograms": 190
+},
+{
+"code": "G",
+"start": "1982",
+"end": "",
+"name": "GEOSCOPE - French Global Network of Seismological Broadband Stations",
+"doi": "10.18715/GEOSCOPE.G",
+"seismograms": 161
+},
+{
+"code": "AT",
+"start": "1967",
+"end": "",
+"name": "National Tsunami Warning Center Alaska Seismic Network",
+"doi": "10.7914/SN/AT",
+"seismograms": 161
+},
+{
+"code": "PE",
+"start": "2004",
+"end": "",
+"name": "Pennsylvania State Seismic Network",
+"doi": "10.7914/SN/PE",
+"seismograms": 160
+},
+{
+"code": "HE",
+"start": "1980",
+"end": "",
+"name": "Finnish National Seismic Network",
+"doi": "10.14470/UR044600",
+"seismograms": 158
+},
+{
+"code": "TD",
+"start": "2013",
+"end": "",
+"name": "TransAlta Monitoring Network",
+"doi": "",
+"seismograms": 153
+},
+{
+"code": "NO",
+"start": "1971",
+"end": "",
+"name": "NORSAR Station Network",
+"doi": "10.21348/d.no.0001",
+"seismograms": 151
+},
+{
+"code": "YB",
+"start": "2013",
+"end": "2015",
+"name": "Continental Dynamics/Central Anatolian Tectonics: Surface to mantle dynamics during collision to escape",
+"doi": "10.7914/SN/YB_2013",
+"seismograms": 146
+},
+{
+"code": "TW",
+"start": "1996",
+"end": "",
+"name": "Broadband Array in Taiwan for Seismology",
+"doi": "10.7914/SN/TW",
+"seismograms": 145
+},
+{
+"code": "ZM",
+"start": "2007",
+"end": "2013",
+"name": "A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica",
+"doi": "10.7914/SN/ZM_2007",
+"seismograms": 144
+},
+{
+"code": "OE",
+"start": "1987",
+"end": "",
+"name": "Austrian Seismic Network",
+"doi": "10.7914/SN/OE",
+"seismograms": 126
+},
+{
+"code": "IC",
+"start": "1992",
+"end": "",
+"name": "New China Digital Seismograph Network",
+"doi": "10.7914/SN/IC",
+"seismograms": 125
+},
+{
+"code": "MY",
+"start": "2003",
+"end": "",
+"name": "Malaysian National Seismic Network",
+"doi": "",
+"seismograms": 125
+},
+{
+"code": "JP",
+"start": "1994",
+"end": "",
+"name": "Japan Meteorological Agency Seismic Network",
+"doi": "",
+"seismograms": 125
+},
+{
+"code": "DK",
+"start": "1976",
+"end": "",
+"name": "Danish Seismological Network",
+"doi": "10.7914/nw3x-df02",
+"seismograms": 117
+},
+{
+"code": "WY",
+"start": "1983",
+"end": "",
+"name": "Yellowstone National Park Seismograph Network",
+"doi": "10.7914/SN/WY",
+"seismograms": 116
+},
+{
+"code": "NR",
+"start": "1983",
+"end": "",
+"name": "NARS",
+"doi": "10.7914/SN/NR",
+"seismograms": 113
+},
+{
+"code": "YC",
+"start": "2018",
+"end": "2020",
+"name": "Northern Borneo Orogeny Seismic Survey",
+"doi": "10.7914/SN/YC_2018",
+"seismograms": 113
+},
+{
+"code": "RV",
+"start": "2013",
+"end": "",
+"name": "Regional Alberta Observatory for Earthquake Studies Network",
+"doi": "10.7914/SN/RV",
+"seismograms": 112
+},
+{
+"code": "BC",
+"start": "1980",
+"end": "",
+"name": "Red Sísmica del Noroeste de México",
+"doi": "10.7914/SN/BC",
+"seismograms": 110
+},
+{
+"code": "MN",
+"start": "1988",
+"end": "",
+"name": "Mediterranean Very Broadband Seismographic Network",
+"doi": "10.13127/sd/fbbbtdtd6q",
+"seismograms": 105
+},
+{
+"code": "MX",
+"start": "1970",
+"end": "",
+"name": "Mexican National Seismic Network",
+"doi": "10.21766/SSNMX/SN/MX",
+"seismograms": 104
+},
+{
+"code": "GB",
+"start": "1970",
+"end": "",
+"name": "Great Britain Seismograph Network",
+"doi": "10.7914/av8j-nc83",
+"seismograms": 102
+},
+{
+"code": "AZ",
+"start": "1982",
+"end": "",
+"name": "ANZA Regional Network",
+"doi": "10.7914/SN/AZ",
+"seismograms": 101
+},
+{
+"code": "LB",
+"start": "1994",
+"end": "",
+"name": "Leo Brady Network",
+"doi": "",
+"seismograms": 100
+},
+{
+"code": "YP",
+"start": "2009",
+"end": "2011",
+"name": "Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China",
+"doi": "10.7914/SN/YP_2009",
+"seismograms": 100
+},
+{
+"code": "XA",
+"start": "2017",
+"end": "2023",
+"name": "The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus",
+"doi": "10.7914/SN/XA_2017",
+"seismograms": 94
+},
+{
+"code": "C8",
+"start": "2002",
+"end": "",
+"name": "Canadian Seismic Research Network",
+"doi": "10.7914/601s-ak68",
+"seismograms": 90
+},
+{
+"code": "NE",
+"start": "1994",
+"end": "",
+"name": "New England Seismic Network",
+"doi": "10.7914/SN/NE",
+"seismograms": 86
+},
+{
+"code": "HT",
+"start": "1981",
+"end": "",
+"name": "Hellenic Unified Seismological Network",
+"doi": "10.7914/SN/HT",
+"seismograms": 85
+},
+{
+"code": "IM",
+"start": "1965",
+"end": "",
+"name": "International Miscellaneous Stations",
+"doi": "10.7914/vefq-vh75",
+"seismograms": 81
+},
+{
+"code": "PQ",
+"start": "2013",
+"end": "",
+"name": "Public Safety Geoscience Program Canadian Research Network",
+"doi": "10.7914/SN/PQ",
+"seismograms": 81
+},
+{
+"code": "GS",
+"start": "1980",
+"end": "",
+"name": "US Geological Survey Networks",
+"doi": "10.7914/SN/GS",
+"seismograms": 80
+},
+{
+"code": "MB",
+"start": "1982",
+"end": "",
+"name": "Montana Regional Seismic Network",
+"doi": "10.7914/SN/MB",
+"seismograms": 79
+},
+{
+"code": "OK",
+"start": "1978",
+"end": "",
+"name": "Oklahoma Seismic Network",
+"doi": "10.7914/SN/OK",
+"seismograms": 79
+},
+{
+"code": "OH",
+"start": "1999",
+"end": "",
+"name": "Ohio Seismic Network",
+"doi": "10.7914/SN/OH",
+"seismograms": 79
+},
+{
+"code": "CB",
+"start": "2000",
+"end": "",
+"name": "China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA",
+"doi": "10.7914/SN/CB",
+"seismograms": 79
+},
+{
+"code": "HL",
+"start": "1975",
+"end": "",
+"name": "Hellenic Unified Seismological Network",
+"doi": "10.7914/SN/HL",
+"seismograms": 77
+},
+{
+"code": "1G",
+"start": "2012",
+"end": "2017",
+"name": "ScanArray core",
+"doi": "10.14470/6T569239",
+"seismograms": 77
+},
+{
+"code": "7E",
+"start": "2006",
+"end": "2008",
+"name": "PASSEQ",
+"doi": "10.14470/2R383989",
+"seismograms": 75
+},
+{
+"code": "WG",
+"start": "2022",
+"end": "2033",
+"name": "WA Array",
+"doi": "10.7914/xagc-se62",
+"seismograms": 74
+},
+{
+"code": "PO",
+"start": "2000",
+"end": "",
+"name": "Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity",
+"doi": "10.7914/h981-v432",
+"seismograms": 73
+},
+{
+"code": "PL",
+"start": "1990",
+"end": "",
+"name": "Polish Seismological Network",
+"doi": "10.7914/90rh-0q80",
+"seismograms": 71
+},
+{
+"code": "YD",
+"start": "2009",
+"end": "2011",
+"name": "South Carpathian Project",
+"doi": "",
+"seismograms": 68
+},
+{
+"code": "FN",
+"start": "2005",
+"end": "",
+"name": "Northern Finland Seismological Network",
+"doi": "10.14470/SA879454",
+"seismograms": 66
+},
+{
+"code": "GU",
+"start": "1967",
+"end": "",
+"name": "Regional Seismic Network of North Western Italy",
+"doi": "10.7914/SN/GU",
+"seismograms": 65
+},
+{
+"code": "AG",
+"start": "2009",
+"end": "",
+"name": "Arkansas Seismic Network",
+"doi": "10.7914/2eyr-kd92",
+"seismograms": 64
+},
+{
+"code": "IE",
+"start": "1972",
+"end": "2599",
+"name": "INL Seismic Monitoring Program",
+"doi": "10.7914/SN/IE",
+"seismograms": 63
+},
+{
+"code": "TH",
+"start": "2009",
+"end": "",
+"name": "Thüringer Seismologisches Netz",
+"doi": "10.7914/SN/TH",
+"seismograms": 62
+},
+{
+"code": "SC",
+"start": "1999",
+"end": "",
+"name": "New Mexico Tech Seismic Network",
+"doi": "10.7914/0abk-1345",
+"seismograms": 61
+},
+{
+"code": "C0",
+"start": "2016",
+"end": "",
+"name": "Colorado Geological Survey Seismic Network",
+"doi": "10.7914/SN/C0",
+"seismograms": 60
+},
+{
+"code": "IB",
+"start": "2007",
+"end": "2599",
+"name": "IberArray",
+"doi": "10.7914/SN/IB",
+"seismograms": 53
+},
+{
+"code": "KZ",
+"start": "1994",
+"end": "",
+"name": "Kazakhstan Network",
+"doi": "10.7914/SN/KZ",
+"seismograms": 52
+},
+{
+"code": "RU",
+"start": "1989",
+"end": "",
+"name": "Seismic network of the European part of the Russian Federation",
+"doi": "10.7914/040r-yt67",
+"seismograms": 48
+},
+{
+"code": "GT",
+"start": "1993",
+"end": "",
+"name": "Global Telemetered Seismograph Network (USAF/USGS)",
+"doi": "10.7914/SN/GT",
+"seismograms": 47
+},
+{
+"code": "NL",
+"start": "1993",
+"end": "",
+"name": "Netherlands Seismic and Acoustic Network",
+"doi": "10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5",
+"seismograms": 47
+},
+{
+"code": "UP",
+"start": "1904",
+"end": "",
+"name": "Swedish National Seismic Network",
+"doi": "10.18159/SNSN",
+"seismograms": 47
+},
+{
+"code": "SB",
+"start": "1989",
+"end": "",
+"name": "UC Santa Barbara Engineering Seismology Network",
+"doi": "10.7914/SN/SB",
+"seismograms": 44
+},
+{
+"code": "EE",
+"start": "1998",
+"end": "",
+"name": "Estonian National Seismic Network (EESN)",
+"doi": "10.14470/RR425351",
+"seismograms": 42
+},
+{
+"code": "SI",
+"start": "2006",
+"end": "",
+"name": "Province Südtirol",
+"doi": "",
+"seismograms": 42
+},
+{
+"code": "GM",
+"start": "2016",
+"end": "2599",
+"name": "U.S. Geological Survey Networks",
+"doi": "10.7914/SN/GM",
+"seismograms": 41
+},
+{
+"code": "Y8",
+"start": "2022",
+"end": "2026",
+"name": "AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine",
+"doi": "10.7914/b1sc-0n71",
+"seismograms": 40
+},
+{
+"code": "YG",
+"start": "2005",
+"end": "2007",
+"name": "Carpathian Basins Project Regional Array",
+"doi": "",
+"seismograms": 39
+},
+{
+"code": "X7",
+"start": "2010",
+"end": "2014",
+"name": "PYRenean Observational Portable Experiment",
+"doi": "10.15778/RESIF.X72010",
+"seismograms": 38
+},
+{
+"code": "GO",
+"start": "1988",
+"end": "",
+"name": "National Seismic Network of Georgia",
+"doi": "10.7914/1yx9-8844",
+"seismograms": 37
+},
+{
+"code": "4N",
+"start": "2017",
+"end": "2022",
+"name": "China-Western Australia Seismic array",
+"doi": "10.7914/SN/4N_2017",
+"seismograms": 37
+},
+{
+"code": "NY",
+"start": "2013",
+"end": "",
+"name": "Yukon-Northwest Seismic Network",
+"doi": "10.7914/SN/NY",
+"seismograms": 36
+},
+{
+"code": "BW",
+"start": "2001",
+"end": "",
+"name": "BayernNetz",
+"doi": "10.7914/SN/BW",
+"seismograms": 36
+},
+{
+"code": "OO",
+"start": "2013",
+"end": "",
+"name": "Ocean Observatories Initiative",
+"doi": "10.7914/SN/OO",
+"seismograms": 34
+},
+{
+"code": "CZ",
+"start": "1973",
+"end": "",
+"name": "Czech Regional Seismic Network",
+"doi": "10.7914/SN/CZ",
+"seismograms": 33
+},
+{
+"code": "KN",
+"start": "1991",
+"end": "",
+"name": "Kyrgyz Seismic Telemetry Network",
+"doi": "10.7914/SN/KN",
+"seismograms": 31
+},
+{
+"code": "KR",
+"start": "2007",
+"end": "",
+"name": "Kyrgyz Digital Network",
+"doi": "10.7914/SN/KR",
+"seismograms": 31
+},
+{
+"code": "5T",
+"start": "2010",
+"end": "2022",
+"name": "Ireland Array",
+"doi": "10.14470/0G7565901444",
+"seismograms": 31
+},
+{
+"code": "2D",
+"start": "2013",
+"end": "2016",
+"name": "Neonor2",
+"doi": "10.7914/ctax-ca85",
+"seismograms": 31
+},
+{
+"code": "TO",
+"start": "2004",
+"end": "",
+"name": "Tectonic Observatory - MASE, VEOX , PeruSE, CCSE",
+"doi": "10.7909/C3RN35SP",
+"seismograms": 30
+},
+{
+"code": "XY",
+"start": "2007",
+"end": "2009",
+"name": "Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain",
+"doi": "10.15778/RESIF.XY2007",
+"seismograms": 30
+},
+{
+"code": "TU",
+"start": "1990",
+"end": "",
+"name": "Turkish National Seismic Network",
+"doi": "10.7914/SN/TU",
+"seismograms": 30
+},
+{
+"code": "HP",
+"start": "2000",
+"end": "",
+"name": "Hellenic Unified Seismological Network",
+"doi": "10.7914/SN/HP",
+"seismograms": 29
+},
+{
+"code": "PS",
+"start": "1989",
+"end": "",
+"name": "Pacific21",
+"doi": "",
+"seismograms": 28
+},
+{
+"code": "SX",
+"start": "2001",
+"end": "",
+"name": "SXNET Saxon Seismic Network",
+"doi": "10.7914/SN/SX",
+"seismograms": 28
+},
+{
+"code": "PM",
+"start": "2006",
+"end": "",
+"name": "Portuguese National Seismic Network",
+"doi": "10.7914/SN/PM",
+"seismograms": 28
+},
+{
+"code": "AB",
+"start": "2003",
+"end": "",
+"name": "National Seismic Network of Azerbaijan",
+"doi": "",
+"seismograms": 28
+},
+{
+"code": "RE",
+"start": "1985",
+"end": "",
+"name": "US Bureau of Reclamation Seismic Networks",
+"doi": "",
+"seismograms": 27
+},
+{
+"code": "6K",
+"start": "2020",
+"end": "2022",
+"name": "AusArray SA",
+"doi": "10.7914/SN/6K_2020",
+"seismograms": 27
+},
+{
+"code": "XG",
+"start": "1999",
+"end": "2001",
+"name": "Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone",
+"doi": "10.7914/SN/XG_1999",
+"seismograms": 26
+},
+{
+"code": "Z6",
+"start": "2004",
+"end": "2004",
+"name": "Meramex",
+"doi": "",
+"seismograms": 26
+},
+{
+"code": "ZR",
+"start": "2013",
+"end": "2014",
+"name": "SCANLIPS3D",
+"doi": "10.7914/SN/ZR_2013",
+"seismograms": 26
+},
+{
+"code": "WW",
+"start": "2022",
+"end": "",
+"name": "Idaho Seismic Network",
+"doi": "10.7914/SN/WW",
+"seismograms": 24
+},
+{
+"code": "RD",
+"start": "1962",
+"end": "",
+"name": "CEA/DASE Seismic Network",
+"doi": "10.15778/RESIF.RD",
+"seismograms": 24
+},
+{
+"code": "AR",
+"start": "2000",
+"end": "",
+"name": "Northern Arizona Network",
+"doi": "",
+"seismograms": 23
+},
+{
+"code": "IS",
+"start": "1982",
+"end": "",
+"name": "Israel Seismic Network",
+"doi": "",
+"seismograms": 23
+},
+{
+"code": "ZJ",
+"start": "2012",
+"end": "2015",
+"name": "Transantarctic Mountains Northern Network",
+"doi": "10.7914/SN/ZJ_2012",
+"seismograms": 23
+},
+{
+"code": "CQ",
+"start": "2013",
+"end": "",
+"name": "Cyprus Broadband Seismological Network",
+"doi": "10.7914/SN/CQ",
+"seismograms": 23
+},
+{
+"code": "HW",
+"start": "1980",
+"end": "",
+"name": "Hanford Washington Seismic Network",
+"doi": "",
+"seismograms": 21
+},
+{
+"code": "UM",
+"start": "2017",
+"end": "",
+"name": "University of Montana Seismic Network",
+"doi": "10.7914/SN/UM",
+"seismograms": 21
+},
+{
+"code": "SK",
+"start": "2002",
+"end": "",
+"name": "Slovak National Seismic Network",
+"doi": "10.14470/FX099882",
+"seismograms": 21
+},
+{
+"code": "A2",
+"start": "2022",
+"end": "",
+"name": "Armenian Seismological Network",
+"doi": "10.7914/SN/A2",
+"seismograms": 21
+},
+{
+"code": "XS",
+"start": "2006",
+"end": "2009",
+"name": "Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea",
+"doi": "10.7914/SN/XS_2006",
+"seismograms": 20
+},
+{
+"code": "YL",
+"start": "2005",
+"end": "2008",
+"name": "Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey",
+"doi": "10.7914/SN/YL_2005",
+"seismograms": 20
+},
+{
+"code": "BE",
+"start": "1985",
+"end": "",
+"name": "Belgian Seismic Network",
+"doi": "10.7914/SN/BE",
+"seismograms": 19
+},
+{
+"code": "Y2",
+"start": "2007",
+"end": "2011",
+"name": "Collaborative Research: Imaging the Upper Mantle Beneath the Western Tibetan Plateau",
+"doi": "10.7914/SN/Y2_2007",
+"seismograms": 19
+},
+{
+"code": "EI",
+"start": "1993",
+"end": "",
+"name": "Irish National Seismic Network",
+"doi": "10.7914/SN/EI",
+"seismograms": 19
+},
+{
+"code": "SN",
+"start": "1992",
+"end": "2599",
+"name": "Southern Great Basin Network",
+"doi": "10.7914/SN/SN",
+"seismograms": 18
+},
+{
+"code": "C1",
+"start": "2012",
+"end": "",
+"name": "Red Sismologica Nacional",
+"doi": "10.7914/SN/C1",
+"seismograms": 18
+},
+{
+"code": "WM",
+"start": "2009",
+"end": "",
+"name": "Western Mediterranean Seismic Network",
+"doi": "10.14470/JZ581150",
+"seismograms": 17
+},
+{
+"code": "MD",
+"start": "2007",
+"end": "",
+"name": "Moldova Digital Seismic Network",
+"doi": "10.7914/SN/MD",
+"seismograms": 17
+},
+{
+"code": "5C",
+"start": "2012",
+"end": "2014",
+"name": "TIPTIMON TAJIKISTAN",
+"doi": "10.14470/0P7567352807",
+"seismograms": 17
+},
+{
+"code": "ET",
+"start": "1982",
+"end": "",
+"name": "CERI Southern Appalachian Seismic Network",
+"doi": "10.7914/878r-3059",
+"seismograms": 16
+},
+{
+"code": "NV",
+"start": "2009",
+"end": "",
+"name": "NEPTUNE",
+"doi": "10.7914/SN/NV",
+"seismograms": 16
+},
+{
+"code": "6E",
+"start": "2007",
+"end": "2011",
+"name": "Nisyros network",
+"doi": "",
+"seismograms": 16
+},
+{
+"code": "XR",
+"start": "2018",
+"end": "2022",
+"name": "Tripartite-BIMA (Bangladesh-India-Myanmar Array)",
+"doi": "10.7914/SN/XR_2018",
+"seismograms": 16
+},
+{
+"code": "6C",
+"start": "2018",
+"end": "2022",
+"name": "Myanmar subduction to collision imaging array",
+"doi": "10.14470/1P7564636194",
+"seismograms": 16
+},
+{
+"code": "BX",
+"start": "2001",
+"end": "",
+"name": "Botswana Seismological Network",
+"doi": "10.7914/SN/BX",
+"seismograms": 16
+},
+{
+"code": "ZH",
+"start": "2003",
+"end": "2003",
+"name": "NW Zagros Transet",
+"doi": "10.15778/RESIF.ZH2003",
+"seismograms": 15
+},
+{
+"code": "ZV",
+"start": "2001",
+"end": "2005",
+"name": "BOHEMA",
+"doi": "",
+"seismograms": 15
+},
+{
+"code": "5G",
+"start": "2004",
+"end": "2010",
+"name": "Dongbei Broadband Network",
+"doi": "10.7914/SN/5G_2004",
+"seismograms": 15
+},
+{
+"code": "XP",
+"start": "2005",
+"end": "2007",
+"name": "Discrete vs. Continuous Continental Deformation and the Role of the Lower Crust in the Tien Shan",
+"doi": "10.7914/SN/XP_2005",
+"seismograms": 15
+},
+{
+"code": "BS",
+"start": "1980",
+"end": "",
+"name": "National Seismic Network of Bulgaria",
+"doi": "10.7914/SN/BS",
+"seismograms": 15
+},
+{
+"code": "AW",
+"start": "2006",
+"end": "",
+"name": "AWI Network Antarctica",
+"doi": "10.14470/NJ617293",
+"seismograms": 15
+},
+{
+"code": "KG",
+"start": "1997",
+"end": "",
+"name": "Korean Seismic Network - KIGAM",
+"doi": "",
+"seismograms": 15
+},
+{
+"code": "OX",
+"start": "2016",
+"end": "",
+"name": "North-East Italy Seismic Network",
+"doi": "10.7914/SN/OX",
+"seismograms": 15
+},
+{
+"code": "CA",
+"start": "1984",
+"end": "",
+"name": "Catalan Seismic Network",
+"doi": "10.7914/SN/CA",
+"seismograms": 15
+},
+{
+"code": "EO",
+"start": "2018",
+"end": "2599",
+"name": "EON-ROSE",
+"doi": "10.7914/SN/EO",
+"seismograms": 14
+},
+{
+"code": "I0",
+"start": "2014",
+"end": "2599",
+"name": "The Scientific Induced Seismicity Monitoring Network",
+"doi": "10.7914/eeh3-2y80",
+"seismograms": 14
+},
+{
+"code": "XK",
+"start": "2001",
+"end": "2003",
+"name": "Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland",
+"doi": "10.7914/SN/XK_2001",
+"seismograms": 14
+},
+{
+"code": "ZX",
+"start": "2003",
+"end": "2004",
+"name": "NCISP3",
+"doi": "10.7914/SN/ZX_2003",
+"seismograms": 14
+},
+{
+"code": "ND",
+"start": "2010",
+"end": "",
+"name": "New CaleDonia Broadband Seismic Network",
+"doi": "10.15778/RESIF.ND",
+"seismograms": 14
+},
+{
+"code": "CR",
+"start": "2001",
+"end": "",
+"name": "Croatian Seismograph Network",
+"doi": "10.7914/SN/CR",
+"seismograms": 14
+},
+{
+"code": "1D",
+"start": "2016",
+"end": "2018",
+"name": "UKANET: UK Antarctic Network",
+"doi": "10.7914/SN/1D_2016",
+"seismograms": 14
+},
+{
+"code": "ZS",
+"start": "2017",
+"end": "2020",
+"name": "The SWATH",
+"doi": "10.14470/MF7562601148",
+"seismograms": 14
+},
+{
+"code": "5G",
+"start": "2018",
+"end": "2022",
+"name": "Lake Eyre Basin",
+"doi": "10.7914/SN/5G_2018",
+"seismograms": 14
+},
+{
+"code": "LE",
+"start": "2009",
+"end": "",
+"name": "Erdbebendienst Südwest",
+"doi": "10.7914/SN/LE",
+"seismograms": 14
+},
+{
+"code": "CO",
+"start": "1987",
+"end": "",
+"name": "South Carolina Seismic Network",
+"doi": "10.7914/SN/CO",
+"seismograms": 13
+},
+{
+"code": "NX",
+"start": "2013",
+"end": "",
+"name": "Nanometrics Research Network",
+"doi": "10.7914/SN/NX",
+"seismograms": 13
+},
+{
+"code": "NI",
+"start": "2002",
+"end": "",
+"name": "North-East Italy Broadband Network",
+"doi": "10.7914/SN/NI",
+"seismograms": 13
+},
+{
+"code": "HK",
+"start": "2009",
+"end": "",
+"name": "Hong Kong Seismograph Network",
+"doi": "",
+"seismograms": 13
+},
+{
+"code": "XH",
+"start": "2014",
+"end": "2017",
+"name": "Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf",
+"doi": "10.7914/SN/XH_2014",
+"seismograms": 13
+},
+{
+"code": "PB",
+"start": "2004",
+"end": "",
+"name": "Plate Boundary Observatory Borehole Seismic Network",
+"doi": "",
+"seismograms": 11
+},
+{
+"code": "ZU",
+"start": "2006",
+"end": "2007",
+"name": "PASSEQ",
+"doi": "",
+"seismograms": 11
+},
+{
+"code": "CL",
+"start": "2000",
+"end": "",
+"name": "Corinth Riff Laboratory",
+"doi": "10.15778/RESIF.CL",
+"seismograms": 11
+},
+{
+"code": "HA",
+"start": "2008",
+"end": "",
+"name": "Hellenic Unified Seismological Network",
+"doi": "10.7914/SN/HA",
+"seismograms": 11
+},
+{
+"code": "TJ",
+"start": "2009",
+"end": "",
+"name": "Tajikistan National Seismic Network",
+"doi": "10.7914/SN/TJ",
+"seismograms": 11
+},
+{
+"code": "LM",
+"start": "2016",
+"end": "",
+"name": "Michigan Seismic Network",
+"doi": "10.7914/SN/LM",
+"seismograms": 10
+},
+{
+"code": "YY",
+"start": "2000",
+"end": "2001",
+"name": "NCISP1",
+"doi": "10.7914/SN/YY_2000",
+"seismograms": 10
+},
+{
+"code": "XP",
+"start": "2000",
+"end": "2004",
+"name": "A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary",
+"doi": "10.7914/SN/XP_2000",
+"seismograms": 10
+},
+{
+"code": "XG",
+"start": "2002",
+"end": "2008",
+"name": "A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area",
+"doi": "10.7914/SN/XG_2002",
+"seismograms": 10
+},
+{
+"code": "DY",
+"start": "1980",
+"end": "2599",
+"name": "Polar Seismic Italian Network",
+"doi": "10.13127/sd/n2im7z-ttv",
+"seismograms": 10
+},
+{
+"code": "Y1",
+"start": "2007",
+"end": "2009",
+"name": "SCANLIPS2",
+"doi": "",
+"seismograms": 10
+},
+{
+"code": "XB",
+"start": "2009",
+"end": "2013",
+"name": "Program to Investigate Convective Alboran Sea System Overturn",
+"doi": "10.7914/SN/XB_2009",
+"seismograms": 10
+},
+{
+"code": "LU",
+"start": "2013",
+"end": "",
+"name": "Luxembourg National Seismic Network",
+"doi": "10.7914/haet-1d18",
+"seismograms": 10
+},
+{
+"code": "3R",
+"start": "2018",
+"end": "2021",
+"name": "Kongsberg experiment",
+"doi": "10.7914/SN/3R_2018",
+"seismograms": 10
+},
+{
+"code": "YL",
+"start": "2021",
+"end": "2022",
+"name": "MangyStaU ARray (MSUAR) Feasibility Study",
+"doi": "10.7914/SN/YL_2021",
+"seismograms": 10
+},
+{
+"code": "QZ",
+"start": "2003",
+"end": "",
+"name": "Seismic network of the Seismological Experience and Methodology Expedition CS MES RK",
+"doi": "10.7914/SN/QZ",
+"seismograms": 10
+},
+{
+"code": "KY",
+"start": "1982",
+"end": "",
+"name": "Kentucky Seismic and Strong Motion Network",
+"doi": "10.7914/SN/KY",
+"seismograms": 9
+},
+{
+"code": "QN",
+"start": "2025",
+"end": "",
+"name": "Community Environmental Monitoring Program (CEMP) Seismic Network, Nevada, USA",
+"doi": "10.7914/83nm-ra17",
+"seismograms": 9
+},
+{
+"code": "Z8",
+"start": "2006",
+"end": "2008",
+"name": "NCISP5",
+"doi": "10.7914/SN/Z8_2006",
+"seismograms": 9
+},
+{
+"code": "6F",
+"start": "2008",
+"end": "2011",
+"name": "BILBY",
+"doi": "10.7914/SN/6F_2008",
+"seismograms": 9
+},
+{
+"code": "TM",
+"start": "2008",
+"end": "",
+"name": "Thai Seismic Monitoring Network",
+"doi": "10.1186/s40562-023-00278-7",
+"seismograms": 9
+},
+{
+"code": "YH",
+"start": "2012",
+"end": "2013",
+"name": "Dense Array for North Anatolia",
+"doi": "10.7914/SN/YH_2012",
+"seismograms": 9
+},
+{
+"code": "XF",
+"start": "2014",
+"end": "2016",
+"name": "Understanding Precambrian to Present Assembly of Greenland",
+"doi": "10.7914/SN/XF_2014",
+"seismograms": 9
+},
+{
+"code": "2M",
+"start": "2015",
+"end": "2018",
+"name": "MISTERIOS",
+"doi": "10.7914/SN/2M_2015",
+"seismograms": 9
+},
+{
+"code": "Z6",
+"start": "2022",
+"end": "2026",
+"name": "AdriaArray Temporary Network: Albania, Austria, Czech Rep., Germany, Hungary, Kosovo, Montenegro, Slovakia, Poland",
+"doi": "10.7914/2cat-tq59",
+"seismograms": 9
+},
+{
+"code": "PR",
+"start": "1986",
+"end": "",
+"name": "Puerto Rico Seismic Network & Puerto Rico Strong Motion Program",
+"doi": "10.7914/SN/PR",
+"seismograms": 8
+},
+{
+"code": "7B",
+"start": "1993",
+"end": "1996",
+"name": "SKIPPY",
+"doi": "10.7914/SN/7B_1993",
+"seismograms": 8
+},
+{
+"code": "ZQ",
+"start": "2001",
+"end": "2003",
+"name": "NCISP2",
+"doi": "10.7914/SN/ZQ_2001",
+"seismograms": 8
+},
+{
+"code": "ZS",
+"start": "2007",
+"end": "2008",
+"name": "Seismological Network in Northern Tanzania",
+"doi": "10.15778/RESIF.ZS2007",
+"seismograms": 8
+},
+{
+"code": "Z7",
+"start": "2010",
+"end": "2015",
+"name": "Northern Volcanic Zone",
+"doi": "10.7914/SN/Z7_2010",
+"seismograms": 8
+},
+{
+"code": "YY",
+"start": "2013",
+"end": "2016",
+"name": "Exploring extensional tectonics beyond the Ethiopian Rift",
+"doi": "10.7914/SN/YY_2013",
+"seismograms": 8
+},
+{
+"code": "X9",
+"start": "2015",
+"end": "2016",
+"name": "Klyuchevskoy volcanic group experiment",
+"doi": "10.14470/K47560642124",
+"seismograms": 8
+},
+{
+"code": "S1",
+"start": "2011",
+"end": "",
+"name": "Australian Seismometers in Schools",
+"doi": "10.7914/SN/S1",
+"seismograms": 8
+},
+{
+"code": "SS",
+"start": "1970",
+"end": "",
+"name": "SINGLE STATION",
+"doi": "10.7914/SN/SS",
+"seismograms": 7
+},
+{
+"code": "CU",
+"start": "2006",
+"end": "",
+"name": "Caribbean Network",
+"doi": "10.7914/SN/CU",
+"seismograms": 7
+},
+{
+"code": "NW",
+"start": "2014",
+"end": "",
+"name": "Northwestern University Distributed Seismometers",
+"doi": "10.7914/bbsy-k258",
+"seismograms": 7
+},
+{
+"code": "MU",
+"start": "2005",
+"end": "",
+"name": "Miami University Seismic Network",
+"doi": "",
+"seismograms": 7
+},
+{
+"code": "XB",
+"start": "1997",
+"end": "1999",
+"name": "Seismic Experiment in Patagonia and Antarctica, A Broadband study of the tectonics and structure of the Antarctic Peninsula and Scotia Sea Regions",
+"doi": "10.7914/SN/XB_1997",
+"seismograms": 7
+},
+{
+"code": "YB",
+"start": "2000",
+"end": "2001",
+"name": "Central Zagros 2001 transect",
+"doi": "10.15778/RESIF.YB2000",
+"seismograms": 7
+},
+{
+"code": "ZE",
+"start": "2007",
+"end": "2009",
+"name": "AFAR07",
+"doi": "10.7914/SN/ZE_2007",
+"seismograms": 7
+},
+{
+"code": "AI",
+"start": "1992",
+"end": "",
+"name": "Antarctic Seismographic Argentinean Italian Network - ASAIN",
+"doi": "10.7914/SN/AI",
+"seismograms": 7
+},
+{
+"code": "C",
+"start": "1991",
+"end": "",
+"name": "Chilean National Seismic Network",
+"doi": "",
+"seismograms": 7
+},
+{
+"code": "Y6",
+"start": "2016",
+"end": "2017",
+"name": "Rift valley volcanism past present and future",
+"doi": "10.7914/SN/Y6_2016",
+"seismograms": 7
+},
+{
+"code": "1P",
+"start": "2018",
+"end": "2021",
+"name": "Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat",
+"doi": "10.7914/SN/1P_2018",
+"seismograms": 7
+},
+{
+"code": "ZX",
+"start": "2021",
+"end": "2023",
+"name": "Southern Alps Long Skinny Array; Along-fault array for virtual earthquake analysis of the Alpine Fault",
+"doi": "10.7914/SN/ZX_2021",
+"seismograms": 7
+},
+{
+"code": "EP",
+"start": "2009",
+"end": "",
+"name": "UTEP Seismic Network",
+"doi": "",
+"seismograms": 6
+},
+{
+"code": "CD",
+"start": "1986",
+"end": "2001",
+"name": "China Digital Seismograph Network",
+"doi": "10.7914/SN/CD",
+"seismograms": 6
+},
+{
+"code": "ZS",
+"start": "2002",
+"end": "2005",
+"name": "CENMOVE",
+"doi": "",
+"seismograms": 6
+},
+{
+"code": "XZ",
+"start": "2003",
+"end": "2004",
+"name": "DHOFAR Seismic Experiment",
+"doi": "10.7914/SN/XZ_2003",
+"seismograms": 6
+},
+{
+"code": "HU",
+"start": "1992",
+"end": "",
+"name": "Hungarian National Seismological Network",
+"doi": "10.14470/UH028726",
+"seismograms": 6
+},
+{
+"code": "2J",
+"start": "2009",
+"end": "2010",
+"name": "South Coast",
+"doi": "10.7914/64n9-ft63",
+"seismograms": 6
+},
+{
+"code": "4F",
+"start": "2007",
+"end": "2011",
+"name": "Askja 2007",
+"doi": "10.7914/SN/4F_2007",
+"seismograms": 6
+},
+{
+"code": "CX",
+"start": "2006",
+"end": "",
+"name": "Plate Boundary Observatory Network Northern Chile",
+"doi": "10.14470/PK615318",
+"seismograms": 6
+},
+{
+"code": "KC",
+"start": "2008",
+"end": "",
+"name": "Central Asian Seismic Network of CAIAG",
+"doi": "10.7914/SN/KC",
+"seismograms": 6
+},
+{
+"code": "LX",
+"start": "2003",
+"end": "",
+"name": "University of Lisbon Seismic Network",
+"doi": "10.7914/SN/LX",
+"seismograms": 6
+},
+{
+"code": "YP",
+"start": "2012",
+"end": "2013",
+"name": "CIFALPS",
+"doi": "10.15778/RESIF.YP2012",
+"seismograms": 6
+},
+{
+"code": "3G",
+"start": "2018",
+"end": "2019",
+"name": "Marla Line",
+"doi": "10.7914/SN/3G_2018",
+"seismograms": 6
+},
+{
+"code": "4O",
+"start": "2018",
+"end": "2020",
+"name": "Longmen P",
+"doi": "10.14470/9B7563261622",
+"seismograms": 6
+},
+{
+"code": "KV",
+"start": "2012",
+"end": "2022",
+"name": "Kivu Seismological Network",
+"doi": "10.14470/XI058335",
+"seismograms": 6
+},
+{
+"code": "6R",
+"start": "2019",
+"end": "2021",
+"name": "Turkana Rift Arrays to Investigate Lithospheric Strains - UK component",
+"doi": "10.7914/SN/6R_2019",
+"seismograms": 6
+},
+{
+"code": "MP",
+"start": "2014",
+"end": "",
+"name": "Iraqi Seismic Observatory",
+"doi": "10.7914/SN/MP",
+"seismograms": 6
+},
+{
+"code": "7U",
+"start": "2019",
+"end": "2021",
+"name": "Thwaites Margins Seismic Broadband",
+"doi": "10.7914/tjps-zt28",
+"seismograms": 6
+},
+{
+"code": "Y5",
+"start": "2022",
+"end": "2026",
+"name": "Swiss Contribution to AdriaArray Temporary Network",
+"doi": "10.12686/SED/NETWORKS/Y5",
+"seismograms": 6
+},
+{
+"code": "ZP",
+"start": "2021",
+"end": "2023",
+"name": "Physically Understanding Localized Slip Episodisity",
+"doi": "10.7914/SN/ZP_2021",
+"seismograms": 6
+},
+{
+"code": "CT",
+"start": "1995",
+"end": "1995",
+"name": "California Transect Network",
+"doi": "",
+"seismograms": 5
+},
+{
+"code": "PN",
+"start": "1998",
+"end": "",
+"name": "PEPP-Indiana",
+"doi": "",
+"seismograms": 5
+},
+{
+"code": "KP",
+"start": "2013",
+"end": "",
+"name": "Korea Polar Observation Network",
+"doi": "10.7914/SN/KP",
+"seismograms": 5
+},
+{
+"code": "RC",
+"start": "2001",
+"end": "2050",
+"name": "BYU-Idaho Network",
+"doi": "10.7914/SN/RC",
+"seismograms": 5
+},
+{
+"code": "7F",
+"start": "1999",
+"end": "1999",
+"name": "QUOLL",
+"doi": "10.7914/SN/7F_1999",
+"seismograms": 5
+},
+{
+"code": "MS",
+"start": "1996",
+"end": "",
+"name": "Singapore Seismological Network",
+"doi": "",
+"seismograms": 5
+},
+{
+"code": "YM",
+"start": "2006",
+"end": "2009",
+"name": "Taiwan Supplement #2 to TAIGER project",
+"doi": "10.7914/SN/YM_2006",
+"seismograms": 5
+},
+{
+"code": "XK",
+"start": "2007",
+"end": "2009",
+"name": "POLENET/LAPNET",
+"doi": "10.15778/RESIF.XK2007",
+"seismograms": 5
+},
+{
+"code": "RM",
+"start": "2008",
+"end": "",
+"name": "Regional Integrated Multi-Hazard Early Warning System",
+"doi": "10.7914/SN/RM",
+"seismograms": 5
+},
+{
+"code": "ZW",
+"start": "2010",
+"end": "2012",
+"name": "JULS",
+"doi": "10.14470/MJ7565224230",
+"seismograms": 5
+},
+{
+"code": "4V",
+"start": "2011",
+"end": "2020",
+"name": "Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs)",
+"doi": "10.14470/9I744537",
+"seismograms": 5
+},
+{
+"code": "ZV",
+"start": "2016",
+"end": "2016",
+"name": "Seismic Noise Survey of Western Kazakhstan",
+"doi": "10.7914/SN/ZV_2016",
+"seismograms": 5
+},
+{
+"code": "XT",
+"start": "2018",
+"end": "2020",
+"name": "Cifalps (China-Italy-France Alps seismic transect) - 2",
+"doi": "10.15778/RESIF.XT2018",
+"seismograms": 5
+},
+{
+"code": "MG",
+"start": "2003",
+"end": "",
+"name": "Permanent Seismic Network of Queretaro State, Mexico",
+"doi": "10.7914/SN/MG",
+"seismograms": 4
+},
+{
+"code": "XC",
+"start": "1995",
+"end": "1996",
+"name": "Cooperative Project on South Island New Zealand",
+"doi": "10.7914/SN/XC_1995",
+"seismograms": 4
+},
+{
+"code": "XA",
+"start": "1997",
+"end": "1999",
+"name": "Anatomy of an Archean Craton, South Africa, A Multidisciplinary Experiment across the Kaapvaal Craton",
+"doi": "10.7914/SN/XA_1997",
+"seismograms": 4
+},
+{
+"code": "ZZ",
+"start": "2002",
+"end": "2005",
+"name": "CYCLADES",
+"doi": "10.14470/MM7557265463",
+"seismograms": 4
+},
+{
+"code": "ER",
+"start": "1981",
+"end": "",
+"name": "Mount Erebus Volcano Observatory Seismic Network",
+"doi": "10.7914/bm06-aw19",
+"seismograms": 4
+},
+{
+"code": "5F",
+"start": "2010",
+"end": "2011",
+"name": "CASE-IPY",
+"doi": "",
+"seismograms": 4
+},
+{
+"code": "CK",
+"start": "2009",
+"end": "",
+"name": "CAREMON Central Asian Cross-border network",
+"doi": "",
+"seismograms": 4
+},
+{
+"code": "5M",
+"start": "2018",
+"end": "2020",
+"name": "BRAVOSEIS Onshore Seismic Array",
+"doi": "10.14470/0Z7563857972",
+"seismograms": 4
+},
+{
+"code": "MM",
+"start": "2016",
+"end": "",
+"name": "Myanmar National Seismic Network",
+"doi": "10.7914/SN/MM",
+"seismograms": 4
+},
+{
+"code": "VI",
+"start": "1992",
+"end": "",
+"name": "Icelandic National Digital Seismograph Network",
+"doi": "10.7914/zkjm-tj71",
+"seismograms": 4
+},
+{
+"code": "XI",
+"start": "1995",
+"end": "1997",
+"name": "Broadband Seismic Characterization of the Arabian Shield",
+"doi": "10.7914/SN/XI_1995",
+"seismograms": 3
+},
+{
+"code": "ZR",
+"start": "2000",
+"end": "2004",
+"name": "DESERT",
+"doi": "",
+"seismograms": 3
+},
+{
+"code": "YJ",
+"start": "2001",
+"end": "2003",
+"name": "Ethiopia-Afar Geoscientific Lithospheric Experiment",
+"doi": "",
+"seismograms": 3
+},
+{
+"code": "XH",
+"start": "2002",
+"end": "2003",
+"name": "Integrated Seismological Studies of Crust and Upper Mantle Structure in Western Anatolia",
+"doi": "10.7914/SN/XH_2002",
+"seismograms": 3
+},
+{
+"code": "HF",
+"start": "1969",
+"end": "",
+"name": "Swedish Seismic Array Network",
+"doi": "10.7914/m2ac-eq81",
+"seismograms": 3
+},
+{
+"code": "7K",
+"start": "2007",
+"end": "2008",
+"name": "SOC - Southern Craton",
+"doi": "10.7914/SN/7K_2007",
+"seismograms": 3
+},
+{
+"code": "XW",
+"start": "2007",
+"end": "2008",
+"name": "Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain",
+"doi": "10.15778/RESIF.XW2007",
+"seismograms": 3
+},
+{
+"code": "YY",
+"start": "2009",
+"end": "2011",
+"name": "KRAFLA-09",
+"doi": "",
+"seismograms": 3
+},
+{
+"code": "1M",
+"start": "2003",
+"end": "2015",
+"name": "Irish Seismological Lithospheric Experi­ment /  Irish Seismological Upper Mantle Experiment",
+"doi": "10.14470/6Z7558576550",
+"seismograms": 3
+},
+{
+"code": "1G",
+"start": "2010",
+"end": "2011",
+"name": "Seismic Imaging of the Ordos Plateau",
+"doi": "10.7914/SN/1G_2010",
+"seismograms": 3
+},
+{
+"code": "1P",
+"start": "2011",
+"end": "2013",
+"name": "Bass Strait",
+"doi": "10.7914/SN/1P_2011",
+"seismograms": 3
+},
+{
+"code": "RN",
+"start": "2007",
+"end": "",
+"name": "RuhrNet - Seismic Network of the Ruhr-University Bochum",
+"doi": "10.7914/SN/RN",
+"seismograms": 3
+},
+{
+"code": "6G",
+"start": "2013",
+"end": "2016",
+"name": "MARsite Project",
+"doi": "10.7914/SN/6G_2013",
+"seismograms": 3
+},
+{
+"code": "1U",
+"start": "2013",
+"end": "2015",
+"name": "Mt. Paektu Seismic Network",
+"doi": "10.7914/SN/1U_2013",
+"seismograms": 3
+},
+{
+"code": "YR",
+"start": "2013",
+"end": "2015",
+"name": "DOMERAPI",
+"doi": "10.15778/RESIF.YR2013",
+"seismograms": 3
+},
+{
+"code": "5H",
+"start": "2013",
+"end": "2016",
+"name": "Crust of the Oman Ophiolite and its Lithosphere",
+"doi": "10.7914/SN/5H_2013",
+"seismograms": 3
+},
+{
+"code": "ME",
+"start": "1982",
+"end": "",
+"name": "Montenegrin Seismic Network",
+"doi": "10.7914/SN/ME",
+"seismograms": 3
+},
+{
+"code": "Y1",
+"start": "2018",
+"end": "2021",
+"name": "Crust and mantle structure and the expression of extension in the Turkana Depression of Kenya and Ethiopia",
+"doi": "10.7914/SN/Y1_2018",
+"seismograms": 3
+},
+{
+"code": "KQ",
+"start": "2017",
+"end": "",
+"name": "Kiel University Earthquake Monitoring",
+"doi": "10.7914/SN/KQ",
+"seismograms": 3
+},
+{
+"code": "1Y",
+"start": "2022",
+"end": "2026",
+"name": "AdriaArray Temporary Network: Greece, North Macedonia",
+"doi": "10.7914/y0t2-3b67",
+"seismograms": 3
+},
+{
+"code": "8E",
+"start": "2022",
+"end": "2028",
+"name": "Erebus low-noise broadband network",
+"doi": "10.7914/SN/8E_2022",
+"seismograms": 3
+},
+{
+"code": "8J",
+"start": "2023",
+"end": "2025",
+"name": "Halden local seismic network",
+"doi": "10.7914/mefk-9j78",
+"seismograms": 3
+},
+{
+"code": "JW",
+"start": "2024",
+"end": "",
+"name": "Lake Valley",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "CW",
+"start": "1998",
+"end": "",
+"name": "Servicio Sismologico Nacional de Cuba",
+"doi": "10.7914/SN/CW",
+"seismograms": 2
+},
+{
+"code": "ZA",
+"start": "1996",
+"end": "2000",
+"name": "TOR-TE",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "ZB",
+"start": "1998",
+"end": "1999",
+"name": "Svekalapko",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "YR",
+"start": "1999",
+"end": "2002",
+"name": "Horn of Africa (Ethiopa, Yemen) broad-band experiment",
+"doi": "10.15778/RESIF.YR1999",
+"seismograms": 2
+},
+{
+"code": "YV",
+"start": "2000",
+"end": "2003",
+"name": "North East Atlantic Tomography",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "BA",
+"start": "2005",
+"end": "",
+"name": "UniBAS",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "ZB",
+"start": "2007",
+"end": "2009",
+"name": "Sumatra Segmentation and Aftershocks Deployment",
+"doi": "10.7914/h3xt-a129",
+"seismograms": 2
+},
+{
+"code": "Y3",
+"start": "2009",
+"end": "2010",
+"name": "Collaborative Research: Constraining Mantle Rheology, Mantle Flow, and Crust/Mantle coupling Beneath New Zealand",
+"doi": "10.7914/SN/Y3_2009",
+"seismograms": 2
+},
+{
+"code": "ZX",
+"start": "2008",
+"end": "2010",
+"name": "Boulby Cliffs",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "Y7",
+"start": "2011",
+"end": "2012",
+"name": "Deep OCean Test ARray experiment",
+"doi": "",
+"seismograms": 2
+},
+{
+"code": "ZX",
+"start": "2011",
+"end": "2014",
+"name": "Gisborne-Mahia Seismic Tremor Array",
+"doi": "10.7914/SN/ZX_2011",
+"seismograms": 2
+},
+{
+"code": "8H",
+"start": "2015",
+"end": "2017",
+"name": "East Pamir",
+"doi": "10.14470/3U7560589977",
+"seismograms": 2
+},
+{
+"code": "9H",
+"start": "2016",
+"end": "2017",
+"name": "Sarez Pamir aftershock seismic network",
+"doi": "10.14470/4U7561589984",
+"seismograms": 2
+},
+{
+"code": "BQ",
+"start": "2016",
+"end": "",
+"name": "Bensberg Earthquake Network",
+"doi": "10.7914/SN/BQ",
+"seismograms": 2
+},
+{
+"code": "HC",
+"start": "2006",
+"end": "",
+"name": "Seismological Network of Crete",
+"doi": "10.7914/SN/HC",
+"seismograms": 2
+},
+{
+"code": "1Q",
+"start": "2019",
+"end": "2021",
+"name": "Northern Lake Abaya Broadband Network",
+"doi": "10.7914/SN/1Q_2019",
+"seismograms": 2
+},
+{
+"code": "Y7",
+"start": "2020",
+"end": "2021",
+"name": "DARE: Dense ARray for seismic site effect Estimation",
+"doi": "10.14470/L27575187372",
+"seismograms": 2
+},
+{
+"code": "1N",
+"start": "2015",
+"end": "2027",
+"name": "French Landslide Observatory – OMIV (Temporary data)",
+"doi": "10.15778/RESIF.1N2015",
+"seismograms": 2
+},
+{
+"code": "DU",
+"start": "1995",
+"end": "",
+"name": "Seismological Association of Australia",
+"doi": "10.7914/SN/DU",
+"seismograms": 2
+},
+{
+"code": "GI",
+"start": "1976",
+"end": "",
+"name": "Red Sismologica Nacional",
+"doi": "10.7914/SN/GI",
+"seismograms": 1
+},
+{
+"code": "UI",
+"start": "2004",
+"end": "2599",
+"name": "North Idaho Seismic Network",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "WU",
+"start": "1991",
+"end": "",
+"name": "The Southern Ontario Seismic Network",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "DW",
+"start": "1980",
+"end": "1994",
+"name": "Digital World-Wide Standardized Seismograph Network",
+"doi": "10.7914/SN/DW",
+"seismograms": 1
+},
+{
+"code": "XU",
+"start": "1996",
+"end": "1997",
+"name": "Broadband Crust/Upper Mantle Studies Around New Zealand",
+"doi": "10.7914/SN/XU_1996",
+"seismograms": 1
+},
+{
+"code": "XJ",
+"start": "1998",
+"end": "1999",
+"name": "Side Edge of Kamchatka Subduction",
+"doi": "10.7914/SN/XJ_1998",
+"seismograms": 1
+},
+{
+"code": "XI",
+"start": "2000",
+"end": "2002",
+"name": "Seismic Investigation of Deep Structure Beneath the Ethiopian Plateau and Afar Depression",
+"doi": "10.7914/SN/XI_2000",
+"seismograms": 1
+},
+{
+"code": "YF",
+"start": "1999",
+"end": "2002",
+"name": "Midsea - Mantle Investigation of the Deep Suture between Eurasia and Africa",
+"doi": "10.7914/SN/YF_1999",
+"seismograms": 1
+},
+{
+"code": "YQ",
+"start": "2003",
+"end": "2003",
+"name": "Katla 2003",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "YR",
+"start": "2003",
+"end": "2003",
+"name": "Petrophysical and Seismic Properties of Faroes Basalts",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "ZO",
+"start": "2002",
+"end": "2004",
+"name": "Transalp II",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "ZC",
+"start": "2001",
+"end": "2004",
+"name": "TEDESE",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "XN",
+"start": "2006",
+"end": "2006",
+"name": "TaskForce_Java",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "YZ",
+"start": "2005",
+"end": "2007",
+"name": "Boina Broadband Network",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "YY",
+"start": "2005",
+"end": "2007",
+"name": "Norway 05",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "ZQ",
+"start": "2006",
+"end": "2010",
+"name": "Africa Array- S.Africa mine network",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "X1",
+"start": "2007",
+"end": "2008",
+"name": "Aysen Chile Aftershock Deployment",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "YC",
+"start": "2006",
+"end": "2010",
+"name": "Partnership in Research and Education in Volcanology",
+"doi": "10.7914/SN/YC_2006",
+"seismograms": 1
+},
+{
+"code": "ZW",
+"start": "2007",
+"end": "2009",
+"name": "Erebus Tomography and Source Studies",
+"doi": "10.7914/SN/ZW_2007",
+"seismograms": 1
+},
+{
+"code": "YI",
+"start": "2008",
+"end": "2009",
+"name": "SIMBAAD-Etransect (Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain)",
+"doi": "10.15778/RESIF.YI2008",
+"seismograms": 1
+},
+{
+"code": "XD",
+"start": "2007",
+"end": "2010",
+"name": "Development of A Power and Communication for Remote Autonomous GPS and Seismic Stations in Antarctica",
+"doi": "10.7914/SN/XD_2007",
+"seismograms": 1
+},
+{
+"code": "YR",
+"start": "2008",
+"end": "2010",
+"name": "ALFA08",
+"doi": "10.7914/SN/YR_2008",
+"seismograms": 1
+},
+{
+"code": "XI",
+"start": "2007",
+"end": "2010",
+"name": "Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh",
+"doi": "10.7914/SN/XI_2007",
+"seismograms": 1
+},
+{
+"code": "IQ",
+"start": "2009",
+"end": "2009",
+"name": "Inquique Local Network",
+"doi": "10.14470/VD070092",
+"seismograms": 1
+},
+{
+"code": "Z8",
+"start": "2009",
+"end": "2011",
+"name": "Deep Geothermal HADES seismic array",
+"doi": "10.7914/SN/Z8_2009",
+"seismograms": 1
+},
+{
+"code": "KW",
+"start": "1997",
+"end": "",
+"name": "Kuwait National Seismic Network",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "6G",
+"start": "2008",
+"end": "2012",
+"name": "Ketzin Seismic Monitoring Network",
+"doi": "10.14470/1T7566735694",
+"seismograms": 1
+},
+{
+"code": "1E",
+"start": "2010",
+"end": "2012",
+"name": "ELLITE",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "YP",
+"start": "2017",
+"end": "2018",
+"name": "Margin Afar",
+"doi": "10.15778/resif.yp2017",
+"seismograms": 1
+},
+{
+"code": "LC",
+"start": "2011",
+"end": "",
+"name": "LSC (Laboratorio Subterraneo Canfranc)",
+"doi": "10.7914/SN/LC",
+"seismograms": 1
+},
+{
+"code": "C4",
+"start": "2017",
+"end": "",
+"name": "CERN Seismic Network",
+"doi": "10.12686/sed/networks/c4",
+"seismograms": 1
+},
+{
+"code": "YZ",
+"start": "2017",
+"end": "2021",
+"name": "East Pollino Experiment",
+"doi": "10.14470/LM582526",
+"seismograms": 1
+},
+{
+"code": "3K",
+"start": "2016",
+"end": "2019",
+"name": "TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology",
+"doi": "10.7914/SN/3K_2016",
+"seismograms": 1
+},
+{
+"code": "7S",
+"start": "2019",
+"end": "2021",
+"name": "Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?",
+"doi": "10.7914/SN/8N_2019",
+"seismograms": 1
+},
+{
+"code": "IN",
+"start": "2000",
+"end": "",
+"name": "National Seismic Network of India",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "TZ",
+"start": "2017",
+"end": "",
+"name": "Ol Doinyo Lengai, TZ Volcano Monitoring",
+"doi": "10.7914/SN/TZ",
+"seismograms": 1
+},
+{
+"code": "9J",
+"start": "2019",
+"end": "2020",
+"name": "Seismic and Infrasound Networks to study the volcano Oldoinyo Lengai",
+"doi": "10.14470/4W7564850022",
+"seismograms": 1
+},
+{
+"code": "NK",
+"start": "1978",
+"end": "2599",
+"name": "Nepal Kathmandu",
+"doi": "10.7914/SN/NK",
+"seismograms": 1
+},
+{
+"code": "UD",
+"start": "2010",
+"end": "",
+"name": "Seismic Network Main Center of Special Monitoring",
+"doi": "10.7914/SN/UD",
+"seismograms": 1
+},
+{
+"code": "9M",
+"start": "2019",
+"end": "2021",
+"name": "Mugello Temporary Seismic Deployment",
+"doi": "10.7914/SN/9M_2019",
+"seismograms": 1
+},
+{
+"code": "XK",
+"start": "2020",
+"end": "2020",
+"name": "Temporary network seismic in Central Calabria",
+"doi": "",
+"seismograms": 1
+},
+{
+"code": "YF",
+"start": "2012",
+"end": "2027",
+"name": "Observation of a glacier calving event using a network of GPS and Seismic sensors",
+"doi": "10.7914/SN/YF_2012",
+"seismograms": 1
+},
+{
+"code": "AF",
+"start": "2004",
+"end": "",
+"name": "AfricaArray",
+"doi": "10.7914/SN/AF",
+"seismograms": 1
+},
+{
+"code": "1P",
+"start": "2022",
+"end": "2027",
+"name": "DB MISS",
+"doi": "10.7914/SN/1P_2022",
+"seismograms": 1
+},
+{
+"code": "7D",
+"start": "2022",
+"end": "2026",
+"name": "Puysegur Tremor And Nucleation Geophysical Observatory",
+"doi": "10.7914/SN/7D_2022",
+"seismograms": 1
+},
+{
+"code": "XV",
+"start": "2024",
+"end": "2024",
+"name": "Semipalatinsk Seismo-Acoustic Monitoring",
+"doi": "10.7914/afjx-pe22",
+"seismograms": 1
 }
+]

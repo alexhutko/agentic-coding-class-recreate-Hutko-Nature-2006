@@ -1,0 +1,80 @@
+[
+ {
+  "name": "W1",
+  "region": "Siberia",
+  "start": [
+   79.5,
+   49.39
+  ],
+  "end": [
+   43.5,
+   93.06
+  ],
+  "length_km": 2393
+ },
+ {
+  "name": "W2",
+  "region": "Siberia",
+  "start": [
+   54.0,
+   74.01
+  ],
+  "end": [
+   60.0,
+   123.0
+  ],
+  "length_km": 1616
+ },
+ {
+  "name": "W3",
+  "region": "New Guinea",
+  "start": [
+   -10.5,
+   147.98
+  ],
+  "end": [
+   4.5,
+   154.98
+  ],
+  "length_km": 996
+ },
+ {
+  "name": "W4",
+  "region": "Western Pacific",
+  "start": [
+   7.5,
+   163.4
+  ],
+  "end": [
+   13.5,
+   152.72
+  ],
+  "length_km": 729
+ },
+ {
+  "name": "W5",
+  "region": "Northern Japan",
+  "start": [
+   43.5,
+   142.68
+  ],
+  "end": [
+   33.0,
+   146.66
+  ],
+  "length_km": 656
+ },
+ {
+  "name": "W6",
+  "region": "South Pacific",
+  "start": [
+   -57.0,
+   -172.72
+  ],
+  "end": [
+   -48.0,
+   -167.21
+  ],
+  "length_km": 571
+ }
+]

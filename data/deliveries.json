@@ -1,0 +1,92 @@
+{
+ "EarthScope": {
+  "first": 62239,
+  "received": 42108,
+  "good": 26851
+ },
+ "SCEDC": {
+  "first": 13314,
+  "received": 11612,
+  "good": 7648
+ },
+ "NCEDC": {
+  "first": 6885,
+  "received": 6245,
+  "good": 3839
+ },
+ "GEOFON": {
+  "first": 2201,
+  "received": 2439,
+  "good": 820
+ },
+ "KOERI": {
+  "first": 1972,
+  "received": 1350,
+  "good": 757
+ },
+ "INGV": {
+  "first": 1574,
+  "received": 1191,
+  "good": 599
+ },
+ "ORFEUS": {
+  "first": 1871,
+  "received": 1046,
+  "good": 424
+ },
+ "EPOS-France": {
+  "first": 1071,
+  "received": 866,
+  "good": 509
+ },
+ "BGR": {
+  "first": 1024,
+  "received": 820,
+  "good": 504
+ },
+ "NIEP": {
+  "first": 1384,
+  "received": 677,
+  "good": 353
+ },
+ "Bergen": {
+  "first": 847,
+  "received": 676,
+  "good": 498
+ },
+ "IGN": {
+  "first": 611,
+  "received": 557,
+  "good": 271
+ },
+ "GeoNet": {
+  "first": 551,
+  "received": 548,
+  "good": 193
+ },
+ "NOA": {
+  "first": 519,
+  "received": 392,
+  "good": 224
+ },
+ "ETH": {
+  "first": 372,
+  "received": 389,
+  "good": 223
+ },
+ "AusPass": {
+  "first": 437,
+  "received": 387,
+  "good": 184
+ },
+ "NRCan": {
+  "first": 0,
+  "received": 387,
+  "good": 0
+ },
+ "LMU": {
+  "first": 302,
+  "received": 296,
+  "good": 193
+ }
+}

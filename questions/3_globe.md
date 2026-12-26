@@ -1,0 +1,98 @@
+# Where on the globe are the data dense enough?
+
+*Question of the investigator: which data outside the contiguous United States can image the top of D″? Is Alaska dense enough? Which earthquakes do European stations see?*
+
+**Short answer. Alaska: yes, for Tonga–Fiji–Kermadec, Mariana–Izu–Bonin, Philippines–Celebes, South America. Europe: yes, for Japan–Kuril–Okhotsk, Mariana–Izu–Bonin, South America.** With stations of all continents, 44,087 good seismograms cover 1,106 places of the core–mantle boundary. A reflector is found at 494 of them with S as reference, and at 435 with ScS.
+
+A place counts when at least 30 good seismograms from at least three earthquakes, with five or more each, reflect within 2.5° (150 km at the core). Places are 1.5° apart. The method and the checks are those of the [expanded data set](../METHODS.md).
+
+![Earthquakes, stations and reflection points of the whole globe](../figures/world/map.png)
+
+## Which stations see which earthquakes
+
+![Good seismograms by part of the world and source region](../figures/world/coverage.png)
+
+*Upper number: good seismograms. Lower number: places that this combination covers without any other data. [Full caption](../figures/world/README.md)*
+
+### Alaska and northwestern Canada
+
+| Earthquakes in | Good seismograms | Earthquakes | Places reached | Where the waves reflect (places) |
+|---|---|---|---|---|
+| Tonga–Fiji–Kermadec | 1,966 | 76 | 82 | Central Pacific (75); Western Pacific (7) |
+| Mariana–Izu–Bonin | 432 | 13 | 42 | North Pacific–Alaska (42) |
+| Philippines–Celebes | 421 | 9 | 26 | Northern Japan (25); Philippine Sea (1) |
+| South America | 118 | 5 | 6 | Cocos–Caribbean (6) |
+| New Guinea | 247 | 4 | 0 | none with enough data |
+| Vanuatu–Solomon Islands | 189 | 4 | 0 | none with enough data |
+
+Alaska became dense when USArray moved there (2014–2021). Its stations add the northern and western edges of the central Pacific region and the North Pacific.
+
+### Europe
+
+| Earthquakes in | Good seismograms | Earthquakes | Places reached | Where the waves reflect (places) |
+|---|---|---|---|---|
+| Japan–Kuril–Okhotsk | 4,371 | 28 | 203 | Siberia (138); Arctic Ocean (53); Central Asia (12) |
+| Mariana–Izu–Bonin | 1,523 | 27 | 84 | Siberia (50); Central Asia (34) |
+| South America | 261 | 19 | 19 | Central Atlantic (19) |
+| Indonesia | 103 | 4 | 3 | South Asia (3) |
+| Taiwan–Ryukyu | 254 | 2 | 0 | none with enough data |
+
+European stations are the best addition outside America. Their distance from the Japan–Kuril–Okhotsk earthquakes is right for S and ScS, and the waves reflect beneath Siberia and the Arctic Ocean, where earlier studies found a reflector.
+
+### Other continents
+
+| Stations in | Earthquakes in | Good seismograms | Places reached | Where the waves reflect (places) |
+|---|---|---|---|---|
+| East Asia | Tonga–Fiji–Kermadec | 1,231 | 50 | New Guinea (25); Western Pacific (25) |
+| Antarctica | Tonga–Fiji–Kermadec | 513 | 34 | South Pacific (24); Tasman Sea–New Zealand (10) |
+| Australia | Mariana–Izu–Bonin | 230 | 19 | New Guinea (19) |
+| West Asia | Indonesia | 233 | 10 | Southeast Asia (10) |
+| Australia | Japan–Kuril–Okhotsk | 437 | 5 | Philippine Sea (4); New Guinea (1) |
+| Antarctica | South America | 221 | 3 | Antarctica (3) |
+
+## Height of the reflector
+
+![Height of the reflector on the whole globe](../figures/world/heights.png)
+
+| Region | Places | Most seismograms / earthquakes at one place | With a reflector: S / ScS as reference | Median height: S / ScS |
+|---|---|---|---|---|
+| Cocos–Caribbean | 230 | 2,141 / 40 | 141 / 158 | 230 km / 200 km |
+| North Pacific–Alaska | 192 | 550 / 18 | 128 / 82 | 260 km / 280 km |
+| Central Pacific | 184 | 4,753 / 90 | 9 / 5 | 295 km / 220 km |
+| Siberia | 167 | 543 / 26 | 109 / 85 | 315 km / 260 km |
+| Arctic Ocean | 56 | 573 / 13 | 39 / 44 | 285 km / 215 km |
+| New Guinea | 55 | 159 / 39 | 2 / 3 | – / – |
+| Central Asia | 46 | 369 / 24 | 33 / 32 | 285 km / 285 km |
+| Western Pacific | 36 | 98 / 42 | 0 / 0 | – / – |
+| South Pacific | 25 | 87 / 36 | 5 / 2 | 305 km / – |
+| Northern Japan | 25 | 193 / 9 | 13 / 15 | 240 km / 205 km |
+| Central Atlantic | 20 | 188 / 18 | 3 / 0 | – / – |
+| Northwest Pacific | 19 | 197 / 4 | 0 / 2 | – / – |
+| Tasman Sea–New Zealand | 10 | 81 / 19 | 8 / 0 | 305 km / – |
+| Southeast Asia | 10 | 80 / 9 | 0 / 0 | – / – |
+| Philippine Sea | 9 | 47 / 8 | 0 / 1 | – / – |
+| South Asia | 7 | 77 / 7 | 0 / 0 | – / – |
+| Australia | 6 | 65 / 27 | 0 / 0 | – / – |
+| South America | 6 | 137 / 24 | 3 / 6 | – / 188 km |
+
+Heights are read with PREM and not corrected. Regions with fewer than five places are left out. All places: [data/reflector_heights_world.csv](../data/reflector_heights_world.csv), one line per place with both heights, their 95% ranges and the numbers of seismograms and earthquakes.
+
+**Compared with earlier work.** Beneath northern Siberia, [Weber & Davis (1990)](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x) placed the reflector about 290 km above the core, from Kuril earthquakes at the Gräfenberg array in Germany. [Gaherty & Lay (1992)](https://doi.org/10.1029/91JB02347) found the same height from SH waves between the Arctic Ocean near Novaya Zemlya and northern India, with places where the reflection is missing. Here the median beneath Siberia is 315 km with S as reference and 260 km with ScS, from 109 and 85 of 167 places.
+
+## Data sets
+
+| | Earthquakes | Seismograms wanted | Received | Pass the checks | Stations |
+|---|---|---|---|---|---|
+| Stations of North America, earthquakes 218–610 km deep | 293 | 66,700 | 51,130 | 33,766 | 3,815 |
+| Stations of all other continents, earthquakes 218–610 km deep | 348 | 30,474 | 19,054 | 10,321 | 3,263 |
+| **All** | 339 with good seismograms | 97,174 | 70,184 | **44,087** | 7,078 |
+
+Records of the other continents come from 15 public data centers. [Centers, networks and credits](../DATA.md)
+
+## What is missing
+
+- **Japan's F-net and Taiwan's network.** F-net is public but needs its own account, which the user would have to add. The Taiwanese center could not be reached.
+- **Only pairs that can help were requested.** A pair was left out when its reflection point lies where even all listed stations together cannot reach 30 seismograms from three earthquakes.
+- **Africa, South America and the oceans** have too few long-running stations at the right distances from deep earthquakes.
+
+[Landing page](../README.md) · [Results](../RESULTS.md) · [Open questions](../Open_questions.md) · [References](../REFERENCES.md)

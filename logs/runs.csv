@@ -223,3 +223,26 @@ start_utc,label,wall_seconds,cpu_seconds,peak_memory_gb,exit_code
 2026-12-26T01:14:52,captions of all sets,20.0,20.0,0.74,0
 2026-12-26T01:15:14,pages,27.6,27.5,0.93,0
 2026-12-26T01:15:43,usage,6.0,6.0,0.14,0
+2026-12-26T06:02:37,"download, Avants",315.8,4.2,0.13,0
+2026-12-26T06:13:08,"traces, Avants (without NCEDC)",4.5,34.0,3.0,0
+2026-12-26T06:35:25,"responses, world",225.7,64.8,0.69,0
+2026-12-26T06:45:01,"process, world (first part)",14.0,158.6,5.25,1
+2026-12-26T06:46:01,"process, world (first part)",117.9,1706.6,10.28,0
+2026-12-26T06:50:17,world heights (first part),150.5,459.0,3.35,0
+2026-12-26T07:00:45,"station pairs, 100-218 km",91.3,485.6,3.37,0
+2026-12-26T07:10:34,"synthetic seismograms, slow province",716.7,26255.2,0.34,0
+2026-12-26T07:35:57,"download, Canada",130.4,3.1,0.23,0
+2026-12-26T07:39:46,instrument responses,62.2,30.0,0.59,0
+2026-12-26T07:40:50,splitting values,25.6,55.5,0.21,0
+2026-12-26T07:42:24,who delivered,3.0,25.0,0.61,0
+2026-12-26T07:50:25,"seismograms, world",140.5,2158.9,11.48,0
+2026-12-26T07:52:54,"figures, world",200.6,373.3,2.44,0
+2026-12-26T07:56:16,"supplement, world",57.7,864.5,3.62,0
+2026-12-26T07:58:41,"figures, world",180.5,316.5,2.42,0
+2026-12-26T08:03:20,"supplement, original",6.5,26.8,0.79,0
+2026-12-26T08:03:28,"supplement, avants",7.0,33.7,0.94,0
+2026-12-26T08:03:37,"supplement, modern",22.1,174.5,3.58,0
+2026-12-26T08:04:00,"supplement, expanded",74.3,607.0,4.49,0
+2026-12-26T08:05:16,"supplement, world",57.7,488.7,3.63,0
+2026-12-26T08:03:20,"figures, world",200.6,343.0,2.48,0
+2026-12-26T05:48:14,"download, world",8523.3,111.8,0.41,0

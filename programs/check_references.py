@@ -16,6 +16,7 @@ import unicodedata
 import urllib.error
 import urllib.request
 
+import process
 from style import HERE
 
 PAGES = ["README.md", "RESULTS.md", "METHODS.md", "DATA.md", "TIMELINE.md", "DIFFERENCES.md", "Figure_record.md", "Working_Decisions.md", "Open_questions.md"]
@@ -28,13 +29,25 @@ def ask(url):
 
 
 def networks():
-    codes = {r["station"].split(".")[0] for name in ("original", "expanded") for r in csv.DictReader(open(HERE / f"data/traces_{name}.csv"))}
-    out = {}
+    """Name, DOI and number of good seismograms of every network: data/networks.json. The code of a temporary network (first letter X, Y, Z
+    or a digit) is given to another experiment some years later, so the date of each seismogram decides which one is meant."""
+    listed = {}
     for q in ask("https://www.fdsn.org/ws/networks/1/query?format=json")["networks"]:
-        if q["fdsn_code"] in codes and not q["fdsn_code"][0].isdigit():
-            out[q["fdsn_code"]] = dict(name=q["name"].strip(), doi=(q.get("doi") or "").strip())
-    (HERE / "data/networks.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    print(len(out), "networks,", sum(bool(v["doi"]) for v in out.values()), "with a DOI; not in the FDSN list:", sorted(codes - set(out)))
+        listed.setdefault(q["fdsn_code"], []).append((q.get("start_date") or "1900", q.get("end_date") or "2100", q["name"].strip(), (q.get("doi") or "").strip()))
+    events, good, seen = process.load_events(), {}, set()
+    for name in ("original", "avants", "expanded", "world", "middle"):
+        path = HERE / f"data/traces_{name}.csv"
+        for r in csv.DictReader(open(path)) if path.is_file() else []:
+            if r["used"] != "1" or (r["event"], r["station"]) in seen:          # a seismogram may be in several data sets
+                continue
+            seen.add((r["event"], r["station"]))
+            code, day = r["station"].split(".")[0], events[r["event"]]["time"][:10]
+            fits = [q for q in listed.get(code, []) if q[0][:10] <= day <= q[1][:10] or q[1] == "2100" and q[0][:10] <= day] or listed.get(code, [])[:1]
+            key = (code, *(fits[0] if fits else ("", "", "", "")))
+            good[key] = good.get(key, 0) + 1
+    out = [dict(code=k[0], start=k[1][:4], end="" if k[2] == "2100" else k[2][:4], name=k[3], doi=k[4], seismograms=n) for k, n in sorted(good.items(), key=lambda v: -v[1])]
+    (HERE / "data/networks.json").write_text(json.dumps(out, indent=0, ensure_ascii=False))
+    print(len(out), "networks,", sum(bool(q["doi"]) for q in out), "with a DOI; not in the FDSN list:", [q["code"] for q in out if not q["name"]])
 
 
 def plain(text):

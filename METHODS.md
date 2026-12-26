@@ -52,14 +52,30 @@ For the newer and wider data sets, a seismogram counts only at points where the 
 | SH radiation of S and ScS | at least 0.45 of the largest | printed: 0.6. With Global CMT tensors the paper's own pairs reach down to 0.46 |
 | Checks | noise ahead of S below 0.15 (rms), ringing below 0.6, S narrower than 6.0 s, ScS above 0.1 and 2.0 times the noise, drift below 0.15, ringing after ScS below 0.2 (S peak = 1) | replaces the authors' judgment by eye |
 
-## 4. Other calculations
+## 4. More data: the whole globe
+
+The steps above are the same for all data sets. What is different for the newer ones:
+
+| Question | Rule | Why |
+|---|---|---|
+| Which stations? | North America: permanent stations and USArray. Other continents: all open broadband stations, permanent ones first. One station in every 0.3° | Close neighbors see the same place |
+| Which pairs are requested? | Outside North America only those that reflect within 2.5° of a place that can reach 30 seismograms of three earthquakes | Single records cannot make a stack |
+| Which wavelet? | Each continent gets its own for each earthquake | S leaves the earthquake in another direction towards Europe than towards Australia, and its pulse differs |
+| Which earthquakes? | The limits of the paper (M 6.0–7.2, 218–610 km deep). Where these leave gaps, also 100–218 km deep | See below |
+
+**Earthquakes 100 to 218 km deep.** The surface reflection sS follows S, and for a shallow earthquake it arrives between S and ScS or soon after ScS, where it can be taken for a D″ reflection or spoil the wavelet. Such a pair is used only when sS comes at least 20 s after ScS. The checks of the seismogram then end 6 s before sS. Program: [middle_events.py](programs/middle_events.py).
+
+**Data of Avants et al. (2006).** Their list was recovered from the symbols of their figures by [avants_data.py](programs/avants_data.py), then processed like everything else. The result and what is missing: [question 2](questions/2_avants_2006.md).
+
+## 5. Other calculations
 
 - **Travel times** ([travel_times.py](programs/travel_times.py)): the mantle is cut into 5 km shells with exact formulas for time and distance in each.
 - **Tomography** ([tomography.py](programs/tomography.py)): times along PREM rays are corrected with the models UT ([Grand, 2002](https://doi.org/10.1098/rsta.2002.1077)), CIT ([Ritsema & van Heijst, 2000](https://pubmed.ncbi.nlm.nih.gov/11077479/)) and UCB ([Mégnin & Romanowicz, 2000](https://doi.org/10.1046/j.1365-246X.2000.00298.x)), as in the paper.
 - **Synthetic seismograms** ([wavefield.py](programs/wavefield.py)): SH waves in a slice through the mantle that is turned around the axis through the source, by finite differences. The paper used programs that are not public.
+- **Slow province** ([province.py](programs/province.py)): the same finite differences for PREM with a slow block above the core, to test [the red band](questions/1_red_band.md) beneath the central Pacific.
 - **True heights** ([step_height.py](programs/step_height.py)): synthetic seismograms for layered models are stacked like the data. The models have the observed ScS–S times.
 
-## 5. Checks
+## 6. Checks
 
 | Check | Result |
 |---|---|
@@ -71,9 +87,11 @@ For the newer and wider data sets, a seismogram counts only at points where the 
 | Two point scatterers | found at the right place, smeared along the paths, [as in the paper](figures/original/supplementary6.png) |
 | Synthetic ScS–S times against PREM | agree within 0.25 s from 62° to 88° |
 | Only readings at least 6 s after S, with the end of the S pulse taken off | the step changes by no more than 20 km |
+| Stacks from the data of Avants et al. (2006) alone against their nine published stacks | correlation 0.5 or higher in eight of nine ([figure](figures/expanded/avants.png)) |
+| Height beneath Siberia against published ones (about 290 km: [Weber & Davis, 1990](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x); [Gaherty & Lay, 1992](https://doi.org/10.1029/91JB02347)) | 315 km (S) and 260 km (ScS), [apparent heights](figures/world/heights.png) |
 | Synthetic seismograms of a 100 km step | the step is found, but [underestimated](figures/original/supplementary9.png), as in the paper |
 
-## 6. Assumptions
+## 7. Assumptions
 
 - Velocities depend on depth only (PREM), except in the tomography test. Heights shift when the true velocity differs, so section 3 of [Results](RESULTS.md) corrects them.
 - The scattered wave has the same shape as ScS, and all scatterers radiate equally in all directions.

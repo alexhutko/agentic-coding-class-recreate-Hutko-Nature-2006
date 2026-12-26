@@ -40,7 +40,7 @@ FLAT = ccrs.PlateCarree()
 
 
 def old_recipe(event, rows, table):
-    """Deconvolved seismograms made with every processing choice of version 1. {station: (time after S, trace)}"""
+    """Seismograms made with every processing choice of version 1: {station: (time after S, trace)}, and the trace that divided them: (time, trace)."""
     good, _ = P.event_records(event, rows, table, 0.01, 4)
     for g in good:
         g["sh"] = P.sh(g, event)
@@ -52,7 +52,7 @@ def old_recipe(event, rows, table):
         k = int(round(a / P.DT))
         k += -40 + int(np.argmax(d[k - 40:k + 41]))
         out[g["sta"]] = P.DT * (np.arange(len(d)) - k), d / d[k]
-    return out
+    return out, (P.DT * (np.arange(len(w)) - int(np.argmax(w))), w / w.max())
 
 
 def level(t, y):
@@ -65,13 +65,14 @@ def fig_wiggles():
     """Five published deconvolved seismograms against the same records processed in two ways."""
     goal = json.loads((HERE / "data/published_wiggles.json").read_text())["wiggles"]
     pairs, table = P.load_pairs("data/pairs_original.csv"), responses.by_channel()
-    fig, axes = plt.subplots(5, 2, figsize=(WIDTH, 6.9), sharex=True, sharey=True)
-    old = {}
+    fig, grid = plt.subplots(5, 4, figsize=(WIDTH, 7.0), sharex="col", sharey=True, width_ratios=[0.45, 2, 0.45, 2])
+    axes, narrow = grid[:, [1, 3]], grid[:, [0, 2]]
+    old, old_source = {}, {}
     for row, (key, line) in enumerate(goal.items()):
         day, sta = key.split()
         event = next(e for e in EVENTS.values() if e["original"] and e["time"].startswith(day))
         if day not in old:
-            old[day] = old_recipe(event, pairs[event["id"]], table)
+            old[day], old_source[day] = old_recipe(event, pairs[event["id"]], table)
         z = np.load(HERE.parent / f"processed/original/{event['id']}.npz")
         k = [str(x).split(".")[1] for x in z["station"]].index(sta)
         t = P.DT * np.arange(z["deconvolved"].shape[1]) - z["s"][k]
@@ -85,14 +86,26 @@ def fig_wiggles():
             ax.set_xlim(-52, 88)
             ax.set_ylim(-0.75, 1.15)
             ax.set_yticks([-0.5, 0, 0.5, 1])
+        corner = float(z["highpass"][k])
+        mine = MT.divisor(z["wavelets"][list(z["corners"]).index(corner)], corner)[0]
+        for ax, (when, x), text in zip(narrow[row], (old_source[day], (P.DT * np.arange(len(mine)) - P.BEFORE, mine)), ("0.01 Hz\n0.0001", f"{corner:g} Hz\n{MT.WATER:g}")):
+            ax.axhline(0, color="#cccccc", lw=0.5, zorder=0)
+            ax.plot(when, x, color=PULSE, lw=1.1)
+            ax.text(0.96, 0.05, text, transform=ax.transAxes, fontsize=5.5, ha="right", va="bottom", color=PULSE)
+            ax.set_xlim(-14, 21)
+            ax.set_xticks([0, 15])
         for ax, letter in zip(axes[row], "ab"):
             panel(ax, letter if row == 0 else "", f"{sta}, {z['distance'][k]:.1f}\u00b0, earthquake of {day}, M{event['mag']:.1f}", dx=0 if row == 0 else -11, dy=-2)
     lines = [axes[0, 0].plot([], [], color=c, lw=w)[0] for c, w in ((INK, 1.5), (OLD, 1.1), (NEW, 1.1))]
-    fig.legend(lines, ["published", "recipe of version 1", "version 2"], loc="upper center", ncol=3, bbox_to_anchor=(0.5, 0.945), handlelength=2)
-    axes[2, 0].set_ylabel("Amplitude (S peak = 1)")
+    fig.legend(lines, ["published", "recipe of version 1", "version 2"], loc="upper center", ncol=3, bbox_to_anchor=(0.5, 1.0), handlelength=2)
+    narrow[2, 0].set_ylabel("Amplitude (S peak = 1)")
     for ax in axes[-1]:
         ax.set_xlabel("Time after S (s)")
-    fig.subplots_adjust(hspace=0.3, wspace=0.04)
+    for ax in narrow[-1]:
+        ax.set_xlabel("Time (s)")
+    for ax in narrow[0]:
+        ax.set_title("Divided by", fontsize=6.5, color=PULSE, pad=12)
+    fig.subplots_adjust(hspace=0.3, wspace=0.05, left=0.08, right=0.99, bottom=0.065, top=0.935)
     save(fig, "compare/published_wiggles")
 
 
@@ -111,6 +124,56 @@ def old_section(i):
 
 def headline(event):
     return f"{event['time'][:10]}, M{event['mag']:.1f}, {event['depth']:.0f} km deep, {event.get('place', '')}"
+
+
+PULSE = "#0b6e4f"                 # color of the traces used for the deconvolution
+OLD_BANDS = "high-pass 0.01 Hz, low-pass 0.3 Hz, water level 0.0001"
+NEW_BANDS = f"high-pass {MT.CORNERS[0]:g}\u2013{MT.CORNERS[-1]:g} Hz (the lowest that passes), low-pass {P.LOWPASS:g} Hz, water level {MT.WATER:g}"
+BANDS = f"Version 1: {OLD_BANDS}. Version 2: {NEW_BANDS}."
+
+
+def old_pulse(i):
+    """The trace that version 1 divided by: [(label, time, trace)]."""
+    path = OLD_DATA / f"processed/{i}.npz"
+    if not path.is_file():
+        return []
+    z = np.load(path, allow_pickle=True)
+    return [("", z["source_time"] - z["source_time"][np.argmax(z["source"])], z["source"] / z["source"].max())]
+
+
+def new_pulses(z, after=0):
+    """The traces that version 2 divided by, one for each high-pass corner of the good seismograms: [(label, time, trace)]. after=1: divided by themselves."""
+    t, out = P.DT * np.arange(int(P.LENGTH / P.DT)) - P.BEFORE, []
+    for corner, pulse in zip(z["corners"], z["wavelets"]):
+        if (z["highpass"][z["used"].astype(bool)] == corner).any():
+            x = MT.divisor(pulse, corner)[after]
+            out.append((f"{corner:g} Hz", t, x / x.max()))
+    return out
+
+
+def draw_pulses(ax, lines, right=83):
+    """Traces used for the deconvolution, below each other, on the time axis of the seismograms."""
+    for k, (label, t, x) in enumerate(lines):
+        ax.plot(t, -k + 0.8 * x, color=PULSE, lw=0.9)
+        ax.text(right, -k + 0.12, label, fontsize=5.5, ha="right", va="bottom", color=PULSE)
+    ax.set_ylim(-max(len(lines), 1) + 0.45, 1.1)
+    ax.set_yticks([])
+
+
+def rows_of_axes(columns, below, above=0.62, left=0.08, right=0.99, head=0.56):
+    """Figure with a low row of axes for the traces used for the deconvolution above a row for the seismograms. Heights in inches."""
+    height = head + above + 0.32 + below + 0.42
+    fig = plt.figure(figsize=(WIDTH, height))
+    wide = (right - left - 0.02 * (columns - 1)) / columns
+    top, low = [], []
+    for c in range(columns):
+        x = left + c * (wide + 0.02)
+        top.append(fig.add_axes([x, 1 - (head + above) / height, wide, above / height]))
+        low.append(fig.add_axes([x, 0.42 / height, wide, below / height], sharex=top[-1], sharey=low[0] if low else None))
+        plt.setp(top[-1].get_xticklabels(), visible=False)
+        if c:
+            plt.setp(low[-1].get_yticklabels(), visible=False)
+    return fig, top, low
 
 
 def fig_sections(numbers=(8, 2, 12, 14)):
@@ -132,7 +195,12 @@ def fig_sections(numbers=(8, 2, 12, 14)):
         new = shown[-1][2]
         order = sorted(new + [r for r in first if r[1].split(".")[1] not in {q[1].split(".")[1] for q in new}])
         place = {r[1].split(".")[1]: k for k, r in enumerate(order)}
-        fig, axes = plt.subplots(1, len(shown), figsize=(WIDTH, min(8.6, 0.9 + 0.2 * len(order))), sharex=True, sharey=True)
+        fig, top, axes = rows_of_axes(len(shown), min(7.4, 0.2 * len(order) + 0.2), left=0.11)
+        strips = ([("Version 1, trace used for the deconvolution", old_pulse(event["id"]))] if first else []) + [
+            ("Version 2, traces used for the deconvolution", new_pulses(z)), ("The same, deconvolved with themselves", new_pulses(z, 1))]
+        for ax, (title, lines) in zip(top, strips):
+            draw_pulses(ax, lines)
+            ax.set_title(title, fontsize=6.5, loc="left", pad=3)
         for ax, letter, (title, color, rows) in zip(axes, "abc", shown):
             for d, name, when, x in rows:
                 q = (when >= -60) & (when <= 85)
@@ -152,10 +220,8 @@ def fig_sections(numbers=(8, 2, 12, 14)):
             for k, g in enumerate(gap):
                 ax.plot([g, g], [k - 0.25, k + 0.25], color=INK, lw=0.9)
         axes[0].set_yticks(range(len(order)), [f"{r[1].split('.')[1]}  {r[0]:.1f}\u00b0" for r in order], fontsize=6)
-        axes[0].set_ylabel("Station and distance")
-        fig.subplots_adjust(wspace=0.04)
-        top = axes[0].get_position().y1
-        fig.text(axes[0].get_position().x0, top + 0.24 / fig.get_figheight(), headline(event), fontsize=8, fontweight="bold", va="bottom")
+        fig.text(0.012, 1 - 0.07 / fig.get_figheight(), headline(event), fontsize=8, fontweight="bold", va="top")
+        fig.text(0.012, 1 - 0.23 / fig.get_figheight(), BANDS, fontsize=6, va="top")
         save(fig, f"compare/section_{event['time'][:10]}")
 
 

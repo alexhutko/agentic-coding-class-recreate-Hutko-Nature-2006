@@ -310,7 +310,7 @@
 "lon": 137.975,
 "depth": 289.4,
 "mag": 6.3,
-"place": "158 km S of ?yama, Japan",
+"place": "158 km S of \u014cyama, Japan",
 "original": 0,
 "mw": 6.24,
 "tensor": [
@@ -633,7 +633,7 @@
 "lon": 137.832,
 "depth": 350.7,
 "mag": 6.9,
-"place": "256 km SE of Shing?, Japan",
+"place": "256 km SE of Shing\u016b, Japan",
 "original": 0,
 "mw": 6.86,
 "tensor": [
@@ -1137,7 +1137,7 @@
 "lon": 70.387,
 "depth": 222.7,
 "mag": 6.3,
-"place": "49 km ESE of Farkh?r, Afghanistan",
+"place": "49 km ESE of Farkh\u0101r, Afghanistan",
 "original": 0,
 "mw": 6.17,
 "tensor": [
@@ -1612,7 +1612,7 @@
 "lon": 71.086,
 "depth": 235.6,
 "mag": 6.4,
-"place": "46 km WSW of Ashk?sham, Afghanistan",
+"place": "46 km WSW of Ashk\u0101sham, Afghanistan",
 "original": 0,
 "mw": 6.33,
 "tensor": [
@@ -1859,7 +1859,7 @@
 "lon": 71.24,
 "depth": 228.4,
 "mag": 6.5,
-"place": "31 km SW of Ashk?sham, Afghanistan",
+"place": "31 km SW of Ashk\u0101sham, Afghanistan",
 "original": 0,
 "mw": 6.47,
 "tensor": [
@@ -2676,7 +2676,7 @@
 "lon": 137.072,
 "depth": 384.9,
 "mag": 6.4,
-"place": "118 km ESE of Shing?, Japan",
+"place": "118 km ESE of Shing\u016b, Japan",
 "original": 0,
 "mw": 6.34,
 "tensor": [
@@ -2980,7 +2980,7 @@
 "lon": 71.093,
 "depth": 224.6,
 "mag": 6.5,
-"place": "53 km SW of Ashk?sham, Afghanistan",
+"place": "53 km SW of Ashk\u0101sham, Afghanistan",
 "original": 0,
 "mw": 6.54,
 "tensor": [
@@ -3683,7 +3683,7 @@
 "lon": 137.944,
 "depth": 292,
 "mag": 7.1,
-"place": "161 km S of ?yama, Japan",
+"place": "161 km S of \u014cyama, Japan",
 "original": 0,
 "mw": 7.06,
 "tensor": [
@@ -6116,7 +6116,7 @@
 "lon": 137.3029,
 "depth": 367,
 "mag": 6.3,
-"place": "138 km ESE of Shing?, Japan",
+"place": "138 km ESE of Shing\u016b, Japan",
 "original": 0,
 "mw": 6.33,
 "tensor": [

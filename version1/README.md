@@ -5,21 +5,21 @@
 
 ## Results of version 1
 
-Full report: [report/report.pdf](report/report.pdf). Pages 8 and 9 showed figures copied from the paper; the public copy has a note there instead.
+Full report: [page by page](report/report_pages/README.md), or as a [PDF](report/report.pdf?raw=true). Pages 8 and 9 showed figures copied from the paper; the public copy has a note there instead.
 
 | | The paper's earthquakes: 80 seismograms, 9 earthquakes | Same region: 531 seismograms, 34 earthquakes | Wider region: 913 seismograms, 36 earthquakes |
 |---|---|---|---|
-| Figure 1: map, rays | [PDF](figures/historical/figure1.pdf) | [PDF](figures/modern_same/figure1.pdf) | [PDF](figures/expanded/figure1.pdf) |
-| Figure 2: cross-sections | [PDF](figures/historical/figure2.pdf) | [PDF](figures/modern_same/figure2.pdf) | [PDF](figures/expanded/figure2.pdf) |
-| Figure 3: cross-section in PREM (the three tomography models were not calculated) | [PDF](figures/historical/figure3.pdf) | [PDF](figures/modern_same/figure3.pdf) | [PDF](figures/expanded/figure3.pdf) |
-| Figure 4: drawing of the folded slab | [PDF](figures/historical/figure4.pdf) | [PDF](figures/modern_same/figure4.pdf) | [PDF](figures/expanded/figure4.pdf) |
-| Supplementary Figure 2: groups of earthquakes | [PDF](figures/historical/supplement2.pdf) | [PDF](figures/modern_same/supplement2.pdf) | [PDF](figures/expanded/supplement2.pdf) |
-| Supplementary Figure 3: parallel cross-sections | [PDF a](figures/historical/supplement3a.pdf) · [PDF b](figures/historical/supplement3b.pdf) | [PDF a](figures/modern_same/supplement3a.pdf) · [PDF b](figures/modern_same/supplement3b.pdf) | [PDF a](figures/expanded/supplement3a.pdf) · [PDF b](figures/expanded/supplement3b.pdf) |
-| Supplementary Figure 5: horizontal slices | [PDF](figures/historical/supplement5.pdf) | [PDF](figures/modern_same/supplement5.pdf) | [PDF](figures/expanded/supplement5.pdf) |
-| Supplementary Figure 6: test with point scatterers | [PDF](figures/historical/supplement6.pdf) | [PDF](figures/modern_same/supplement6.pdf) | [PDF](figures/expanded/supplement6.pdf) |
-| Supplementary Figure 10: moved earthquakes | [PDF](figures/historical/supplement10.pdf) | [PDF](figures/modern_same/supplement10.pdf) | [PDF](figures/expanded/supplement10.pdf) |
-| Supplementary Figure 11: stacks | [PDF](figures/historical/supplement11.pdf) | [PDF](figures/modern_same/supplement11.pdf) | [PDF](figures/expanded/supplement11.pdf) |
-| Seismograms of every earthquake | [PDF](report/supplement-historical.pdf) | [PDF](report/supplement-modern_same.pdf) | [PDF](report/supplement-expanded.pdf) |
+| Figure 1: map, rays | [picture](figures/historical/figure1.png) ([PDF](figures/historical/figure1.pdf?raw=true)) | [picture](figures/modern_same/figure1.png) ([PDF](figures/modern_same/figure1.pdf?raw=true)) | [picture](figures/expanded/figure1.png) ([PDF](figures/expanded/figure1.pdf?raw=true)) |
+| Figure 2: cross-sections | [picture](figures/historical/figure2.png) ([PDF](figures/historical/figure2.pdf?raw=true)) | [picture](figures/modern_same/figure2.png) ([PDF](figures/modern_same/figure2.pdf?raw=true)) | [picture](figures/expanded/figure2.png) ([PDF](figures/expanded/figure2.pdf?raw=true)) |
+| Figure 3: cross-section in PREM (the three tomography models were not calculated) | [picture](figures/historical/figure3.png) ([PDF](figures/historical/figure3.pdf?raw=true)) | [picture](figures/modern_same/figure3.png) ([PDF](figures/modern_same/figure3.pdf?raw=true)) | [picture](figures/expanded/figure3.png) ([PDF](figures/expanded/figure3.pdf?raw=true)) |
+| Figure 4: drawing of the folded slab | [picture](figures/historical/figure4.png) ([PDF](figures/historical/figure4.pdf?raw=true)) | [picture](figures/modern_same/figure4.png) ([PDF](figures/modern_same/figure4.pdf?raw=true)) | [picture](figures/expanded/figure4.png) ([PDF](figures/expanded/figure4.pdf?raw=true)) |
+| Supplementary Figure 2: groups of earthquakes | [picture](figures/historical/supplement2.png) ([PDF](figures/historical/supplement2.pdf?raw=true)) | [picture](figures/modern_same/supplement2.png) ([PDF](figures/modern_same/supplement2.pdf?raw=true)) | [picture](figures/expanded/supplement2.png) ([PDF](figures/expanded/supplement2.pdf?raw=true)) |
+| Supplementary Figure 3: parallel cross-sections | [picture a](figures/historical/supplement3a.png) ([PDF](figures/historical/supplement3a.pdf?raw=true)) · [picture b](figures/historical/supplement3b.png) ([PDF](figures/historical/supplement3b.pdf?raw=true)) | [picture a](figures/modern_same/supplement3a.png) ([PDF](figures/modern_same/supplement3a.pdf?raw=true)) · [picture b](figures/modern_same/supplement3b.png) ([PDF](figures/modern_same/supplement3b.pdf?raw=true)) | [picture a](figures/expanded/supplement3a.png) ([PDF](figures/expanded/supplement3a.pdf?raw=true)) · [picture b](figures/expanded/supplement3b.png) ([PDF](figures/expanded/supplement3b.pdf?raw=true)) |
+| Supplementary Figure 5: horizontal slices | [picture](figures/historical/supplement5.png) ([PDF](figures/historical/supplement5.pdf?raw=true)) | [picture](figures/modern_same/supplement5.png) ([PDF](figures/modern_same/supplement5.pdf?raw=true)) | [picture](figures/expanded/supplement5.png) ([PDF](figures/expanded/supplement5.pdf?raw=true)) |
+| Supplementary Figure 6: test with point scatterers | [picture](figures/historical/supplement6.png) ([PDF](figures/historical/supplement6.pdf?raw=true)) | [picture](figures/modern_same/supplement6.png) ([PDF](figures/modern_same/supplement6.pdf?raw=true)) | [picture](figures/expanded/supplement6.png) ([PDF](figures/expanded/supplement6.pdf?raw=true)) |
+| Supplementary Figure 10: moved earthquakes | [picture](figures/historical/supplement10.png) ([PDF](figures/historical/supplement10.pdf?raw=true)) | [picture](figures/modern_same/supplement10.png) ([PDF](figures/modern_same/supplement10.pdf?raw=true)) | [picture](figures/expanded/supplement10.png) ([PDF](figures/expanded/supplement10.pdf?raw=true)) |
+| Supplementary Figure 11: stacks | [picture](figures/historical/supplement11.png) ([PDF](figures/historical/supplement11.pdf?raw=true)) | [picture](figures/modern_same/supplement11.png) ([PDF](figures/modern_same/supplement11.pdf?raw=true)) | [picture](figures/expanded/supplement11.png) ([PDF](figures/expanded/supplement11.pdf?raw=true)) |
+| Seismograms of every earthquake | [pictures](report/supplement-historical_pages/README.md) ([PDF](report/supplement-historical.pdf?raw=true)) | [pictures](report/supplement-modern_same_pages/README.md) ([PDF](report/supplement-modern_same.pdf?raw=true)) | [pictures](report/supplement-expanded_pages/README.md) ([PDF](report/supplement-expanded.pdf?raw=true)) |
 
 ## Text of October 2026
 
@@ -27,7 +27,7 @@ This is an independent Python reanalysis of Hutko et al. (2006),
 [Nature 441, 333–336](https://doi.org/10.1038/nature04757), including later USGS
 events through 2026-10-01. **It is a partial scientific reconstruction, not a
 confirmed reproduction of the reported 100 km step.** Read
-[the PDF report](report/report.pdf), [LaTeX source](report/report.tex), and
+[the report, page by page](report/report_pages/README.md) ([PDF](report/report.pdf?raw=true)), [LaTeX source](report/report.tex), and
 [panel ledger](report/panels.csv) before interpreting an image.
 
 Four comparison sets are present: clearly marked published reference panels,
@@ -35,11 +35,11 @@ independently processed historical records, the expanded event population in
 the same imaging region, and an expanded domain with illumination masks.
 The three independent datasets have separate event-table/waveform supplements:
 
-* [Historical](report/supplement-historical.pdf)
-* [Expanded data, original region](report/supplement-modern_same.pdf)
-* [Expanded data and region](report/supplement-expanded.pdf)
+* [Historical](report/supplement-historical_pages/README.md) ([PDF](report/supplement-historical.pdf?raw=true))
+* [Expanded data, original region](report/supplement-modern_same_pages/README.md) ([PDF](report/supplement-modern_same.pdf?raw=true))
+* [Expanded data and region](report/supplement-expanded_pages/README.md) ([PDF](report/supplement-expanded.pdf?raw=true))
 
-The [usage report](usage.pdf) distinguishes measured local computing from
+The [usage report](usage_pages/README.md) ([PDF](usage.pdf?raw=true)) distinguishes measured local computing from
 unobserved remote inference usage and explicitly assumed dollar/power scenarios.
 
 <br>Model: gpt-6-astra

@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **Step in the reflector** | 100 km | not found | 90 km (S as reference), 80 km (ScS) | [Images](differences/4_images.md) |
 | Original data set | 15 earthquakes, 270 seismograms | 9 earthquakes, 80 seismograms | 15 earthquakes, 266 recovered, 228 used | [Data sets](differences/1_data_sets.md) |
-| Newer data | – | 36 earthquakes of South America, stations west of 105°W, 913 seismograms | 242 earthquakes around the Pacific, all of North America, 33,766 seismograms | [Data sets](differences/1_data_sets.md) |
+| Newer data | – | 36 earthquakes of South America, stations west of 105°W, 913 seismograms | 242 earthquakes around the Pacific, all of North America, 33,766 seismograms. With stations of [all continents](questions/3_globe.md): 44,087 seismograms of 339 earthquakes | [Data sets](differences/1_data_sets.md) |
 | Source wavelet | average of 3–10 clear ScS arrivals | largest peak near the expected ScS, often the tail of S | as in the papers | [Processing](differences/2_processing.md) |
 | Water level | not printed | 0.0001 of the peak power | 0.001, from the test against printed figures | [Processing](differences/2_processing.md) |
 | Splitting correction | yes | no | yes | [Processing](differences/2_processing.md) |

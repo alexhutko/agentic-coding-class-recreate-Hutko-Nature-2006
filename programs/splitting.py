@@ -29,8 +29,7 @@ def measurements():
             continue
         lon, lat = g["coordinates"]
         lon = (lon + 180) % 360 - 180
-        if 5 < lat < 80 and (lon < -50 or lon > 170):
-            out[p["Station"].strip(), round(lat, 1), round(lon, 1)].append((lat, lon, float(p["phi"]), float(p["dt"])))
+        out[p["Station"].strip(), round(lat, 1), round(lon, 1)].append((lat, lon, float(p["phi"]), float(p["dt"])))
     places = []
     for (name, _, _), rows in out.items():
         lat, lon, phi, dt = np.array(rows).T
@@ -43,7 +42,9 @@ def main():
     places = measurements()
     lat, lon = np.array([p[1] for p in places]), np.array([p[2] for p in places])
     stations = {}
-    for name in ("data/pairs_original.csv", "data/pairs_all.csv"):
+    for name in ("data/pairs_original.csv", "data/pairs_avants.csv", "data/pairs_all.csv", "data/pairs_world.csv", "data/pairs_middle.csv"):
+        if not (HERE / name).is_file():
+            continue
         for r in csv.DictReader(open(HERE / name)):
             stations[f"{r['net']}.{r['sta']}"] = float(r["lat"]), float(r["lon"])
     count = [0, 0, 0]

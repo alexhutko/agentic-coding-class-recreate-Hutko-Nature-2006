@@ -2,8 +2,8 @@
 
   python3 programs/captions_region.py
 
-Writes the pages figures/original/README.md, figures/modern/README.md and figures/expanded/README.md (every figure with
-its caption), Figure_record.md, and the same texts for the report: report/captions_region.tex and report/record.tex.
+Writes the pages figures/original/README.md, figures/modern/README.md, figures/expanded/README.md and figures/world/README.md
+(every figure with its caption), Figure_record.md, and the same texts for the report: report/captions_region.tex and report/record.tex.
 Every number comes from the result files. A caption is (short title, text); **a** is a panel letter in bold.
 """
 from collections import Counter
@@ -11,9 +11,11 @@ import csv
 import json
 
 from captions import tex
+import make_traces as MT
 from style import HERE
 
 PAPER = "Hutko et al. (2006)"
+RECIPE = f"high-pass {', '.join(str(c) for c in MT.CORNERS[:-1])} or {MT.CORNERS[-1]} Hz (the lowest that passes the checks), low-pass {MT.P.LOWPASS} Hz, water level {MT.WATER} of the peak power"
 EVENTS = {e["id"]: e for e in json.loads((HERE / "data/events.json").read_text())}
 
 
@@ -77,7 +79,7 @@ def region(name, f):
             f"Synthetic seismograms, not data: pulses 1 s wide for S (amplitude 1), ScS (0.3) and the waves from two point scatterers (0.15; circles), 490 and 900 km along D\u2013D\u2032 and 240 and 340 km above the core, at the real earthquakes and stations. Left: image with ScS as the reference phase along D\u2013D\u2032 (**a**\u2013**d**) and "
             "U\u2013U\u2032 (**e**\u2013**h**) for each group of earthquakes. Right: number of seismograms. The points are smeared along the paths. The paper does not print the pulse, the amplitudes and the places of its scatterers; the values here were chosen to give an image like the printed one."),
         "supplementary7": ("Supplementary Figure 7", "A negative arrival ahead of ScS, and synthetics for a slow layer above the core.",
-            "**a**, Deconvolved SH seismograms of the earthquake of 24 May 1993, aligned on ScS; blue ticks: S; red line: the negative arrival that the paper calls S*2. **b**, Synthetic seismograms at 80\u00b0 (finite differences, processed like the data) for the velocity models in **c**: "
+            f"**a**, SH seismograms of the earthquake of 24 May 1993 after deconvolution by the average ScS wavelet of the earthquake ({RECIPE}), aligned on ScS; blue ticks: S; red line: the negative arrival that the paper calls S*2. **b**, Synthetic seismograms at 80\u00b0 (finite differences, processed like the data) for the velocity models in **c**: "
             "a jump of 2.6% at 264 km above the core (bin 1), and the same with a slow layer in the lowest 90 km (LVZ 1\u20134). Scd: wave that turns below the jump; Sbc: reflection from the jump; SdS: reflection from the top of the slow layer. The velocities were read from the paper's figure. The paper does not print the distance; at 80\u00b0 the times agree with its figure."),
         "supplementary8": ("Supplementary Figure 8", "Synthetic seismograms for a step in the reflector.",
             "**a**, Model: PREM with a velocity 1.5% higher below a reflector that rises from 170 to 270 km above the core. Lines: paths of two mirror reflections in PREM. **b**, Synthetic seismograms at 78\u00b0 (finite differences, processed like the data) from sources 580 km deep whose waves reflect from the low side (1) and the high side (2), and from a source 245 km deep in a layered model with a jump of 2% at 270 km. Names as in Supplementary Figure 7."),
@@ -113,18 +115,39 @@ def expanded():
     main_set = list(size["sets"])[-1]
     south, north = (size["sets"][main_set][s] for s in ("south", "north"))
     found = {ref: sum(r[f"{ref}_found"] == "True" for r in places) for ref in ("ScS", "S")}
+    edge = json.loads((HERE / "data/edge.json").read_text())
+    bins = json.loads((HERE / "data/avants_bins.json").read_text())
+    identified = sum(1 for _ in csv.DictReader(open(HERE / "data/traces_avants.csv")))
+    waiting = sum(q["waiting"] for q in bins.values())
     return {
         "map": ("not in the paper", "Expanded data set.", f"**a**, Earthquakes (stars) and stations (triangles) of the {n} seismograms that pass the checks, from {k} earthquakes since 1991 with the distances (65\u201385\u00b0), magnitudes (6.0\u20137.2) and depths (218\u2013610 km) of the paper. "
                 "**b**, Number of seismograms whose ScS reflects within 2.5\u00b0 (150 km at the core) of each place. Box: imaging grid of the paper."),
-        "records": ("not in the paper", "Averaged seismograms of the expanded data set.", "Deconvolved SH seismograms averaged in bins 1 s wide of the time between S and ScS, which shrinks with distance. S is at time zero. The panels are three regions of the ScS reflection points, with the number of seismograms in brackets. Dashed: time of ScS. Arrivals that draw away from S as ScS does are reflections from D\u2033. The band that stays 3 to 5 s behind S is the end of the source pulse; a weaker one follows ScS."),
-        "reading": ("not in the paper", "ScS is read twice.", f"The {reading['records']} SH seismograms of the {reading['place']} earthquake of {reading['date']} (M{reading['magnitude']:.1f}), one line each, deconvolved with the first wavelet (**a**) and with the wavelet of the second pass (**b**); high-pass {reading['corner_hz']} Hz. "
+        "records": ("not in the paper", "Averaged seismograms of the expanded data set.", f"Top row: the traces that divided the records (mean ScS wavelets after the high-pass; band: 10% to 90% of all). Filters and water level: {RECIPE}. Below: deconvolved SH seismograms averaged in bins 1 s wide of the time between S and ScS, which shrinks with distance. S is at time zero. The panels are three regions of the ScS reflection points, with the number of seismograms in brackets. Dashed: time of ScS. Arrivals that draw away from S as ScS does are reflections from D\u2033. The band that stays 3 to 5 s behind S is the end of the source pulse; a weaker one follows ScS."),
+        "reading": ("not in the paper", "ScS is read twice.", f"The {reading['records']} SH seismograms of the {reading['place']} earthquake of {reading['date']} (M{reading['magnitude']:.1f}), one line each, deconvolved with the first wavelet (**a**) and with the wavelet of the second pass (**b**); high-pass {reading['corner_hz']} Hz, low-pass {MT.P.LOWPASS} Hz, water level {MT.WATER} of the peak power. The green trace on top of each panel is the trace that divided the records. "
                     "Dots: ScS time used for the wavelet and for the check of ScS. In **a** it was read from the records, where ScS is a broad pulse near the end of S. In **b** it was read from the spikes in **a**."),
         "heights": ("not in the paper", "Height of the D\u2033 reflector.", f"**a**, **b**, Height of the largest reflection between 110 and 450 km above the core in stacks for flat reflectors, from all seismograms that reflect within 2.5\u00b0 of each place, with ScS (**a**) or S (**b**) as the reference phase and PREM travel times. "
                 f"Small gray squares: no reflector found. A reflector counts when 95% of 200 random resamplings give the same height within 30 km, when the stack falls below 70% of its peak on both sides, and when the readings at least 6 s after S, with the end of the S pulse taken off, give the same height and at least half of the strength. A reflector is found at {found['ScS']} (ScS) and {found['S']} (S) of {len(places)} places with at least 30 seismograms from at least three earthquakes. **c**, Amplitude of the reflection (ScS = 1). "
                 "**d**, The two heights of every place where both were found; dashed: equal heights."),
         "stacks": ("not in the paper", "Examples of stacks for flat reflectors.", "Mean amplitude of the seismograms that reflect within 2.5\u00b0 of a place, at the time of a reflection from each height (ScS = 1; gray: 95% range of random resamplings), with S and ScS as reference phase. Red, dashed: only readings at least 6 s after S, with the end of the S pulse taken off. Triangles: reflector."),
         "sections": ("not in the paper", "Cross-sections through the expanded image.", "**a**, Places of the six sections; dots: reflection points of ScS. **b**\u2013**g**, Mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. "
-                "Gray: fewer than 30 seismograms. Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse."),
+                "Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides (one tenth of the earthquakes left out at a time). Purple bar in P2\u2013P2\u2032: the red below it is not a reflector but S waves broadened by the Pacific low-velocity province (see [the tests](../../questions/1_red_band.md)). Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse."),
+        "edge": ("not in the paper", "The red band in section P2\u2013P2\u2032 is not a reflector.",
+                 f"Tests with the seismograms of Tonga\u2013Fiji earthquakes in which ScS comes {edge['gap_s'][0]} to {edge['gap_s'][1]} s after S. The level is the mean amplitude from 3 s after S to 3 s before ScS (S peak = 100%). "
+                 "**a**, Median level in cells of 1\u00b0 at the ScS reflection points, on the low-velocity province of model UT (Grand, 2002; shear velocity 40 km above the core more than 0.5% below the mean). Line: section P2\u2013P2\u2032. "
+                 "**b**, Level against the azimuth at the earthquake, with the 95% range when the earthquakes are drawn again. Red area: stations on the coast of British Columbia and southeast Alaska. "
+                 "**c**, Level at these coastal stations for earthquakes of other regions, with the number of seismograms. **d**, Mean seismograms with ScS 13 to 17 s after S for three parts of the line; red: amplitude between S and ScS. "
+                 "**e**, The section, as in the figure above. **f**, Mean of the section between 200 and 350 km height, with its 95% range. **g**, Number of seismograms at 250 km height. "
+                 "**h**, Shear velocity along the line in three tomography models (UT, Grand, 2002; UCB, M\u00e9gnin & Romanowicz, 2000; CIT, Ritsema & van Heijst, 2000)."),
+        "province": ("not in the paper", "Can the edge of a slow province broaden S?",
+                     "**a**, Model: PREM with a slow province above the core on the side of the earthquake, with a flat top and a sharp edge; paths of S and ScS in PREM. **b**, Observed ScS\u2013S times of Tonga\u2013Fiji earthquakes minus PREM against azimuth, with 95% ranges. Red area: coastal stations. "
+                     "**c**, Black: observed mean seismograms with ScS 13 to 17 s after S. Blue: calculated seismograms (not data) at 78 to 80\u00b0 for PREM and five models, by finite differences, processed like the data. Red: amplitude from 2 to 12.5 s after S. "
+                     "**d**, Level between S and ScS (mean from 3 s after S to 3 s before ScS, distances 76 to 84\u00b0) against the height of the top of the province. Bands: observed values with their 95% ranges."),
+        "avants": ("not in the paper", "The nine bins of Avants et al. (2006) with their own data.",
+                   f"**a**, ScS reflection points of the {identified} seismograms (of 442) that could be identified from Figure 2a of Avants et al. (2006), in their bins A\u2013I. "
+                   "Colors as in **b**. **b**, Seismograms in each bin: in the stacks here, record here but rejected by the checks, no record at the data centers"
+                   + (", or still to come from the Northern California center (NCEDC)" if waiting else "") + ". Black bars: number in the published stack. Where symbols overlap in their figure all candidates were taken, so a bin can hold more than the published number. "
+                   "**c**\u2013**k**, Stacks for flat reflectors with ScS as the reference phase and with their reference model M1 (Ritsema et al., 1997); ScS = 1. Dashed: published stack, read from their Figure 5 for this comparison only. Blue: the same seismograms, processed here, with the 95% range of random resamplings. "
+                   "Red: earthquakes of 2002\u20132026, with the same range. Gray: most readings come less than 6 s after S, in its tail."),
         "slope": ("not in the paper", "A step or a slope?",
                   f"Reflections were calculated for boundaries that rise over different widths, at the real earthquakes and stations (sums over the boundary, Kirchhoff integral), and measured like the data. **a**, Height of the highest peak in strips of latitude 1.5\u00b0 wide, between 92\u00b0 and 88\u00b0W, with S as the reference phase. "
                   f"Dots: data, {slope['total']:,} seismograms of earthquakes that the paper did not use; gray: 95% range of 200 random resamplings. Lines: calculated for the three boundaries named below the figure. **b**, Strength of the peak (S peak = 1). "
@@ -180,17 +203,47 @@ def record(f):
     return [(a, b, c, d.format(**numbers)) for a, b, c, d in RECORD]
 
 
+def world():
+    """Captions of the worldwide figures, or none before they are made."""
+    path = HERE / "data/world_regions.json"
+    if not path.is_file():
+        return {}
+    sets = [n for n in ("expanded", "world", "middle") if (HERE / f"data/traces_{n}.csv").is_file()]
+    used = [r for n in sets for r in csv.DictReader(open(HERE / f"data/traces_{n}.csv")) if r["used"] == "1"]
+    n, k, depth = f"{len(used):,}", len({r["event"] for r in used}), "100" if "middle" in sets else "218"
+    regions = json.loads(path.read_text())
+    places, found = sum(q["places"] for q in regions.values()), {ref: sum(q[ref]["found"] for q in regions.values()) for ref in ("ScS", "S")}
+    rules = "A place needs at least 30 good seismograms from at least three earthquakes, with five or more each, that reflect within 2.5\u00b0."
+    return {
+        "map": ("not in the paper", "Earthquakes, stations and reflection points of the whole globe.",
+                f"**a**, The {n} seismograms that pass the checks, from {k} earthquakes since 1991 (stars; magnitude 6.0\u20137.2, depth {depth}\u2013610 km) at distances of 65 to 85\u00b0. Triangles: stations. Dots: reflection points of ScS, gray for stations in North America, blue for stations elsewhere. "
+                "**b**, Number of seismograms whose ScS reflects within 2.5\u00b0 (150 km at the core) of each place, where at least three do. Box: imaging grid of the 2006 paper. Robinson projection; distances are not true to scale."),
+        "coverage": ("not in the paper", "Which stations see which earthquakes.",
+                     f"Good seismograms (upper number, color) for stations in each part of the world (rows) and earthquakes in each source region (columns). Lower number: places of the core\u2013mantle boundary that this combination covers by itself. {rules} Dash: none. Empty: no good seismogram."),
+        "heights": ("not in the paper", "Height of the D\u2033 reflector on the whole globe.",
+                    f"Height of the largest reflection between 110 and 450 km above the core in stacks for flat reflectors, with ScS (**a**) or S (**b**) as the reference phase and PREM travel times, at {places:,} places. {rules} Small gray squares: no reflector found. "
+                    f"The checks are those of the [expanded data set](../expanded/README.md). A reflector is found at {found['ScS']} (ScS) and {found['S']} (S) places."),
+        "stacks": ("not in the paper", "Stacks for flat reflectors in new regions.",
+                   "Mean amplitude of the seismograms that reflect within 2.5\u00b0 of the best covered place of each region, at the time of a reflection from each height (ScS = 1; gray: 95% range of random resamplings), with S and ScS as reference phase. "
+                   "Red, dashed: only readings at least 6 s after S, with the end of the S pulse taken off. Triangles: reflector."),
+        "sections": ("not in the paper", "Cross-sections in new regions.",
+                     "**a**, Places of the sections; dots: reflection points of ScS. The other panels: mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. "
+                     "Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides. Horizontal and vertical scales are equal. Colors as in the sections of the [expanded data set](../expanded/README.md)."),
+    }
+
+
 def main():
-    titles = {"original": "Figures of the paper, made from the recovered original data set", "modern": "Figures of the paper, made from all records since 1991 that sample the same region", "expanded": "Expanded data set: new regions of the core\u2013mantle boundary"}
+    titles = {"original": "Figures of the paper, made from the recovered original data set", "modern": "Figures of the paper, made from all records since 1991 that sample the same region", "expanded": "Expanded data set: new regions of the core\u2013mantle boundary, from stations of North America",
+              "world": "The whole globe: stations of all continents"}
     all_captions = {}
     for name, heading in titles.items():
-        f = facts(name) if name != "expanded" else None
-        made = expanded() if name == "expanded" else region(name, f) if f else {}
+        f = facts(name) if name in ("original", "modern") else None
+        made = expanded() if name == "expanded" else world() if name == "world" else region(name, f) if f else {}
         if not made:
             print(f"no {name} data yet")
             continue
         all_captions[name] = made
-        page = [f"# {heading}\n", f"\"The paper\" is {PAPER}, [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a PDF.\n"]
+        page = [f"# {heading}\n", f"\"The paper\" is {PAPER}, [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a scalable PDF with the same name.\n"]
         for file, (remakes, title, text) in made.items():
             if not (HERE / f"figures/{name}/{file}.png").is_file():
                 print(f"  missing: figures/{name}/{file}.png")
@@ -215,7 +268,7 @@ def main():
     (folder / "captions_region.tex").write_text(head + "".join(lines))
     for name, made in all_captions.items():                # lists of figures for report.tex, in the order of the paper
         shown = [k for k in made if (HERE / f"figures/{name}/{k}.pdf").is_file()]
-        (folder / f"figures_{name}.tex").write_text(head + "".join(f"\\rfig{{{name}}}{{{k}}}{{\\textwidth}}\n" for k in shown))
+        (folder / f"figures_{name}.tex").write_text(head + "".join(f"\\rfig{{{name}}}{{{k}}}{{{'0.86' if name == 'world' and k == 'map' else ''}\\textwidth}}\n" for k in shown))
     (folder / "record.tex").write_text(head + "".join(f"{tex(a)} & {tex(c)} & {tex(d)}\\\\\n" for a, _, c, d in table) + "\\bottomrule\n")
     print("captions ready:", {k: len(v) for k, v in all_captions.items()}, "and the record of", len(table), "figures")
 

@@ -34,6 +34,6 @@
 
 ![Record section](../figures/compare/section_1999-09-15.png)
 
-Empty rows: stations used by one version only. [Full captions](../figures/compare/README.md) · [All seismograms of version 2](../supplements/data_original.pdf)
+Empty rows: stations used by one version only. [Full captions](../figures/compare/README.md) · [All seismograms of version 2](../supplements/original/README.md)
 
 [Landing page](../README.md) · [Decisions](../Working_Decisions.md) · [Open questions](../Open_questions.md) · [References](../REFERENCES.md)

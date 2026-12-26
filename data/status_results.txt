@@ -13,6 +13,7 @@ About 4 hours for the download of all records, then about 24 minutes for everyth
 |---|---|---|
 | Original, as in the paper | 15 | 228 (paper: 270) |
 | All records since 1991, same region | 51 | 8,898 |
-| Expanded: new regions | 242 | 33,766 |
+| Expanded: stations of North America | 242 | 33,766 |
+| The whole globe: stations of all continents | 339 | 44,087 |
 
 [Results with figures](RESULTS.md) · [Open questions](Open_questions.md) · [Decisions](Working_Decisions.md)

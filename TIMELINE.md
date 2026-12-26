@@ -31,7 +31,10 @@ Measured on a shared computer with 96 CPUs, of which this project uses at most 4
 | Figures of the original data set | 2 min | 7 min | 3.0 GB |
 | Figures of the same region, all records | 9 min | 108 min | 7.0 GB |
 | Figures of the expanded data set | 5 min | 5 min | 1.9 GB |
-| Data supplements | 3 min | 14 min | 4.6 GB |
+| Seismograms of the other continents and of the shallower earthquakes | 2 min | 36 min | 11.5 GB |
+| Worldwide figures | 3 min | 6 min | 2.5 GB |
+| Test of the red band and data of Avants et al. (2006) | 12 min | 438 min | 0.3 GB |
+| Data supplements | 3 min | 22 min | 4.5 GB |
 
 Steps in one line partly run at the same time, so their times do not add up. The download is the slow step: EarthScope sends about 257 seismograms per minute. Everything after it takes about 24 minutes. Every run is in [logs/runs.csv](logs/runs.csv): start, seconds, CPU-seconds, memory and exit code.
 

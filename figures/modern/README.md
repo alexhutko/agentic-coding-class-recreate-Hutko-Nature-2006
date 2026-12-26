@@ -1,6 +1,6 @@
 # Figures of the paper, made from all records since 1991 that sample the same region
 
-"The paper" is Hutko et al. (2006), [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a PDF.
+"The paper" is Hutko et al. (2006), [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a scalable PDF with the same name.
 
 ## Earthquakes, stations, paths and reflection points.
 

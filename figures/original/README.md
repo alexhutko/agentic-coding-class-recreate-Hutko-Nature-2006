@@ -1,6 +1,6 @@
 # Figures of the paper, made from the recovered original data set
 
-"The paper" is Hutko et al. (2006), [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a PDF.
+"The paper" is Hutko et al. (2006), [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a scalable PDF with the same name.
 
 ## Earthquakes, stations, paths and reflection points.
 
@@ -128,7 +128,7 @@
 
 ![A negative arrival ahead of ScS, and synthetics for a slow layer above the core.](supplementary7.png)
 
-**A negative arrival ahead of ScS, and synthetics for a slow layer above the core.** **a**, Deconvolved SH seismograms of the earthquake of 24 May 1993, aligned on ScS; blue ticks: S; red line: the negative arrival that the paper calls S*2. **b**, Synthetic seismograms at 80° (finite differences, processed like the data) for the velocity models in **c**: a jump of 2.6% at 264 km above the core (bin 1), and the same with a slow layer in the lowest 90 km (LVZ 1–4). Scd: wave that turns below the jump; Sbc: reflection from the jump; SdS: reflection from the top of the slow layer. The velocities were read from the paper's figure. The paper does not print the distance; at 80° the times agree with its figure.
+**A negative arrival ahead of ScS, and synthetics for a slow layer above the core.** **a**, SH seismograms of the earthquake of 24 May 1993 after deconvolution by the average ScS wavelet of the earthquake (high-pass 0.015, 0.02, 0.025 or 0.03 Hz (the lowest that passes the checks), low-pass 0.3 Hz, water level 0.001 of the peak power), aligned on ScS; blue ticks: S; red line: the negative arrival that the paper calls S*2. **b**, Synthetic seismograms at 80° (finite differences, processed like the data) for the velocity models in **c**: a jump of 2.6% at 264 km above the core (bin 1), and the same with a slow layer in the lowest 90 km (LVZ 1–4). Scd: wave that turns below the jump; Sbc: reflection from the jump; SdS: reflection from the top of the slow layer. The velocities were read from the paper's figure. The paper does not print the distance; at 80° the times agree with its figure.
 
 ## Synthetic seismograms for a step in the reflector.
 

@@ -39,10 +39,15 @@ def late(event, distances):
 
 def fig_sections():
     """All good seismograms of two earthquakes, as rows of color, in both versions."""
-    fig, axes = plt.subplots(len(BOTH), 2, figsize=(WIDTH, 6.4))
+    fig, grid = plt.subplots(2 * len(BOTH), 2, figsize=(WIDTH, 7.6), height_ratios=[0.5, 2.6] * len(BOTH), sharex=True)
+    axes, top = grid[1::2], grid[::2]
     when = np.arange(-60, 85.01, P.DT)
     for row, i in enumerate(BOTH):
         event = F.EVENTS[i]
+        new = np.load(HERE.parent / f"processed/expanded/{i}.npz")
+        for ax, title, pulses, letter in zip(top[row], ("version 1", "version 2"), (F.old_pulse(i), F.new_pulses(new)), ("ac"[row], "bd"[row])):
+            F.draw_pulses(ax, pulses)
+            panel(ax, letter, f"{event['time'][:10]}, M{event['mag']:.1f}, {title}: divided by")
         for ax, title, lines, letter in ((axes[row, 0], "version 1", sorted(F.old_section(i), key=lambda r: r[0]), "ac"[row]), (axes[row, 1], "version 2", new_section(i), "bd"[row])):
             values = np.array([np.interp(when, t, x) for _, _, t, x in lines])
             im = ax.pcolormesh(when, np.arange(len(lines)), values, cmap="RdBu_r", vmin=-0.6, vmax=0.6, shading="nearest", rasterized=True)
@@ -55,11 +60,13 @@ def fig_sections():
                 ax.plot(late(event, d), np.arange(len(d)), color=INK, lw=0.9, ls=(0, (5, 3)))
                 marks = [(np.searchsorted(d, v), v) for v in range(66, 86, 2) if d[0] <= v <= d[-1]]
                 ax.set_yticks([m for m, _ in marks], [f"{v}\u00b0" for _, v in marks])
-            panel(ax, letter, f"{event['time'][:10]}, M{event['mag']:.1f}, {title} (n = {len(lines)})")
+            ax.set_title(f"{len(lines)} good seismograms", fontsize=6.5, loc="left", pad=3)
+            ax.set_xlim(when[0], when[-1])
             if row:
                 ax.set_xlabel("Time after S (s)")
         axes[row, 0].set_ylabel("Seismograms in order of distance")
-    fig.subplots_adjust(left=0.08, right=0.9, top=0.96, bottom=0.07, hspace=0.17, wspace=0.14)
+    fig.text(0.012, 0.992, F.BANDS, fontsize=6, va="top")
+    fig.subplots_adjust(left=0.08, right=0.9, top=0.945, bottom=0.055, hspace=0.24, wspace=0.14)
     bar = fig.colorbar(im, cax=fig.add_axes([0.915, 0.3, 0.014, 0.4]), extend="both")
     bar.set_label("Amplitude (S peak = 1)")
     bar.outline.set_linewidth(0.5)
@@ -73,7 +80,12 @@ def fig_section():
     new = {kind: {code(r): r for r in new_section(STATIONS, kind)} for kind in ("displacement", "deconvolved")}
     everything = len(new["deconvolved"])
     both = sorted([r for r in old if code(r) in new["deconvolved"]], key=lambda r: r[0])
-    fig, axes = plt.subplots(1, 3, figsize=(WIDTH, 0.9 + 0.2 * len(both)), sharex=True, sharey=True)
+    fig, top, axes = F.rows_of_axes(3, 0.2 * len(both) + 0.2, left=0.11)
+    z = np.load(HERE.parent / f"processed/expanded/{STATIONS}.npz")
+    for ax, title, lines in zip(top, ("Version 1, trace used for the deconvolution", "Version 2, traces used for the deconvolution", "The same, deconvolved with themselves"),
+                                (F.old_pulse(STATIONS), F.new_pulses(z), F.new_pulses(z, 1))):
+        F.draw_pulses(ax, lines)
+        ax.set_title(title, fontsize=6.5, loc="left", pad=3)
     for ax, letter, title, color, lines in ((axes[0], "a", "Version 1, deconvolved", OLD, both), (axes[1], "b", "Version 2, displacement", NEW, [new["displacement"][code(r)] for r in both]),
                                             (axes[2], "c", "Version 2, deconvolved", NEW, [new["deconvolved"][code(r)] for r in both])):
         for k, (_, _, t, x) in enumerate(lines):
@@ -89,10 +101,8 @@ def fig_section():
         ax.grid(axis="x")
         ax.set_axisbelow(True)
     axes[0].set_yticks(range(len(both)), [f"{code(r)}  {r[0]:.1f}\u00b0" for r in both], fontsize=6)
-    axes[0].set_ylabel("Station and distance")
-    fig.subplots_adjust(wspace=0.04)
-    p = axes[0].get_position()
-    fig.text(p.x0, p.y1 + 0.24 / fig.get_figheight(), F.headline(event), fontsize=8, fontweight="bold", va="bottom")
+    fig.text(0.012, 1 - 0.07 / fig.get_figheight(), F.headline(event), fontsize=8, fontweight="bold", va="top")
+    fig.text(0.012, 1 - 0.23 / fig.get_figheight(), F.BANDS, fontsize=6, va="top")
     save(fig, "compare/newer_section")
     (HERE / "data/newer_section.json").write_text(json.dumps(dict(old=len(old), new=everything, both=len(both))))
 

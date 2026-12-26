@@ -1,16 +1,19 @@
 # Data
 
-All records are public. They come from [EarthScope](https://www.earthscope.org), the [Northern California Earthquake Data Center](https://doi.org/10.7932/NCEDC) and the [Southern California Earthquake Data Center](https://doi.org/10.7909/C3WD3xH1). Earthquakes: [U.S. Geological Survey catalog](https://earthquake.usgs.gov/earthquakes/search/). Moment tensors: Global CMT project ([Dziewonski et al., 1981](https://doi.org/10.1029/JB086iB04p02825); [Ekström et al., 2012](https://doi.org/10.1016/j.pepi.2012.04.002)). A free EarthScope account is needed for the download; the user must add their own login.
+All records are public. They come from [EarthScope](https://www.earthscope.org), the [Northern California Earthquake Data Center](https://doi.org/10.7932/NCEDC), the [Southern California Earthquake Data Center](https://doi.org/10.7909/C3WD3xH1) and the [data centers of other continents](#data-centers). Earthquakes: [U.S. Geological Survey catalog](https://earthquake.usgs.gov/earthquakes/search/). Moment tensors: Global CMT project ([Dziewonski et al., 1981](https://doi.org/10.1029/JB086iB04p02825); [Ekström et al., 2012](https://doi.org/10.1016/j.pepi.2012.04.002)). A free EarthScope account is needed for the download; the user must add their own login.
 
-## The three data sets
+## The data sets
 
 | | Earthquakes | Seismograms wanted | Received | Pass the checks | Seismograms of each earthquake |
 |---|---|---|---|---|---|
-| **Original**: the paper's own | 15 | 266 (paper: 270) | 264 | 228 | [PDF](supplements/data_original.pdf) |
-| **Same region**: all records since 1991 that reflect inside the paper's imaging grid | 51 | part of the next line | | 8,898 | [PDF](supplements/data_modern.pdf) |
-| **Expanded**: all of North America, earthquakes worldwide | 293 | 66,700 | 51,130 | 33,766 | [PDF](supplements/data_expanded.pdf) |
+| **Original**: the paper's own | 15 | 266 (paper: 270) | 264 | 228 | [Pictures](supplements/original/README.md) · [PDF](supplements/data_original.pdf?raw=true) |
+| **Same region**: all records since 1991 that reflect inside the paper's imaging grid | 51 | part of the next line | | 8,898 | [Pictures](supplements/modern/README.md) · [PDF](supplements/data_modern.pdf?raw=true) |
+| **Expanded**: all of North America, earthquakes worldwide | 293 | 66,700 | 51,130 | 33,766 | [Pictures](supplements/expanded/README.md) · [PDF](supplements/data_expanded.pdf?raw=true) |
 
-All three use the ranges printed in the paper: M 6.0–7.2, depth 218–610 km, distance 65–85°. (The catalog of today gives some of the paper's own earthquakes magnitudes from 5.7 to 7.3.)
+| **Avants et al. (2006)**: Tonga–Fiji to the western United States, 1990–2001 | 32 | 431 (paper: 442) | 294 | 195 | [Pictures](supplements/avants/README.md) · [PDF](supplements/data_avants.pdf?raw=true) |
+| **Other continents**: stations outside North America | 348 | 30,474 | 19,054 | 10,321 | [Pictures](supplements/world/README.md) · [PDF](supplements/data_world.pdf?raw=true) |
+
+All use magnitudes 6.0–7.2 and distances of 65–85°, as printed in the paper. The depths are 218–610 km, as in the paper, except where the table says so. (The catalog of today gives some of the paper's own earthquakes magnitudes from 5.7 to 7.3.)
 
 ## How the paper's data set was recovered
 
@@ -63,15 +66,43 @@ Groups are those of the paper's Supplementary Figure 2. It has 54, 180 and 36 se
 
 "No record": the data centers answered without this record. Stations closer together than 0.3° are represented by one of them.
 
+## Data centers
+
+Each pair was asked at the first center that lists the station. When that center had no record, one other center was asked. For Canada this is the home center of the network, which holds records that EarthScope lacks.
+
+| Data center | Country | Pairs asked first here | Records received | Good seismograms |
+|---|---|---:|---:|---:|
+| [EarthScope Data Services](https://www.earthscope.org) | United States | 62,239 | 42,108 | 26,851 |
+| [Southern California Earthquake Data Center](https://scedc.caltech.edu) | United States | 13,314 | 11,612 | 7,648 |
+| [Northern California Earthquake Data Center](https://ncedc.org) | United States | 6,885 | 6,245 | 3,839 |
+| [GEOFON, GFZ Potsdam](https://geofon.gfz.de) | Germany | 2,201 | 2,439 | 820 |
+| [Kandilli Observatory, Istanbul](https://eida.koeri.boun.edu.tr) | Turkey | 1,972 | 1,350 | 757 |
+| [Istituto Nazionale di Geofisica e Vulcanologia](https://webservices.ingv.it) | Italy | 1,574 | 1,191 | 599 |
+| [ORFEUS Data Center, KNMI](https://www.orfeus-eu.org) | Netherlands | 1,871 | 1,046 | 424 |
+| [EPOS-France seismological data center (Résif)](https://seismology.epos-france.fr) | France | 1,071 | 866 | 509 |
+| [Federal Institute for Geosciences and Natural Resources](https://eida.bgr.de) | Germany | 1,024 | 820 | 504 |
+| [National Institute for Earth Physics](https://eida-sc3.infp.ro) | Romania | 1,384 | 677 | 353 |
+| [University of Bergen and NORSAR](https://eida.geo.uib.no) | Norway | 847 | 676 | 498 |
+| [Instituto Geográfico Nacional](https://www.ign.es) | Spain | 611 | 557 | 271 |
+| [GeoNet](https://www.geonet.org.nz) | New Zealand | 551 | 548 | 193 |
+| [National Observatory of Athens](https://eida.gein.noa.gr) | Greece | 519 | 392 | 224 |
+| [Swiss Seismological Service, ETH Zurich](https://eida.ethz.ch) | Switzerland | 372 | 389 | 223 |
+| [AusPass, Australian National University](https://auspass.edu.au) | Australia | 437 | 387 | 184 |
+| [Natural Resources Canada](https://earthquakescanada.nrcan.gc.ca) | Canada | 0 | 387 | 0 |
+| [Ludwig Maximilian University, Munich](https://erde.geophysik.uni-muenchen.de) | Germany | 302 | 296 | 193 |
+
+Not used: F-net (Japan), which needs an account of its own that the user would have to add, and the center in Taiwan, which could not be reached.
+
 ## Tables
 
 - [data/events.json](data/events.json): earthquakes with place, time, depth, magnitude and moment tensor.
 - [data/pairs_original.csv](data/pairs_original.csv), [data/pairs_all.csv](data/pairs_all.csv): earthquake–station pairs with distance, azimuth, PREM times and SH radiation.
 - [data/traces_original.csv](data/traces_original.csv), [data/traces_expanded.csv](data/traces_expanded.csv): one line per pair with the quality numbers, and the reason when a seismogram is left out.
-- [data/reflector_heights.csv](data/reflector_heights.csv): height of the reflector at every place of the expanded data set, with its range.
+- [data/reflector_heights.csv](data/reflector_heights.csv), [data/reflector_heights_world.csv](data/reflector_heights_world.csv): height of the reflector at every place, with its range, for the expanded data set and for the whole globe.
+- [data/world_coverage.csv](data/world_coverage.csv): good seismograms and places reached, for stations in each part of the world and earthquakes in each source region.
 
 ## Credits
 
-Networks with the most seismograms used: CI (7,966), TA (6,116), BK (3,253), UW (1,716), CN (1,536), US (1,526), AK (1,421), N4 (1,019), UU (992), NN (836), UO (759), AV (613). Their references are in [References](REFERENCES.md#networks). Coastlines: Natural Earth.
+Networks with the most seismograms used: CI (7,966), TA (6,116), BK (3,253), UW (1,716), CN (1,543), US (1,526), AK (1,421), N4 (1,019), UU (992), IU (857), NN (836), KO (822). Their references are in [References](REFERENCES.md#networks). Coastlines: Natural Earth.
 
 [Landing page](README.md) · [Decisions](Working_Decisions.md) · [Open questions](Open_questions.md) · [References](REFERENCES.md)

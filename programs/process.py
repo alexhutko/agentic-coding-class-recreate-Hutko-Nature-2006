@@ -88,12 +88,30 @@ def longest_run(flags):
     return int((edges[1::2] - edges[::2]).max()) if len(edges) else 0
 
 
+def read_file(path):
+    """Traces of a miniSEED file, and the names of the channels that cannot be decoded (damaged records). Normally the file is read at
+    once; only when that fails it is read channel by channel."""
+    try:
+        return list(read(str(path))), set()
+    except Exception:
+        traces, damaged = [], set()
+    for name in sorted({tr.id for tr in read(str(path), headonly=True)}):
+        try:
+            traces += read(str(path), sourcename=name.replace(".", "_"))
+        except Exception:
+            net, sta, loc, cha = name.split(".")
+            damaged.add((net, sta, loc or "--", cha))
+    return traces, damaged
+
+
 def event_records(event, rows, table, highpass=HIGHPASS, poles=2):
     """North and east displacement of each pair, or the reason why it is not used."""
     folder = RAW / "waves" / event["id"]
-    parts = defaultdict(list)
+    parts, damaged = defaultdict(list), set()
     for path in sorted(folder.glob("*.mseed")):
-        for tr in read(str(path)):
+        traces, broken = read_file(path)
+        damaged |= broken
+        for tr in traces:
             s = tr.stats
             parts[s.network, s.station, s.location.strip() or "--", s.channel].append(tr)
     origin = np.datetime64(event["time"]).astype("datetime64[ms]").astype(float) / 1000
@@ -109,7 +127,8 @@ def event_records(event, rows, table, highpass=HIGHPASS, poles=2):
                       if t.stats.starttime.timestamp <= grid[0] and t.stats.endtime.timestamp >= grid[-1]]
             epochs = [q for q in table.get(".".join((r["net"], r["sta"], r["loc"], code)), []) if q["start"] <= event["time"][:19] <= q["end"]]
             if not traces:
-                bad[name] = "a gap in the record" if (r["net"], r["sta"], r["loc"], code) in parts else "no record"
+                key = r["net"], r["sta"], r["loc"], code
+                bad[name] = "a gap in the record" if key in parts else "damaged record" if key in damaged else "no record"
                 break
             if not epochs or not np.isfinite(epochs[-1]["sensitivity"]) or epochs[-1]["sensitivity"] == 0:
                 bad[name] = "no instrument response"
@@ -197,14 +216,27 @@ def deconvolve(x, wavelet, water, lowpass=LOWPASS, poles=2, power=True, highpass
 
 
 def load_pairs(name):
+    """Pairs of a list in groups that share a source wavelet: all stations of an earthquake, or, when the list has a column "array",
+    all its stations in one part of the world. The group is then called EVENT__ARRAY (see event_of)."""
     out = defaultdict(list)
     for r in csv.DictReader(open(HERE / name)):
-        out[r["event"]].append(r)
+        out[r["event"] + ("__" + r["array"].replace(" ", "-") if r.get("array") else "")].append(r)
     return out
 
 
+def event_of(group):
+    """The earthquake of a group."""
+    return group.split("__")[0]
+
+
 def load_events():
-    return {e["id"]: e for e in json.loads((HERE / "data/events.json").read_text())}
+    """All earthquakes by name, with those that only Avants et al. (2006) used (avants_data.py) and those 100-218 km deep (middle_events.py)."""
+    out = {}
+    for name in ("events_middle", "events_avants", "events"):
+        path = HERE / f"data/{name}.json"
+        if path.is_file():
+            out |= {e["id"]: e for e in json.loads(path.read_text())}
+    return out
 
 
 def align_on_s(records):

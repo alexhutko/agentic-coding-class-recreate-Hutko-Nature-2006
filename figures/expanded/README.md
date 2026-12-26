@@ -1,6 +1,6 @@
-# Expanded data set: new regions of the core–mantle boundary
+# Expanded data set: new regions of the core–mantle boundary, from stations of North America
 
-"The paper" is Hutko et al. (2006), [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a PDF.
+"The paper" is Hutko et al. (2006), [doi:10.1038/nature04757](https://doi.org/10.1038/nature04757). Each figure is also there as a scalable PDF with the same name.
 
 ## Expanded data set.
 
@@ -16,7 +16,7 @@
 
 ![Averaged seismograms of the expanded data set.](records.png)
 
-**Averaged seismograms of the expanded data set.** Deconvolved SH seismograms averaged in bins 1 s wide of the time between S and ScS, which shrinks with distance. S is at time zero. The panels are three regions of the ScS reflection points, with the number of seismograms in brackets. Dashed: time of ScS. Arrivals that draw away from S as ScS does are reflections from D″. The band that stays 3 to 5 s behind S is the end of the source pulse; a weaker one follows ScS.
+**Averaged seismograms of the expanded data set.** Top row: the traces that divided the records (mean ScS wavelets after the high-pass; band: 10% to 90% of all). Filters and water level: high-pass 0.015, 0.02, 0.025 or 0.03 Hz (the lowest that passes the checks), low-pass 0.3 Hz, water level 0.001 of the peak power. Below: deconvolved SH seismograms averaged in bins 1 s wide of the time between S and ScS, which shrinks with distance. S is at time zero. The panels are three regions of the ScS reflection points, with the number of seismograms in brackets. Dashed: time of ScS. Arrivals that draw away from S as ScS does are reflections from D″. The band that stays 3 to 5 s behind S is the end of the source pulse; a weaker one follows ScS.
 
 ## ScS is read twice.
 
@@ -24,7 +24,7 @@
 
 ![ScS is read twice.](reading.png)
 
-**ScS is read twice.** The 508 SH seismograms of the Fiji region earthquake of 2022-11-12 (M7.0), one line each, deconvolved with the first wavelet (**a**) and with the wavelet of the second pass (**b**); high-pass 0.015 Hz. Dots: ScS time used for the wavelet and for the check of ScS. In **a** it was read from the records, where ScS is a broad pulse near the end of S. In **b** it was read from the spikes in **a**.
+**ScS is read twice.** The 508 SH seismograms of the Fiji region earthquake of 2022-11-12 (M7.0), one line each, deconvolved with the first wavelet (**a**) and with the wavelet of the second pass (**b**); high-pass 0.015 Hz, low-pass 0.3 Hz, water level 0.001 of the peak power. The green trace on top of each panel is the trace that divided the records. Dots: ScS time used for the wavelet and for the check of ScS. In **a** it was read from the records, where ScS is a broad pulse near the end of S. In **b** it was read from the spikes in **a**.
 
 ## Height of the D″ reflector.
 
@@ -48,7 +48,31 @@
 
 ![Cross-sections through the expanded image.](sections.png)
 
-**Cross-sections through the expanded image.** **a**, Places of the six sections; dots: reflection points of ScS. **b**–**g**, Mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. Gray: fewer than 30 seismograms. Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse.
+**Cross-sections through the expanded image.** **a**, Places of the six sections; dots: reflection points of ScS. **b**–**g**, Mean amplitude at each point (S peak = 100%) of the seismograms whose scattered wave would arrive at most 3 s after a mirror reflection from the same depth; ScS is the reference phase, travel times are those of PREM. Gray: fewer than 30 seismograms. Crosses: the 95% range is wider than 5% of S to both sides (one tenth of the earthquakes left out at a time). Purple bar in P2–P2′: the red below it is not a reflector but S waves broadened by the Pacific low-velocity province (see [the tests](../../questions/1_red_band.md)). Horizontal and vertical scales are equal. Strengths vary with distance as well as with the reflector. The yellow haze above the reflectors is mostly the end of the S pulse.
+
+## The red band in section P2–P2′ is not a reflector.
+
+*Not a figure of the paper.*
+
+![The red band in section P2–P2′ is not a reflector.](edge.png)
+
+**The red band in section P2–P2′ is not a reflector.** Tests with the seismograms of Tonga–Fiji earthquakes in which ScS comes 9 to 20 s after S. The level is the mean amplitude from 3 s after S to 3 s before ScS (S peak = 100%). **a**, Median level in cells of 1° at the ScS reflection points, on the low-velocity province of model UT (Grand, 2002; shear velocity 40 km above the core more than 0.5% below the mean). Line: section P2–P2′. **b**, Level against the azimuth at the earthquake, with the 95% range when the earthquakes are drawn again. Red area: stations on the coast of British Columbia and southeast Alaska. **c**, Level at these coastal stations for earthquakes of other regions, with the number of seismograms. **d**, Mean seismograms with ScS 13 to 17 s after S for three parts of the line; red: amplitude between S and ScS. **e**, The section, as in the figure above. **f**, Mean of the section between 200 and 350 km height, with its 95% range. **g**, Number of seismograms at 250 km height. **h**, Shear velocity along the line in three tomography models (UT, Grand, 2002; UCB, Mégnin & Romanowicz, 2000; CIT, Ritsema & van Heijst, 2000).
+
+## Can the edge of a slow province broaden S?
+
+*Not a figure of the paper.*
+
+![Can the edge of a slow province broaden S?](province.png)
+
+**Can the edge of a slow province broaden S?** **a**, Model: PREM with a slow province above the core on the side of the earthquake, with a flat top and a sharp edge; paths of S and ScS in PREM. **b**, Observed ScS–S times of Tonga–Fiji earthquakes minus PREM against azimuth, with 95% ranges. Red area: coastal stations. **c**, Black: observed mean seismograms with ScS 13 to 17 s after S. Blue: calculated seismograms (not data) at 78 to 80° for PREM and five models, by finite differences, processed like the data. Red: amplitude from 2 to 12.5 s after S. **d**, Level between S and ScS (mean from 3 s after S to 3 s before ScS, distances 76 to 84°) against the height of the top of the province. Bands: observed values with their 95% ranges.
+
+## The nine bins of Avants et al. (2006) with their own data.
+
+*Not a figure of the paper.*
+
+![The nine bins of Avants et al. (2006) with their own data.](avants.png)
+
+**The nine bins of Avants et al. (2006) with their own data.** **a**, ScS reflection points of the 431 seismograms (of 442) that could be identified from Figure 2a of Avants et al. (2006), in their bins A–I. Colors as in **b**. **b**, Seismograms in each bin: in the stacks here, record here but rejected by the checks, no record at the data centers, or still to come from the Northern California center (NCEDC). Black bars: number in the published stack. Where symbols overlap in their figure all candidates were taken, so a bin can hold more than the published number. **c**–**k**, Stacks for flat reflectors with ScS as the reference phase and with their reference model M1 (Ritsema et al., 1997); ScS = 1. Dashed: published stack, read from their Figure 5 for this comparison only. Blue: the same seismograms, processed here, with the 95% range of random resamplings. Red: earthquakes of 2002–2026, with the same range. Gray: most readings come less than 6 s after S, in its tail.
 
 ## A step or a slope?
 

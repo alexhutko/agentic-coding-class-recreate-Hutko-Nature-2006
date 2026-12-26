@@ -46,7 +46,7 @@ This project makes every figure of that paper again, from public seismograms and
 The authors' programs, data files and figure files were not used.
 Published figures served two purposes only: to find out which earthquakes, stations and settings were used, and to judge the agreement.
 
-There are four sets of figures: the published originals, which are not shown here because Nature Publishing Group holds their copyright; the \textbf{original data set}, recovered from the paper (\nused{} seismograms, Section~\ref{sec:original}); \textbf{all records since 1991 that sample the same region} (\mmodern{} seismograms, Section~\ref{sec:modern}); and the \textbf{expanded data set}, which reaches new regions (\mbigUsed{} seismograms, Section~\ref{sec:expanded}).
+There are four sets of figures: the published originals, which are not shown here because Nature Publishing Group holds their copyright; the \textbf{original data set}, recovered from the paper (\nused{} seismograms, Section~\ref{sec:original}); \textbf{all records since 1991 that sample the same region} (\mmodern{} seismograms, Section~\ref{sec:modern}); and the \textbf{expanded data set}, which reaches new regions with stations of North America (\mbigUsed{} seismograms, Section~\ref{sec:expanded}) and of all continents (\mglobeUsed{} seismograms, Section~\ref{sec:world}).
 
 \begin{center}\small\begin{tabular}{lccc}\toprule
 Height of the reflector above the core & Southeast & Northwest & Step\\\midrule
@@ -67,6 +67,9 @@ The data centers hold \nreceived{} of the records, \nusable{} are usable, and \n
 The expanded data set keeps the ranges printed in the paper: magnitudes 6.0 to 7.2, depths 218 to 610~km, distances 65 to 85°.
 It holds \mbigWantedEvents{} earthquakes worldwide since 1991 and all permanent broadband stations of North America with the USArray Transportable Array \citep{net_ta}, one station in every 0.3°.
 Of \mbigWanted{} seismograms wanted, \mbigReceived{} were received and \mbigUsed{} pass the checks.
+Stations of the other continents came from \mglobeCenters{} data centers in all. \ifnum\mglobeDepth<200 Earthquakes 100 to 218~km deep fill gaps. \fi
+All sets together have \mglobeUsed{} good seismograms of \mglobeEvents{} earthquakes at \mglobeStations{} stations.
+For comparison, the data of \citet{avants2006} were collected again: \mavantsFound{} of their 442 seismograms could be identified, and \mavantsUsed{} pass the checks.
 Lists of all earthquakes, stations and rejected seismograms, with the reason for each: \file{DATA.md}.
 
 Records came from EarthScope Data Services, the Northern California Earthquake Data Center \citep{ncedc} and the Southern California Earthquake Data Center \citep{scedc}; most of the original ones from networks CI, BK, IU and II \citep{net_ci,net_bk,net_iu,net_ii}.
@@ -118,6 +121,9 @@ Synthetic S and ScS times against PREM & agree within 0.25~s from 62° to 88°\\
 Only readings at least 6~s after S, with the end of the S pulse taken off & the step changes by no more than \mtailChange{}~km\\
 Boundaries that rise over different widths, at the real earthquakes and stations (Fig.~\ref{expanded:slope}) & widths of \mtiltedRange{}~km fit (misfit \mtiltedBest{} at best). Rises of 60, 80 and 100~km within 100~km: misfit \mwithinSixty{}, \mwithinEighty{} and \mwithinHundred{}\\
 Nine bins beneath the central Pacific against \citet{avants2006} (Fig.~\ref{expanded:central}) & the strong reflectors of bins D and G are not confirmed: \mbinDClear{} and \mbinGClear{} of ScS at the expected heights, with the end of S taken off. The weak one of bin H appears at \mbinHNear{}~km (expected: \mbinHSeen{}~km)\\
+The same nine bins with the data of \citet{avants2006} alone (Fig.~\ref{expanded:avants}) & correlation with the published stacks 0.5 or higher in \mavantsAgree{} of nine bins, so the difference comes from the data\\
+The red band in section P2 beneath the central Pacific (Figs.~\ref{expanded:edge} and~\ref{expanded:province}) & not a reflector: S is broadened by the Pacific low-velocity province \citep{zhao2015,he2012}. Calculated seismograms for a province 600~km high give \mprovinceTall{}\% of S between S and ScS, the data \mcoastLevel{}\%, neighboring paths \minteriorLevel{}\%\\
+Height beneath Siberia against \citet{weber1990} and \citet{gaherty1992} (Fig.~\ref{world:heights}) & \msiberiaheightS{}~km (S) and \msiberiaheightScS{}~km (ScS); published: about 290~km\\
 Synthetic seismograms of a 100~km step (Fig.~\ref{original:supplementary9}) & step found but underestimated, as in the paper\\\bottomrule
 \end{tabular}\end{center}
 
@@ -185,4 +191,8 @@ The same figures again, now from \mmodern{} seismograms of \mmodernEvents{} eart
 \section{Figures of the expanded data set}\label{sec:expanded}
 These figures have no counterpart in the paper. They show all places that the \mbigUsed{} seismograms of the expanded data set reach.
 \input{figures_expanded}
+\clearpage
+\section{Figures of the whole globe}\label{sec:world}
+Stations of all continents together: \mglobeUsed{} good seismograms of \mglobeEvents{} earthquakes. Which stations see which earthquakes, with tables: \file{questions/3_globe.md}.
+\input{figures_world}
 \end{document}

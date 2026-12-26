@@ -1,0 +1,249 @@
+{
+ "Cocos\u2013Caribbean": {
+  "places": 230,
+  "most_seismograms": 2141,
+  "most_earthquakes": 40,
+  "ScS": {
+   "found": 158,
+   "median_height": 200
+  },
+  "S": {
+   "found": 141,
+   "median_height": 230
+  }
+ },
+ "North Pacific\u2013Alaska": {
+  "places": 192,
+  "most_seismograms": 550,
+  "most_earthquakes": 18,
+  "ScS": {
+   "found": 82,
+   "median_height": 280
+  },
+  "S": {
+   "found": 128,
+   "median_height": 260
+  }
+ },
+ "Central Pacific": {
+  "places": 184,
+  "most_seismograms": 4753,
+  "most_earthquakes": 90,
+  "ScS": {
+   "found": 5,
+   "median_height": 220
+  },
+  "S": {
+   "found": 9,
+   "median_height": 295
+  }
+ },
+ "Siberia": {
+  "places": 167,
+  "most_seismograms": 543,
+  "most_earthquakes": 26,
+  "ScS": {
+   "found": 85,
+   "median_height": 260
+  },
+  "S": {
+   "found": 109,
+   "median_height": 315
+  }
+ },
+ "Arctic Ocean": {
+  "places": 56,
+  "most_seismograms": 573,
+  "most_earthquakes": 13,
+  "ScS": {
+   "found": 44,
+   "median_height": 215
+  },
+  "S": {
+   "found": 39,
+   "median_height": 285
+  }
+ },
+ "New Guinea": {
+  "places": 55,
+  "most_seismograms": 159,
+  "most_earthquakes": 39,
+  "ScS": {
+   "found": 3,
+   "median_height": 380
+  },
+  "S": {
+   "found": 2,
+   "median_height": 292
+  }
+ },
+ "Central Asia": {
+  "places": 46,
+  "most_seismograms": 369,
+  "most_earthquakes": 24,
+  "ScS": {
+   "found": 32,
+   "median_height": 285
+  },
+  "S": {
+   "found": 33,
+   "median_height": 285
+  }
+ },
+ "Western Pacific": {
+  "places": 36,
+  "most_seismograms": 98,
+  "most_earthquakes": 42,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 0,
+   "median_height": null
+  }
+ },
+ "South Pacific": {
+  "places": 25,
+  "most_seismograms": 87,
+  "most_earthquakes": 36,
+  "ScS": {
+   "found": 2,
+   "median_height": 310
+  },
+  "S": {
+   "found": 5,
+   "median_height": 305
+  }
+ },
+ "Northern Japan": {
+  "places": 25,
+  "most_seismograms": 193,
+  "most_earthquakes": 9,
+  "ScS": {
+   "found": 15,
+   "median_height": 205
+  },
+  "S": {
+   "found": 13,
+   "median_height": 240
+  }
+ },
+ "Central Atlantic": {
+  "places": 20,
+  "most_seismograms": 188,
+  "most_earthquakes": 18,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 3,
+   "median_height": 240
+  }
+ },
+ "Northwest Pacific": {
+  "places": 19,
+  "most_seismograms": 197,
+  "most_earthquakes": 4,
+  "ScS": {
+   "found": 2,
+   "median_height": 245
+  },
+  "S": {
+   "found": 0,
+   "median_height": null
+  }
+ },
+ "Tasman Sea\u2013New Zealand": {
+  "places": 10,
+  "most_seismograms": 81,
+  "most_earthquakes": 19,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 8,
+   "median_height": 305
+  }
+ },
+ "Southeast Asia": {
+  "places": 10,
+  "most_seismograms": 80,
+  "most_earthquakes": 9,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 0,
+   "median_height": null
+  }
+ },
+ "Philippine Sea": {
+  "places": 9,
+  "most_seismograms": 47,
+  "most_earthquakes": 8,
+  "ScS": {
+   "found": 1,
+   "median_height": 215
+  },
+  "S": {
+   "found": 0,
+   "median_height": null
+  }
+ },
+ "South Asia": {
+  "places": 7,
+  "most_seismograms": 77,
+  "most_earthquakes": 7,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 0,
+   "median_height": null
+  }
+ },
+ "Australia": {
+  "places": 6,
+  "most_seismograms": 65,
+  "most_earthquakes": 27,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 0,
+   "median_height": null
+  }
+ },
+ "South America": {
+  "places": 6,
+  "most_seismograms": 137,
+  "most_earthquakes": 24,
+  "ScS": {
+   "found": 6,
+   "median_height": 188
+  },
+  "S": {
+   "found": 3,
+   "median_height": 265
+  }
+ },
+ "Antarctica": {
+  "places": 3,
+  "most_seismograms": 62,
+  "most_earthquakes": 25,
+  "ScS": {
+   "found": 0,
+   "median_height": null
+  },
+  "S": {
+   "found": 1,
+   "median_height": 385
+  }
+ }
+}

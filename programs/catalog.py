@@ -17,6 +17,18 @@ RAW = HERE.parent / "raw"
 GCMT = "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/"
 
 
+# The catalog sends "?" for letters with a bar above them.
+LETTERS = {"?yama": "\u014cyama", "Shing?": "Shing\u016b", "Farkh?r": "Farkh\u0101r", "Ashk?sham": "Ashk\u0101sham", "Honch?": "Honch\u014d", "W?ngjing": "W\u0101ngjing",
+           "P?r?n": "P\u0101r\u016bn", "It?,": "It\u014d,"}
+
+
+def readable(place):
+    """Name of a place with its lost letters."""
+    for damaged, right in LETTERS.items():
+        place = place.replace(damaged, right)
+    return place
+
+
 def usgs_events(**limits):
     reply = requests.get("https://earthquake.usgs.gov/fdsnws/event/1/query", timeout=60,
                          params=dict(format="geojson", orderby="time-asc", **limits))
@@ -26,7 +38,7 @@ def usgs_events(**limits):
         lon, lat, depth = f["geometry"]["coordinates"]
         t = np.datetime64(int(f["properties"]["time"]), "ms")
         events.append(dict(id=f["id"], time=str(t)[:21], lat=lat, lon=lon, depth=depth,
-                           mag=f["properties"]["mag"], place=f["properties"]["place"]))
+                           mag=f["properties"]["mag"], place=readable(f["properties"]["place"])))
     return events
 
 
@@ -49,10 +61,10 @@ def gcmt_text():
                 except requests.RequestException:
                     time.sleep(wait)
             else:
-                print("not received:", name)
-                continue
-            if reply.status_code != 200:      # month not published yet
-                continue
+                print("not received:", name, "and later months")
+                break
+            if reply.status_code != 200:      # not published yet, and neither are the months after it
+                break
             path.write_bytes(reply.content)
             time.sleep(1)
         text += path.read_text(errors="replace").splitlines()

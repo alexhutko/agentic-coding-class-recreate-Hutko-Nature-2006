@@ -1,6 +1,6 @@
 # Open questions
 
-What is uncertain in version 2, and which results need care. Dates are UTC (2026-12-25).
+What is uncertain, and which results need care. Dates are UTC (2026-12-26).
 
 **For the investigator:** none at the moment.
 
@@ -17,8 +17,11 @@ What is uncertain in version 2, and which results need care. Dates are UTC (2026
 - **The tomography model UT lifts the reflectors less than in the paper** (20 to 30 km instead of 80 to 100 km). Its public file holds only deviations from the mean velocity of each layer, and these means are not public. UT and UCB do predict the observed northward decrease of ScS–S times (2.2 and 2.1 s per 10° of latitude, observed 2.4), as the paper says. [Figure](figures/original/figure3.png)
 - **In the paper's stacks with S as reference, ScS lies at 0 km. In the new ones it lies 30 to 45 km above the core**, as in the images of both. Measured from the ScS peak, the reflector heights agree within 5 km. How the paper's stacks were aligned is not printed. [Figure](figures/original/supplementary11.png)
 - **Settings that were inferred, not read:** the water level, the way in which the wavelet was filtered, and the splitting values of 2006. The paper prints the turning point of at most 45°, the 4 s tapers and the weighting by hit count. How exactly they were applied was found from the printed numbers of seismograms. [Numbers of seismograms](figures/compare/hit_counts.png)
-- **New regions: heights are not corrected for the velocity in D″.** [Map](figures/expanded/heights.png)
-- **Central Pacific: the strong reflectors of Avants et al. (2006) are not confirmed.** At the heights where bins D and G should show them, the readings at least 6 s after S average 0.08 and 0.14 of ScS, and with the end of the S pulse taken off −0.01 and 0.02. The reflections come close to the end of S there. Records from shorter distances, where they come later, could decide this. [Nine bins](figures/expanded/central.png)
+- **New regions: heights are not corrected for the velocity in D″.** With S and with ScS as the reference phase they differ, beneath Siberia by about 50 km. The true height lies between the two. [Map of the globe](figures/world/heights.png)
+- **The red band beneath the central Pacific is a broadened S wave, not a reflector.** A slow province explains it, but not all of its strength: calculated seismograms reach about half to two thirds of the observed level. The height of the province there (600 km or more) follows from the shape of S, and the tomography models do not show it. [Tests](questions/1_red_band.md)
+- **Central Pacific: the strong reflector of bin G of Avants et al. (2006) is not confirmed by newer records, and that of bin D is weaker.** Their own data, processed here, do show both. The reflections come close to the end of S there. Records from shorter distances, where they come later, could decide this. [The same bins with their data and with newer data](questions/2_avants_2006.md)
+- **Which seismograms Avants et al. (2006) used was read from their figures**, not from a list. 431 of 442 were identified. Where symbols overlap, more earthquakes and stations fit than were used.
+- **Stations of other continents were never checked by eye.** The automatic checks are the same as for North America. Temporary stations and a few poor instruments may still be among them.
 
 **Gaps in the original data set**
 

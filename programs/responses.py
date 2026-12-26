@@ -1,8 +1,9 @@
 """Instrument responses: poles and zeros of the sensor, scaled by the total sensitivity.
 
-Downloaded as StationXML from EarthScope (which lists the California networks too) and kept in a
-short table, ../raw/stations/responses.json. The digital filters behind the sensor are left out:
-they are flat below 1 Hz, far above the 0.3 Hz used here.
+Downloaded as StationXML and kept in a short table, ../raw/stations/responses.json. EarthScope is asked
+for its own stations and for the California networks, which it lists too. The other data centers are
+asked for theirs. The digital filters behind the sensor are left out: they are flat below 1 Hz, far
+above the 0.3 Hz used here.
 """
 from concurrent.futures import ThreadPoolExecutor
 import csv
@@ -81,19 +82,37 @@ def displacement_response(r, freq):
 def main():
     rows = table()
     have = {r["id"] for r in rows}
-    wanted = set()
-    for name in sys.argv[1:] or ["data/pairs_original.csv", "data/pairs_all.csv"]:
+    wanted = {}                              # channel -> data center
+    for name in sys.argv[1:] or ["data/pairs_original.csv", "data/pairs_all.csv", "data/pairs_avants.csv", "data/pairs_world.csv", "data/pairs_middle.csv"]:
         for r in csv.DictReader(open(HERE / name)):
-            wanted |= {(r["net"], r["sta"], r["loc"], r["cha"][:2] + part) for part in r["cha"][2:]}
-    todo = sorted(w for w in wanted if ".".join(w) not in have)
-    groups = [todo[k:k + 120] for k in range(0, len(todo), 120)]
+            center = "EarthScope" if r["center"] in ("NCEDC", "SCEDC") else r["center"]
+            for part in r["cha"][2:]:
+                wanted.setdefault((r["net"], r["sta"], r["loc"], r["cha"][:2] + part), center)
+    todo = sorted((center, w) for w, center in wanted.items() if ".".join(w) not in have)
+    groups = []
+    for center in sorted({c for c, _ in todo}):
+        mine = [w for c, w in todo if c == center]
+        size = 120 if center == "EarthScope" else 40
+        groups += [(center, mine[k:k + size]) for k in range(0, len(mine), size)]
+    groups.sort(key=lambda g: hash(g[1][0]))                 # the centers in turn, so that no one waits for another
 
-    def get(group):
-        lines = "level=response\nformat=xml\n" + "".join(" ".join(w) + " 1991-01-01T00:00:00 2026-12-24T00:00:00\n" for w in group)
-        text = fdsn.ask("EarthScope", "station", lines, silence=120)
+    def get(job):
+        center, group = job
+        lines = "level=response\nformat=xml\n" + "".join(" ".join(w) + " 1989-01-01T00:00:00 2026-12-24T00:00:00\n" for w in group)
+        try:
+            text = fdsn.ask(center, "station", lines, silence=120)
+        except fdsn.CenterStopped as error:
+            print("not received:", error)
+            return []
+        except ConnectionError as error:
+            if len(group) == 1:
+                print("not received:", ".".join(group[0]), error)
+                return []
+            half = len(group) // 2                           # often one station spoils the whole answer
+            return get((center, group[:half])) + get((center, group[half:]))
         return read_xml(text) if text else []
 
-    with ThreadPoolExecutor(3) as pool:
+    with ThreadPoolExecutor(12) as pool:                     # fdsn.py keeps to 3 or 4 requests at one time per center
         for k, got in enumerate(pool.map(get, groups), 1):
             rows += got
             if k % 10 == 0 or k == len(groups):

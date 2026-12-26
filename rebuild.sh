@@ -31,7 +31,14 @@ if from records; then              # earthquakes, stations, records: hours the f
     run "station pairs" stations.py
     run "download, original" download.py data/pairs_original.csv
     run "download, all" download.py data/pairs_all.csv
+    # data/pairs_avants.csv was read once from Figure 2a of Avants et al. (2006) (avants_data.py), which is not in the repository.
+    run "download, Avants" download.py data/pairs_avants.csv
+    run "station pairs, world" world_stations.py
+    run "download, world" download.py data/pairs_world.csv
+    run "station pairs, 100-218 km" middle_events.py
+    run "download, 100-218 km" download.py data/pairs_middle.csv
     run "instrument responses" responses.py
+    run "splitting values" splitting.py
 fi
 if from original; then             # the paper's own data set and the tests of the processing
     run "travel times against TauP" travel_times.py
@@ -57,6 +64,9 @@ if from synthetics; then           # finite-difference seismograms: four at a ti
 fi
 if from expanded; then
     run "seismograms, expanded" make_traces.py expanded data/pairs_all.csv
+    run "seismograms, Avants" make_traces.py avants data/pairs_avants.csv
+    run "seismograms, world" make_traces.py world data/pairs_world.csv
+    run "seismograms, 100-218 km" make_traces.py middle data/pairs_middle.csv
     run "names of the networks" check_references.py networks
 fi
 if from figures; then              # figures and data supplements, several at a time
@@ -69,21 +79,33 @@ if from figures; then              # figures and data supplements, several at a 
     run "figures, expanded" figures_expanded.py &
     run "figures, newer earthquakes" figures_newer.py &
     wait
+    run "figures, edge" figures_edge.py &
+    run "figures, Avants" figures_avants.py &
+    run "figures, world" figures_world.py &
+    wait
+    if [ -f ../processed/synthetic_province/PREM.npz ]; then run "figures, slow province" province.py figure
+    else run "synthetic seismograms, slow province" province.py; fi
     run "figures, modern" figures_region.py modern 1 2 3 4 S1 S2 S3 S5 S6 S7 S8 S9 S10 S11 S12 &
     run "figures, modern, four models" figures_region.py modern S4 &               # half of the work by itself
     run "supplement, modern" supplement.py modern &
+    run "supplement, avants" supplement.py avants &
+    wait
     run "supplement, expanded" supplement.py expanded &
+    run "supplement, world" supplement.py world &
+    run "supplement, middle" supplement.py middle &
     wait
 fi
 if from pages; then                # captions, pages and PDF files, with every number from the result files
     run "captions" captions.py
     run "captions of all sets" captions_region.py
+    run "which center delivered each record" deliveries.py
     run "pages" pages.py
     run "usage" usage.py
     for t in usage summary/summary report/report; do
         XDG_CACHE_HOME=$PWD/../.cache $TEX --keep-logs $t.tex > $LOGS/$(basename $t).log 2>&1 && echo "$(date +%T)  done: $t.pdf" || { echo "$(date +%T)  FAILED: $t.pdf"; touch $LOGS/failed; }
         rm -f $t.log $t.aux $t.out $t.blg $t.bbl
     done
+    run "pictures of PDF files" picture_pages.py            # for browsers and networks that do not show a PDF on GitHub
 fi
 OUTCOME="all steps finished"; [ -f $LOGS/failed ] && OUTCOME="finished with failures"
 [ -f logs/rebuilds.csv ] || echo "end_utc,first_step,seconds,outcome" > logs/rebuilds.csv

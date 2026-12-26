@@ -67,7 +67,9 @@ def main():
     old = [r for r in M.load_traces("original", F.EVENTS) if R.inside(r)]
     sets = {"paper's 15 earthquakes": old}
     if name != "original":
-        sets["other earthquakes"] = [r for r in X.data(name) if r["event"] not in paper]
+        X.SETS[:] = [name]
+        X.data.cache_clear()
+        sets["other earthquakes"] = [r for r in X.data() if r["event"] not in paper]
     main_set = list(sets)[-1]
     out = {"sets": {}, "models": {}}
     for label, rows in sets.items():

@@ -1,0 +1,6500 @@
+[
+{
+"id": "usp0004m1x",
+"time": "1991-01-23T01:12:29.7",
+"lat": 51.965,
+"lon": 178.838,
+"depth": 108.4,
+"mag": 6.4,
+"place": "Rat Islands, Aleutian Islands, Alaska",
+"mw": 6.4,
+"tensor": [
+0.326,
+-3.205,
+2.879,
+-0.328,
+-3.77,
+-1.904
+],
+"original": 0
+},
+{
+"id": "ak9915k8az9c",
+"time": "1991-05-01T07:18:43.8",
+"lat": 62.4753,
+"lon": -151.4103,
+"depth": 115.1,
+"mag": 6.3,
+"place": "Central Alaska",
+"mw": 6.26,
+"tensor": [
+2.449,
+-1.942,
+-0.507,
+1.887,
+0.722,
+-0.558
+],
+"original": 0
+},
+{
+"id": "usp0004rfk",
+"time": "1991-05-10T13:33:52.3",
+"lat": -16.114,
+"lon": -174.147,
+"depth": 115.2,
+"mag": 6.3,
+"place": "41 km WSW of Hihifo, Tonga",
+"mw": 6.21,
+"tensor": [
+-1.137,
+-0.045,
+1.182,
+-0.027,
+-2.287,
+0.192
+],
+"original": 0
+},
+{
+"id": "usp0004u5k",
+"time": "1991-07-14T09:09:11.9",
+"lat": 36.334,
+"lon": 71.119,
+"depth": 212.9,
+"mag": 6.7,
+"place": "53 km SW of Ashk\u0101sham, Afghanistan",
+"mw": 6.62,
+"tensor": [
+0.908,
+-1.142,
+0.233,
+0.22,
+0.264,
+-0.032
+],
+"original": 0
+},
+{
+"id": "usp0004vd9",
+"time": "1991-08-15T13:35:59.4",
+"lat": -16.064,
+"lon": 168.01,
+"depth": 170.8,
+"mag": 6.3,
+"place": "63 km E of Lakatoro, Vanuatu",
+"mw": 6.28,
+"tensor": [
+0.345,
+0.448,
+-0.792,
+-3.076,
+-0.939,
+-0.614
+],
+"original": 0
+},
+{
+"id": "usp0004xhr",
+"time": "1991-10-08T03:31:15.6",
+"lat": 45.587,
+"lon": 149.049,
+"depth": 145.9,
+"mag": 6,
+"place": "100 km ENE of Kuril\u2019sk, Russia",
+"mw": 6.0,
+"tensor": [
+-1.161,
+-1.199,
+2.36,
+8.637,
+8.784,
+0.347
+],
+"original": 0
+},
+{
+"id": "usp0004xvd",
+"time": "1991-10-15T16:18:01.7",
+"lat": -6.494,
+"lon": 130.043,
+"depth": 136.8,
+"mag": 6.2,
+"place": "Banda Sea",
+"mw": 6.14,
+"tensor": [
+-0.044,
+-0.98,
+1.023,
+0.878,
+1.555,
+-0.24
+],
+"original": 0
+},
+{
+"id": "usp0004ycu",
+"time": "1991-10-26T02:27:31.5",
+"lat": 18.506,
+"lon": 145.668,
+"depth": 192,
+"mag": 6,
+"place": "Pagan region, Northern Mariana Islands",
+"mw": 5.93,
+"tensor": [
+-0.24,
+0.311,
+-0.071,
+-7.165,
+6.667,
+-4.218
+],
+"original": 0
+},
+{
+"id": "usp0004z1u",
+"time": "1991-11-11T16:15:50.3",
+"lat": -24.216,
+"lon": -177.393,
+"depth": 177.8,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"mw": 5.97,
+"tensor": [
+-3.624,
+-2.195,
+5.819,
+-0.15,
+-9.569,
+3.387
+],
+"original": 0
+},
+{
+"id": "usp000547a",
+"time": "1992-03-13T16:01:04.4",
+"lat": 52.451,
+"lon": -178.945,
+"depth": 197.4,
+"mag": 6.4,
+"place": "170 km WNW of Adak, Alaska",
+"mw": 6.39,
+"tensor": [
+-0.865,
+-0.727,
+1.592,
+3.497,
+-2.9,
+-0.834
+],
+"original": 0
+},
+{
+"id": "usp00057fk",
+"time": "1992-05-16T14:58:38.9",
+"lat": -19.119,
+"lon": 169.079,
+"depth": 164.5,
+"mag": 6.1,
+"place": "51 km NNW of Isangel, Vanuatu",
+"mw": 6.07,
+"tensor": [
+0.632,
+0.133,
+-0.765,
+0.135,
+-1.391,
+0.365
+],
+"original": 0
+},
+{
+"id": "usp0005chz",
+"time": "1992-08-16T10:23:28.4",
+"lat": -5.368,
+"lon": 146.669,
+"depth": 215.2,
+"mag": 6.3,
+"place": "99 km E of Madang, Papua New Guinea",
+"mw": 6.24,
+"tensor": [
+1.884,
+-2.088,
+0.204,
+-1.334,
+-1.118,
+1.215
+],
+"original": 0
+},
+{
+"id": "usp0005cz6",
+"time": "1992-08-24T06:59:39.9",
+"lat": 41.977,
+"lon": 140.66,
+"depth": 120.5,
+"mag": 6.2,
+"place": "9 km NNW of Honch\u014d, Japan",
+"mw": 6.1,
+"tensor": [
+0.13,
+0.219,
+-0.349,
+-0.05,
+-1.526,
+-0.928
+],
+"original": 0
+},
+{
+"id": "usp0005kth",
+"time": "1993-01-15T11:06:01.9",
+"lat": 42.982,
+"lon": 144.165,
+"depth": 112.3,
+"mag": 6.1,
+"place": "17 km W of Kushiro, Japan",
+"mw": 7.56,
+"tensor": [
+-0.185,
+0.565,
+-0.381,
+2.64,
+0.485,
+-0.071
+],
+"original": 0
+},
+{
+"id": "usp0005kwn",
+"time": "1993-01-18T01:18:06.3",
+"lat": 18.414,
+"lon": 145.734,
+"depth": 151.1,
+"mag": 6.4,
+"place": "Pagan region, Northern Mariana Islands",
+"mw": 6.15,
+"tensor": [
+-0.748,
+1.712,
+-0.964,
+-0.828,
+1.327,
+0.078
+],
+"original": 0
+},
+{
+"id": "usp0005puq",
+"time": "1993-03-20T09:20:32.5",
+"lat": -56.084,
+"lon": -27.803,
+"depth": 115.9,
+"mag": 6.3,
+"place": "South Sandwich Islands region",
+"mw": 6.29,
+"tensor": [
+2.849,
+-2.719,
+-0.13,
+-0.151,
+-1.677,
+1.109
+],
+"original": 0
+},
+{
+"id": "usp0005rcg",
+"time": "1993-04-18T09:16:23.2",
+"lat": -11.652,
+"lon": -76.53,
+"depth": 106.3,
+"mag": 6.3,
+"place": "15 km SE of Lachaqui, Peru",
+"mw": 6.23,
+"tensor": [
+-1.107,
+-1.699,
+2.806,
+-1.329,
+0.353,
+0.172
+],
+"original": 0
+},
+{
+"id": "usp0005t13",
+"time": "1993-05-18T10:19:33.7",
+"lat": 19.914,
+"lon": 122.45,
+"depth": 168.6,
+"mag": 6.8,
+"place": "77 km SE of Basco, Philippines",
+"mw": 6.67,
+"tensor": [
+-8.167,
+4.412,
+3.755,
+-6.389,
+2.921,
+7.756
+],
+"original": 0
+},
+{
+"id": "usp0005tyd",
+"time": "1993-06-03T09:38:25.6",
+"lat": -14.841,
+"lon": 167.299,
+"depth": 151.8,
+"mag": 6.1,
+"place": "32 km NE of Port-Olry, Vanuatu",
+"mw": 6.04,
+"tensor": [
+-0.476,
+-0.147,
+0.623,
+0.472,
+-1.194,
+0.467
+],
+"original": 0
+},
+{
+"id": "usp0005y1k",
+"time": "1993-08-07T00:00:37.0",
+"lat": 26.585,
+"lon": 125.612,
+"depth": 155,
+"mag": 6.4,
+"place": "199 km N of Hirara, Japan",
+"mw": 6.38,
+"tensor": [
+-2.174,
+0.007,
+2.167,
+-1.552,
+-2.671,
+-2.818
+],
+"original": 0
+},
+{
+"id": "usp0005y6e",
+"time": "1993-08-09T11:38:30.5",
+"lat": 36.436,
+"lon": 70.711,
+"depth": 204.2,
+"mag": 6.4,
+"place": "48 km SSW of Jurm, Afghanistan",
+"mw": 6.29,
+"tensor": [
+1.906,
+-1.725,
+-0.181,
+2.591,
+-0.988,
+0.657
+],
+"original": 0
+},
+{
+"id": "usp0005y6k",
+"time": "1993-08-09T12:42:48.1",
+"lat": 36.379,
+"lon": 70.868,
+"depth": 214.5,
+"mag": 7,
+"place": "53 km S of Jurm, Afghanistan",
+"mw": 6.97,
+"tensor": [
+2.706,
+-2.382,
+-0.325,
+2.261,
+-1.064,
+0.309
+],
+"original": 0
+},
+{
+"id": "usp0005zr9",
+"time": "1993-09-04T11:38:38.9",
+"lat": 36.429,
+"lon": 70.812,
+"depth": 194.5,
+"mag": 6,
+"place": "48 km S of Jurm, Afghanistan",
+"mw": 5.93,
+"tensor": [
+6.471,
+-5.944,
+-0.527,
+5.39,
+5.104,
+-1.908
+],
+"original": 0
+},
+{
+"id": "usp00060ju",
+"time": "1993-09-18T05:02:27.0",
+"lat": 36.421,
+"lon": 71.592,
+"depth": 112.6,
+"mag": 6.3,
+"place": "29 km S of Ashk\u0101sham, Afghanistan",
+"mw": 6.08,
+"tensor": [
+0.992,
+0.427,
+-1.419,
+-0.484,
+0.64,
+-0.793
+],
+"original": 0
+},
+{
+"id": "usp00068d2",
+"time": "1994-02-11T21:17:31.1",
+"lat": -18.773,
+"lon": 169.169,
+"depth": 205.7,
+"mag": 6.9,
+"place": "85 km N of Isangel, Vanuatu",
+"mw": 6.82,
+"tensor": [
+1.396,
+0.166,
+-1.563,
+0.769,
+-1.208,
+-0.538
+],
+"original": 0
+},
+{
+"id": "usp00068yn",
+"time": "1994-02-24T15:25:35.8",
+"lat": -17.421,
+"lon": -174.287,
+"depth": 124.2,
+"mag": 6.1,
+"place": "139 km NNW of Neiafu, Tonga",
+"mw": 6.1,
+"tensor": [
+-0.556,
+0.313,
+0.243,
+-0.617,
+-1.609,
+0.207
+],
+"original": 0
+},
+{
+"id": "usp00069qa",
+"time": "1994-03-14T20:51:24.9",
+"lat": 15.994,
+"lon": -92.428,
+"depth": 164.2,
+"mag": 6.9,
+"place": "6 km ENE of Rizo de Oro, Mexico",
+"mw": 6.83,
+"tensor": [
+0.507,
+-1.307,
+0.8,
+0.993,
+-1.711,
+0.072
+],
+"original": 0
+},
+{
+"id": "usp0006eds",
+"time": "1994-06-16T18:41:28.2",
+"lat": -15.25,
+"lon": -70.294,
+"depth": 199.5,
+"mag": 6,
+"place": "5 km WSW of Nicasio, Peru",
+"mw": 5.88,
+"tensor": [
+0.309,
+6.646,
+-6.955,
+4.364,
+0.937,
+-1.539
+],
+"original": 0
+},
+{
+"id": "usp0006gqk",
+"time": "1994-08-08T21:08:31.6",
+"lat": 24.721,
+"lon": 95.2,
+"depth": 121.7,
+"mag": 6.1,
+"place": "115 km E of W\u0101ngjing, India",
+"mw": 6.11,
+"tensor": [
+1.585,
+-1.474,
+-0.111,
+-0.813,
+-0.608,
+0.153
+],
+"original": 0
+},
+{
+"id": "usp0006m6j",
+"time": "1994-10-16T05:10:00.9",
+"lat": 45.749,
+"lon": 149.167,
+"depth": 116.6,
+"mag": 6.7,
+"place": "Kuril Islands",
+"mw": 6.69,
+"tensor": [
+0.104,
+1.014,
+-1.118,
+0.374,
+-0.607,
+-0.476
+],
+"original": 0
+},
+{
+"id": "usp0006md0",
+"time": "1994-10-20T01:15:16.1",
+"lat": -39.187,
+"lon": -70.811,
+"depth": 161.8,
+"mag": 6,
+"place": "10 km ENE of Alumin\u00e9, Argentina",
+"mw": 5.92,
+"tensor": [
+1.434,
+1.437,
+-2.87,
+-2.767,
+8.7,
+-1.384
+],
+"original": 0
+},
+{
+"id": "usp0006nz3",
+"time": "1994-11-20T18:34:34.4",
+"lat": 4.33,
+"lon": 97.591,
+"depth": 153.4,
+"mag": 6.1,
+"place": "44 km WSW of Langsa, Indonesia",
+"mw": 5.99,
+"tensor": [
+3.155,
+-5.579,
+2.424,
+8.712,
+-6.296,
+-3.925
+],
+"original": 0
+},
+{
+"id": "usp0006pyp",
+"time": "1994-12-12T07:41:55.4",
+"lat": -17.477,
+"lon": -69.598,
+"depth": 148.2,
+"mag": 6.3,
+"place": "45 km E of Estique, Peru",
+"mw": 6.21,
+"tensor": [
+-1.137,
+-0.68,
+1.817,
+0.729,
+-1.849,
+0.498
+],
+"original": 0
+},
+{
+"id": "usp0006sy4",
+"time": "1995-02-14T15:53:55.7",
+"lat": -23.366,
+"lon": -67.688,
+"depth": 147.4,
+"mag": 6,
+"place": "72 km SE of San Pedro de Atacama, Chile",
+"mw": 5.92,
+"tensor": [
+-3.718,
+-1.849,
+5.566,
+1.62,
+-7.803,
+-2.913
+],
+"original": 0
+},
+{
+"id": "usp0006u3g",
+"time": "1995-03-12T12:09:41.7",
+"lat": -5.346,
+"lon": 146.731,
+"depth": 217,
+"mag": 6,
+"place": "105 km E of Madang, Papua New Guinea",
+"mw": 5.99,
+"tensor": [
+6.924,
+-9.472,
+2.548,
+-4.139,
+-6.044,
+4.87
+],
+"original": 0
+},
+{
+"id": "usp0006zwa",
+"time": "1995-06-29T12:24:03.2",
+"lat": -19.544,
+"lon": 169.287,
+"depth": 139.4,
+"mag": 6.6,
+"place": "0 km ESE of Isangel, Vanuatu",
+"mw": 6.58,
+"tensor": [
+1.888,
+-0.551,
+-1.336,
+0.96,
+-8.883,
+2.095
+],
+"original": 0
+},
+{
+"id": "usp00071ty",
+"time": "1995-08-14T04:37:17.5",
+"lat": -4.836,
+"lon": 151.515,
+"depth": 127.9,
+"mag": 6.7,
+"place": "99 km WSW of Kokopo, Papua New Guinea",
+"mw": 6.7,
+"tensor": [
+0.89,
+-0.569,
+-0.321,
+0.429,
+1.053,
+-0.307
+],
+"original": 0
+},
+{
+"id": "usp000724g",
+"time": "1995-08-19T21:43:31.9",
+"lat": 5.139,
+"lon": -75.577,
+"depth": 119.6,
+"mag": 6.6,
+"place": "7 km WSW of Neira, Colombia",
+"mw": 6.53,
+"tensor": [
+-7.68,
+2.835,
+4.846,
+-2.788,
+-2.97,
+1.292
+],
+"original": 0
+},
+{
+"id": "usp00073eb",
+"time": "1995-09-16T01:03:36.9",
+"lat": -6.323,
+"lon": 155.207,
+"depth": 151,
+"mag": 6.1,
+"place": "30 km W of Panguna, Papua New Guinea",
+"mw": 6.05,
+"tensor": [
+-1.33,
+0.831,
+0.499,
+-0.835,
+-0.764,
+-0.281
+],
+"original": 0
+},
+{
+"id": "usp00073ht",
+"time": "1995-09-18T06:56:31.2",
+"lat": -6.925,
+"lon": 128.968,
+"depth": 180.6,
+"mag": 6,
+"place": "279 km NE of Lospalos, Timor Leste",
+"mw": 5.98,
+"tensor": [
+-0.666,
+-7.857,
+8.524,
+-0.315,
+7.247,
+5.15
+],
+"original": 0
+},
+{
+"id": "usp00074nh",
+"time": "1995-10-06T11:39:34.8",
+"lat": -20.002,
+"lon": -175.921,
+"depth": 197.8,
+"mag": 6.4,
+"place": "146 km NNW of Nuku\u2018alofa, Tonga",
+"mw": 6.34,
+"tensor": [
+-0.74,
+-0.283,
+1.023,
+-0.182,
+-3.12,
+2.426
+],
+"original": 0
+},
+{
+"id": "usp00074v6",
+"time": "1995-10-09T13:43:41.3",
+"lat": -21.474,
+"lon": 170.176,
+"depth": 104.8,
+"mag": 6.3,
+"place": "233 km SSE of Isangel, Vanuatu",
+"mw": 6.28,
+"tensor": [
+-0.506,
+0.759,
+-0.253,
+1.991,
+1.009,
+2.587
+],
+"original": 0
+},
+{
+"id": "usp000754c",
+"time": "1995-10-14T08:00:49.9",
+"lat": -25.758,
+"lon": -177.522,
+"depth": 147.9,
+"mag": 6.2,
+"place": "south of the Fiji Islands",
+"mw": 6.17,
+"tensor": [
+1.683,
+-0.159,
+-1.524,
+-0.96,
+0.746,
+-1.035
+],
+"original": 0
+},
+{
+"id": "usp00075gf",
+"time": "1995-10-21T02:38:57.1",
+"lat": 16.84,
+"lon": -93.469,
+"depth": 159.3,
+"mag": 7.2,
+"place": "13 km NW of Ocozocoautla de Espinosa, Mexico",
+"mw": 7.17,
+"tensor": [
+0.379,
+-1.866,
+1.486,
+4.76,
+-4.953,
+-0.779
+],
+"original": 0
+},
+{
+"id": "usp00077tt",
+"time": "1995-11-30T15:09:22.4",
+"lat": 44.277,
+"lon": 145.619,
+"depth": 136.9,
+"mag": 6,
+"place": "30 km NW of Otrada, Russia",
+"mw": 5.94,
+"tensor": [
+6.765,
+0.595,
+-7.361,
+-0.329,
+-6.814,
+-3.601
+],
+"original": 0
+},
+{
+"id": "usp00079k5",
+"time": "1995-12-25T04:43:24.4",
+"lat": -6.903,
+"lon": 129.151,
+"depth": 141.9,
+"mag": 7.1,
+"place": "297 km NE of Lospalos, Timor Leste",
+"mw": 7.05,
+"tensor": [
+2.762,
+-3.229,
+0.467,
+-0.304,
+3.09,
+-1.978
+],
+"original": 0
+},
+{
+"id": "usp0007c3b",
+"time": "1996-02-01T07:18:04.2",
+"lat": 44.853,
+"lon": 146.273,
+"depth": 170,
+"mag": 6.2,
+"place": "93 km NNE of Otrada, Russia",
+"mw": 6.17,
+"tensor": [
+0.073,
+1.713,
+-1.787,
+0.847,
+-0.844,
+-0.78
+],
+"original": 0
+},
+{
+"id": "usp0007dq2",
+"time": "1996-02-22T14:59:08.9",
+"lat": 45.263,
+"lon": 148.542,
+"depth": 124.2,
+"mag": 6.3,
+"place": "52 km E of Kuril\u2019sk, Russia",
+"mw": 6.31,
+"tensor": [
+-0.814,
+0.979,
+-0.165,
+3.099,
+1.621,
+-0.021
+],
+"original": 0
+},
+{
+"id": "usp0007ex5",
+"time": "1996-03-17T14:48:56.7",
+"lat": -14.705,
+"lon": 167.297,
+"depth": 164.4,
+"mag": 6.7,
+"place": "44 km NNE of Port-Olry, Vanuatu",
+"mw": 6.66,
+"tensor": [
+9.975,
+-0.128,
+-9.847,
+-4.694,
+-2.187,
+5.576
+],
+"original": 0
+},
+{
+"id": "usp0007g84",
+"time": "1996-04-16T00:30:54.6",
+"lat": -24.061,
+"lon": -177.036,
+"depth": 110.9,
+"mag": 7.2,
+"place": "south of the Fiji Islands",
+"mw": 7.14,
+"tensor": [
+2.548,
+-4.994,
+2.447,
+-3.258,
+3.28,
+1.294
+],
+"original": 0
+},
+{
+"id": "usp0007ht2",
+"time": "1996-05-26T01:43:44.5",
+"lat": -22.191,
+"lon": 171.475,
+"depth": 108.2,
+"mag": 6.2,
+"place": "southeast of the Loyalty Islands",
+"mw": 6.01,
+"tensor": [
+6.568,
+-4.031,
+-2.537,
+7.013,
+5.492,
+7.799
+],
+"original": 0
+},
+{
+"id": "usp0007m2z",
+"time": "1996-07-15T16:51:22.0",
+"lat": 18.726,
+"lon": 145.628,
+"depth": 176.5,
+"mag": 6.3,
+"place": "Pagan region, Northern Mariana Islands",
+"mw": 6.23,
+"tensor": [
+0.782,
+0.841,
+-1.623,
+-1.461,
+1.916,
+-0.092
+],
+"original": 0
+},
+{
+"id": "usp0007rjs",
+"time": "1996-10-17T16:15:25.7",
+"lat": 5.704,
+"lon": 125.945,
+"depth": 116.8,
+"mag": 6,
+"place": "41 km SE of Caburan, Philippines",
+"mw": 5.93,
+"tensor": [
+5.017,
+0.047,
+-5.064,
+-2.086,
+8.252,
+-0.395
+],
+"original": 0
+},
+{
+"id": "usp0007t09",
+"time": "1996-11-14T07:58:58.5",
+"lat": -11.384,
+"lon": 166.461,
+"depth": 109.2,
+"mag": 6,
+"place": "102 km SE of Lata, Solomon Islands",
+"mw": 5.67,
+"tensor": [
+1.251,
+-3.82,
+2.569,
+-0.041,
+1.93,
+-1.216
+],
+"original": 0
+},
+{
+"id": "usp0007t0s",
+"time": "1996-11-14T13:47:38.1",
+"lat": -21.237,
+"lon": -176.621,
+"depth": 191.6,
+"mag": 6.2,
+"place": "146 km W of Haveluloto, Tonga",
+"mw": 6.11,
+"tensor": [
+-1.373,
+0.209,
+1.164,
+-0.099,
+-1.037,
+0.884
+],
+"original": 0
+},
+{
+"id": "usp0007vd2",
+"time": "1997-01-03T03:58:22.1",
+"lat": -19.224,
+"lon": -174.838,
+"depth": 140.3,
+"mag": 6,
+"place": "82 km NW of Pangai, Tonga",
+"mw": 5.98,
+"tensor": [
+6.75,
+-0.579,
+-6.171,
+5.533,
+7.813,
+-1.332
+],
+"original": 0
+},
+{
+"id": "usp0007vz2",
+"time": "1997-01-17T11:20:22.0",
+"lat": -8.899,
+"lon": 123.542,
+"depth": 110.7,
+"mag": 6.2,
+"place": "81 km NNW of Naisano Dua, Indonesia",
+"mw": 6.14,
+"tensor": [
+-0.189,
+0.196,
+-0.007,
+1.697,
+1.048,
+-0.273
+],
+"original": 0
+},
+{
+"id": "usp0007zu0",
+"time": "1997-04-01T18:33:32.2",
+"lat": -18.298,
+"lon": -69.526,
+"depth": 113.8,
+"mag": 6.2,
+"place": "73 km SE of Palca, Peru",
+"mw": 6.12,
+"tensor": [
+-0.786,
+-0.701,
+1.487,
+0.534,
+-1.309,
+0.246
+],
+"original": 0
+},
+{
+"id": "usp0007zu2",
+"time": "1997-04-01T18:42:14.0",
+"lat": -18.351,
+"lon": -69.347,
+"depth": 115.6,
+"mag": 6.2,
+"place": "90 km SE of Palca, Peru",
+"mw": 6.13,
+"tensor": [
+-0.721,
+-0.508,
+1.229,
+0.776,
+-1.38,
+-0.716
+],
+"original": 0
+},
+{
+"id": "usp00080dq",
+"time": "1997-04-12T09:21:56.4",
+"lat": -28.171,
+"lon": -178.369,
+"depth": 183.6,
+"mag": 6,
+"place": "Kermadec Islands region",
+"mw": 5.92,
+"tensor": [
+-5.62,
+-3.291,
+8.911,
+-5.415,
+1.997,
+-0.38
+],
+"original": 0
+},
+{
+"id": "usp00081pj",
+"time": "1997-05-03T16:46:02.0",
+"lat": -31.791,
+"lon": -179.382,
+"depth": 108.3,
+"mag": 6.9,
+"place": "Kermadec Islands region",
+"mw": 6.9,
+"tensor": [
+-0.91,
+-1.352,
+2.261,
+-1.568,
+-1.122,
+0.495
+],
+"original": 0
+},
+{
+"id": "usp000828b",
+"time": "1997-05-13T14:13:45.7",
+"lat": 36.411,
+"lon": 70.945,
+"depth": 196,
+"mag": 6.5,
+"place": "51 km S of Jurm, Afghanistan",
+"mw": 6.4,
+"tensor": [
+4.087,
+-4.127,
+0.04,
+1.09,
+2.284,
+-1.402
+],
+"original": 0
+},
+{
+"id": "usp00088mv",
+"time": "1997-10-06T12:30:05.8",
+"lat": 9.79,
+"lon": 125.779,
+"depth": 105.6,
+"mag": 6.5,
+"place": "18 km E of Talisay, Philippines",
+"mw": 6.41,
+"tensor": [
+1.671,
+1.023,
+-2.694,
+0.434,
+3.656,
+2.971
+],
+"original": 0
+},
+{
+"id": "usp0008a1d",
+"time": "1997-11-03T19:17:58.9",
+"lat": -6.736,
+"lon": 129.021,
+"depth": 215.6,
+"mag": 6.1,
+"place": "298 km NE of Lospalos, Timor Leste",
+"mw": 6.06,
+"tensor": [
+1.068,
+-1.476,
+0.408,
+-0.576,
+0.536,
+0.45
+],
+"original": 0
+},
+{
+"id": "usp0008acs",
+"time": "1997-11-09T22:56:42.7",
+"lat": 13.849,
+"lon": -88.808,
+"depth": 176.4,
+"mag": 6.5,
+"place": "13 km NNE of San Sebasti\u00e1n, El Salvador",
+"mw": 6.33,
+"tensor": [
+2.072,
+-1.09,
+-0.981,
+2.379,
+-2.385,
+0.736
+],
+"original": 0
+},
+{
+"id": "usp0008aq4",
+"time": "1997-11-15T07:05:16.6",
+"lat": 43.813,
+"lon": 145.019,
+"depth": 161,
+"mag": 6.1,
+"place": "19 km NNW of Shibetsu, Japan",
+"mw": 6.04,
+"tensor": [
+0.111,
+0.082,
+-0.193,
+1.364,
+0.462,
+-0.105
+],
+"original": 0
+},
+{
+"id": "usp0008cf7",
+"time": "1997-12-11T07:56:28.8",
+"lat": 3.929,
+"lon": -75.787,
+"depth": 177.5,
+"mag": 6.4,
+"place": "22 km WSW of Roncesvalles, Colombia",
+"mw": 6.34,
+"tensor": [
+2.014,
+-3.614,
+1.6,
+0.254,
+-2.012,
+1.491
+],
+"original": 0
+},
+{
+"id": "usp0008csd",
+"time": "1997-12-17T05:51:29.2",
+"lat": 36.387,
+"lon": 70.773,
+"depth": 207,
+"mag": 6.3,
+"place": "53 km S of Jurm, Afghanistan",
+"mw": 6.27,
+"tensor": [
+1.97,
+-1.805,
+-0.165,
+2.362,
+-0.713,
+0.605
+],
+"original": 0
+},
+{
+"id": "usp0008cv7",
+"time": "1997-12-18T15:02:00.3",
+"lat": 13.84,
+"lon": -88.739,
+"depth": 182.1,
+"mag": 6.1,
+"place": "11 km WSW of Sensuntepeque, El Salvador",
+"mw": 5.97,
+"tensor": [
+6.426,
+-2.522,
+-3.904,
+6.902,
+-6.668,
+2.129
+],
+"original": 0
+},
+{
+"id": "usp0008jhh",
+"time": "1998-04-03T22:01:48.2",
+"lat": -8.148,
+"lon": -74.238,
+"depth": 164.6,
+"mag": 6.6,
+"place": "43 km NE of San Fernando, Peru",
+"mw": 6.59,
+"tensor": [
+1.157,
+0.304,
+-1.462,
+1.569,
+-9.084,
+-1.926
+],
+"original": 0
+},
+{
+"id": "usp0008n3d",
+"time": "1998-05-15T05:58:06.0",
+"lat": 14.178,
+"lon": 144.88,
+"depth": 154.1,
+"mag": 6,
+"place": "71 km N of Yigo Village, Guam",
+"mw": 6.0,
+"tensor": [
+4.763,
+-1.695,
+-3.068,
+8.802,
+-1.346,
+-7.994
+],
+"original": 0
+},
+{
+"id": "usp0008r86",
+"time": "1998-07-09T14:45:39.9",
+"lat": -30.487,
+"lon": -178.994,
+"depth": 129.5,
+"mag": 6.9,
+"place": "Kermadec Islands, New Zealand",
+"mw": 6.85,
+"tensor": [
+-1.287,
+0.386,
+0.901,
+-0.427,
+-2.023,
+0.469
+],
+"original": 0
+},
+{
+"id": "ak9988qjnmuz",
+"time": "1998-07-09T19:39:46.8",
+"lat": 60.3778,
+"lon": -152.8193,
+"depth": 131.2,
+"mag": 6.1,
+"place": "73 km WNW of Ninilchik, Alaska",
+"mw": 6.15,
+"tensor": [
+0.53,
+-1.989,
+1.459,
+-0.038,
+1.135,
+0.176
+],
+"original": 0
+},
+{
+"id": "usp0008v9v",
+"time": "1998-09-21T06:52:41.1",
+"lat": 0.262,
+"lon": 122.467,
+"depth": 147.4,
+"mag": 6,
+"place": "72 km WSW of Gorontalo, Indonesia",
+"mw": 5.88,
+"tensor": [
+7.626,
+-7.082,
+-0.544,
+-3.462,
+0.954,
+1.864
+],
+"original": 0
+},
+{
+"id": "usp0008vnn",
+"time": "1998-09-28T13:34:30.4",
+"lat": -8.194,
+"lon": 112.413,
+"depth": 151.6,
+"mag": 6.6,
+"place": "8 km WSW of Sumberpucung, Indonesia",
+"mw": 6.52,
+"tensor": [
+0.387,
+0.585,
+-0.972,
+7.356,
+1.29,
+1.906
+],
+"original": 0
+},
+{
+"id": "usp0008w65",
+"time": "1998-10-08T04:51:42.8",
+"lat": -16.119,
+"lon": -71.404,
+"depth": 136.2,
+"mag": 6.2,
+"place": "16 km SSE of Pucara, Peru",
+"mw": 6.14,
+"tensor": [
+-1.223,
+-0.149,
+1.373,
+1.076,
+-0.889,
+-0.633
+],
+"original": 0
+},
+{
+"id": "usp0008y7k",
+"time": "1998-11-15T02:44:12.3",
+"lat": -21.589,
+"lon": -176.504,
+"depth": 149.1,
+"mag": 6.3,
+"place": "142 km WSW of Haveluloto, Tonga",
+"mw": 6.23,
+"tensor": [
+-1.846,
+0.291,
+1.555,
+-0.367,
+-1.908,
+1.116
+],
+"original": 0
+},
+{
+"id": "usp0008zmf",
+"time": "1998-12-14T16:25:24.9",
+"lat": -38.214,
+"lon": -71.033,
+"depth": 138.4,
+"mag": 6,
+"place": "39 km WSW of Loncopu\u00e9, Argentina",
+"mw": 5.94,
+"tensor": [
+-0.018,
+-1.235,
+1.253,
+2.373,
+-9.828,
+1.011
+],
+"original": 0
+},
+{
+"id": "usp0008zmk",
+"time": "1998-12-14T19:35:26.7",
+"lat": -15.057,
+"lon": 167.313,
+"depth": 139.9,
+"mag": 6,
+"place": "25 km E of Port-Olry, Vanuatu",
+"mw": 5.96,
+"tensor": [
+1.457,
+1.455,
+-2.912,
+-2.439,
+-9.563,
+3.599
+],
+"original": 0
+},
+{
+"id": "usp000907z",
+"time": "1998-12-27T00:38:26.7",
+"lat": -21.632,
+"lon": -176.376,
+"depth": 144.3,
+"mag": 6.8,
+"place": "131 km WSW of Haveluloto, Tonga",
+"mw": 6.81,
+"tensor": [
+-0.437,
+0.523,
+-0.086,
+-0.59,
+-1.762,
+0.68
+],
+"original": 0
+},
+{
+"id": "usp00091ag",
+"time": "1999-01-19T03:35:33.8",
+"lat": -4.596,
+"lon": 153.235,
+"depth": 114.1,
+"mag": 7,
+"place": "110 km ESE of Kokopo, Papua New Guinea",
+"mw": 6.98,
+"tensor": [
+3.119,
+-0.952,
+-2.168,
+-0.955,
+1.498,
+1.722
+],
+"original": 0
+},
+{
+"id": "usp000967d",
+"time": "1999-04-13T10:38:48.4",
+"lat": -21.422,
+"lon": -176.46,
+"depth": 164.2,
+"mag": 6.8,
+"place": "132 km WSW of Haveluloto, Tonga",
+"mw": 6.78,
+"tensor": [
+-0.226,
+0.261,
+-0.035,
+-0.473,
+-1.759,
+0.456
+],
+"original": 0
+},
+{
+"id": "usp00096xa",
+"time": "1999-04-26T18:17:26.2",
+"lat": -1.648,
+"lon": -77.783,
+"depth": 172.6,
+"mag": 6,
+"place": "21 km ENE of Palora, Ecuador",
+"mw": 6.02,
+"tensor": [
+-8.612,
+1.761,
+6.852,
+7.376,
+-3.605,
+-7.419
+],
+"original": 0
+},
+{
+"id": "usp00097v1",
+"time": "1999-05-12T17:59:22.4",
+"lat": 43.032,
+"lon": 143.835,
+"depth": 102.7,
+"mag": 6.2,
+"place": "44 km W of Kushiro, Japan",
+"mw": 6.19,
+"tensor": [
+-1.115,
+2.073,
+-0.958,
+1.82,
+-0.096,
+-0.115
+],
+"original": 0
+},
+{
+"id": "usp0009drq",
+"time": "1999-08-28T12:40:06.1",
+"lat": -1.287,
+"lon": -77.549,
+"depth": 196.4,
+"mag": 6.3,
+"place": "43 km SE of Tena, Ecuador",
+"mw": 6.2,
+"tensor": [
+-1.205,
+0.665,
+0.54,
+1.327,
+-1.61,
+-0.986
+],
+"original": 0
+},
+{
+"id": "usp0009gkx",
+"time": "1999-10-25T20:31:42.3",
+"lat": -38.699,
+"lon": 175.803,
+"depth": 158.7,
+"mag": 6.2,
+"place": "24 km W of Taupo, New Zealand",
+"mw": 5.98,
+"tensor": [
+5.844,
+3.242,
+-9.086,
+9.515,
+-0.919,
+-2.24
+],
+"original": 0
+},
+{
+"id": "usp0009hdf",
+"time": "1999-11-11T18:05:43.5",
+"lat": 1.276,
+"lon": 100.322,
+"depth": 211,
+"mag": 6.2,
+"place": "106 km SSE of Rantauprapat, Indonesia",
+"mw": 6.12,
+"tensor": [
+0.348,
+-0.496,
+0.148,
+0.079,
+-1.357,
+-1.227
+],
+"original": 0
+},
+{
+"id": "usp0009jav",
+"time": "1999-11-30T04:01:53.2",
+"lat": -18.901,
+"lon": -69.171,
+"depth": 128.1,
+"mag": 6.6,
+"place": "127 km ESE of Arica, Chile",
+"mw": 6.52,
+"tensor": [
+-1.991,
+-1.252,
+3.243,
+0.64,
+-6.908,
+1.876
+],
+"original": 0
+},
+{
+"id": "usp0009jkg",
+"time": "1999-12-07T21:29:49.2",
+"lat": -15.911,
+"lon": -173.984,
+"depth": 137.7,
+"mag": 6.4,
+"place": "20 km WNW of Hihifo, Tonga",
+"mw": 6.36,
+"tensor": [
+1.867,
+-1.739,
+-0.128,
+-2.6,
+3.032,
+0.457
+],
+"original": 0
+},
+{
+"id": "usp0009kx3",
+"time": "2000-01-08T16:47:20.5",
+"lat": -16.925,
+"lon": -174.248,
+"depth": 183.4,
+"mag": 7.2,
+"place": "117 km SSW of Hihifo, Tonga",
+"mw": 7.16,
+"tensor": [
+-0.118,
+-0.599,
+0.717,
+0.369,
+6.785,
+1.012
+],
+"original": 0
+},
+{
+"id": "usp0009mbv",
+"time": "2000-01-19T07:09:33.5",
+"lat": 36.372,
+"lon": 70.379,
+"depth": 206.9,
+"mag": 6,
+"place": "51 km ESE of Farkh\u0101r, Afghanistan",
+"mw": 5.92,
+"tensor": [
+7.839,
+-8.667,
+0.828,
+-3.9,
+2.862,
+1.447
+],
+"original": 0
+},
+{
+"id": "usp0009msm",
+"time": "2000-01-28T16:39:24.2",
+"lat": 26.076,
+"lon": 124.496,
+"depth": 193.9,
+"mag": 6,
+"place": "162 km NNW of Hirara, Japan",
+"mw": 5.98,
+"tensor": [
+-7.941,
+3.545,
+4.396,
+-9.997,
+-2.625,
+-1.676
+],
+"original": 0
+},
+{
+"id": "usp0009nzp",
+"time": "2000-02-26T08:11:48.4",
+"lat": 13.795,
+"lon": 144.782,
+"depth": 132.2,
+"mag": 6.2,
+"place": "30 km NNW of Yigo Village, Guam",
+"mw": 6.15,
+"tensor": [
+-0.322,
+0.926,
+-0.604,
+1.355,
+0.507,
+-1.271
+],
+"original": 0
+},
+{
+"id": "usp0009sv4",
+"time": "2000-05-12T23:10:29.9",
+"lat": 35.975,
+"lon": 70.657,
+"depth": 107.7,
+"mag": 6.3,
+"place": "66 km NNW of P\u0101r\u016bn, Afghanistan",
+"mw": 6.25,
+"tensor": [
+-0.578,
+1.3,
+-0.722,
+2.24,
+1.573,
+0.475
+],
+"original": 0
+},
+{
+"id": "usp0009wpm",
+"time": "2000-07-17T22:53:47.3",
+"lat": 36.283,
+"lon": 70.924,
+"depth": 141.4,
+"mag": 6.3,
+"place": "65 km S of Jurm, Afghanistan",
+"mw": 6.29,
+"tensor": [
+1.106,
+-2.072,
+0.966,
+2.518,
+1.344,
+0.218
+],
+"original": 0
+},
+{
+"id": "usp000a039",
+"time": "2000-09-11T17:17:53.4",
+"lat": -15.877,
+"lon": -173.691,
+"depth": 115.4,
+"mag": 6.3,
+"place": "Tonga",
+"mw": 6.26,
+"tensor": [
+-0.565,
+-0.579,
+1.144,
+0.472,
+2.918,
+-0.055
+],
+"original": 0
+},
+{
+"id": "usp000a6j0",
+"time": "2000-12-22T10:13:01.1",
+"lat": 44.79,
+"lon": 147.196,
+"depth": 140.4,
+"mag": 6.2,
+"place": "72 km SW of Kuril\u2019sk, Russia",
+"mw": 6.14,
+"tensor": [
+-0.345,
+0.177,
+0.168,
+1.847,
+0.586,
+0.441
+],
+"original": 0
+},
+{
+"id": "usp000a7cv",
+"time": "2001-01-09T16:49:28.0",
+"lat": -14.928,
+"lon": 167.17,
+"depth": 103,
+"mag": 7.1,
+"place": "16 km NE of Port-Olry, Vanuatu",
+"mw": 7.01,
+"tensor": [
+1.386,
+0.455,
+-1.842,
+-2.983,
+-0.123,
+2.451
+],
+"original": 0
+},
+{
+"id": "usp000afgk",
+"time": "2001-05-25T05:06:10.6",
+"lat": -7.869,
+"lon": 110.179,
+"depth": 143.1,
+"mag": 6.3,
+"place": "11 km NW of Srandakan, Indonesia",
+"mw": 6.27,
+"tensor": [
+-0.881,
+2.519,
+-1.638,
+2.353,
+-0.828,
+-0.175
+],
+"original": 0
+},
+{
+"id": "usp000afyg",
+"time": "2001-06-03T02:41:57.1",
+"lat": -29.666,
+"lon": -178.633,
+"depth": 178.1,
+"mag": 7.2,
+"place": "Kermadec Islands, New Zealand",
+"mw": 7.13,
+"tensor": [
+3.985,
+0.998,
+-4.983,
+-1.731,
+2.962,
+-2.263
+],
+"original": 0
+},
+{
+"id": "usp000agxc",
+"time": "2001-06-19T09:32:24.7",
+"lat": -22.739,
+"lon": -67.877,
+"depth": 146.6,
+"mag": 6,
+"place": "38 km ENE of San Pedro de Atacama, Chile",
+"mw": 5.91,
+"tensor": [
+-4.316,
+0.162,
+4.154,
+0.242,
+-7.973,
+-2.409
+],
+"original": 0
+},
+{
+"id": "usp000ahyn",
+"time": "2001-07-04T07:06:31.6",
+"lat": -21.725,
+"lon": -176.705,
+"depth": 184.6,
+"mag": 6.5,
+"place": "167 km WSW of Haveluloto, Tonga",
+"mw": 6.47,
+"tensor": [
+-1.25,
+1.424,
+-0.174,
+-2.193,
+-5.253,
+2.442
+],
+"original": 0
+},
+{
+"id": "ak0019lroivn",
+"time": "2001-07-28T07:32:45.6",
+"lat": 58.775,
+"lon": -154.7006,
+"depth": 131.8,
+"mag": 6.6,
+"place": "74 km S of Kokhanok, Alaska",
+"mw": 6.62,
+"tensor": [
+3.803,
+-9.891,
+6.088,
+0.533,
+4.82,
+3.682
+],
+"original": 0
+},
+{
+"id": "usp000apcx",
+"time": "2001-09-18T02:19:30.7",
+"lat": -7.506,
+"lon": 127.739,
+"depth": 131.8,
+"mag": 6,
+"place": "138 km NE of Lospalos, Timor Leste",
+"mw": 5.96,
+"tensor": [
+6.305,
+-6.681,
+0.376,
+-6.493,
+5.744,
+1.237
+],
+"original": 0
+},
+{
+"id": "usp000aq3n",
+"time": "2001-10-02T00:48:18.7",
+"lat": -16.183,
+"lon": -173.82,
+"depth": 106.9,
+"mag": 6.2,
+"place": "25 km S of Hihifo, Tonga",
+"mw": 6.09,
+"tensor": [
+-1.404,
+-0.089,
+1.492,
+-0.19,
+0.749,
+-0.42
+],
+"original": 0
+},
+{
+"id": "usp000atv8",
+"time": "2001-12-02T02:47:56.2",
+"lat": -12.738,
+"lon": 166.664,
+"depth": 100.5,
+"mag": 6,
+"place": "158 km NW of Sola, Vanuatu",
+"mw": 5.93,
+"tensor": [
+7.591,
+-0.463,
+-7.128,
+-1.072,
+-6.163,
+1.659
+],
+"original": 0
+},
+{
+"id": "usp000atvy",
+"time": "2001-12-02T13:01:53.6",
+"lat": 39.402,
+"lon": 141.089,
+"depth": 123.8,
+"mag": 6.5,
+"place": "3 km NW of Hanamaki, Japan",
+"mw": 6.43,
+"tensor": [
+-1.217,
+-0.261,
+1.477,
+-0.414,
+5.446,
+-0.168
+],
+"original": 0
+},
+{
+"id": "usp000aubg",
+"time": "2001-12-09T18:15:02.6",
+"lat": -0.002,
+"lon": 122.87,
+"depth": 156.3,
+"mag": 6.1,
+"place": "63 km SSW of Gorontalo, Indonesia",
+"mw": 6.02,
+"tensor": [
+9.647,
+-8.524,
+-1.123,
+-8.246,
+-2.626,
+-5.06
+],
+"original": 0
+},
+{
+"id": "usp000avby",
+"time": "2001-12-27T10:54:51.7",
+"lat": -14.647,
+"lon": 167.262,
+"depth": 153.2,
+"mag": 6.2,
+"place": "48 km NNE of Port-Olry, Vanuatu",
+"mw": 6.12,
+"tensor": [
+1.415,
+0.238,
+-1.653,
+-0.788,
+-0.207,
+0.754
+],
+"original": 0
+},
+{
+"id": "usp000avf7",
+"time": "2001-12-28T22:09:28.0",
+"lat": -8.357,
+"lon": -74.22,
+"depth": 160.6,
+"mag": 6,
+"place": "35 km E of San Fernando, Peru",
+"mw": 5.93,
+"tensor": [
+1.38,
+-1.084,
+-0.297,
+2.784,
+-9.404,
+0.204
+],
+"original": 0
+},
+{
+"id": "usp000avr3",
+"time": "2002-01-03T07:05:27.6",
+"lat": 36.088,
+"lon": 70.687,
+"depth": 129.3,
+"mag": 6.2,
+"place": "77 km NNW of P\u0101r\u016bn, Afghanistan",
+"mw": 6.05,
+"tensor": [
+1.186,
+-0.603,
+-0.583,
+0.808,
+0.407,
+-0.562
+],
+"original": 0
+},
+{
+"id": "usp000azhb",
+"time": "2002-03-03T12:08:07.8",
+"lat": 36.429,
+"lon": 70.438,
+"depth": 209,
+"mag": 6.3,
+"place": "54 km ESE of Farkh\u0101r, Afghanistan",
+"mw": 7.34,
+"tensor": [
+8.998,
+-8.16,
+-0.839,
+8.617,
+-2.964,
+2.048
+],
+"original": 0
+},
+{
+"id": "usp000azzz",
+"time": "2002-03-09T12:27:11.2",
+"lat": -56.019,
+"lon": -27.332,
+"depth": 118.4,
+"mag": 6,
+"place": "South Sandwich Islands region",
+"mw": 5.97,
+"tensor": [
+4.129,
+-4.121,
+-0.008,
+-4.997,
+-3.783,
+8.409
+],
+"original": 0
+},
+{
+"id": "usp000b0ns",
+"time": "2002-03-19T22:14:14.9",
+"lat": -6.486,
+"lon": 129.901,
+"depth": 148.1,
+"mag": 6.1,
+"place": "Banda Sea",
+"mw": 6.01,
+"tensor": [
+-5.139,
+-4.671,
+9.809,
+4.374,
+8.988,
+-1.149
+],
+"original": 0
+},
+{
+"id": "usp000b17z",
+"time": "2002-03-28T04:56:22.4",
+"lat": -21.663,
+"lon": -68.329,
+"depth": 125.1,
+"mag": 6.5,
+"place": "107 km NE of Calama, Chile",
+"mw": 6.45,
+"tensor": [
+0.022,
+-0.284,
+0.263,
+-0.506,
+-5.701,
+1.371
+],
+"original": 0
+},
+{
+"id": "usp000b3y1",
+"time": "2002-05-08T05:26:00.3",
+"lat": -17.948,
+"lon": -174.573,
+"depth": 130.8,
+"mag": 6.2,
+"place": "99 km NW of Neiafu, Tonga",
+"mw": 6.21,
+"tensor": [
+-0.944,
+0.45,
+0.494,
+-0.228,
+-2.35,
+0.865
+],
+"original": 0
+},
+{
+"id": "usp000b70y",
+"time": "2002-06-27T07:16:10.3",
+"lat": -13.275,
+"lon": 167.051,
+"depth": 186.7,
+"mag": 6,
+"place": "85 km NW of Sola, Vanuatu",
+"mw": 6.01,
+"tensor": [
+1.12,
+-0.24,
+-0.88,
+-0.297,
+-0.517,
+0.554
+],
+"original": 0
+},
+{
+"id": "usp000b9r2",
+"time": "2002-08-12T02:59:24.0",
+"lat": -19.506,
+"lon": 169.036,
+"depth": 112.2,
+"mag": 6,
+"place": "26 km W of Isangel, Vanuatu",
+"mw": 5.86,
+"tensor": [
+2.425,
+0.919,
+-3.344,
+1.714,
+-6.802,
+2.333
+],
+"original": 0
+},
+{
+"id": "usp000bbhk",
+"time": "2002-09-07T08:14:19.6",
+"lat": -20.275,
+"lon": -176.036,
+"depth": 209.9,
+"mag": 6,
+"place": "129 km NW of Nuku\u2018alofa, Tonga",
+"mw": 5.92,
+"tensor": [
+-1.276,
+2.8,
+-1.523,
+-3.076,
+-8.745,
+1.657
+],
+"original": 0
+},
+{
+"id": "usp000bep1",
+"time": "2002-10-16T10:12:21.4",
+"lat": 51.952,
+"lon": 157.323,
+"depth": 102.4,
+"mag": 6.2,
+"place": "76 km NE of Ozernovskiy, Russia",
+"mw": 6.17,
+"tensor": [
+0.267,
+-0.453,
+0.186,
+-1.03,
+-1.854,
+-0.74
+],
+"original": 0
+},
+{
+"id": "usp000bwnz",
+"time": "2003-05-05T15:50:08.4",
+"lat": 0.215,
+"lon": 127.354,
+"depth": 123.6,
+"mag": 6.4,
+"place": "62 km SSW of Sofifi, Indonesia",
+"mw": 6.35,
+"tensor": [
+-0.523,
+3.83,
+-3.31,
+0.717,
+1.45,
+1.49
+],
+"original": 0
+},
+{
+"id": "usp000bzpx",
+"time": "2003-06-12T08:59:20.2",
+"lat": -5.985,
+"lon": 154.758,
+"depth": 186.3,
+"mag": 6.3,
+"place": "88 km WNW of Panguna, Papua New Guinea",
+"mw": 6.23,
+"tensor": [
+-0.955,
+0.337,
+0.618,
+-1.59,
+-2.11,
+-1.14
+],
+"original": 0
+},
+{
+"id": "usp000c01m",
+"time": "2003-06-16T22:08:02.1",
+"lat": 55.492,
+"lon": 159.999,
+"depth": 174.8,
+"mag": 6.9,
+"place": "25 km ESE of Atlasovo, Russia",
+"mw": 6.85,
+"tensor": [
+-0.766,
+-0.236,
+1.0,
+-1.17,
+-1.72,
+-0.954
+],
+"original": 0
+},
+{
+"id": "usp000c3f7",
+"time": "2003-07-27T02:04:11.5",
+"lat": -21.08,
+"lon": -176.585,
+"depth": 212.9,
+"mag": 6.6,
+"place": "142 km W of Haveluloto, Tonga",
+"mw": 6.57,
+"tensor": [
+-0.556,
+3.17,
+-2.61,
+-3.41,
+-7.72,
+1.81
+],
+"original": 0
+},
+{
+"id": "usp000c683",
+"time": "2003-08-30T00:05:39.2",
+"lat": -14.796,
+"lon": 167.238,
+"depth": 137,
+"mag": 6,
+"place": "32 km NNE of Port-Olry, Vanuatu",
+"mw": 5.95,
+"tensor": [
+0.391,
+0.416,
+-0.807,
+-0.41,
+-0.477,
+0.524
+],
+"original": 0
+},
+{
+"id": "usp000caku",
+"time": "2003-10-17T10:19:06.8",
+"lat": -5.471,
+"lon": 154.155,
+"depth": 133,
+"mag": 6.4,
+"place": "174 km WNW of Panguna, Papua New Guinea",
+"mw": 6.37,
+"tensor": [
+4.33,
+-2.07,
+-2.26,
+1.49,
+-1.06,
+1.86
+],
+"original": 0
+},
+{
+"id": "usp000cc6u",
+"time": "2003-11-06T10:38:04.2",
+"lat": -19.262,
+"lon": 168.892,
+"depth": 113.7,
+"mag": 6.6,
+"place": "51 km NW of Isangel, Vanuatu",
+"mw": 6.56,
+"tensor": [
+0.384,
+0.162,
+-0.545,
+0.12,
+-0.631,
+0.405
+],
+"original": 0
+},
+{
+"id": "usp000ccmw",
+"time": "2003-11-11T18:48:23.7",
+"lat": 22.321,
+"lon": 143.246,
+"depth": 101,
+"mag": 6,
+"place": "Volcano Islands, Japan region",
+"mw": 5.89,
+"tensor": [
+4.26,
+0.012,
+-4.27,
+-4.37,
+-5.66,
+-2.94
+],
+"original": 0
+},
+{
+"id": "usp000cjn2",
+"time": "2004-01-25T11:43:11.8",
+"lat": -16.83,
+"lon": -174.196,
+"depth": 129.8,
+"mag": 6.7,
+"place": "105 km SSW of Hihifo, Tonga",
+"mw": 6.64,
+"tensor": [
+0.612,
+-0.474,
+-0.138,
+-0.081,
+0.807,
+-0.596
+],
+"original": 0
+},
+{
+"id": "usp000crt6",
+"time": "2004-04-05T21:24:04.0",
+"lat": 36.512,
+"lon": 71.029,
+"depth": 187.1,
+"mag": 6.6,
+"place": "Afghanistan-Tajikistan-Pakistan region",
+"mw": 6.47,
+"tensor": [
+3.41,
+-4.41,
+0.995,
+3.66,
+3.19,
+-0.536
+],
+"original": 0
+},
+{
+"id": "usp000csed",
+"time": "2004-04-14T01:33:05.3",
+"lat": -17.848,
+"lon": -174.559,
+"depth": 143.5,
+"mag": 6,
+"place": "107 km NW of Neiafu, Tonga",
+"mw": 5.92,
+"tensor": [
+0.333,
+0.028,
+-0.36,
+0.396,
+0.799,
+0.024
+],
+"original": 0
+},
+{
+"id": "usp000cxkw",
+"time": "2004-06-10T15:19:57.7",
+"lat": 55.682,
+"lon": 160.003,
+"depth": 188.6,
+"mag": 6.9,
+"place": "24 km ENE of Atlasovo, Russia",
+"mw": 6.84,
+"tensor": [
+-0.85,
+0.268,
+0.582,
+-1.2,
+-1.89,
+-0.161
+],
+"original": 0
+},
+{
+"id": "usp000czs4",
+"time": "2004-07-08T10:30:49.1",
+"lat": 47.198,
+"lon": 151.303,
+"depth": 128.5,
+"mag": 6.4,
+"place": "Kuril Islands",
+"mw": 6.27,
+"tensor": [
+-1.02,
+-0.775,
+1.8,
+-1.48,
+-2.23,
+-1.02
+],
+"original": 0
+},
+{
+"id": "usp000d1v6",
+"time": "2004-08-10T01:47:32.8",
+"lat": 36.444,
+"lon": 70.796,
+"depth": 207,
+"mag": 6,
+"place": "46 km S of Jurm, Afghanistan",
+"mw": 5.99,
+"tensor": [
+0.776,
+-0.697,
+-0.079,
+0.841,
+-0.423,
+0.174
+],
+"original": 0
+},
+{
+"id": "usp000d4bh",
+"time": "2004-09-15T19:10:50.6",
+"lat": 14.22,
+"lon": 120.411,
+"depth": 115.4,
+"mag": 6,
+"place": "24 km WNW of Looc, Philippines",
+"mw": 5.94,
+"tensor": [
+0.376,
+-0.087,
+-0.289,
+0.289,
+-0.892,
+0.211
+],
+"original": 0
+},
+{
+"id": "usp000d60h",
+"time": "2004-10-08T14:36:06.1",
+"lat": 13.925,
+"lon": 120.534,
+"depth": 105,
+"mag": 6.5,
+"place": "9 km W of Talisay, Philippines",
+"mw": 6.41,
+"tensor": [
+2.87,
+0.064,
+-2.94,
+3.13,
+1.0,
+2.85
+],
+"original": 0
+},
+{
+"id": "usp000dfhb",
+"time": "2005-02-05T03:34:25.7",
+"lat": 16.011,
+"lon": 145.867,
+"depth": 142.7,
+"mag": 6.6,
+"place": "89 km N of Saipan, Northern Mariana Islands",
+"mw": 6.58,
+"tensor": [
+-0.548,
+0.634,
+-0.086,
+-0.052,
+0.498,
+-0.522
+],
+"original": 0
+},
+{
+"id": "usp000dhc1",
+"time": "2005-03-02T10:42:12.2",
+"lat": -6.527,
+"lon": 129.933,
+"depth": 201.7,
+"mag": 7.1,
+"place": "Banda Sea",
+"mw": 7.11,
+"tensor": [
+0.337,
+-3.43,
+3.1,
+2.97,
+3.6,
+-0.595
+],
+"original": 0
+},
+{
+"id": "usp000djd5",
+"time": "2005-03-17T13:37:37.1",
+"lat": 15.144,
+"lon": -91.381,
+"depth": 197.4,
+"mag": 6.1,
+"place": "10 km NE of San Bartolo, Guatemala",
+"mw": 6.15,
+"tensor": [
+0.824,
+-0.794,
+-0.03,
+1.3,
+-1.42,
+0.348
+],
+"original": 0
+},
+{
+"id": "usp000ds2d",
+"time": "2005-06-02T10:56:01.6",
+"lat": -24.221,
+"lon": -67.003,
+"depth": 196.2,
+"mag": 6.1,
+"place": "69 km W of San Antonio de los Cobres, Argentina",
+"mw": 6.02,
+"tensor": [
+-1.07,
+-0.176,
+1.25,
+-0.132,
+-0.701,
+0.152
+],
+"original": 0
+},
+{
+"id": "usp000dwtg",
+"time": "2005-08-06T09:56:13.5",
+"lat": -19.614,
+"lon": -175.85,
+"depth": 205.4,
+"mag": 6,
+"place": "158 km W of Pangai, Tonga",
+"mw": 5.96,
+"tensor": [
+-0.386,
+0.311,
+0.075,
+-0.115,
+-0.83,
+0.594
+],
+"original": 0
+},
+{
+"id": "usp000dzum",
+"time": "2005-09-21T02:25:08.1",
+"lat": 43.892,
+"lon": 146.145,
+"depth": 103,
+"mag": 6.1,
+"place": "27 km ESE of Yuzhno-Kurilsk, Russia",
+"mw": 6.02,
+"tensor": [
+-0.158,
+0.275,
+-0.117,
+0.95,
+0.867,
+0.34
+],
+"original": 0
+},
+{
+"id": "usp000e1wr",
+"time": "2005-10-15T15:51:08.1",
+"lat": 25.309,
+"lon": 123.351,
+"depth": 192,
+"mag": 6.4,
+"place": "99 km NNE of Yonakuni, Japan",
+"mw": 6.42,
+"tensor": [
+-0.446,
+-2.21,
+2.66,
+4.74,
+1.81,
+-0.399
+],
+"original": 0
+},
+{
+"id": "usp000e4cy",
+"time": "2005-11-17T19:26:54.4",
+"lat": -22.361,
+"lon": -67.895,
+"depth": 147,
+"mag": 6.8,
+"place": "68 km NNE of San Pedro de Atacama, Chile",
+"mw": 6.79,
+"tensor": [
+-0.703,
+-0.365,
+1.07,
+-0.236,
+-1.56,
+-0.579
+],
+"original": 0
+},
+{
+"id": "usp000e4nm",
+"time": "2005-11-21T15:36:30.9",
+"lat": 31.019,
+"lon": 129.997,
+"depth": 145,
+"mag": 6.1,
+"place": "41 km SW of Makurazaki, Japan",
+"mw": 6.15,
+"tensor": [
+0.518,
+-0.28,
+-0.238,
+-0.014,
+2.02,
+-0.559
+],
+"original": 0
+},
+{
+"id": "usp000e5sc",
+"time": "2005-12-08T09:01:27.1",
+"lat": -5.408,
+"lon": 146.953,
+"depth": 216.8,
+"mag": 6.1,
+"place": "130 km E of Madang, Papua New Guinea",
+"mw": 6.08,
+"tensor": [
+1.01,
+-1.09,
+0.082,
+1.13,
+-0.657,
+0.079
+],
+"original": 0
+},
+{
+"id": "usp000e6qp",
+"time": "2005-12-23T21:47:28.0",
+"lat": -1.386,
+"lon": -77.517,
+"depth": 192.9,
+"mag": 6.1,
+"place": "54 km SE of Tena, Ecuador",
+"mw": 6.12,
+"tensor": [
+-1.07,
+0.652,
+0.416,
+0.916,
+-1.06,
+-0.866
+],
+"original": 0
+},
+{
+"id": "usp000ebf3",
+"time": "2006-03-05T08:07:56.5",
+"lat": -20.118,
+"lon": -175.661,
+"depth": 205.8,
+"mag": 6.1,
+"place": "122 km NNW of Nuku\u2018alofa, Tonga",
+"mw": 6.07,
+"tensor": [
+-0.353,
+1.52,
+-1.17,
+-0.468,
+0.658,
+-0.177
+],
+"original": 0
+},
+{
+"id": "usp000ebkq",
+"time": "2006-03-07T06:28:55.0",
+"lat": -14.805,
+"lon": 167.368,
+"depth": 136.2,
+"mag": 6.2,
+"place": "41 km NE of Port-Olry, Vanuatu",
+"mw": 6.15,
+"tensor": [
+1.25,
+0.302,
+-1.55,
+-1.02,
+-0.539,
+1.08
+],
+"original": 0
+},
+{
+"id": "usp000ehpz",
+"time": "2006-05-22T13:08:02.9",
+"lat": 54.271,
+"lon": 158.447,
+"depth": 197,
+"mag": 6.2,
+"place": "48 km SSW of Mil\u2019kovo, Russia",
+"mw": 6.19,
+"tensor": [
+-1.24,
+1.05,
+0.195,
+-1.25,
+-1.68,
+0.5
+],
+"original": 0
+},
+{
+"id": "usp000ek60",
+"time": "2006-06-11T20:01:26.3",
+"lat": 33.134,
+"lon": 131.145,
+"depth": 140,
+"mag": 6.3,
+"place": "15 km S of Tsukawaki, Japan",
+"mw": 6.35,
+"tensor": [
+2.85,
+-0.08,
+-2.77,
+2.38,
+1.56,
+-1.34
+],
+"original": 0
+},
+{
+"id": "usp000eqf9",
+"time": "2006-08-07T22:18:55.0",
+"lat": -15.798,
+"lon": 167.789,
+"depth": 150,
+"mag": 6.8,
+"place": "51 km NE of Norsup, Vanuatu",
+"mw": 6.8,
+"tensor": [
+-1.1,
+1.32,
+-0.223,
+-0.401,
+-0.929,
+1.27
+],
+"original": 0
+},
+{
+"id": "usp000er0y",
+"time": "2006-08-15T23:53:46.7",
+"lat": -21.189,
+"lon": -176.25,
+"depth": 154,
+"mag": 6.1,
+"place": "107 km W of Haveluloto, Tonga",
+"mw": 6.12,
+"tensor": [
+0.055,
+0.207,
+-0.262,
+-0.276,
+-1.74,
+0.629
+],
+"original": 0
+},
+{
+"id": "usp000erpk",
+"time": "2006-08-25T00:44:46.1",
+"lat": -24.403,
+"lon": -67.028,
+"depth": 184,
+"mag": 6.6,
+"place": "74 km WSW of San Antonio de los Cobres, Argentina",
+"mw": 6.57,
+"tensor": [
+-0.617,
+-0.159,
+0.776,
+0.393,
+-0.337,
+-0.191
+],
+"original": 0
+},
+{
+"id": "usp000esyx",
+"time": "2006-09-12T13:30:55.6",
+"lat": -28.944,
+"lon": -68.898,
+"depth": 114,
+"mag": 6,
+"place": "70 km WSW of Vinchina, Argentina",
+"mw": 5.91,
+"tensor": [
+-0.601,
+0.143,
+0.458,
+-0.207,
+0.549,
+-0.461
+],
+"original": 0
+},
+{
+"id": "usp000et8q",
+"time": "2006-09-17T09:34:13.5",
+"lat": -31.733,
+"lon": -67.145,
+"depth": 137,
+"mag": 6.2,
+"place": "108 km E of Caucete, Argentina",
+"mw": 6.16,
+"tensor": [
+-0.76,
+-0.143,
+0.903,
+-1.01,
+-1.77,
+-0.203
+],
+"original": 0
+},
+{
+"id": "usp000euee",
+"time": "2006-10-03T18:03:13.4",
+"lat": -18.84,
+"lon": 169.001,
+"depth": 161,
+"mag": 6.3,
+"place": "83 km NNW of Isangel, Vanuatu",
+"mw": 6.3,
+"tensor": [
+2.13,
+-0.906,
+-1.23,
+0.815,
+-2.6,
+1.47
+],
+"original": 0
+},
+{
+"id": "usp000ez92",
+"time": "2006-12-01T03:58:21.6",
+"lat": 3.39,
+"lon": 99.079,
+"depth": 204,
+"mag": 6.3,
+"place": "northern Sumatra, Indonesia",
+"mw": 6.32,
+"tensor": [
+0.504,
+-0.261,
+-0.243,
+-0.659,
+-3.68,
+-0.638
+],
+"original": 0
+},
+{
+"id": "usp000f030",
+"time": "2006-12-12T15:48:03.2",
+"lat": 3.733,
+"lon": 124.684,
+"depth": 213.5,
+"mag": 6.3,
+"place": "203 km SSW of Sarangani, Philippines",
+"mw": 6.31,
+"tensor": [
+-0.996,
+0.196,
+0.8,
+-0.113,
+-3.35,
+-1.37
+],
+"original": 0
+},
+{
+"id": "usp000f6aj",
+"time": "2007-03-08T05:03:32.2",
+"lat": 29.908,
+"lon": 140.204,
+"depth": 139.6,
+"mag": 6.1,
+"place": "Izu Islands, Japan region",
+"mw": 6.08,
+"tensor": [
+0.171,
+-0.645,
+0.473,
+-0.316,
+-0.797,
+-1.3
+],
+"original": 0
+},
+{
+"id": "usp000favm",
+"time": "2007-04-29T12:41:57.3",
+"lat": 52.007,
+"lon": -179.972,
+"depth": 117,
+"mag": 6.2,
+"place": "230 km W of Adak, Alaska",
+"mw": 6.24,
+"tensor": [
+-1.17,
+-0.206,
+1.38,
+1.24,
+-2.13,
+-0.68
+],
+"original": 0
+},
+{
+"id": "usp000fcyh",
+"time": "2007-05-29T01:03:27.9",
+"lat": -4.587,
+"lon": 151.841,
+"depth": 132.5,
+"mag": 6.1,
+"place": "54 km WSW of Kokopo, Papua New Guinea",
+"mw": 6.08,
+"tensor": [
+-0.473,
+0.031,
+0.442,
+-1.31,
+0.233,
+0.959
+],
+"original": 0
+},
+{
+"id": "usp000fd27",
+"time": "2007-05-30T20:22:12.6",
+"lat": 52.137,
+"lon": 157.293,
+"depth": 116,
+"mag": 6.4,
+"place": "89 km NE of Ozernovskiy, Russia",
+"mw": 6.43,
+"tensor": [
+-0.157,
+-0.522,
+0.679,
+-1.81,
+-5.19,
+-0.973
+],
+"original": 0
+},
+{
+"id": "usp000fhm9",
+"time": "2007-08-01T17:08:51.4",
+"lat": -15.595,
+"lon": 167.68,
+"depth": 120,
+"mag": 7.2,
+"place": "56 km E of Luganville, Vanuatu",
+"mw": 7.18,
+"tensor": [
+6.06,
+0.169,
+-6.23,
+-0.99,
+-3.94,
+-0.287
+],
+"original": 0
+},
+{
+"id": "usp000fkqx",
+"time": "2007-08-26T12:37:31.1",
+"lat": -17.457,
+"lon": -174.335,
+"depth": 127.4,
+"mag": 6.1,
+"place": "137 km NNW of Neiafu, Tonga",
+"mw": 6.05,
+"tensor": [
+0.036,
+0.062,
+-0.098,
+-0.379,
+-1.44,
+-0.029
+],
+"original": 0
+},
+{
+"id": "usp000fsnz",
+"time": "2007-11-16T03:13:00.1",
+"lat": -2.312,
+"lon": -77.838,
+"depth": 122.9,
+"mag": 6.8,
+"place": "30 km E of Macas, Ecuador",
+"mw": 6.77,
+"tensor": [
+-1.02,
+0.05,
+0.966,
+1.13,
+-0.634,
+-0.752
+],
+"original": 0
+},
+{
+"id": "usp000fugb",
+"time": "2007-12-15T08:03:15.7",
+"lat": -7.526,
+"lon": 127.474,
+"depth": 175.9,
+"mag": 6,
+"place": "121 km NNE of Lospalos, Timor Leste",
+"mw": 6.0,
+"tensor": [
+1.14,
+-0.944,
+-0.194,
+0.379,
+0.447,
+0.43
+],
+"original": 0
+},
+{
+"id": "usp000fz1p",
+"time": "2008-02-16T14:45:11.6",
+"lat": -21.346,
+"lon": -68.385,
+"depth": 130.1,
+"mag": 6.1,
+"place": "134 km NNE of Calama, Chile",
+"mw": 6.07,
+"tensor": [
+-0.786,
+0.146,
+0.64,
+-0.041,
+-1.39,
+0.331
+],
+"original": 0
+},
+{
+"id": "usp000g22p",
+"time": "2008-03-22T21:24:11.2",
+"lat": 52.176,
+"lon": -178.716,
+"depth": 132,
+"mag": 6.2,
+"place": "146 km WNW of Adak, Alaska",
+"mw": 6.21,
+"tensor": [
+-1.16,
+-0.053,
+1.21,
+0.385,
+-2.16,
+-0.7
+],
+"original": 0
+},
+{
+"id": "usp000g296",
+"time": "2008-03-24T20:39:07.6",
+"lat": -20.043,
+"lon": -68.963,
+"depth": 120,
+"mag": 6.2,
+"place": "125 km E of Iquique, Chile",
+"mw": 6.15,
+"tensor": [
+-1.33,
+-0.167,
+1.49,
+0.041,
+-1.58,
+0.256
+],
+"original": 0
+},
+{
+"id": "usp000gbn0",
+"time": "2008-07-08T09:13:07.4",
+"lat": -15.986,
+"lon": -71.748,
+"depth": 123,
+"mag": 6.2,
+"place": "28 km E of Lluta, Peru",
+"mw": 6.21,
+"tensor": [
+-1.08,
+0.367,
+0.716,
+1.51,
+-0.351,
+-1.93
+],
+"original": 0
+},
+{
+"id": "usp000gczp",
+"time": "2008-07-23T15:26:19.9",
+"lat": 39.802,
+"lon": 141.464,
+"depth": 108,
+"mag": 6.8,
+"place": "29 km ENE of Morioka, Japan",
+"mw": 6.79,
+"tensor": [
+-1.35,
+0.493,
+0.857,
+-0.176,
+1.57,
+0.126
+],
+"original": 0
+},
+{
+"id": "usp000gg4h",
+"time": "2008-09-01T04:00:39.4",
+"lat": -25.387,
+"lon": -177.636,
+"depth": 171.1,
+"mag": 6,
+"place": "south of the Fiji Islands",
+"mw": 5.99,
+"tensor": [
+0.117,
+-0.304,
+0.187,
+-0.782,
+-0.837,
+-0.332
+],
+"original": 0
+},
+{
+"id": "usp000gmyk",
+"time": "2008-11-04T18:35:45.2",
+"lat": -17.135,
+"lon": 168.458,
+"depth": 205.7,
+"mag": 6.3,
+"place": "68 km NNE of Port-Vila, Vanuatu",
+"mw": 6.34,
+"tensor": [
+1.69,
+-3.66,
+1.98,
+0.343,
+-1.44,
+-2.16
+],
+"original": 0
+},
+{
+"id": "usp000gn7g",
+"time": "2008-11-08T07:49:59.0",
+"lat": -15.223,
+"lon": -174.232,
+"depth": 121,
+"mag": 6,
+"place": "93 km NNW of Hihifo, Tonga",
+"mw": 5.97,
+"tensor": [
+-0.337,
+0.652,
+-0.315,
+-0.657,
+-0.744,
+-0.239
+],
+"original": 0
+},
+{
+"id": "usp000grdx",
+"time": "2008-12-25T03:20:29.3",
+"lat": 5.752,
+"lon": 125.377,
+"depth": 206,
+"mag": 6.3,
+"place": "11 km SSE of Kiupo, Philippines",
+"mw": 6.29,
+"tensor": [
+1.45,
+-0.326,
+-1.12,
+-0.376,
+3.12,
+-0.713
+],
+"original": 0
+},
+{
+"id": "usp000gs2v",
+"time": "2009-01-03T20:23:20.1",
+"lat": 36.419,
+"lon": 70.743,
+"depth": 204.8,
+"mag": 6.6,
+"place": "50 km S of Jurm, Afghanistan",
+"mw": 6.57,
+"tensor": [
+0.787,
+-0.715,
+-0.072,
+0.507,
+-0.147,
+0.01
+],
+"original": 0
+},
+{
+"id": "usp000gwef",
+"time": "2009-04-21T05:26:11.5",
+"lat": 50.833,
+"lon": 155.009,
+"depth": 152,
+"mag": 6.2,
+"place": "80 km WNW of Severo-Kuril\u2019sk, Russia",
+"mw": 6.19,
+"tensor": [
+-0.002,
+-0.529,
+0.531,
+-1.15,
+-1.99,
+-0.538
+],
+"original": 0
+},
+{
+"id": "usp000gwka",
+"time": "2009-04-26T00:06:53.1",
+"lat": -30.3,
+"lon": -178.582,
+"depth": 131.7,
+"mag": 6.1,
+"place": "Kermadec Islands, New Zealand",
+"mw": 6.1,
+"tensor": [
+0.089,
+-0.206,
+0.117,
+0.439,
+1.7,
+-0.268
+],
+"original": 0
+},
+{
+"id": "usp000gwt5",
+"time": "2009-05-03T16:21:45.2",
+"lat": 14.546,
+"lon": -91.143,
+"depth": 108,
+"mag": 6.3,
+"place": "5 km S of San Lucas Tolim\u00e1n, Guatemala",
+"mw": 6.27,
+"tensor": [
+-1.1,
+1.34,
+-0.239,
+1.99,
+-1.9,
+-1.31
+],
+"original": 0
+},
+{
+"id": "usp000gz5d",
+"time": "2009-07-12T06:12:47.3",
+"lat": -15.041,
+"lon": -70.445,
+"depth": 198.9,
+"mag": 6.1,
+"place": "10 km SSW of Tirapata, Peru",
+"mw": 6.14,
+"tensor": [
+-1.37,
+1.33,
+0.036,
+1.06,
+-0.871,
+-0.778
+],
+"original": 0
+},
+{
+"id": "usp000h16f",
+"time": "2009-09-03T13:26:17.9",
+"lat": 31.14,
+"lon": 130.014,
+"depth": 163,
+"mag": 6.2,
+"place": "32 km WSW of Makurazaki, Japan",
+"mw": 6.19,
+"tensor": [
+1.44,
+-0.696,
+-0.746,
+0.329,
+1.94,
+-0.755
+],
+"original": 0
+},
+{
+"id": "usp000h2qg",
+"time": "2009-10-10T21:24:38.5",
+"lat": 47.851,
+"lon": 152.455,
+"depth": 112,
+"mag": 6,
+"place": "Kuril Islands",
+"mw": 5.94,
+"tensor": [
+-0.083,
+-0.134,
+0.217,
+-0.465,
+-0.871,
+-0.091
+],
+"original": 0
+},
+{
+"id": "usp000h30d",
+"time": "2009-10-15T12:11:16.4",
+"lat": -3.058,
+"lon": 139.539,
+"depth": 105.7,
+"mag": 6,
+"place": "131 km WSW of Abepura, Indonesia",
+"mw": 6.02,
+"tensor": [
+0.278,
+-1.09,
+0.807,
+-0.658,
+0.295,
+-0.582
+],
+"original": 0
+},
+{
+"id": "usp000h3c5",
+"time": "2009-10-24T14:40:43.7",
+"lat": -6.133,
+"lon": 130.385,
+"depth": 130,
+"mag": 6.9,
+"place": "268 km WSW of Tual, Indonesia",
+"mw": 6.91,
+"tensor": [
+0.526,
+-2.1,
+1.58,
+1.08,
+2.05,
+0.607
+],
+"original": 0
+},
+{
+"id": "usp000h3j7",
+"time": "2009-10-29T17:44:32.0",
+"lat": 36.391,
+"lon": 70.722,
+"depth": 210,
+"mag": 6.2,
+"place": "53 km S of Jurm, Afghanistan",
+"mw": 6.23,
+"tensor": [
+2.1,
+-1.85,
+-0.254,
+1.56,
+-1.03,
+0.681
+],
+"original": 0
+},
+{
+"id": "usp000h7bg",
+"time": "2010-02-15T21:51:47.7",
+"lat": -7.217,
+"lon": 128.723,
+"depth": 126,
+"mag": 6.2,
+"place": "238 km NE of Lospalos, Timor Leste",
+"mw": 6.22,
+"tensor": [
+1.99,
+-0.246,
+-1.74,
+1.3,
+-0.291,
+1.33
+],
+"original": 0
+},
+{
+"id": "usp000h8qr",
+"time": "2010-03-04T22:39:26.5",
+"lat": -22.227,
+"lon": -68.328,
+"depth": 114,
+"mag": 6.3,
+"place": "66 km ENE of Calama, Chile",
+"mw": 6.32,
+"tensor": [
+-2.3,
+-0.832,
+3.13,
+-0.179,
+-2.55,
+-0.635
+],
+"original": 0
+},
+{
+"id": "usp000hde8",
+"time": "2010-05-31T19:51:45.8",
+"lat": 11.132,
+"lon": 93.471,
+"depth": 112,
+"mag": 6.5,
+"place": "98 km SE of Port Blair, India",
+"mw": 6.47,
+"tensor": [
+2.33,
+-4.03,
+1.7,
+-4.21,
+-1.88,
+2.66
+],
+"original": 0
+},
+{
+"id": "usp000he6x",
+"time": "2010-06-17T13:06:46.5",
+"lat": -33.168,
+"lon": 179.719,
+"depth": 170.4,
+"mag": 6,
+"place": "south of the Kermadec Islands",
+"mw": 5.96,
+"tensor": [
+0.098,
+-0.074,
+-0.024,
+-0.319,
+0.829,
+-0.686
+],
+"original": 0
+},
+{
+"id": "usp000hgaq",
+"time": "2010-07-21T09:16:04.4",
+"lat": 3.039,
+"lon": 128.222,
+"depth": 100,
+"mag": 6.1,
+"place": "146 km N of Tobelo, Indonesia",
+"mw": 6.11,
+"tensor": [
+0.506,
+1.18,
+-1.68,
+0.78,
+0.476,
+0.501
+],
+"original": 0
+},
+{
+"id": "usp000hj05",
+"time": "2010-08-12T11:54:15.5",
+"lat": -1.266,
+"lon": -77.306,
+"depth": 206.7,
+"mag": 7.1,
+"place": "Ecuador",
+"mw": 7.07,
+"tensor": [
+-2.71,
+1.09,
+1.61,
+3.16,
+-2.48,
+-2.35
+],
+"original": 0
+},
+{
+"id": "usp000hmsx",
+"time": "2010-10-08T05:43:08.0",
+"lat": 2.831,
+"lon": 128.217,
+"depth": 120,
+"mag": 6.2,
+"place": "124 km N of Tobelo, Indonesia",
+"mw": 6.16,
+"tensor": [
+1.34,
+0.661,
+-2.0,
+0.975,
+0.515,
+0.652
+],
+"original": 0
+},
+{
+"id": "usp000hqyf",
+"time": "2010-12-15T11:29:30.8",
+"lat": -7.268,
+"lon": 128.786,
+"depth": 134.9,
+"mag": 6,
+"place": "241 km NE of Lospalos, Timor Leste",
+"mw": 5.98,
+"tensor": [
+0.659,
+-0.99,
+0.331,
+0.305,
+0.525,
+0.483
+],
+"original": 0
+},
+{
+"id": "usp000hskt",
+"time": "2011-01-05T06:46:14.6",
+"lat": -22.26,
+"lon": 171.631,
+"depth": 112.2,
+"mag": 6.1,
+"place": "southeast of the Loyalty Islands",
+"mw": 6.09,
+"tensor": [
+0.533,
+-1.18,
+0.645,
+0.94,
+0.766,
+0.634
+],
+"original": 0
+},
+{
+"id": "usp000htk2",
+"time": "2011-01-24T02:45:31.5",
+"lat": 38.413,
+"lon": 72.791,
+"depth": 110,
+"mag": 6,
+"place": "106 km WNW of Murghob, Tajikistan",
+"mw": 6.06,
+"tensor": [
+-0.268,
+-0.7,
+0.968,
+-0.893,
+-0.789,
+-0.564
+],
+"original": 0
+},
+{
+"id": "usp000hvef",
+"time": "2011-03-06T12:31:59.7",
+"lat": -18.021,
+"lon": -69.362,
+"depth": 118,
+"mag": 6.3,
+"place": "68 km ESE of Palca, Peru",
+"mw": 6.26,
+"tensor": [
+-1.44,
+-0.58,
+2.02,
+1.3,
+-2.12,
+0.098
+],
+"original": 0
+},
+{
+"id": "usp000hzf3",
+"time": "2011-04-07T13:11:22.4",
+"lat": 17.208,
+"lon": -94.338,
+"depth": 166.2,
+"mag": 6.6,
+"place": "7 km SW of Helio Garc\u00eda Alfaro, Mexico",
+"mw": 6.71,
+"tensor": [
+-0.561,
+-0.294,
+0.855,
+0.911,
+-0.625,
+-0.569
+],
+"original": 0
+},
+{
+"id": "usp000j3fk",
+"time": "2011-06-20T16:36:01.1",
+"lat": -21.701,
+"lon": -68.228,
+"depth": 128,
+"mag": 6.4,
+"place": "110 km NE of Calama, Chile",
+"mw": 6.53,
+"tensor": [
+-0.3,
+-0.355,
+0.655,
+-0.02,
+-7.58,
+1.5
+],
+"original": 0
+},
+{
+"id": "usp000j7jb",
+"time": "2011-09-03T22:55:40.9",
+"lat": -20.671,
+"lon": 169.716,
+"depth": 185.1,
+"mag": 7,
+"place": "133 km SSE of Isangel, Vanuatu",
+"mw": 7.03,
+"tensor": [
+1.21,
+1.08,
+-2.29,
+3.03,
+-2.08,
+1.34
+],
+"original": 0
+},
+{
+"id": "usp000j9mz",
+"time": "2011-10-21T08:02:37.9",
+"lat": 43.892,
+"lon": 142.479,
+"depth": 187,
+"mag": 6.1,
+"place": "16 km NE of Asahikawa, Japan",
+"mw": 6.16,
+"tensor": [
+-0.762,
+0.928,
+-0.167,
+1.41,
+-0.247,
+1.4
+],
+"original": 0
+},
+{
+"id": "usp000jaj2",
+"time": "2011-11-07T22:35:25.6",
+"lat": 11.56,
+"lon": -85.861,
+"depth": 177,
+"mag": 6,
+"place": "7 km NNE of Bel\u00e9n, Nicaragua",
+"mw": 6.02,
+"tensor": [
+0.959,
+-0.543,
+-0.416,
+0.483,
+-0.875,
+0.348
+],
+"original": 0
+},
+{
+"id": "usp000jc2q",
+"time": "2011-12-11T09:54:55.2",
+"lat": -56.009,
+"lon": -28.184,
+"depth": 116,
+"mag": 6.2,
+"place": "South Sandwich Islands region",
+"mw": 6.25,
+"tensor": [
+2.26,
+-2.33,
+0.065,
+-0.921,
+-1.41,
+1.09
+],
+"original": 0
+},
+{
+"id": "usp000jc5z",
+"time": "2011-12-14T05:04:58.6",
+"lat": -7.551,
+"lon": 146.809,
+"depth": 135,
+"mag": 7.1,
+"place": "25 km SSE of Wau, Papua New Guinea",
+"mw": 7.08,
+"tensor": [
+-0.093,
+-1.78,
+1.88,
+-1.17,
+4.72,
+1.32
+],
+"original": 0
+},
+{
+"id": "usp000jegv",
+"time": "2012-02-05T00:15:38.9",
+"lat": -18.894,
+"lon": 168.917,
+"depth": 145,
+"mag": 6.1,
+"place": "81 km NNW of Isangel, Vanuatu",
+"mw": 6.1,
+"tensor": [
+0.813,
+-0.294,
+-0.519,
+-0.542,
+-0.934,
+1.27
+],
+"original": 0
+},
+{
+"id": "usp000jhb2",
+"time": "2012-04-06T16:15:58.0",
+"lat": -4.551,
+"lon": 153.457,
+"depth": 108.5,
+"mag": 6.1,
+"place": "133 km E of Kokopo, Papua New Guinea",
+"mw": 6.13,
+"tensor": [
+1.66,
+-0.535,
+-1.13,
+-0.558,
+0.646,
+0.96
+],
+"original": 0
+},
+{
+"id": "usp000jjfr",
+"time": "2012-04-23T17:36:21.1",
+"lat": -28.556,
+"lon": -177.412,
+"depth": 114,
+"mag": 6,
+"place": "Kermadec Islands region",
+"mw": 5.94,
+"tensor": [
+-0.584,
+-0.027,
+0.611,
+0.062,
+0.815,
+-0.217
+],
+"original": 0
+},
+{
+"id": "usp000jjqf",
+"time": "2012-04-28T10:08:08.0",
+"lat": -18.685,
+"lon": -174.705,
+"depth": 134.7,
+"mag": 6.6,
+"place": "76 km W of Neiafu, Tonga",
+"mw": 6.66,
+"tensor": [
+-0.763,
+0.792,
+-0.03,
+0.847,
+0.411,
+0.248
+],
+"original": 0
+},
+{
+"id": "usp000jkdy",
+"time": "2012-05-14T10:00:40.2",
+"lat": -17.678,
+"lon": -69.591,
+"depth": 105.9,
+"mag": 6.2,
+"place": "40 km ENE of Palca, Peru",
+"mw": 6.26,
+"tensor": [
+-0.856,
+-0.798,
+1.65,
+1.85,
+-1.92,
+-0.76
+],
+"original": 0
+},
+{
+"id": "usp000jmfp",
+"time": "2012-06-07T16:03:18.9",
+"lat": -15.877,
+"lon": -72.413,
+"depth": 110,
+"mag": 6.1,
+"place": "16 km S of U\u00f1on, Peru",
+"mw": 6.16,
+"tensor": [
+0.195,
+-1.35,
+1.16,
+-0.244,
+-1.21,
+-1.27
+],
+"original": 0
+},
+{
+"id": "usp000jnnv",
+"time": "2012-07-06T02:28:22.1",
+"lat": -14.657,
+"lon": 167.34,
+"depth": 160.1,
+"mag": 6.3,
+"place": "51 km NE of Port-Olry, Vanuatu",
+"mw": 6.38,
+"tensor": [
+4.04,
+-0.385,
+-3.65,
+-1.45,
+-0.834,
+1.96
+],
+"original": 0
+},
+{
+"id": "usp000jps8",
+"time": "2012-08-02T09:38:30.8",
+"lat": -8.414,
+"lon": -74.259,
+"depth": 144.6,
+"mag": 6.1,
+"place": "30 km E of San Fernando, Peru",
+"mw": 6.04,
+"tensor": [
+-1.03,
+0.231,
+0.804,
+-0.147,
+-0.951,
+0.469
+],
+"original": 0
+},
+{
+"id": "usp000jwmk",
+"time": "2012-12-07T18:19:06.3",
+"lat": -38.428,
+"lon": 176.067,
+"depth": 163,
+"mag": 6.3,
+"place": "27 km SE of Tokoroa, New Zealand",
+"mw": 6.33,
+"tensor": [
+1.3,
+0.223,
+-1.52,
+3.38,
+0.58,
+-1.45
+],
+"original": 0
+},
+{
+"id": "usp000jwt8",
+"time": "2012-12-10T16:53:08.7",
+"lat": -6.533,
+"lon": 129.825,
+"depth": 155,
+"mag": 7.1,
+"place": "Banda Sea",
+"mw": 7.1,
+"tensor": [
+1.03,
+-4.45,
+3.42,
+1.81,
+3.51,
+0.131
+],
+"original": 0
+},
+{
+"id": "usc000f03a",
+"time": "2013-02-02T14:17:35.1",
+"lat": 42.77,
+"lon": 143.092,
+"depth": 107,
+"mag": 6.9,
+"place": "18 km SSW of Obihiro, Japan",
+"mw": 6.93,
+"tensor": [
+-0.327,
+0.673,
+-0.347,
+3.06,
+-0.163,
+0.213
+],
+"original": 0
+},
+{
+"id": "usc000f4ij",
+"time": "2013-02-09T14:16:07.8",
+"lat": 1.135,
+"lon": -77.393,
+"depth": 145,
+"mag": 6.9,
+"place": "2 km NNE of Yacuanquer, Colombia",
+"mw": 6.97,
+"tensor": [
+-0.124,
+-0.732,
+0.856,
+-0.966,
+-1.07,
+3.3
+],
+"original": 0
+},
+{
+"id": "usc000f8be",
+"time": "2013-02-16T04:37:36.2",
+"lat": 5.812,
+"lon": 125.748,
+"depth": 105,
+"mag": 6.1,
+"place": "16 km SE of Caburan, Philippines",
+"mw": 6.19,
+"tensor": [
+1.67,
+0.236,
+-1.9,
+-0.813,
+1.42,
+0.066
+],
+"original": 0
+},
+{
+"id": "usb000fshy",
+"time": "2013-03-25T23:02:12.7",
+"lat": 14.487,
+"lon": -90.463,
+"depth": 189,
+"mag": 6.2,
+"place": "3 km NW of Fraijanes, Guatemala",
+"mw": 6.22,
+"tensor": [
+0.734,
+-1.46,
+0.729,
+1.54,
+-1.78,
+-0.035
+],
+"original": 0
+},
+{
+"id": "usb000gbf8",
+"time": "2013-04-19T03:05:52.6",
+"lat": 46.221,
+"lon": 150.788,
+"depth": 110,
+"mag": 7.2,
+"place": "252 km ENE of Kuril\u2019sk, Russia",
+"mw": 7.25,
+"tensor": [
+-0.186,
+0.446,
+-0.26,
+0.791,
+0.378,
+-0.055
+],
+"original": 0
+},
+{
+"id": "usc000gudx",
+"time": "2013-05-11T20:46:57.5",
+"lat": -17.965,
+"lon": -175.107,
+"depth": 212.9,
+"mag": 6.4,
+"place": "140 km WNW of Neiafu, Tonga",
+"mw": 6.34,
+"tensor": [
+-2.13,
+1.95,
+0.18,
+-0.919,
+-3.03,
+1.71
+],
+"original": 0
+},
+{
+"id": "usb000h40b",
+"time": "2013-05-23T21:07:46.4",
+"lat": -20.578,
+"lon": -175.759,
+"depth": 150,
+"mag": 6.3,
+"place": "85 km NW of Nuku\u2018alofa, Tonga",
+"mw": 6.28,
+"tensor": [
+-0.407,
+0.685,
+-0.278,
+-0.808,
+-2.99,
+0.859
+],
+"original": 0
+},
+{
+"id": "usc000hrgh",
+"time": "2013-06-15T11:20:36.0",
+"lat": -33.853,
+"lon": 179.402,
+"depth": 195,
+"mag": 6,
+"place": "south of the Kermadec Islands",
+"mw": 6.02,
+"tensor": [
+0.763,
+0.046,
+-0.809,
+-0.097,
+0.989,
+-0.393
+],
+"original": 0
+},
+{
+"id": "usb000jelf",
+"time": "2013-09-01T11:52:29.9",
+"lat": -7.44,
+"lon": 128.2209,
+"depth": 112,
+"mag": 6.5,
+"place": "180 km NE of Lospalos, Timor Leste",
+"mw": 6.49,
+"tensor": [
+4.48,
+-4.08,
+-0.395,
+4.33,
+1.39,
+2.65
+],
+"original": 0
+},
+{
+"id": "usb000k7q5",
+"time": "2013-10-06T16:38:08.7",
+"lat": 12.3115,
+"lon": 141.6905,
+"depth": 104,
+"mag": 6,
+"place": "Mariana Islands region",
+"mw": 6.04,
+"tensor": [
+0.532,
+-0.546,
+0.014,
+1.06,
+-0.802,
+-0.063
+],
+"original": 0
+},
+{
+"id": "usb000kbbm",
+"time": "2013-10-11T21:25:00.0",
+"lat": -30.6623,
+"lon": -178.4838,
+"depth": 151,
+"mag": 6.2,
+"place": "Kermadec Islands, New Zealand",
+"mw": 6.2,
+"tensor": [
+2.05,
+0.078,
+-2.13,
+-0.342,
+1.41,
+-0.002
+],
+"original": 0
+},
+{
+"id": "usb000kj1z",
+"time": "2013-10-23T08:23:30.3",
+"lat": -23.0067,
+"lon": -177.1425,
+"depth": 160,
+"mag": 6,
+"place": "285 km SW of Vaini, Tonga",
+"mw": 5.99,
+"tensor": [
+-0.02,
+0.071,
+-0.05,
+-0.369,
+-1.11,
+0.265
+],
+"original": 0
+},
+{
+"id": "usc000mf4j",
+"time": "2014-02-01T03:58:43.9",
+"lat": -56.8269,
+"lon": -27.3391,
+"depth": 129.97,
+"mag": 6.1,
+"place": "South Sandwich Islands region",
+"mw": 6.15,
+"tensor": [
+-0.446,
+1.07,
+-0.628,
+-1.35,
+-0.986,
+-0.956
+],
+"original": 0
+},
+{
+"id": "usb000mzmn",
+"time": "2014-03-02T20:11:23.4",
+"lat": 27.4312,
+"lon": 127.3674,
+"depth": 119,
+"mag": 6.5,
+"place": "109 km NW of Nago, Japan",
+"mw": 6.48,
+"tensor": [
+-2.69,
+-1.47,
+4.16,
+-2.4,
+-3.28,
+-3.86
+],
+"original": 0
+},
+{
+"id": "usc000pgsi",
+"time": "2014-04-11T20:29:12.9",
+"lat": 11.642,
+"lon": -85.8779,
+"depth": 135,
+"mag": 6.6,
+"place": "15 km N of Bel\u00e9n, Nicaragua",
+"mw": 6.61,
+"tensor": [
+0.491,
+-0.255,
+-0.237,
+0.528,
+-0.79,
+0.08
+],
+"original": 0
+},
+{
+"id": "usb000q66s",
+"time": "2014-05-01T06:36:35.5",
+"lat": -21.4542,
+"lon": 170.3546,
+"depth": 106,
+"mag": 6.6,
+"place": "239 km SSE of Isangel, Vanuatu",
+"mw": 6.61,
+"tensor": [
+0.078,
+0.15,
+-0.228,
+0.779,
+0.039,
+0.657
+],
+"original": 0
+},
+{
+"id": "usb000q9sv",
+"time": "2014-05-04T20:18:24.6",
+"lat": 34.9118,
+"lon": 139.4186,
+"depth": 153,
+"mag": 6,
+"place": "31 km ESE of It\u014d, Japan",
+"mw": 6.02,
+"tensor": [
+-0.352,
+-0.373,
+0.725,
+0.626,
+0.993,
+0.215
+],
+"original": 0
+},
+{
+"id": "usc000rrmg",
+"time": "2014-07-08T12:56:25.9",
+"lat": -17.6864,
+"lon": 168.3982,
+"depth": 110.24,
+"mag": 6.2,
+"place": "10 km ENE of Port-Vila, Vanuatu",
+"mw": 6.19,
+"tensor": [
+0.103,
+1.11,
+-1.22,
+-1.44,
+-0.869,
+1.49
+],
+"original": 0
+},
+{
+"id": "ak014cbigci8",
+"time": "2014-09-25T17:51:17.6",
+"lat": 61.9449,
+"lon": -151.816,
+"depth": 108.9,
+"mag": 6.2,
+"place": "22 km WSW of Skwentna, Alaska",
+"mw": 6.29,
+"tensor": [
+0.317,
+-3.38,
+3.07,
+-0.323,
+0.976,
+-0.034
+],
+"original": 0
+},
+{
+"id": "usc000t4bd",
+"time": "2014-12-06T22:05:10.7",
+"lat": -6.11,
+"lon": 130.4829,
+"depth": 116,
+"mag": 6,
+"place": "Banda Sea",
+"mw": 6.04,
+"tensor": [
+0.491,
+-0.224,
+-0.267,
+0.174,
+1.36,
+0.172
+],
+"original": 0
+},
+{
+"id": "usc000tkwv",
+"time": "2015-02-02T10:49:48.5",
+"lat": -32.7183,
+"lon": -67.1231,
+"depth": 172,
+"mag": 6.3,
+"place": "63 km W of Villa General Roca, Argentina",
+"mw": 6.27,
+"tensor": [
+0.588,
+-0.016,
+-0.572,
+-2.4,
+-2.07,
+1.07
+],
+"original": 0
+},
+{
+"id": "us10001ldx",
+"time": "2015-03-10T20:55:44.3",
+"lat": 6.7757,
+"lon": -72.9875,
+"depth": 155,
+"mag": 6.2,
+"place": "2 km NNW of Cepit\u00e1, Colombia",
+"mw": 6.25,
+"tensor": [
+-1.16,
+-0.852,
+2.01,
+-1.25,
+-2.05,
+-0.237
+],
+"original": 0
+},
+{
+"id": "us10001ppx",
+"time": "2015-03-23T04:51:38.0",
+"lat": -18.3534,
+"lon": -69.1663,
+"depth": 130,
+"mag": 6.4,
+"place": "94 km SW of Curahuara de Carangas, Bolivia",
+"mw": 6.43,
+"tensor": [
+-1.52,
+-0.78,
+2.3,
+1.04,
+-5.04,
+0.906
+],
+"original": 0
+},
+{
+"id": "us100029k5",
+"time": "2015-05-15T20:26:56.8",
+"lat": -2.542,
+"lon": 102.2191,
+"depth": 151,
+"mag": 6,
+"place": "106 km ESE of Sungai Penuh, Indonesia",
+"mw": 6.04,
+"tensor": [
+0.382,
+-1.05,
+0.667,
+-0.095,
+-0.787,
+-0.806
+],
+"original": 0
+},
+{
+"id": "us10002anx",
+"time": "2015-05-20T00:30:54.7",
+"lat": -19.3021,
+"lon": -175.5247,
+"depth": 203,
+"mag": 6,
+"place": "135 km WNW of Pangai, Tonga",
+"mw": 6.02,
+"tensor": [
+-0.306,
+0.459,
+-0.152,
+-0.458,
+-1.13,
+0.402
+],
+"original": 0
+},
+{
+"id": "ak0159nc9dk8",
+"time": "2015-07-29T02:35:59.4",
+"lat": 59.8935,
+"lon": -153.1962,
+"depth": 119.3,
+"mag": 6.4,
+"place": "52 km ENE of Pedro Bay, Alaska",
+"mw": 6.37,
+"tensor": [
+1.81,
+-3.69,
+1.87,
+0.258,
+2.05,
+2.33
+],
+"original": 0
+},
+{
+"id": "us10003q0q",
+"time": "2015-10-20T21:52:02.5",
+"lat": -14.8595,
+"lon": 167.3028,
+"depth": 135,
+"mag": 7.1,
+"place": "31 km NE of Port-Olry, Vanuatu",
+"mw": 7.11,
+"tensor": [
+2.7,
+1.16,
+-3.85,
+-2.89,
+-1.1,
+3.41
+],
+"original": 0
+},
+{
+"id": "ak01613v15nv",
+"time": "2016-01-24T10:30:29.5",
+"lat": 59.6204,
+"lon": -153.3392,
+"depth": 125.6,
+"mag": 7.1,
+"place": "47 km ESE of Pedro Bay, Alaska",
+"mw": 7.12,
+"tensor": [
+2.39,
+-5.66,
+3.27,
+0.834,
+3.05,
+0.965
+],
+"original": 0
+},
+{
+"id": "us20004vvx",
+"time": "2016-01-30T03:25:12.2",
+"lat": 53.9776,
+"lon": 158.5463,
+"depth": 177,
+"mag": 7.2,
+"place": "80 km S of Mil\u2019kovo, Russia",
+"mw": 7.22,
+"tensor": [
+-4.12,
+5.53,
+-1.41,
+-5.16,
+-3.35,
+-3.41
+],
+"original": 0
+},
+{
+"id": "us20005gsg",
+"time": "2016-04-10T10:28:58.7",
+"lat": 36.4725,
+"lon": 71.1311,
+"depth": 212,
+"mag": 6.6,
+"place": "42 km WSW of Ashk\u0101sham, Afghanistan",
+"mw": 6.64,
+"tensor": [
+1.04,
+-1.11,
+0.077,
+0.298,
+0.196,
+-0.027
+],
+"original": 0
+},
+{
+"id": "us20005hqz",
+"time": "2016-04-13T13:55:17.8",
+"lat": 23.0944,
+"lon": 94.8654,
+"depth": 136,
+"mag": 6.9,
+"place": "76 km SE of Mawlaik, Myanmar",
+"mw": 6.93,
+"tensor": [
+2.48,
+-2.74,
+0.257,
+-1.3,
+-0.569,
+1.1
+],
+"original": 0
+},
+{
+"id": "us200064bb",
+"time": "2016-06-14T13:49:22.6",
+"lat": -18.7609,
+"lon": 168.8279,
+"depth": 111,
+"mag": 6.2,
+"place": "98 km NNW of Isangel, Vanuatu",
+"mw": 6.23,
+"tensor": [
+0.051,
+1.0,
+-1.05,
+-1.15,
+-1.94,
+1.32
+],
+"original": 0
+},
+{
+"id": "us20006g6l",
+"time": "2016-07-20T15:13:16.5",
+"lat": -18.9285,
+"lon": 169.0547,
+"depth": 167,
+"mag": 6.1,
+"place": "71 km NNW of Isangel, Vanuatu",
+"mw": 6.08,
+"tensor": [
+0.164,
+-0.208,
+0.044,
+0.218,
+-1.6,
+0.34
+],
+"original": 0
+},
+{
+"id": "us10006d6d",
+"time": "2016-08-12T03:29:32.7",
+"lat": -25.1758,
+"lon": -177.3433,
+"depth": 112.85,
+"mag": 6.1,
+"place": "south of the Fiji Islands",
+"mw": 6.15,
+"tensor": [
+-0.509,
+0.024,
+0.484,
+0.136,
+-1.99,
+-0.412
+],
+"original": 0
+},
+{
+"id": "us10006nkg",
+"time": "2016-09-10T10:08:20.0",
+"lat": -5.573,
+"lon": -76.9536,
+"depth": 121,
+"mag": 6.1,
+"place": "51 km N of Moyobamba, Peru",
+"mw": 6.11,
+"tensor": [
+-1.46,
+-0.071,
+1.53,
+-0.503,
+0.717,
+-0.575
+],
+"original": 0
+},
+{
+"id": "us10006scl",
+"time": "2016-09-24T21:07:15.7",
+"lat": -18.1706,
+"lon": -174.984,
+"depth": 202,
+"mag": 6.4,
+"place": "118 km WNW of Neiafu, Tonga",
+"mw": 6.41,
+"tensor": [
+-1.57,
+0.71,
+0.865,
+0.734,
+-4.35,
+2.36
+],
+"original": 0
+},
+{
+"id": "us10007lkw",
+"time": "2016-12-21T00:17:14.9",
+"lat": -7.5082,
+"lon": 127.9206,
+"depth": 152,
+"mag": 6.7,
+"place": "151 km NE of Lospalos, Timor Leste",
+"mw": 6.69,
+"tensor": [
+0.785,
+-1.04,
+0.254,
+0.561,
+0.583,
+0.541
+],
+"original": 0
+},
+{
+"id": "us10008hu2",
+"time": "2017-04-15T08:19:43.3",
+"lat": -23.2653,
+"lon": -67.7225,
+"depth": 155,
+"mag": 6.3,
+"place": "62 km SE of San Pedro de Atacama, Chile",
+"mw": 6.27,
+"tensor": [
+-0.955,
+-0.444,
+1.4,
+0.427,
+-2.77,
+-1.02
+],
+"original": 0
+},
+{
+"id": "us10008qsb",
+"time": "2017-05-09T13:52:10.9",
+"lat": -14.5884,
+"lon": 167.3767,
+"depth": 169,
+"mag": 6.8,
+"place": "59 km NNE of Port-Olry, Vanuatu",
+"mw": 6.77,
+"tensor": [
+1.5,
+-0.163,
+-1.34,
+-0.744,
+-0.287,
+0.794
+],
+"original": 0
+},
+{
+"id": "us2000as2f",
+"time": "2017-09-20T20:09:49.6",
+"lat": -18.7854,
+"lon": 169.0946,
+"depth": 197,
+"mag": 6.4,
+"place": "85 km NNW of Isangel, Vanuatu",
+"mw": 6.44,
+"tensor": [
+2.33,
+2.93,
+-5.26,
+3.32,
+-0.045,
+-0.699
+],
+"original": 0
+},
+{
+"id": "us2000b2vq",
+"time": "2017-10-08T22:34:33.4",
+"lat": 52.3909,
+"lon": 176.7691,
+"depth": 119,
+"mag": 6.5,
+"place": "247 km ESE of Attu Station, Alaska",
+"mw": 6.55,
+"tensor": [
+0.778,
+-5.53,
+4.75,
+4.98,
+-4.2,
+-1.56
+],
+"original": 0
+},
+{
+"id": "us2000cm0f",
+"time": "2018-01-21T01:06:42.7",
+"lat": -18.8806,
+"lon": -69.4445,
+"depth": 116,
+"mag": 6.3,
+"place": "100 km ESE of Arica, Chile",
+"mw": 6.32,
+"tensor": [
+-2.39,
+-0.363,
+2.75,
+0.296,
+-2.75,
+-0.013
+],
+"original": 0
+},
+{
+"id": "us2000crmu",
+"time": "2018-01-31T07:07:00.2",
+"lat": 36.5261,
+"lon": 70.8507,
+"depth": 193.73,
+"mag": 6.2,
+"place": "37 km S of Jurm, Afghanistan",
+"mw": 6.24,
+"tensor": [
+2.24,
+-1.75,
+-0.49,
+1.08,
+1.45,
+-0.985
+],
+"original": 0
+},
+{
+"id": "us1000d8xh",
+"time": "2018-03-25T20:14:47.6",
+"lat": -6.6343,
+"lon": 129.8172,
+"depth": 169,
+"mag": 6.4,
+"place": "Banda Sea",
+"mw": 6.43,
+"tensor": [
+0.279,
+-3.07,
+2.79,
+2.06,
+4.11,
+-1.36
+],
+"original": 0
+},
+{
+"id": "us1000e19e",
+"time": "2018-05-09T10:41:45.9",
+"lat": 36.9942,
+"lon": 71.3822,
+"depth": 116,
+"mag": 6.2,
+"place": "36 km NW of Ishqoshim, Tajikistan",
+"mw": 6.34,
+"tensor": [
+2.71,
+-3.73,
+1.02,
+-1.25,
+-1.82,
+-0.875
+],
+"original": 0
+},
+{
+"id": "us2000g3up",
+"time": "2018-07-13T09:46:49.0",
+"lat": -18.9279,
+"lon": 169.0467,
+"depth": 167,
+"mag": 6.4,
+"place": "72 km NNW of Isangel, Vanuatu",
+"mw": 6.42,
+"tensor": [
+1.57,
+-0.507,
+-1.07,
+0.404,
+-4.97,
+1.08
+],
+"original": 0
+},
+{
+"id": "us2000hbpv",
+"time": "2018-09-10T04:19:02.6",
+"lat": -31.7447,
+"lon": -179.3728,
+"depth": 115,
+"mag": 6.9,
+"place": "Kermadec Islands region",
+"mw": 6.95,
+"tensor": [
+-1.13,
+-1.49,
+2.62,
+-2.04,
+-1.3,
+0.433
+],
+"original": 0
+},
+{
+"id": "us1000habl",
+"time": "2018-10-10T22:00:34.5",
+"lat": -4.9624,
+"lon": 151.7231,
+"depth": 121,
+"mag": 6.2,
+"place": "91 km SW of Kokopo, Papua New Guinea",
+"mw": 6.31,
+"tensor": [
+2.38,
+-1.9,
+-0.474,
+2.33,
+1.74,
+-0.721
+],
+"original": 0
+},
+{
+"id": "us2000i5mj",
+"time": "2018-11-01T22:19:51.6",
+"lat": -19.5827,
+"lon": -69.2656,
+"depth": 102,
+"mag": 6.2,
+"place": "115 km NE of Iquique, Chile",
+"mw": 6.21,
+"tensor": [
+-1.58,
+-0.2,
+1.78,
+0.354,
+-1.96,
+-0.321
+],
+"original": 0
+},
+{
+"id": "us2000isc8",
+"time": "2018-12-11T02:26:29.4",
+"lat": -58.5446,
+"lon": -26.3856,
+"depth": 133,
+"mag": 7.1,
+"place": "South Sandwich Islands region",
+"mw": 7.1,
+"tensor": [
+0.456,
+1.85,
+-2.3,
+0.635,
+5.0,
+1.73
+],
+"original": 0
+},
+{
+"id": "us2000iwvb",
+"time": "2018-12-23T23:08:43.4",
+"lat": -20.2855,
+"lon": -175.071,
+"depth": 113,
+"mag": 6.4,
+"place": "91 km SW of Pangai, Tonga",
+"mw": 6.44,
+"tensor": [
+-0.555,
+0.462,
+0.093,
+-0.067,
+-5.61,
+1.43
+],
+"original": 0
+},
+{
+"id": "us2000jgma",
+"time": "2019-02-12T12:34:16.5",
+"lat": 19.02,
+"lon": 145.7965,
+"depth": 144.32,
+"mag": 6,
+"place": "Maug Islands region, Northern Mariana Islands",
+"mw": 6.06,
+"tensor": [
+-0.123,
+0.632,
+-0.509,
+-0.926,
+0.241,
+1.06
+],
+"original": 0
+},
+{
+"id": "us1000jj9r",
+"time": "2019-03-20T15:23:58.6",
+"lat": -15.5965,
+"lon": 167.6551,
+"depth": 119,
+"mag": 6.3,
+"place": "53 km E of Luganville, Vanuatu",
+"mw": 6.27,
+"tensor": [
+2.51,
+0.193,
+-2.7,
+-0.124,
+-1.76,
+-0.424
+],
+"original": 0
+},
+{
+"id": "us1000jkrq",
+"time": "2019-03-23T19:21:17.9",
+"lat": 4.5595,
+"lon": -76.223,
+"depth": 122,
+"mag": 6.1,
+"place": "3 km WSW of Versalles, Colombia",
+"mw": 6.08,
+"tensor": [
+-0.378,
+-0.249,
+0.628,
+0.003,
+-1.58,
+0.096
+],
+"original": 0
+},
+{
+"id": "us70003hqb",
+"time": "2019-05-06T21:19:37.9",
+"lat": -6.9746,
+"lon": 146.4494,
+"depth": 146,
+"mag": 7.1,
+"place": "32 km NW of Bulolo, Papua New Guinea",
+"mw": 7.13,
+"tensor": [
+-4.37,
+3.99,
+0.377,
+-4.37,
+1.87,
+-0.268
+],
+"original": 0
+},
+{
+"id": "us70003t7v",
+"time": "2019-05-30T15:38:01.4",
+"lat": -21.7541,
+"lon": -176.3171,
+"depth": 177.85,
+"mag": 6,
+"place": "132 km WSW of Haveluloto, Tonga",
+"mw": 6.01,
+"tensor": [
+-0.21,
+0.149,
+0.062,
+-0.355,
+-1.22,
+0.275
+],
+"original": 0
+},
+{
+"id": "us60004xz4",
+"time": "2019-07-31T15:02:33.8",
+"lat": -16.1985,
+"lon": 167.9982,
+"depth": 181,
+"mag": 6.6,
+"place": "63 km E of Lakatoro, Vanuatu",
+"mw": 6.61,
+"tensor": [
+0.205,
+0.331,
+-0.536,
+-0.719,
+-0.338,
+0.612
+],
+"original": 0
+},
+{
+"id": "us700057v4",
+"time": "2019-08-24T15:51:27.1",
+"lat": -14.309,
+"lon": 167.1897,
+"depth": 115,
+"mag": 6,
+"place": "61 km SW of Sola, Vanuatu",
+"mw": 6.04,
+"tensor": [
+0.153,
+-0.233,
+0.08,
+-1.41,
+-0.223,
+-0.2
+],
+"original": 0
+},
+{
+"id": "us70005lt4",
+"time": "2019-09-26T16:36:18.1",
+"lat": -40.8145,
+"lon": -71.9993,
+"depth": 129,
+"mag": 6.1,
+"place": "30 km W of Villa La Angostura, Argentina",
+"mw": 6.07,
+"tensor": [
+0.812,
+-0.556,
+-0.255,
+0.391,
+0.617,
+1.22
+],
+"original": 0
+},
+{
+"id": "us70006p18",
+"time": "2019-12-20T11:39:52.8",
+"lat": 36.5374,
+"lon": 70.4555,
+"depth": 212,
+"mag": 6.1,
+"place": "49 km SW of Jurm, Afghanistan",
+"mw": 6.2,
+"tensor": [
+0.995,
+1.24,
+-2.24,
+1.59,
+0.371,
+-0.132
+],
+"original": 0
+},
+{
+"id": "us70006vvr",
+"time": "2020-01-07T19:11:35.6",
+"lat": -5.2046,
+"lon": 151.2659,
+"depth": 117,
+"mag": 6,
+"place": "130 km ENE of Kimbe, Papua New Guinea",
+"mw": 5.98,
+"tensor": [
+-0.162,
+-0.073,
+0.235,
+-1.07,
+-0.354,
+0.27
+],
+"original": 0
+},
+{
+"id": "us60007arp",
+"time": "2020-01-19T16:58:20.0",
+"lat": -0.1042,
+"lon": 123.8025,
+"depth": 121.72,
+"mag": 6.1,
+"place": "108 km SE of Gorontalo, Indonesia",
+"mw": 6.19,
+"tensor": [
+0.782,
+0.262,
+-1.04,
+1.2,
+0.602,
+1.85
+],
+"original": 0
+},
+{
+"id": "us70007pa9",
+"time": "2020-02-13T10:33:44.4",
+"lat": 45.6161,
+"lon": 148.959,
+"depth": 143,
+"mag": 7,
+"place": "95 km ENE of Kuril\u2019sk, Russia",
+"mw": 6.97,
+"tensor": [
+-1.24,
+1.53,
+-0.29,
+2.78,
+1.73,
+0.442
+],
+"original": 0
+},
+{
+"id": "us60008hkg",
+"time": "2020-03-18T03:13:45.7",
+"lat": -13.1364,
+"lon": 167.0277,
+"depth": 176,
+"mag": 6.1,
+"place": "99 km NW of Sola, Vanuatu",
+"mw": 6.09,
+"tensor": [
+1.36,
+0.06,
+-1.42,
+-0.738,
+-0.067,
+0.623
+],
+"original": 0
+},
+{
+"id": "us6000a316",
+"time": "2020-05-31T05:09:38.5",
+"lat": -15.3256,
+"lon": -70.7731,
+"depth": 186,
+"mag": 6.1,
+"place": "19 km SW of Vilavila, Peru",
+"mw": 6.18,
+"tensor": [
+-0.87,
+0.885,
+-0.015,
+1.48,
+-1.4,
+-0.739
+],
+"original": 0
+},
+{
+"id": "us6000a4yi",
+"time": "2020-06-03T07:35:36.4",
+"lat": -23.274,
+"lon": -68.4677,
+"depth": 112,
+"mag": 6.8,
+"place": "48 km SW of San Pedro de Atacama, Chile",
+"mw": 6.79,
+"tensor": [
+-1.55,
+0.123,
+1.43,
+0.428,
+-0.833,
+-0.816
+],
+"original": 0
+},
+{
+"id": "us6000a5r3",
+"time": "2020-06-04T08:49:40.3",
+"lat": 2.911,
+"lon": 128.248,
+"depth": 112.86,
+"mag": 6.4,
+"place": "133 km NNE of Tobelo, Indonesia",
+"mw": 6.51,
+"tensor": [
+1.31,
+4.61,
+-5.92,
+2.91,
+2.89,
+2.49
+],
+"original": 0
+},
+{
+"id": "us6000abcq",
+"time": "2020-06-13T15:51:24.0",
+"lat": 28.8591,
+"lon": 128.2713,
+"depth": 165,
+"mag": 6.6,
+"place": "130 km WNW of Naze, Japan",
+"mw": 6.67,
+"tensor": [
+-0.705,
+-0.06,
+0.765,
+-0.424,
+-0.787,
+-0.548
+],
+"original": 0
+},
+{
+"id": "us6000ah1z",
+"time": "2020-06-23T07:43:29.2",
+"lat": 0.0368,
+"lon": 123.7866,
+"depth": 109,
+"mag": 6,
+"place": "97 km SE of Gorontalo, Indonesia",
+"mw": 6.03,
+"tensor": [
+0.62,
+-0.841,
+0.221,
+1.05,
+0.475,
+-0.044
+],
+"original": 0
+},
+{
+"id": "us6000b9mv",
+"time": "2020-08-05T12:05:36.5",
+"lat": -16.0944,
+"lon": 168.065,
+"depth": 181.88,
+"mag": 6.4,
+"place": "69 km E of Lakatoro, Vanuatu",
+"mw": 6.48,
+"tensor": [
+1.12,
+-0.151,
+-0.97,
+-5.63,
+-3.54,
+0.228
+],
+"original": 0
+},
+{
+"id": "us7000clbs",
+"time": "2020-11-30T22:55:03.9",
+"lat": -24.3221,
+"lon": -67.0048,
+"depth": 189,
+"mag": 6.3,
+"place": "70 km W of San Antonio de los Cobres, Argentina",
+"mw": 6.31,
+"tensor": [
+-2.95,
+-0.443,
+3.4,
+0.975,
+-1.59,
+0.026
+],
+"original": 0
+},
+{
+"id": "us7000cnnz",
+"time": "2020-12-06T16:47:42.6",
+"lat": -20.3947,
+"lon": -69.0609,
+"depth": 105,
+"mag": 6.1,
+"place": "115 km E of Iquique, Chile",
+"mw": 6.11,
+"tensor": [
+-1.03,
+-0.298,
+1.32,
+0.369,
+-1.36,
+-0.14
+],
+"original": 0
+},
+{
+"id": "us7000cqyz",
+"time": "2020-12-14T15:20:49.5",
+"lat": -21.8063,
+"lon": -68.7079,
+"depth": 114,
+"mag": 6,
+"place": "75 km NNE of Calama, Chile",
+"mw": 6.05,
+"tensor": [
+-0.653,
+0.281,
+0.372,
+-0.016,
+-1.15,
+0.755
+],
+"original": 0
+},
+{
+"id": "us6000d2ra",
+"time": "2020-12-24T23:43:41.9",
+"lat": 13.82,
+"lon": 120.6539,
+"depth": 109,
+"mag": 6.3,
+"place": "2 km ESE of Calatagan, Philippines",
+"mw": 6.31,
+"tensor": [
+2.29,
+-0.603,
+-1.69,
+1.3,
+1.56,
+2.19
+],
+"original": 0
+},
+{
+"id": "us6000d69r",
+"time": "2021-01-06T20:59:34.3",
+"lat": 0.0658,
+"lon": 122.9487,
+"depth": 148,
+"mag": 6.1,
+"place": "53 km SSW of Gorontalo, Indonesia",
+"mw": 6.19,
+"tensor": [
+1.68,
+-1.57,
+-0.112,
+-1.6,
+0.04,
+-0.709
+],
+"original": 0
+},
+{
+"id": "us6000d6my",
+"time": "2021-01-08T05:01:04.2",
+"lat": -20.7367,
+"lon": 169.8821,
+"depth": 113,
+"mag": 6.1,
+"place": "146 km SSE of Isangel, Vanuatu",
+"mw": 6.09,
+"tensor": [
+-1.46,
+0.174,
+1.28,
+-0.003,
+1.03,
+0.072
+],
+"original": 0
+},
+{
+"id": "us6000d74p",
+"time": "2021-01-10T03:54:14.4",
+"lat": -24.0412,
+"lon": -66.5729,
+"depth": 217,
+"mag": 6.1,
+"place": "32 km NW of San Antonio de los Cobres, Argentina",
+"mw": 6.1,
+"tensor": [
+-1.4,
+-0.064,
+1.47,
+0.338,
+-0.926,
+0.464
+],
+"original": 0
+},
+{
+"id": "us6000d764",
+"time": "2021-01-10T06:48:20.0",
+"lat": -16.0347,
+"lon": 167.8826,
+"depth": 160,
+"mag": 6.1,
+"place": "50 km E of Lakatoro, Vanuatu",
+"mw": 6.08,
+"tensor": [
+0.296,
+-0.261,
+-0.035,
+-1.53,
+-0.431,
+0.502
+],
+"original": 0
+},
+{
+"id": "us6000eyfk",
+"time": "2021-07-23T20:48:57.3",
+"lat": 13.7047,
+"lon": 120.7259,
+"depth": 110,
+"mag": 6.7,
+"place": "15 km S of Hukay, Philippines",
+"mw": 6.64,
+"tensor": [
+0.905,
+-0.492,
+-0.413,
+0.211,
+0.539,
+0.607
+],
+"original": 0
+},
+{
+"id": "us7000fap8",
+"time": "2021-09-13T05:18:14.6",
+"lat": -23.7629,
+"lon": -67.0129,
+"depth": 205,
+"mag": 6.2,
+"place": "86 km NW of San Antonio de los Cobres, Argentina",
+"mw": 6.2,
+"tensor": [
+-0.871,
+-0.33,
+1.2,
+0.851,
+-2.14,
+-0.035
+],
+"original": 0
+},
+{
+"id": "us6000g944",
+"time": "2021-12-04T23:47:55.5",
+"lat": 4.0932,
+"lon": 128.1359,
+"depth": 149,
+"mag": 6,
+"place": "261 km N of Tobelo, Indonesia",
+"mw": 6.08,
+"tensor": [
+0.599,
+-0.125,
+-0.473,
+0.526,
+-1.45,
+0.107
+],
+"original": 0
+},
+{
+"id": "us7000gh1g",
+"time": "2022-02-01T19:25:10.0",
+"lat": -7.483,
+"lon": 128.3132,
+"depth": 119,
+"mag": 6,
+"place": "184 km NE of Lospalos, Timor Leste",
+"mw": 6.04,
+"tensor": [
+1.37,
+-1.2,
+-0.173,
+0.308,
+0.484,
+0.432
+],
+"original": 0
+},
+{
+"id": "us7000h1lv",
+"time": "2022-04-13T03:00:56.3",
+"lat": -4.4297,
+"lon": 152.0242,
+"depth": 149,
+"mag": 6.1,
+"place": "28 km WSW of Kokopo, Papua New Guinea",
+"mw": 6.13,
+"tensor": [
+-0.581,
+0.247,
+0.334,
+-1.66,
+-0.669,
+0.586
+],
+"original": 0
+},
+{
+"id": "us7000h2u9",
+"time": "2022-04-17T07:46:35.6",
+"lat": -15.7044,
+"lon": 167.8457,
+"depth": 196,
+"mag": 6.1,
+"place": "Vanuatu",
+"mw": 6.11,
+"tensor": [
+-0.062,
+0.094,
+-0.032,
+-1.62,
+-0.48,
+0.85
+],
+"original": 0
+},
+{
+"id": "us6000hmz8",
+"time": "2022-05-21T21:50:48.0",
+"lat": 14.0187,
+"lon": 120.6494,
+"depth": 129,
+"mag": 6.1,
+"place": "1 km S of Lian, Philippines",
+"mw": 6.12,
+"tensor": [
+1.44,
+-0.372,
+-1.07,
+0.364,
+-1.26,
+0.552
+],
+"original": 0
+},
+{
+"id": "us7000hf1u",
+"time": "2022-06-04T23:38:12.1",
+"lat": 52.0536,
+"lon": 178.2682,
+"depth": 105,
+"mag": 6.3,
+"place": "Rat Islands, Aleutian Islands, Alaska",
+"mw": 6.35,
+"tensor": [
+-1.92,
+-1.58,
+3.5,
+1.58,
+-2.64,
+-0.493
+],
+"original": 0
+},
+{
+"id": "us6000i5zi",
+"time": "2022-07-27T18:58:58.3",
+"lat": -22.1876,
+"lon": -68.5789,
+"depth": 112,
+"mag": 6.2,
+"place": "Antofagasta, Chile",
+"mw": 6.2,
+"tensor": [
+-1.25,
+-0.149,
+1.4,
+0.183,
+-2.07,
+0.437
+],
+"original": 0
+},
+{
+"id": "us7000i4st",
+"time": "2022-09-02T22:39:51.5",
+"lat": -5.6524,
+"lon": 148.7121,
+"depth": 125,
+"mag": 6.1,
+"place": "110 km WNW of Kandrian, Papua New Guinea",
+"mw": 6.11,
+"tensor": [
+-0.842,
+1.66,
+-0.819,
+-1.11,
+-0.506,
+0.059
+],
+"original": 0
+},
+{
+"id": "us7000i7ya",
+"time": "2022-09-14T11:04:06.5",
+"lat": -21.1909,
+"lon": 170.2666,
+"depth": 137,
+"mag": 7,
+"place": "209 km SSE of Isangel, Vanuatu",
+"mw": 6.99,
+"tensor": [
+-0.659,
+1.52,
+-0.865,
+2.62,
+-0.98,
+2.4
+],
+"original": 0
+},
+{
+"id": "us7000j2b9",
+"time": "2023-01-05T14:25:53.0",
+"lat": 36.4738,
+"lon": 70.7455,
+"depth": 203,
+"mag": 6,
+"place": "44 km S of Jurm, Afghanistan",
+"mw": 6.03,
+"tensor": [
+0.884,
+-0.765,
+-0.119,
+1.02,
+-0.425,
+0.242
+],
+"original": 0
+},
+{
+"id": "us6000jjcy",
+"time": "2023-01-26T10:45:52.8",
+"lat": -30.2115,
+"lon": -178.6615,
+"depth": 131,
+"mag": 6,
+"place": "Kermadec Islands, New Zealand",
+"mw": 6.0,
+"tensor": [
+-0.314,
+-0.08,
+0.395,
+-0.118,
+-1.19,
+0.034
+],
+"original": 0
+},
+{
+"id": "us7000jh99",
+"time": "2023-03-04T06:41:23.1",
+"lat": -29.5023,
+"lon": -178.7965,
+"depth": 211,
+"mag": 6.9,
+"place": "Kermadec Islands, New Zealand",
+"mw": 6.87,
+"tensor": [
+-1.6,
+-0.597,
+2.2,
+-1.39,
+-0.058,
+0.699
+],
+"original": 0
+},
+{
+"id": "us7000jjp7",
+"time": "2023-03-14T00:49:08.4",
+"lat": -5.4205,
+"lon": 146.8342,
+"depth": 213,
+"mag": 6.3,
+"place": "118 km E of Madang, Papua New Guinea",
+"mw": 6.26,
+"tensor": [
+1.71,
+-2.86,
+1.15,
+0.465,
+-1.81,
+0.329
+],
+"original": 0
+},
+{
+"id": "us7000jln7",
+"time": "2023-03-21T16:47:23.6",
+"lat": 36.523,
+"lon": 70.943,
+"depth": 192,
+"mag": 6.5,
+"place": "40 km SSE of Jurm, Afghanistan",
+"mw": 6.56,
+"tensor": [
+0.555,
+-0.65,
+0.095,
+0.336,
+0.492,
+-0.168
+],
+"original": 0
+},
+{
+"id": "us6000k1mn",
+"time": "2023-04-03T03:06:57.2",
+"lat": 52.7227,
+"lon": 158.4935,
+"depth": 101,
+"mag": 6.5,
+"place": "23 km SSE of Vilyuchinsk, Russia",
+"mw": 6.61,
+"tensor": [
+0.086,
+-0.164,
+0.079,
+-0.59,
+-0.828,
+-0.174
+],
+"original": 0
+},
+{
+"id": "us7000k3h5",
+"time": "2023-05-24T15:49:34.4",
+"lat": -6.9484,
+"lon": 129.5293,
+"depth": 158,
+"mag": 6.2,
+"place": "Banda Sea",
+"mw": 6.19,
+"tensor": [
+-0.124,
+-1.64,
+1.76,
+0.723,
+1.61,
+-0.232
+],
+"original": 0
+},
+{
+"id": "us7000k7su",
+"time": "2023-06-11T09:54:44.8",
+"lat": 42.5268,
+"lon": 141.9005,
+"depth": 121,
+"mag": 6.2,
+"place": "20 km WSW of Biratori, Japan",
+"mw": 6.22,
+"tensor": [
+-1.35,
+1.23,
+0.122,
+2.02,
+0.222,
+1.14
+],
+"original": 0
+},
+{
+"id": "us7000k8jz",
+"time": "2023-06-15T02:19:23.2",
+"lat": 13.7629,
+"lon": 120.7203,
+"depth": 112,
+"mag": 6.2,
+"place": "Mindoro, Philippines",
+"mw": 6.24,
+"tensor": [
+2.22,
+-0.891,
+-1.33,
+1.07,
+-1.31,
+1.36
+],
+"original": 0
+},
+{
+"id": "us7000k8qh",
+"time": "2023-06-15T18:06:28.5",
+"lat": -22.9936,
+"lon": -177.1067,
+"depth": 179,
+"mag": 7.2,
+"place": "274 km SW of Houma, Tonga",
+"mw": 7.21,
+"tensor": [
+-1.66,
+-1.44,
+3.11,
+-3.28,
+-6.88,
+-0.99
+],
+"original": 0
+},
+{
+"id": "us7000kg9g",
+"time": "2023-07-17T03:05:11.4",
+"lat": -38.1862,
+"lon": -70.4427,
+"depth": 186,
+"mag": 6.6,
+"place": "19 km SE of Loncopu\u00e9, Argentina",
+"mw": 6.67,
+"tensor": [
+-0.49,
+0.349,
+0.141,
+-0.44,
+-1.0,
+0.458
+],
+"original": 0
+},
+{
+"id": "us7000ksrl",
+"time": "2023-09-01T20:49:54.4",
+"lat": 50.6792,
+"lon": 156.313,
+"depth": 137,
+"mag": 6.1,
+"place": "13 km E of Severo-Kuril\u2019sk, Russia",
+"mw": 6.13,
+"tensor": [
+-0.077,
+0.53,
+-0.453,
+1.16,
+1.5,
+0.301
+],
+"original": 0
+},
+{
+"id": "us7000kv0k",
+"time": "2023-09-11T12:51:33.1",
+"lat": 1.1246,
+"lon": 127.4888,
+"depth": 151,
+"mag": 6,
+"place": "38 km NNE of Ternate, Indonesia",
+"mw": 6.09,
+"tensor": [
+0.594,
+0.26,
+-0.854,
+-0.733,
+-0.663,
+1.2
+],
+"original": 0
+},
+{
+"id": "us7000kwg2",
+"time": "2023-09-18T13:21:23.5",
+"lat": 26.5312,
+"lon": 125.2312,
+"depth": 176,
+"mag": 6.3,
+"place": "191 km N of Hirara, Japan",
+"mw": 6.35,
+"tensor": [
+-1.53,
+-1.07,
+2.6,
+-2.03,
+-2.63,
+-1.4
+],
+"original": 0
+},
+{
+"id": "us7000kx7j",
+"time": "2023-09-21T21:11:48.9",
+"lat": -14.0192,
+"lon": 167.2467,
+"depth": 185,
+"mag": 6.1,
+"place": "Vanuatu",
+"mw": 6.1,
+"tensor": [
+1.54,
+-0.004,
+-1.54,
+-0.674,
+-0.271,
+0.562
+],
+"original": 0
+},
+{
+"id": "us6000lbdi",
+"time": "2023-09-28T14:40:25.8",
+"lat": -15.5866,
+"lon": 167.741,
+"depth": 125,
+"mag": 6.1,
+"place": "62 km E of Luganville, Vanuatu",
+"mw": 6.09,
+"tensor": [
+1.43,
+0.088,
+-1.51,
+-0.329,
+-0.812,
+-0.364
+],
+"original": 0
+},
+{
+"id": "us6000lcri",
+"time": "2023-10-04T11:21:47.7",
+"lat": 5.3171,
+"lon": 126.0438,
+"depth": 113,
+"mag": 6.4,
+"place": "65 km E of Sarangani, Philippines",
+"mw": 6.4,
+"tensor": [
+2.92,
+1.25,
+-4.17,
+-1.6,
+3.11,
+-0.333
+],
+"original": 0
+},
+{
+"id": "us6000lfvn",
+"time": "2023-10-16T11:35:30.4",
+"lat": 52.5592,
+"lon": -176.924,
+"depth": 174,
+"mag": 6.4,
+"place": "78 km NNW of Adak, Alaska",
+"mw": 6.42,
+"tensor": [
+-0.676,
+-0.927,
+1.6,
+1.34,
+-4.91,
+0.932
+],
+"original": 0
+},
+{
+"id": "us6000m31m",
+"time": "2024-01-11T09:20:26.3",
+"lat": 36.4979,
+"lon": 70.6013,
+"depth": 204,
+"mag": 6.4,
+"place": "45 km SSW of Jurm, Afghanistan",
+"mw": 6.44,
+"tensor": [
+2.95,
+-2.88,
+-0.066,
+4.88,
+-0.925,
+0.651
+],
+"original": 0
+},
+{
+"id": "us6000m4js",
+"time": "2024-01-18T22:12:21.7",
+"lat": -18.9103,
+"lon": -175.4225,
+"depth": 209,
+"mag": 6.4,
+"place": "148 km NW of Fangale\u2019ounga, Tonga",
+"mw": 6.4,
+"tensor": [
+-4.29,
+3.67,
+0.623,
+0.914,
+-2.61,
+1.57
+],
+"original": 0
+},
+{
+"id": "us6000m50e",
+"time": "2024-01-20T15:48:40.1",
+"lat": 18.5192,
+"lon": 145.6341,
+"depth": 184,
+"mag": 6.1,
+"place": "Pagan region, Northern Mariana Islands",
+"mw": 6.21,
+"tensor": [
+1.59,
+-1.09,
+-0.499,
+-1.98,
+0.468,
+0.749
+],
+"original": 0
+},
+{
+"id": "us6000n158",
+"time": "2024-05-26T20:47:12.0",
+"lat": -19.3431,
+"lon": -174.841,
+"depth": 137,
+"mag": 6.6,
+"place": "70 km NW of Fangale\u2019ounga, Tonga",
+"mw": 6.57,
+"tensor": [
+3.72,
+0.844,
+-4.56,
+4.46,
+6.68,
+0.352
+],
+"original": 0
+},
+{
+"id": "us7000mu8s",
+"time": "2024-06-24T08:03:37.3",
+"lat": -14.6255,
+"lon": 167.2426,
+"depth": 149,
+"mag": 6.3,
+"place": "49 km NNE of Port-Olry, Vanuatu",
+"mw": 6.36,
+"tensor": [
+3.01,
+-0.119,
+-2.89,
+-2.24,
+-0.089,
+2.22
+],
+"original": 0
+},
+{
+"id": "us6000ntjh",
+"time": "2024-09-21T21:24:28.7",
+"lat": -31.8909,
+"lon": -66.887,
+"depth": 141,
+"mag": 6,
+"place": "95 km NNW of Villa General Roca, Argentina",
+"mw": 5.98,
+"tensor": [
+-0.792,
+0.119,
+0.673,
+-0.358,
+-0.258,
+-0.794
+],
+"original": 0
+},
+{
+"id": "us6000ntxc",
+"time": "2024-09-23T19:51:02.5",
+"lat": -0.0469,
+"lon": 122.8918,
+"depth": 143,
+"mag": 6,
+"place": "67 km SSW of Gorontalo, Indonesia",
+"mw": 6.05,
+"tensor": [
+1.21,
+-1.2,
+-0.009,
+-0.901,
+-0.024,
+-0.183
+],
+"original": 0
+},
+{
+"id": "us7000nx17",
+"time": "2024-12-08T10:25:00.0",
+"lat": 48.867,
+"lon": 152.3071,
+"depth": 207,
+"mag": 6,
+"place": "Kuril Islands",
+"mw": 6.04,
+"tensor": [
+0.101,
+0.894,
+-0.996,
+0.898,
+-0.265,
+0.58
+],
+"original": 0
+},
+{
+"id": "us7000nyqr",
+"time": "2024-12-13T23:38:18.2",
+"lat": -35.33,
+"lon": -70.7256,
+"depth": 109,
+"mag": 6.4,
+"place": "56 km ESE of Molina, Chile",
+"mw": 6.38,
+"tensor": [
+-2.18,
+0.278,
+1.9,
+-0.908,
+-3.68,
+1.69
+],
+"original": 0
+},
+{
+"id": "us6000pfw7",
+"time": "2024-12-27T12:47:37.6",
+"lat": 47.2996,
+"lon": 151.236,
+"depth": 146,
+"mag": 6.8,
+"place": "Kuril Islands",
+"mw": 6.78,
+"tensor": [
+-0.772,
+0.065,
+0.707,
+-0.803,
+-1.17,
+-1.07
+],
+"original": 0
+},
+{
+"id": "us7000pu62",
+"time": "2025-04-22T10:17:11.8",
+"lat": 4.5538,
+"lon": 127.831,
+"depth": 104,
+"mag": 6.2,
+"place": "271 km SE of Pondaguitan, Philippines",
+"mw": 6.24,
+"tensor": [
+2.62,
+-0.318,
+-2.3,
+0.515,
+-1.28,
+0.591
+],
+"original": 0
+},
+{
+"id": "us6000qugg",
+"time": "2025-07-23T20:50:43.7",
+"lat": 0.4411,
+"lon": 122.0874,
+"depth": 142,
+"mag": 6.3,
+"place": "109 km W of Gorontalo, Indonesia",
+"mw": 6.33,
+"tensor": [
+2.77,
+-1.48,
+-1.29,
+-2.61,
+1.24,
+1.23
+],
+"original": 0
+},
+{
+"id": "us6000rjx3",
+"time": "2025-10-28T14:40:18.4",
+"lat": -6.7001,
+"lon": 129.9887,
+"depth": 142,
+"mag": 6.4,
+"place": "Banda Sea",
+"mw": 6.44,
+"tensor": [
+-1.34,
+-1.49,
+2.82,
+3.53,
+3.73,
+-0.286
+],
+"original": 0
+},
+{
+"id": "us6000s6cx",
+"time": "2026-02-04T10:39:28.4",
+"lat": -29.526,
+"lon": -178.597,
+"depth": 167,
+"mag": 6.1,
+"place": "Kermadec Islands, New Zealand",
+"mw": 6.08,
+"tensor": [
+-1.13,
+-0.242,
+1.38,
+-0.491,
+-0.922,
+0.373
+],
+"original": 0
+},
+{
+"id": "us7000s2yl",
+"time": "2026-03-08T09:28:26.4",
+"lat": -15.9843,
+"lon": -173.8541,
+"depth": 134,
+"mag": 6,
+"place": "7 km WSW of Hihifo, Tonga",
+"mw": 6.04,
+"tensor": [
+0.421,
+-0.329,
+-0.092,
+-0.428,
+1.36,
+-0.254
+],
+"original": 0
+},
+{
+"id": "us7000s9cg",
+"time": "2026-04-01T11:20:27.2",
+"lat": -7.0529,
+"lon": -76.2192,
+"depth": 126,
+"mag": 6,
+"place": "19 km SE of Picota, Peru",
+"mw": 6.07,
+"tensor": [
+-1.27,
+-0.178,
+1.45,
+-0.361,
+0.713,
+-0.15
+],
+"original": 0
+},
+{
+"id": "us6000sxqf",
+"time": "2026-05-14T17:53:13.7",
+"lat": -6.1497,
+"lon": 130.3809,
+"depth": 137,
+"mag": 6.2,
+"place": "268 km WSW of Tual, Indonesia",
+"mw": 6.22,
+"tensor": [
+1.86,
+-2.37,
+0.515,
+-0.04,
+1.15,
+1.22
+],
+"original": 0
+},
+{
+"id": "us6000t04s",
+"time": "2026-05-25T21:52:20.1",
+"lat": -22.3667,
+"lon": -68.6013,
+"depth": 109,
+"mag": 6.9,
+"place": "34 km ENE of Calama, Chile",
+"mw": 6.88,
+"tensor": [
+-1.57,
+-0.203,
+1.77,
+0.002,
+-1.99,
+0.4
+],
+"original": 0
+},
+{
+"id": "us6000t8pa",
+"time": "2026-06-27T13:34:52.2",
+"lat": 36.4428,
+"lon": 70.7843,
+"depth": 199,
+"mag": 6.1,
+"place": "47 km S of Jurm, Afghanistan",
+"mw": 6.16,
+"tensor": [
+1.46,
+-1.27,
+-0.186,
+1.5,
+-0.676,
+0.33
+],
+"original": 0
+},
+{
+"id": "us6000tkyk",
+"time": "2026-08-15T10:54:51.7",
+"lat": 2.9863,
+"lon": 98.9853,
+"depth": 175,
+"mag": 6.9,
+"place": "9 km WNW of Pematangsiantar, Indonesia",
+"mw": 6.9,
+"tensor": [
+-0.157,
+-1.91,
+2.07,
+1.31,
+-0.751,
+-1.34
+],
+"original": 0
+},
+{
+"id": "us6000tl4w",
+"time": "2026-08-16T03:20:19.9",
+"lat": -14.4979,
+"lon": 167.2517,
+"depth": 146,
+"mag": 6.1,
+"place": "63 km NNE of Port-Olry, Vanuatu",
+"mw": 6.14,
+"tensor": [
+1.48,
+0.167,
+-1.64,
+-1.05,
+0.085,
+0.734
+],
+"original": 0
+}
+]

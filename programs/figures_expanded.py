@@ -21,8 +21,10 @@ reflector too. A place on the map therefore needs at least LEAST_EVENTS earthqua
 """
 from collections import Counter
 from functools import lru_cache
+from multiprocessing import get_context
 import csv
 import json
+import os
 import sys
 
 import numpy as np
@@ -44,6 +46,7 @@ EXTENT = (-205, -62, -22, 71)
 READING = "us7000ip8h"                             # the earthquake of the figure "reading": Tonga, 12 November 2022
 RADIUS = 2.5                                       # degrees at the core (150 km)
 SPACING = 1.5                                      # degrees between the places
+LATITUDES = [-30, 80]                              # range of the places; figures_world.py takes the whole globe
 LEAST = 30                                         # seismograms needed for a stack
 LEAST_EVENTS = 3                                   # earthquakes needed for a place on the map, each with at least five of the seismograms
 RESAMPLES = 200
@@ -69,12 +72,16 @@ REGIONS = {
 }
 
 MORE_REGIONS = {"Northern Japan": (-222, -208, 34, 50)}                 # counted, but without sections
+CENTERS = {}                                       # figures_world.py: names of all other parts of the globe, by the nearest of these points
+
+
+SETS = ["expanded"]                                # data sets in the figures; figures_world.py adds the other continents
 
 
 @lru_cache(maxsize=None)
-def data(name="expanded"):
+def data():
     """Good seismograms with their reflection points."""
-    rows = M.load_traces(name, F.EVENTS)
+    rows = [r for name in SETS for r in M.load_traces(name, F.EVENTS)]
     by = {}
     for r in rows:
         by.setdefault(r["event"], []).append(r)
@@ -87,16 +94,16 @@ def data(name="expanded"):
 
 @lru_cache(maxsize=None)
 def tails():
-    """Mean seismogram behind S for each earthquake: {event: amplitude at 0, 0.1, 0.2 ... 14 s after S}.
+    """Mean seismogram behind S for each earthquake (and part of the world): {group: amplitude at 0, 0.1, 0.2 ... 14 s after S}.
 
     Only stations where ScS comes at least FAR after S, so that no reflection from D'' is in this stretch. With fewer
     than ten of them, all earthquakes within SAME_SOURCE degrees are averaged.
     """
     t, own, place = np.arange(0, 14, P.DT), {}, {}
     for r in data():
-        place[r["event"]] = r["elat"], r["elon"]
+        place[r["group"]] = r["elat"], r["elon"]
         if r["scs"] - r["s"] >= FAR:
-            own.setdefault(r["event"], []).append(np.interp(r["s"] + t, P.DT * np.arange(len(r["trace"])), r["trace"]))
+            own.setdefault(r["group"], []).append(np.interp(r["s"] + t, P.DT * np.arange(len(r["trace"])), r["trace"]))
     ramp, out = np.interp(t, TAIL, (0, 1, 1, 0)), {}
     for event, (lat, lon) in place.items():
         part = own.get(event, [])
@@ -111,7 +118,7 @@ def without_tail(rows):
     """The same seismograms with the tail of S taken off."""
     out = []
     for r in rows:
-        tail = tails().get(r["event"])
+        tail = tails().get(r["group"])
         if tail is not None:
             after = P.DT * np.arange(len(r["trace"])) - r["s"]
             r = dict(r, trace=r["trace"] - np.interp(after, P.DT * np.arange(len(tail)), tail, 0, 0).astype(np.float32))
@@ -215,7 +222,7 @@ def fig_map():
 def grid_counts(b):
     """Number of reflection points within RADIUS of every place of a grid (whole map)."""
     place = []
-    for a in np.arange(-30, 80.1, SPACING):
+    for a in np.arange(LATITUDES[0], LATITUDES[1] + 0.1, SPACING):
         for o in np.arange(0, 360, SPACING / np.cos(np.radians(a))):
             place.append((a, o))
     place = np.array(place)
@@ -229,28 +236,43 @@ def region_of(lat, lon):
     """Name of the region that holds a place, or "other"."""
     west = lon - 360 if lon > 0 else lon
     boxes = {name: box for name, (box, _) in REGIONS.items()} | MORE_REGIONS
-    return next((name for name, box in boxes.items() if box[0] < west < box[1] and box[2] < lat < box[3]), "other")
+    inside = next((name for name, box in boxes.items() if box[0] < west < box[1] and box[2] < lat < box[3]), None)
+    return inside or nearest_name(CENTERS, lat, lon) or "other"
 
 
-def heights_table():
-    """Flat-reflector stacks at every place with enough seismograms and earthquakes: data/reflector_heights.csv."""
-    b = np.array([r["bounce"] for r in data()])
-    lat, lon, n = grid_counts(b)
-    random, out = np.random.default_rng(1), []
-    for a, o in zip(lat[n >= LEAST], lon[n >= LEAST]):
-        k = nearby(a, o)
-        events = Counter(data()[i]["event"] for i in k)
-        if sum(x >= 5 for x in events.values()) < LEAST_EVENTS:
-            continue
-        east = round((float(o) + 180) % 360 - 180, 2)
-        line = dict(region=region_of(a, east), lat=round(float(a), 2), lon=east, seismograms=len(k), earthquakes=len(events))
-        for ref in ("ScS", "S"):
-            q = reflector(flat(ref)[k], random, flat(ref, clear=True)[k])
-            for key in ("height", "low", "high", "amplitude", "same", "found"):
-                value = q[key] if q else ""
-                line[f"{ref}_{key}"] = round(value, 3) if isinstance(value, float) else value
-        out.append(line)
-    with open(HERE / "data/reflector_heights.csv", "w", newline="") as f:
+def nearest_name(centers, lat, lon):
+    """Name of the nearest point in a list {name: [(latitude, longitude), ...]}, or none."""
+    near = [(R.distance_azimuth(lat, lon, *np.transpose(places))[0].min(), name) for name, places in centers.items()]
+    return min(near)[1] if near else None
+
+
+def one_place(job):
+    """Flat-reflector stacks at one place with both reference phases, or none when too few earthquakes contribute."""
+    number, a, o = job
+    k = nearby(a, o)
+    events = Counter(data()[i]["event"] for i in k)
+    if sum(x >= 5 for x in events.values()) < LEAST_EVENTS:
+        return None
+    random = np.random.default_rng([1, number])
+    east = round((float(o) + 180) % 360 - 180, 2)
+    line = dict(region=region_of(a, east), lat=round(float(a), 2), lon=east, seismograms=len(k), earthquakes=len(events))
+    for ref in ("ScS", "S"):
+        q = reflector(flat(ref)[k], random, flat(ref, clear=True)[k])
+        for key in ("height", "low", "high", "amplitude", "same", "found"):
+            value = q[key] if q else ""
+            line[f"{ref}_{key}"] = round(value, 3) if isinstance(value, float) else value
+    return line
+
+
+def heights_table(name="reflector_heights"):
+    """Stacks at every place with enough seismograms and earthquakes: data/NAME.csv."""
+    lat, lon, n = grid_counts(np.array([r["bounce"] for r in data()]))
+    jobs = [(i, lat[i], lon[i]) for i in np.flatnonzero(n >= LEAST)]
+    for ref in ("ScS", "S"):                               # made once, before the work is spread over the CPUs
+        flat(ref), flat(ref, clear=True)
+    with get_context("fork").Pool(min(16, int(os.environ.get("PROJECT_CPUS", 16)))) as pool:
+        out = [line for line in pool.map(one_place, jobs, chunksize=4) if line]
+    with open(HERE / f"data/{name}.csv", "w", newline="") as f:
         w = csv.DictWriter(f, out[0].keys())
         w.writeheader()
         w.writerows(out)
@@ -333,10 +355,22 @@ def fig_stacks():
     save(fig, "expanded/stacks")
 
 
+def all_pulses():
+    """The trace that divided the records, for every group of stations and high-pass corner: {(group, corner): trace with its peak at BEFORE}."""
+    out = {}
+    for name in SETS:
+        for path in sorted((HERE.parent / "processed" / name).glob("*.npz")):
+            z = np.load(path)
+            for corner, pulse in zip(z["corners"], z["wavelets"]):
+                if pulse.max() > 0:
+                    out[path.stem, float(corner)] = MT.divisor(pulse, corner)[0]
+    return out
+
+
 def fig_records():
     """Averaged seismograms of each region, sorted by the time between S and ScS."""
-    fig, axes = plt.subplots(1, len(REGIONS), figsize=(WIDTH, 3.5), sharey=True)
-    rows = data()
+    fig, (top, axes) = plt.subplots(2, len(REGIONS), figsize=(WIDTH, 4.3), sharex=True, sharey="row", height_ratios=[0.5, 3.0])
+    rows, pulses = data(), all_pulses()
     gap = np.array([r["scs"] - r["s"] for r in rows])
     b = np.array([r["bounce"] for r in rows])
     west = np.where(b[:, 1] > 0, b[:, 1] - 360, b[:, 1])
@@ -348,6 +382,9 @@ def fig_records():
             part = np.flatnonzero(here & (gap >= bins[k]) & (gap < bins[k + 1]))
             if len(part) >= 10:
                 picture[k] = np.mean([np.interp(t + rows[i]["s"], P.DT * np.arange(len(rows[i]["trace"])), rows[i]["trace"]) for i in part], 0)
+        mine = np.array([pulses[rows[i]["group"], rows[i]["highpass"]] for i in np.flatnonzero(here)])
+        top[c].fill_between(np.arange(len(mine[0])) * P.DT - P.BEFORE, *np.percentile(mine, [10, 90], 0), color="#b9dccd", lw=0)
+        F.draw_pulses(top[c], [("", np.arange(len(mine[0])) * P.DT - P.BEFORE, mine.mean(0) / 0.8)], 49)
         im = ax.pcolormesh(t, (bins[1:] + bins[:-1]) / 2, picture, cmap="RdBu_r", vmin=-0.4, vmax=0.4, shading="nearest", rasterized=True)
         ax.plot(bins, bins, color=INK, lw=0.7, ls=(0, (4, 2)))
         ax.set_xlim(-12, 50)
@@ -355,16 +392,57 @@ def fig_records():
         ax.set_xlabel("Time after S (s)")
         ax.text(1.5, 40.3, "S", fontsize=7)
         ax.text(41.5, 38.6, "ScS", fontsize=7, ha="left")
-        panel(ax, "abc"[c], f"{name} ({here.sum():,})")
+        panel(top[c], "abc"[c], f"{name} ({here.sum():,})")
+    top[0].set_ylabel("Divided\nby", fontsize=6.5)
     axes[0].set_ylabel("Time between S and ScS (s)")
-    fig.subplots_adjust(left=0.07, right=0.91, top=0.92, bottom=0.13, wspace=0.07)
-    R.bars(fig, im, [0.925, 0.2, 0.013, 0.6], "Mean amplitude (S peak = 1)")
+    fig.text(0.012, 0.992, f"Filters: {F.NEW_BANDS}.", fontsize=6.5, va="top")
+    fig.subplots_adjust(left=0.07, right=0.91, top=0.905, bottom=0.105, wspace=0.07, hspace=0.07)
+    R.bars(fig, im, [0.925, 0.2, 0.013, 0.5], "Mean amplitude (S peak = 1)")
     save(fig, "expanded/records")
 
 
 @lru_cache(maxsize=None)
 def ready(reference="ScS"):
     return M.prepare(data(), reference, aperture=APERTURE)
+
+
+# Part of a section (km) where the S waves are broadened, and the image shows their tail as if it were a reflector (figures_edge.py).
+BROAD_S = {"P2": (400, 900)}
+
+
+def section_norm():
+    """Color scale of the sections: that of the paper's Figure 2 for the mean amplitude in percent of S."""
+    return FuncNorm((lambda v: STACK_NORM(v * 1.9), lambda q: STACK_NORM.inverse(q) / 1.9), vmin=-2.2 / 1.9, vmax=17 / 1.9)
+
+
+def uncertain(lat, lon, groups=10):
+    """Half width of the 95% range (% of S) at every point of a section: the earthquakes are split into ten groups, and one group
+    after the other is left out (delete-a-group jackknife)."""
+    events = np.array([r["event"] for r in data()])
+    names = np.unique(events)
+    member = dict(zip(names, np.random.default_rng(1).permutation(len(names)) % groups))
+    group = np.array([member[e] for e in events])
+    parts = [M.stack(ready(), lat, lon, (group == k).astype(float)) for k in range(groups)]
+    total, count = np.array([q[0] for q in parts]), np.array([q[1] for q in parts])
+    left = (total.sum(0) - total) / np.maximum(count.sum(0) - count, 1)
+    return 196 * np.sqrt((groups - 1) / groups * ((left - left.mean(0)) ** 2).sum(0))
+
+
+def one_section(q, lat, lon, d, norm, longest=2450):
+    """The image along one line (places at d degrees from its start) in the axes q."""
+    total, count = M.stack(ready(), lat, lon)
+    x, mean = d * M.KM_PER_DEGREE, 100 * M.mean_amplitude(total, count, LEAST)
+    im = q.pcolormesh(x, R.HEIGHTS, mean.T, cmap=STACK_COLORS, norm=norm, shading="nearest", rasterized=True)
+    q.set_facecolor("#e4e4e1")
+    wide = np.where(np.isfinite(mean), uncertain(lat, lon), 0)             # crosses: the 95% range is wider than 5% of S to both sides
+    with plt.rc_context({"hatch.linewidth": 0.35, "hatch.color": "#333333"}):
+        q.contourf(x, R.HEIGHTS, (wide > 5).T.astype(float), levels=[0.5, 1.5], colors="none", hatches=["xxxxxx"])
+    q.set_xlim(0, longest)
+    q.set_ylim(0, 579)
+    q.set_yticks([0, 200, 400])
+    q.set_xticks(np.arange(0, longest, 400))
+    q.set_aspect("equal")
+    return im
 
 
 def fig_sections():
@@ -374,22 +452,16 @@ def fig_sections():
     ax = map_axes(fig, [0.2, 0.56, 0.6, 0.41], VIEW, EXTENT, 20)
     b = np.array([r["bounce"] for r in data()])
     ax.plot(b[:, 1], b[:, 0], ".", ms=0.6, mew=0, color="#9db9dc", transform=FLAT, rasterized=True, zorder=2)
-    norm = FuncNorm((lambda v: STACK_NORM(v * 1.9), lambda q: STACK_NORM.inverse(q) / 1.9), vmin=-2.2 / 1.9, vmax=17 / 1.9)
+    norm = section_norm()
     for k, (region, name, a, z) in enumerate(lines):
         lat, lon, d = M.great_circle(*a, *z)
         ax.plot(np.degrees(np.unwrap(np.radians(lon))), lat, color=INK, lw=1.1, transform=FLAT, zorder=4)
         for (y, x), text in ((a, name), (z, name + "\u2032")):
             ax.text(x, y + 2.6 * np.sign(y - (a[0] + z[0]) / 2), text, fontsize=6.5, fontweight="bold", ha="center", va="center", transform=FLAT, zorder=5)
-        total, count = M.stack(ready(), lat, lon)
-        x, mean = d * M.KM_PER_DEGREE, 100 * M.mean_amplitude(total, count, LEAST)
         q = fig.add_axes([0.075 + 0.435 * (k % 2), 0.375 - 0.155 * (k // 2), 0.415, 0.118])
-        im = q.pcolormesh(x, R.HEIGHTS, mean.T, cmap=STACK_COLORS, norm=norm, shading="nearest", rasterized=True)
-        q.set_facecolor("#e4e4e1")
-        q.set_xlim(0, 2450)
-        q.set_ylim(0, 579)
-        q.set_yticks([0, 200, 400])
-        q.set_xticks(np.arange(0, 2401, 400))
-        q.set_aspect("equal")
+        im = one_section(q, lat, lon, d, norm)
+        if name in BROAD_S:                                # bar on top: the red below it is the broadened S wave, not a reflector
+            q.plot(BROAD_S[name], [545, 545], color="#8e44ad", lw=3, solid_capstyle="butt", zorder=5)
         panel(q, "bcdefg"[k], f"{name}\u2013{name}\u2032, {region}")
         if k % 2 == 0:
             q.set_ylabel(F.HEIGHT)
@@ -504,26 +576,31 @@ def fig_reading():
     for r in records:
         r["sh"] = P.sh(r, event, split)
     s, scs = P.align_on_s(records)
-    first = MT.deconvolve_all(records, s, scs, P.source_wavelet(records, s, scs, P.clear_arrivals(records, s, scs)[:10]), corner)
-    chosen = MT.best_wavelet(records, corner)["made"]
+    pulse = P.source_wavelet(records, s, scs, P.clear_arrivals(records, s, scs)[:10])
+    first, best = MT.deconvolve_all(records, s, scs, pulse, corner), MT.best_wavelet(records, corner)
+    chosen = best["made"]
     again = P.scs_again(records, first, s)
     order = np.argsort([float(r["distance"]) for r in records])
     distance = np.array([float(records[k]["distance"]) for k in order])
-    fig, axes = plt.subplots(1, 2, figsize=(WIDTH, 4.0), sharey=True)
+    fig, (top, axes) = plt.subplots(2, 2, figsize=(WIDTH, 4.8), sharex=True, sharey="row", height_ratios=[0.5, 3.4])
     counts = []
+    for ax, x in zip(top, (pulse, best["pulse"])):
+        F.draw_pulses(ax, [("trace used for the deconvolution", P.DT * np.arange(int(P.LENGTH / P.DT)) - P.BEFORE, MT.divisor(x, corner)[0])], 49)
     for ax, letter, made, times, name in ((axes[0], "a", first, scs, "First wavelet"), (axes[1], "b", chosen, again, "Chosen wavelet")):
         picture = np.array([P.window(made[k]["trace"], made[k]["s"], 15, 50)[:650] if made[k] else np.zeros(650) for k in order])
         im = ax.imshow(picture, aspect="auto", cmap="RdBu_r", vmin=-0.6, vmax=0.6, extent=(-15, 50, len(order), 0), interpolation="nearest", rasterized=True)
         ax.plot([times[k] - s[k] for k in order], np.arange(len(order)) + 0.5, ".", color=INK, ms=1.6, mew=0)
         counts.append(MT.passed(made))
-        panel(ax, letter, f"{name}: {counts[-1]} of {len(order)} pass")
+        ax.set_xlim(-15, 50)
+        panel(top["ab".index(letter)], letter, f"{name}: {counts[-1]} of {len(order)} pass")
         ax.set_xlabel("Time after S (s)")
     marks = np.arange(np.ceil(distance[0]), distance[-1])
     marks = marks[np.diff(np.searchsorted(distance, marks), prepend=-99) > 0.04 * len(order)]          # labels must not touch
     axes[0].set_yticks(np.searchsorted(distance, marks), [f"{v:.0f}\u00b0" for v in marks])
     axes[0].set_ylabel("Seismograms in order of distance")
-    fig.subplots_adjust(left=0.08, right=0.9, top=0.93, bottom=0.12, wspace=0.05)
-    R.bars(fig, im, [0.92, 0.2, 0.013, 0.6], "Amplitude (S peak = 1)", extend="both")
+    fig.text(0.012, 0.992, f"{F.headline(event)}. High-pass {corner:g} Hz, low-pass {P.LOWPASS:g} Hz, water level {MT.WATER:g}.", fontsize=6.5, va="top")
+    fig.subplots_adjust(left=0.08, right=0.9, top=0.91, bottom=0.095, wspace=0.05, hspace=0.07)
+    R.bars(fig, im, [0.92, 0.2, 0.013, 0.5], "Amplitude (S peak = 1)", extend="both")
     save(fig, "expanded/reading")
     (HERE / "data/reading.json").write_text(json.dumps(dict(event=READING, date=event["time"][:10], place=event["place"], magnitude=event["mag"], records=len(order), first=counts[0], chosen=counts[1], corner_hz=corner), indent=1))
 

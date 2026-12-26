@@ -132,9 +132,12 @@ def _steps(w, A, B, part, cA, cB, cw, cs, sine_half, sine_node, first, n, pulse,
             record[m, step] = w[columns[m], ni - 1]
 
 
-def run(name, depth, step_at=180.0):
-    """Ground velocity at DISTANCES for a source at the given depth (km). step_at: angle of the step (degrees)."""
-    radius, both, rho = profile(name)
+def run(name, depth, step_at=180.0, model=None):
+    """Ground velocity at DISTANCES for a source at the given depth (km). step_at: angle of the step (degrees).
+
+    model: (radius, velocities of all parts, density) instead of a name; step_at then lists where one part gives way to the next.
+    """
+    radius, both, rho = model or profile(name)
     ni, nj = len(radius), int(np.radians(FARTHEST) / DA) + 4
     node = (np.arange(nj) - 2 + 0.5) * DA                   # w sits half a step from the axis, so B falls on the axis
     half = node + DA / 2
@@ -147,7 +150,7 @@ def run(name, depth, step_at=180.0):
     cA, cB = f(DTIME / DR * middle * xh ** 4), f(DTIME / DA / 5000 * mu)
     cw, cs = f(DTIME / DR / (rho * x ** 4)), f(DTIME / DA / 5000 / (rho * x ** 2))
     sine_half, sine_node = f(np.sin(half) ** 3), f(1 / np.sin(np.abs(node)) ** 3)
-    part = (np.degrees(node) > step_at).astype(int)
+    part = np.searchsorted(np.atleast_1d(step_at), np.degrees(node))
     steps = int((1560.0 if depth < 700 else 1500.0) / DTIME)
     t = np.arange(steps) * DTIME
     # A twist that grows like the integral of a Gaussian radiates a Gaussian pulse of displacement.

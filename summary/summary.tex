@@ -34,6 +34,7 @@
 \newcommand{\capt}[2]{\ \textbf{\csname title #1 #2\endcsname} \csname text #1 #2\endcsname}
 \newcommand{\fig}[4]{\begin{figure*}[!t]\centering\includegraphics[width=#4]{#1}\caption{#2}\label{#3}\end{figure*}}
 
+\raggedbottom
 \begin{document}
 \twocolumn[{%
 \sffamily\bfseries\LARGE\raggedright The step in the D″ reflector beneath the Cocos plate: recovery from public records and test with new earthquakes\par
@@ -52,7 +53,8 @@ The step is \nstepS{}~km with S as the reference phase (95\% range \nstepRangeS{
 Earthquakes that the original study did not use show the same step.
 Their apparent heights depend on the reference phase, because ScS arrives \mscsSouth{} to \mscsNorth{}~s earlier after S than in PREM.
 Corrected with synthetic seismograms, the reflector lies at \mqsouthspan{}~km in the south and at \mqnorthspan{}~km in the north, a step of \mqstepspan{}~km.
-Records of USArray and other North American stations extend the map of the reflector to \mfoundScS{} places, most of them between the Cocos plate and the Caribbean and between the North Pacific and Alaska.
+The same processing was applied to \mglobeUsed{} seismograms of \mglobeEvents{} earthquakes at stations of all continents.
+They show the reflector at \mglobeScS{} of \mglobePlaces{} places with enough data, most of them between the Cocos plate and the Caribbean, between the North Pacific and Alaska, and beneath Siberia and the Arctic Ocean.
 The step is a robust feature of the data. Its width is not known: the newer records agree with a rise over \mtiltedRange{}~km.\par
 \vspace{8pt}\hrule height 0.5pt\vspace{16pt}}]
 
@@ -70,7 +72,7 @@ If temperature alone caused this step, it would require a lateral difference of 
 This inference rests on 270 seismograms, on processing choices that are only partly printed, and on travel times in a one-dimensional model.
 The earthquakes and stations of the last 25 years allow an independent test.
 Here, the image is first rebuilt from public records with programs written from the published descriptions alone.
-The same processing is then applied to every suitable earthquake since 1991 recorded in North America, including all sites of USArray.
+The same processing is then applied to every suitable earthquake since 1991, first with all sites of USArray and then with stations of all continents.
 The apparent heights are corrected with synthetic seismograms.
 A first attempt (version~1, October 2026) had used 80 seismograms and did not find the step. Supplementary Figs.~\ref{fig:noise} to~\ref{fig:sectionfour} compare the two versions and show why.
 
@@ -97,6 +99,15 @@ The expanded data set keeps the limits of the original study: magnitudes 6.0 to 
 It holds \mbigWantedEvents{} earthquakes worldwide since 1991 and all permanent broadband stations of North America, including the USArray Transportable Array \citep{net_ta}.
 Of \mbigWanted{} seismograms wanted, \mbigReceived{} were received and \mbigUsed{} pass the checks (Fig.~\ref{fig:expanded}).
 Moment tensors of the Global CMT project \citep{gcmt1981,gcmt2012} were used to leave out stations near nodes of the SH radiation.
+
+\subsection{The whole globe}
+
+Stations outside North America were taken from \mglobeCenters{} public data centers.
+A pair was requested only if its reflection point lies where all listed stations together can reach 30 seismograms from three earthquakes.
+\ifnum\mglobeDepth<200 Earthquakes between 100 and 218~km deep were added where the deeper ones leave gaps, if sS follows ScS by at least 20~s. \fi
+In all, \mglobeUsed{} seismograms of \mglobeEvents{} earthquakes at \mglobeStations{} stations pass the checks (Supplementary Figs.~\ref{fig:worldmap} and~\ref{fig:coverage}).
+
+A fourth set repeats the data of \citet{avants2006}, who studied the central Pacific with the same kind of processing: \mavantsFound{} of their 442 seismograms could be identified from their figures.
 
 \section{Method}
 
@@ -240,6 +251,34 @@ In stacks with PREM their models should appear at \mbinDSeen{} and \mbinGSeen{}~
 There, the readings at least 6~s after S average \mbinDLate{} and \mbinGLate{} of the ScS amplitude, and nothing is left when the end of the S pulse is taken off (\mbinDClear{} and \mbinGClear{}).
 The weak reflector of their bin H does appear, at \mbinHNear{}~km (expected: \mbinHSeen{}~km).
 
+The difference comes from the data and not from the processing.
+The seismograms of their own list, processed here, give their stacks again: the correlation with the published ones is 0.5 or higher in \mavantsAgree{} of the nine bins (Supplementary Fig.~\ref{fig:avants}).
+At 290~km the amplitude in bin G is \mavantsGPublished{} of ScS in print, \mavantsGSame{} with the same data and \mavantsGNewer{} with the earthquakes since 2002.
+The published stacks of the bins hold 17 to 82 seismograms, those of the newer data 330 to 1,430.
+
+\subsection{A red band that is not a reflector}
+
+One of the sections beneath the central Pacific is bright at all heights over a width of 500~km, with sharp sides (P2 in Supplementary Fig.~\ref{fig:sections}).
+It is not a reflector.
+The band comes from Tonga–Fiji earthquakes at stations on the coast of British Columbia and southeast Alaska, where S is broadened: between S and ScS the seismograms stay at \mcoastLevel{}\% of the S peak, against \minteriorLevel{}\% at stations in the interior of Alaska (Supplementary Fig.~\ref{fig:edge}).
+\citet{zhao2015} measured the same broadening on such paths, and explain it with waves that travel along several paths at the margins and the top of the Pacific low-velocity province, about 600~km above the core.
+Finite-difference seismograms support this: a province 600~km high and 3\% slower raises the level to \mprovinceTall{}\% of S, one 300~km high to \mprovinceLow{}\% (Supplementary Fig.~\ref{fig:province}).
+The northern edge of the province lies here in tomography models and in the travel times of \citet{he2012}.
+The image cannot tell a broadened S wave from a reflection, so such places are marked.
+
+\subsection{The whole globe}
+
+\fig{world/heights}{\capt{world}{heights}}{fig:world}{0.8\textwidth}
+
+Stations of all continents raise the number of places with enough data to \mglobePlaces{}.
+A reflector is found at \mglobeScS{} of them with ScS as the reference and at \mglobeS{} with S (Fig.~\ref{fig:world}).
+European stations add most: they record the deep earthquakes between Japan and the Sea of Okhotsk at the right distances, and the waves reflect beneath Siberia and the Arctic Ocean.
+The reflector there is continuous over more than 2,000~km (Supplementary Fig.~\ref{fig:worldsections}).
+Its median height beneath Siberia is \msiberiaheightS{}~km with S and \msiberiaheightScS{}~km with ScS.
+\citet{weber1990} placed it about 290~km above the core beneath northern Siberia, and \citet{gaherty1992} found the same height for Eurasia, with places where the reflection is missing.
+Stations in Alaska became dense when USArray moved there. They add the western and northern margins of the central Pacific and the North Pacific.
+Africa, South America and the southern oceans remain poorly covered.
+
 \subsection{A step or a slope}
 
 Reflections were calculated for boundaries that rise from the southern to the northern height over different widths, at the real earthquakes and stations.
@@ -273,11 +312,11 @@ A narrower limit needs records that cross the transition in other directions, an
 The step in the D″ reflector beneath the Cocos plate is confirmed.
 Independent programs recover it from the public records of the original study, and newer earthquakes show it at the same place.
 Its height is \mqstepspan{}~km after a correction for the velocity in D″.
-The records of USArray now allow the same measurement at many places along the paths from the Pacific rim and South America to North America.
+The records of USArray and of the networks of Europe now allow the same measurement at many places, from the Cocos plate to Alaska and beneath Siberia.
 
 \section*{Data and programs}
 
-All records are public: EarthScope Data Services, the Northern California Earthquake Data Center \citep{ncedc} and the Southern California Earthquake Data Center \citep{scedc}.
+All records are public: EarthScope Data Services, the Northern California Earthquake Data Center \citep{ncedc}, the Southern California Earthquake Data Center \citep{scedc}, and data centers in Europe, Australia and New Zealand, which are listed with all networks in the repository (\texttt{DATA.md}, \texttt{REFERENCES.md}).
 A free EarthScope account is needed for the download.
 Earthquake locations are from the U.S. Geological Survey.
 Coastlines: Natural Earth.
@@ -314,6 +353,13 @@ Neither the authors' programs nor their data files were used.
 \sfig{expanded/records}{\capt{expanded}{records}}{fig:records}{0.95\textwidth}
 \sfig{expanded/sections}{\capt{expanded}{sections}}{fig:sections}{0.95\textwidth}
 \sfig{expanded/central}{\capt{expanded}{central}}{fig:central}{0.95\textwidth}
+\sfig{expanded/avants}{\capt{expanded}{avants}}{fig:avants}{0.8\textwidth}
+\sfig{expanded/edge}{\capt{expanded}{edge}}{fig:edge}{0.88\textwidth}
+\sfig{expanded/province}{\capt{expanded}{province}}{fig:province}{0.95\textwidth}
+\sfig{world/map}{\capt{world}{map}}{fig:worldmap}{0.95\textwidth}
+\sfig{world/coverage}{\capt{world}{coverage}}{fig:coverage}{0.95\textwidth}
+\sfig{world/sections}{\capt{world}{sections}}{fig:worldsections}{0.95\textwidth}
+\sfig{world/stacks}{\capt{world}{stacks}}{fig:worldstacks}{0.88\textwidth}
 \sfig{expanded/slope}{\capt{expanded}{slope}}{fig:slope}{0.95\textwidth}
 \sfig{original/supplementary1}{\capt{original}{supplementary1}}{fig:profiles}{0.6\textwidth}
 \end{document}

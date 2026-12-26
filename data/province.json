@@ -1,0 +1,58 @@
+{
+ "PREM": {
+  "level": 0.001,
+  "scs_minus_s": -0.1
+ },
+ "top300_slow1.5_edge42": {
+  "level": 0.009,
+  "scs_minus_s": 2.3
+ },
+ "top300_slow1.5_edge50": {
+  "level": 0.012,
+  "scs_minus_s": 3.4
+ },
+ "top300_slow3.0_edge42": {
+  "level": 0.01,
+  "scs_minus_s": 4.5
+ },
+ "top300_slow3.0_edge50": {
+  "level": 0.012,
+  "scs_minus_s": 6.9
+ },
+ "top600_slow1.5_edge42": {
+  "level": 0.022,
+  "scs_minus_s": 3.2
+ },
+ "top600_slow1.5_edge50": {
+  "level": 0.034,
+  "scs_minus_s": 4.5
+ },
+ "top600_slow3.0_edge42": {
+  "level": 0.064,
+  "scs_minus_s": 7.0
+ },
+ "top600_slow3.0_edge50": {
+  "level": 0.115,
+  "scs_minus_s": 4.2
+ },
+ "top800_slow1.5_edge42": {
+  "level": 0.013,
+  "scs_minus_s": 2.0
+ },
+ "top800_slow1.5_edge50": {
+  "level": 0.017,
+  "scs_minus_s": 2.0
+ },
+ "top800_slow3.0_edge42": {
+  "level": 0.056,
+  "scs_minus_s": 4.3
+ },
+ "top800_slow3.0_edge50": {
+  "level": 0.094,
+  "scs_minus_s": 3.7
+ },
+ "top600_slow3.0_edge50_smooth": {
+  "level": 0.114,
+  "scs_minus_s": 4.2
+ }
+}

@@ -2,6 +2,7 @@
 
   python3 programs/download.py data/pairs_original.csv
   python3 programs/download.py data/pairs_all.csv
+  python3 programs/download.py data/pairs_world.csv
 
 Records go to ../raw/waves/EVENT/*.mseed. ../raw/waves/EVENT/done.json remembers what was asked and
 what came back, so nothing is asked twice and an interrupted run continues where it stopped.
@@ -10,7 +11,9 @@ A pair is "received", "no data" (the centers answered without it) or "failed" (n
 The program works in rounds until nothing is left to ask:
   - Earthquakes of South America come first, because they image the region of the paper.
   - What the California centers do not have is asked once at EarthScope, which holds, for example,
-    the TERRAscope records of 1991-1997.
+    the TERRAscope records of 1991-1997. Canadian records that EarthScope lacks are asked once at Natural
+    Resources Canada (NRCan), which had half of them in a test. Outside North America, what the first
+    center does not have is asked once at another center that lists the station.
   - What failed is asked again ten minutes later.
   - A network that returned nothing at all from three or more stations is asked once more, because a
     faulty request looks the same as missing records.
@@ -27,15 +30,17 @@ import numpy as np
 from obspy import read
 
 import fdsn
-from stations import AFTER_SCS, BEFORE_S, HERE, RAW
+from process import load_events
+from stations import AFTER_SCS, BEFORE_S, RAW
 
 # Stations in one request. EarthScope needs about 1.9 s per station (December 2026) and cuts a request
 # after 60 s, so 40 stations fail and 20 pass.
-PER_REQUEST = {"EarthScope": 20, "NCEDC": 40, "SCEDC": 20}
-WORKERS = {"EarthScope": 4, "NCEDC": 3, "SCEDC": 3}          # requests at the same time at one center
+PER_REQUEST = {"NCEDC": 40}                                 # 20 at all other centers
 ROUNDS = 8
 WAVES = RAW / "waves"
 SOUTH_AMERICA = -60, 15, -90, -30                           # latitudes and longitudes of the first earthquakes
+# Networks that EarthScope shares with their home center. What EarthScope lacks is asked there.
+HOME = {"CN": "NRCan", "PO": "NRCan", "C8": "NRCan", "AY": "NRCan", "DK": "GEOFON", "KP": "GEOFON", "GE": "GEOFON", "G": "EPOS-France", "WI": "EPOS-France"}
 stopped = set()                                             # centers that said "too many requests"
 volume = defaultdict(int)                                   # bytes received
 
@@ -54,11 +59,18 @@ def request_text(rows, origin):
     return "\n".join(lines) + "\n"
 
 
+def second(row):
+    """Another center that lists the station, or an empty name."""
+    if row.get("second"):
+        return row["second"]
+    return HOME.get(row["net"], "") if row["center"] == "EarthScope" else "" if "second" in row else "EarthScope"
+
+
 def lacking(row, center, before):
     """What to note when a center answers without this record."""
     if before == "ask again":
         return "no data, asked twice"
-    return "no data" if center == "EarthScope" else "not at home center"
+    return "not at home center" if center == row["center"] and second(row) else "no data"
 
 
 def fetch(event, origin, center, rows, states, number):
@@ -72,7 +84,9 @@ def fetch(event, origin, center, rows, states, number):
         print(f"STOP: {error}. No more requests to {center} in this run.", flush=True)
         return {}
     except ConnectionError as error:
-        if isinstance(error, fdsn.TooLarge) and len(rows) > 5:
+        if isinstance(error, fdsn.Refused) and len(rows) == 1:
+            return {name(rows[0]): "not open"}
+        if isinstance(error, fdsn.TooLarge) and len(rows) > 5 or isinstance(error, fdsn.Refused):
             half = len(rows) // 2
             return {**fetch(event, origin, center, rows[:half], states, f"{number}a"),
                     **fetch(event, origin, center, rows[half:], states, f"{number}b")}
@@ -101,12 +115,13 @@ def next_requests(pairs, done):
         if known in ("never asked", "failed"):
             groups[r["event"], r["center"]].append(r)
         elif known in ("not at home center", "ask again"):
-            groups[r["event"], "EarthScope"].append(r)
+            groups[r["event"], second(r) or r["center"]].append(r)
     jobs = []
     for (event, center), rows in groups.items():
         rows.sort(key=lambda r: (r["net"], r["sta"]))
         if center not in stopped:
-            jobs += [(event, center, rows[k:k + PER_REQUEST[center]]) for k in range(0, len(rows), PER_REQUEST[center])]
+            size = PER_REQUEST.get(center, 20)
+            jobs += [(event, center, rows[k:k + size]) for k in range(0, len(rows), size)]
     return jobs
 
 
@@ -142,7 +157,7 @@ def one_round(pairs, done, jobs, origins):
     if not alive:
         return False
     start, finished, left = time.time(), Counter(), Counter(j[1] for j in jobs if j[1] in alive)
-    pools = {c: ThreadPoolExecutor(WORKERS[c]) for c in alive}
+    pools = {c: ThreadPoolExecutor(fdsn.AT_ONCE.get(c, 3)) for c in alive}
     running = {}
     for k, (event, center, rows) in enumerate(jobs):
         if center in alive:
@@ -153,7 +168,10 @@ def one_round(pairs, done, jobs, origins):
         event, center = running[f]
         done[event].update(f.result())
         (WAVES / event).mkdir(parents=True, exist_ok=True)
-        (WAVES / event / "done.json").write_text(json.dumps(done[event]))
+        # Another download may have added stations of the same earthquake in the meantime: keep them.
+        known = WAVES / event / "done.json"
+        both = json.loads(known.read_text()) if known.is_file() else {}
+        known.write_text(json.dumps(both | f.result()))
         finished[center] += 1
         left[center] -= 1
         if time.time() - shown > 60 or not sum(left.values()):
@@ -166,7 +184,7 @@ def one_round(pairs, done, jobs, origins):
 
 def main(path):
     south, north, west, east = SOUTH_AMERICA
-    events = {e["id"]: e for e in json.loads((HERE / "data/events.json").read_text())}
+    events = load_events()
     pairs = list(csv.DictReader(open(path)))
     first = {i for i, e in events.items() if south < e["lat"] < north and west < e["lon"] < east}
     pairs.sort(key=lambda r: r["event"] not in first)

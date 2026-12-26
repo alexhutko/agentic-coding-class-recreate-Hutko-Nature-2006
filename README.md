@@ -1,39 +1,37 @@
+# The step in the D″ reflector beneath the Cocos plate, made again from public records
+
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-26 08:10 UTC · 2026-12-26 00:10 PST
+> **Status** · 2026-12-26 04:37 UTC · 2026-12-25 20:37 PST
 >
 > | | |
 > |---|---|
 > | **Done** | **Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. [Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) · [Results of version 1](version1/README.md) |
-> | **Running** | Large download: 30,474 of 30,474 earthquake-station pairs asked for, 20,264 received, about 0 h left |
-> | **Next** | The map of reflector heights for the whole globe, then new pages, report and summary |
+> | **Running** | Nothing |
+> | **Next** | The approved work is finished. What could follow: how wide the step is, and heights in the new regions corrected for the velocity in D″. [Handoff](HANDOFF.md) |
 > | **Time for a full run** | About 4 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md) |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $166.72 | $2,000 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 317.9 million, of which 308.0 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 6.80 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 2% · weekly 28% (whole account, read 2026-12-26 08:09 UTC) | |
-> | **CPUs in use now** | | 0.0 by this project, 0.0 by all of the user's programs | 48 for all of the user's programs |
-> | **CPU time** of finished runs | 2.0 CPU-hours | 77.1 CPU-hours | |
+> | **AI cost** at published prices | $43.92 | $126.67 | $2,000 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 242.7 million, of which 235.2 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.30 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 4% · weekly 20% (whole account, read 2026-12-26 04:36 UTC) | |
+> | **CPUs in use now** | | 0.0 by this project, 0.1 by all of the user's programs | 48 for all of the user's programs |
+> | **CPU time** of finished runs | 2.0 CPU-hours | 67.5 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
-> | **Disk** | 11.2 GB | 7.2 GB | 60 GB |
+> | **Disk** | 11.2 GB | 5.1 GB | 60 GB |
 >
 > **Questions that need the investigator:** none
 >
 > [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)
 <!-- status end -->
 
-# The step in the D″ reflector beneath the Cocos plate, made again from public records
-
-
-
 Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The investigator can change them at any time.
 
 ## What this is
 
-[Hutko et al. (2006)](https://doi.org/10.1038/nature04757) stacked 270 seismograms of South American earthquakes and found that a reflector near the base of the mantle steps by 100 km beneath the Cocos plate. A folded slab lying on the core would explain the step. This project makes the study again from public seismograms, figure by figure, with new Python programs. Then it repeats the study with 293 earthquakes since 1991 and all sites of USArray, in the same region and in new ones. The authors' programs and data files were not used.
+[Hutko et al. (2006)](https://doi.org/10.1038/nature04757) stacked 270 seismograms of South American earthquakes and found that a reflector near the base of the mantle steps by 100 km beneath the Cocos plate. A folded slab lying on the core would explain the step. This project makes the study again from public seismograms, figure by figure, with new Python programs. Then it repeats the study with all suitable earthquakes since 1991, first with all sites of USArray and then with stations of all continents, in the same region and around the globe. The authors' programs and data files were not used.
 
 ## Result
 
@@ -51,7 +49,11 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 | The same, ScS as reference | 222 km | 295 km | **73 km** |
 
 - **The width of the step is open.** A rise over 100 to 600 km fits the newer records. The paper gave less than about 100 km. [Test](figures/expanded/slope.png)
-- **New regions.** The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, and beneath northern Japan. Beneath the central Pacific it is weak. [Map](figures/expanded/heights.png)
+- **The whole globe.** 44,087 seismograms of 339 earthquakes cover 1,106 places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, beneath northern Japan, and beneath Siberia and the Arctic Ocean. Beneath the central Pacific it is weak. [Map](figures/world/heights.png)
+
+![Height of the reflector on the whole globe](figures/world/heights.png)
+
+*Height of the reflector above the core, with ScS (a) or S (b) as the reference phase. Gray: enough data, but no reflector found. [All worldwide figures](figures/world/README.md)*
 
 [More results](RESULTS.md) · [What is uncertain](Open_questions.md)
 
@@ -59,20 +61,23 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 
 | To do this | Open this |
 |---|---|
-| Read a short paper about the results | [summary/summary.pdf](summary/summary.pdf) |
+| Read a short paper about the results | [Page by page](summary/summary_pages/README.md) · [PDF](summary/summary.pdf?raw=true) |
 | See every figure of the 2006 paper, made again | [Original data set](figures/original/README.md) · [all records since 1991, same region](figures/modern/README.md) |
-| See new regions of the core–mantle boundary | [Expanded data set](figures/expanded/README.md) |
+| See new regions of the core–mantle boundary | [The whole globe](figures/world/README.md) · [stations of North America](figures/expanded/README.md) |
+| Find out where on the globe the data are dense enough, for example in Alaska and Europe | [Coverage](questions/3_globe.md) |
+| Read why a red band in one section is not a reflector | [The red band in section P2–P2′](questions/1_red_band.md) |
+| Read why the central Pacific differs from Avants et al. (2006), and which of their data are missing | [The nine bins](questions/2_avants_2006.md) |
 | Check, figure by figure, what agrees with the paper | [Figure-by-figure record](Figure_record.md) |
-| Look at the seismograms of every earthquake | Data supplements: [original](supplements/data_original.pdf) · [same region](supplements/data_modern.pdf) · [expanded](supplements/data_expanded.pdf) |
+| Look at the seismograms of every earthquake, with the trace that divided them, the filters and the water level | [Data supplements](supplements/README.md) |
 | Learn how it works: equations, settings, assumptions, checks | [Methods](METHODS.md) |
 | Find out which earthquakes and stations were used, and which are missing | [Data](DATA.md) |
 | See what changed since the first attempt | [Version 1 and version 2](DIFFERENCES.md) |
-| See the results of version 1 (Codex, October 2026), which did not confirm the step | [All its figures](version1/README.md) · [its report](version1/report/report.pdf) |
+| See the results of version 1 (Codex, October 2026), which did not confirm the step | [All its figures](version1/README.md) · [its report, page by page](version1/report/report_pages/README.md) |
 | Run it | [Below](#run-it) |
 | Know how long each step takes | [Timeline](TIMELINE.md) |
-| Read everything in one document | [report/report.pdf](report/report.pdf) |
+| Read everything in one document | [Page by page](report/report_pages/README.md) · [PDF](report/report.pdf?raw=true) |
 | Follow the decisions, or continue the work | [Decisions](Working_Decisions.md) · [Open questions](Open_questions.md) · [Handoff](HANDOFF.md) |
-| See what the AI work cost, in dollars, tokens and power | [usage.pdf](usage.pdf) |
+| See what the AI work cost, in dollars, tokens and power | [Picture](usage.png) · [PDF](usage.pdf?raw=true) |
 | Look up a reference | [References](REFERENCES.md) |
 
 ## Time
@@ -88,10 +93,10 @@ bash scripts/setup.sh      # once: Python packages and LaTeX, inside this folder
 bash rebuild.sh            # everything: records, seismograms, tests, figures, pages, PDF files
 ```
 
-The download needs a free EarthScope account. **The user must add their own login**: a file `~/.earthscope_credentials` with the two lines `username=...` and `password=...`. NCEDC and SCEDC need no account. `bash rebuild.sh figures` starts at a later step, and records that are on disk are not asked for again.
+The download needs a free EarthScope account. **The user must add their own login**: a file `~/.earthscope_credentials` with the two lines `username=...` and `password=...`. The other data centers need no account. `bash rebuild.sh figures` starts at a later step, and records that are on disk are not asked for again.
 
 ## Who did what
 
 Programs, figures and text of version 2: Claude Opus 5.6 (Anthropic), December 2026. Direction, decisions and review: Alexander R. Hutko, first author of the 2006 paper. Version 1 was made by Codex (OpenAI) in October 2026 and is kept in [version1](version1/README.md).
 
-Records: EarthScope Data Services, the Northern California Earthquake Data Center and the Southern California Earthquake Data Center. Earthquakes: U.S. Geological Survey and the Global CMT project. [Networks and credits](DATA.md#credits)
+Records: EarthScope Data Services, the Northern and Southern California Earthquake Data Centers, and the data centers of Europe, Australia and New Zealand listed under [Data](DATA.md). Earthquakes: U.S. Geological Survey and the Global CMT project. [Networks and credits](DATA.md#credits)

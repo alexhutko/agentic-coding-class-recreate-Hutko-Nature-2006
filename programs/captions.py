@@ -197,6 +197,7 @@ def label(name):
 
 def tex(text):
     text = re.sub(r"\[\[(.+?)\]\]", lambda m: label(m.group(1)).replace(" ", "~"), text)
+    text = re.sub(r"(?<!\[)\[([^\]\[]+)\]\([^)]+\)", r"\1", text)                   # links of the web pages
     text = text.replace("&", r"\&").replace("%", r"\%").replace("#", r"\#")
     return re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", text)
 
@@ -213,7 +214,7 @@ def main():
     for name in (k for k in ORDER if k in made):
         title, text = made[name]
         text = re.sub(r"\[\[(.+?)\]\]", lambda m: label(m.group(1)), text)
-        page.append(f"![{title}]({name}.png)\n\n**{label(name)} | {title}** {text} [PDF]({name}.pdf)\n")
+        page.append(f"![{title}]({name}.png)\n\n**{label(name)} | {title}** {text} [Scalable copy (PDF)]({name}.pdf)\n")
     (HERE / "figures/compare/README.md").write_text("\n".join(page))
     folder = HERE / "summary"
     folder.mkdir(exist_ok=True)

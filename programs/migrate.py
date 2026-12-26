@@ -37,15 +37,15 @@ def load_traces(name, events, only=None, everything=False):
     """All used seismograms of a data set, with their reference times. everything: rejected ones too."""
     rows = []
     for path in sorted((RAW.parent / "processed" / name).glob("*.npz")):
-        if only and path.stem not in only:
+        if only and P.event_of(path.stem) not in only:
             continue
         z = dict(np.load(path))                        # unpacked once; asking the file again for every row is slow
-        e = events[path.stem]
+        e = events[P.event_of(path.stem)]
         for k in range(len(z["station"])):
             if z["used"][k] or everything:
-                rows.append(dict(event=e["id"], elat=e["lat"], elon=e["lon"], depth=e["depth"], station=str(z["station"][k]),
+                rows.append(dict(event=e["id"], group=path.stem, elat=e["lat"], elon=e["lon"], depth=e["depth"], station=str(z["station"][k]),
                                  lat=float(z["lat"][k]), lon=float(z["lon"][k]), distance=float(z["distance"][k]),
-                                 s=float(z["s"][k]), scs=float(z["scs"][k]), trace=z["deconvolved"][k]))
+                                 s=float(z["s"][k]), scs=float(z["scs"][k]), trace=z["deconvolved"][k], highpass=float(z["highpass"][k])))
     return rows
 
 

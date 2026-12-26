@@ -1,6 +1,6 @@
 """Talk to the data centers: heartbeat, station lists and seismograms.
 
-EarthScope is asked with the login in ~/.earthscope_credentials (two lines, username=... and
+All records used here are open to everybody. EarthScope is asked with the login in ~/.earthscope_credentials (two lines, username=... and
 password=...). The user must add their own. Without the file EarthScope allows 1 GiB per day.
 The login is kept in memory, sent only to EarthScope, and never printed or saved.
 """
@@ -14,17 +14,36 @@ from requests.auth import HTTPDigestAuth
 
 CENTERS = {"EarthScope": "https://service.earthscope.org",
            "NCEDC": "https://service.ncedc.org",
-           "SCEDC": "https://service.scedc.caltech.edu"}
-HEARTBEAT = {"EarthScope": "IU ANMO 00 BHZ", "NCEDC": "BK BKS 00 BHZ", "SCEDC": "CI GSC -- BHZ"}
+           "SCEDC": "https://service.scedc.caltech.edu",
+           "NRCan": "https://earthquakescanada.nrcan.gc.ca",         # Natural Resources Canada
+           # Centers with stations outside North America. The addresses are those of EarthScope's list of centers (fedcatalog).
+           "GEOFON": "http://geofon.gfz-potsdam.de",                 # GFZ Potsdam, Germany
+           "EPOS-France": "http://ws.resif.fr",
+           "ORFEUS": "http://www.orfeus-eu.org",                     # KNMI, Netherlands
+           "INGV": "http://webservices.ingv.it",                     # Italy
+           "ETH": "http://eida.ethz.ch",                             # Switzerland
+           "BGR": "http://eida.bgr.de",                              # Hannover, Germany
+           "LMU": "http://erde.geophysik.uni-muenchen.de",           # Munich, Germany
+           "NOA": "http://eida.gein.noa.gr",                         # Athens, Greece
+           "NIEP": "https://eida-sc3.infp.ro",                       # Romania
+           "KOERI": "http://eida-service.koeri.boun.edu.tr",         # Istanbul, Turkey
+           "IGN": "https://fdsnws.sismologia.ign.es",                # Spain
+           "Bergen": "http://eida.geo.uib.no",                       # Norway
+           "AusPass": "http://auspass.edu.au",                       # Australia
+           "GeoNet": "https://service.geonet.org.nz"}                # New Zealand
+# The control minute: a permanent station that runs for many years at each center
+HEARTBEAT = {"EarthScope": "IU ANMO 00 BHZ", "NCEDC": "BK BKS 00 BHZ", "SCEDC": "CI GSC -- BHZ", "NRCan": "CN PGC -- HHZ", "GEOFON": "GE STU -- BHZ", "EPOS-France": "G SSB 00 BHZ",
+             "ORFEUS": "NL HGN 02 BHZ", "INGV": "MN AQU -- BHZ", "ETH": "CH DAVOX -- BHZ", "BGR": "GR GRA1 -- BHZ", "LMU": "BW FFB2 -- BHZ", "NOA": "HL ATH -- HHZ",
+             "NIEP": "BS JMB -- HHZ", "KOERI": "KO ISK -- HHZ", "IGN": "ES EMIN -- HHZ", "Bergen": "NO NAO01 00 BHZ", "AusPass": "S1 AUDHS -- BHZ", "GeoNet": "NZ RTZ 10 HHZ"}
 HEARTBEAT_MINUTE = "2025-06-01T00:00:00 2025-06-01T00:01:00"
-AT_ONCE = 4                        # requests running at one time at one center
+AT_ONCE = {"EarthScope": 4, "AusPass": 1, "NRCan": 1}   # requests running at one time at one center; 3 at the others. These two soon say "too many requests"
+PAUSE = {"AusPass": 2.0, "NRCan": 2.0}             # seconds between the starts of two requests; 0.1 at the others
 # A running request holds one of four small files per center, which Linux locks for it. That way all programs
 # of this project share the four places, and the place of a program that stops is free again at once.
 PLACES = Path(__file__).resolve().parents[2] / "raw/requests"
 # Another project of the same user lists its running requests in this file, one per line: state, center, ...,
 # process number. Both projects together keep to AT_ONCE. Without the file only this program is counted.
 OTHERS = Path(os.environ.get("OTHER_DOWNLOADS", Path.home() / "DATA/RUPTURE_IMAGING/current_download_requests"))
-OTHER_NAMES = {"EarthScope": "earthscope", "NCEDC": "service.ncedc.org", "SCEDC": "service.scedc.caltech.edu"}
 
 
 class CenterStopped(Exception):
@@ -36,7 +55,8 @@ def others_running(center):
     if not OTHERS.is_file():
         return 0
     lines = [x.split("\t") for x in OTHERS.read_text().splitlines()]
-    return sum(x[:2] == ["active", OTHER_NAMES[center]] and Path("/proc", x[-1]).exists() for x in lines)
+    name = "earthscope" if center == "EarthScope" else CENTERS[center].split("//")[1]
+    return sum(x[:2] == ["active", name] and Path("/proc", x[-1]).exists() for x in lines)
 
 
 def wait_for_place(center):
@@ -47,11 +67,11 @@ def wait_for_place(center):
     with open(PLACES / f"{center}_line", "w") as line:
         fcntl.flock(line, fcntl.LOCK_EX)
         while True:
-            for k in range(AT_ONCE - others_running(center)):
+            for k in range(AT_ONCE.get(center, 3) - others_running(center)):
                 place = open(PLACES / f"{center}_{k + 1}", "w")
                 try:
                     fcntl.flock(place, fcntl.LOCK_EX | fcntl.LOCK_NB)
-                    time.sleep(0.1)     # a program never starts requests closer together than this
+                    time.sleep(PAUSE.get(center, 0.1))     # a program never starts requests closer together than this
                     return place
                 except BlockingIOError:
                     place.close()
@@ -76,7 +96,11 @@ def login():
 
 
 class TooLarge(ConnectionError):
-    """The center gave up on the request (HTTP 504). A smaller one usually works."""
+    """The center gave up on the request (HTTP 504 or 413). A smaller one usually works."""
+
+
+class Refused(ConnectionError):
+    """Some of the records asked for are not open to everybody (HTTP 401 or 403)."""
 
 
 def ask(center, service, text=None, params=None, silence=60):
@@ -106,8 +130,10 @@ def ask(center, service, text=None, params=None, silence=60):
                 raise CenterStopped(f"{center}: HTTP {r.status_code}")
             time.sleep(60)
             continue
-        if r.status_code == 504:
-            raise TooLarge(f"{center}: request cut after 60 s")
+        if r.status_code in (504, 413):
+            raise TooLarge(f"{center}: request too large (HTTP {r.status_code})")
+        if r.status_code in (401, 403):
+            raise Refused(f"{center}: HTTP {r.status_code}")
         raise ConnectionError(f"{center}: HTTP {r.status_code} {' '.join(r.text.split())[:120]!r}")
     return b""
 
