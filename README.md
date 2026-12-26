@@ -1,6 +1,6 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-26 05:20 UTC · 2026-12-25 21:20 PST
+> **Status** · 2026-12-26 05:30 UTC · 2026-12-25 21:30 PST
 >
 > | | |
 > |---|---|
@@ -11,11 +11,11 @@
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $129.25 | $2,000 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 248.1 million, of which 240.6 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.38 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 7% · weekly 21% (whole account, read 2026-12-26 05:19 UTC) | |
-> | **CPUs in use now** | | 0.0 by this project, 1.1 by all of the user's programs | 48 for all of the user's programs |
+> | **AI cost** at published prices | $43.92 | $129.70 | $2,000 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 249.4 million, of which 241.8 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.39 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 8% · weekly 21% (whole account, read 2026-12-26 05:26 UTC) | |
+> | **CPUs in use now** | | 0.0 by this project, 0.0 by all of the user's programs | 48 for all of the user's programs |
 > | **CPU time** of finished runs | 2.0 CPU-hours | 67.5 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
 > | **Disk** | 11.2 GB | 5.1 GB | 60 GB |
