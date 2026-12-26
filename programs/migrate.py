@@ -74,6 +74,10 @@ def tables(depths, workers=16):
     return [_table(d) for d in depths]
 
 
+FADE_LATE = 0.5                     # the last half of the aperture (s) in which the weight goes to zero
+FADE_TURNING = 3.0                  # degrees before the turning point of a ray in which the weight goes to zero
+
+
 def rays(table, aperture):
     """The leg times of one source depth: all legs, or for an aperture only those that leave the point upward."""
     return np.where(TT.GRID <= table["upward"][:, None], table["legs"], np.nan) if aperture else table["legs"]
@@ -105,7 +109,8 @@ def prepare(rows, reference="S", hide_scs=False, workers=16, model=None, apertur
     aperture: None as in the paper, where a seismogram adds to every point its rays can reach. Or a number of
     seconds: then it adds only where the wave arrives less than that after a mirror reflection from the same depth,
     and only by rays that leave the point upward. That keeps seismograms that reflect far away out of the image.
-    The paper's stations stood close together and did not need it.
+    The paper's stations stood close together and did not need it. The weight fades out before both limits (FADE_LATE,
+    FADE_TURNING). With hard limits all seismograms of an earthquake stop at the same line, which looks like an edge in the Earth.
     """
     distances = np.array([r["distance"] for r in rows])
     groups = {}
@@ -139,18 +144,28 @@ def prepare(rows, reference="S", hide_scs=False, workers=16, model=None, apertur
     legs = np.array([x[0] for x in times])
     up = rays(_table(0.0), aperture)
     least = _least(np.nan_to_num(legs, nan=-1e9), np.nan_to_num(up, nan=-1e9), event, distances, TT.GRID[1]) if aperture else np.empty((0, 0))
+    # Last column of the travel-time tables with a ray, for each earthquake and depth, and for the legs to the stations.
+    last = [(np.isfinite(x) * np.arange(x.shape[-1])).max(-1).astype(float) for x in (legs, up)] if aperture else [np.empty((0, 0)), np.empty(0)]
     station, number = np.unique([[r["lat"], r["lon"]] for r in rows], axis=0, return_inverse=True)
-    return dict(traces=traces, live=live, zero=zero, event=event, legs=legs, up=up, model=model, latest=least + (aperture or 0),
+    return dict(traces=traces, live=live, zero=zero, event=event, legs=legs, up=up, model=model, latest=least + (aperture or 0), last=last, late=FADE_LATE * (aperture or 0),
                 source=np.array([[rows[groups[n][0]]["elat"], rows[groups[n][0]]["elon"], rows[groups[n][0]]["depth"]] for n in names]),
                 station=station, number=number.ravel())
 
 
+@numba.njit(fastmath=True, cache=True)
+def fade(x):
+    """Weight near a limit: 1 for x of 1 and more, 0 at the limit (x = 0), a cosine between them."""
+    return 1.0 if x >= 1 else 0.0 if x <= 0 else 0.5 - 0.5 * np.cos(np.pi * x)
+
+
 @numba.njit(parallel=True, fastmath=True, cache=True)
-def _stack(d_source, d_station, event, station, legs, up, late_source, late_station, latest, traces, live, zero, weight, dt, step):
+def _stack(d_source, d_station, event, station, legs, up, late_source, late_station, latest, last_leg, last_up, late, traces, live, zero, weight, dt, step):
     """Sum and count at every point (first index) and depth (second index).
 
     late_source, late_station: extra time (s) of the two legs in a tomography model, or empty arrays for PREM.
+    latest, last_leg, last_up: the limits of the image with an aperture, or empty arrays. late: seconds before the first limit in which the weight fades out.
     """
+    turning = FADE_TURNING / step
     corrected = late_source.size > 0
     n_points, n_depths = d_source.shape[1], legs.shape[1]
     total, count = np.zeros((n_points, n_depths)), np.zeros((n_points, n_depths))
@@ -169,16 +184,19 @@ def _stack(d_source, d_station, event, station, legs, up, late_source, late_stat
                 arrive = leg + up[z, ib] * (1 - fb) + up[z, ib + 1] * fb
                 if not arrive > 0:                       # beyond the horizontal ray
                     continue
-                if latest.size and arrive > latest[k, z]:   # far from the place of a mirror reflection
-                    continue
+                w = weight[k]
+                if latest.size:                          # less weight far from the place of a mirror reflection, and near the turning point of a ray
+                    w *= fade((latest[k, z] - arrive) / late) * fade((last_leg[event[k], z] - a) / turning) * fade((last_up[z] - b) / turning)
+                    if w <= 0:
+                        continue
                 if corrected:
                     arrive += late_source[event[k], i, z] + late_station[station[k], i, z]
                 x = (zero[k] + arrive) / dt
                 j = int(x)
                 if x < 0 or j >= length - 1 or not live[k, j]:    # outside the seismogram, or removed
                     continue
-                total[i, z] += weight[k] * (traces[k, j] * (1 - x + j) + traces[k, j + 1] * (x - j))
-                count[i, z] += weight[k]
+                total[i, z] += w * (traces[k, j] * (1 - x + j) + traces[k, j + 1] * (x - j))
+                count[i, z] += w
     return total, count
 
 
@@ -203,7 +221,7 @@ def stack(ready, lat, lon, weight=None, late=None):
     # nan marks distances beyond the horizontal ray. numba's fast math may drop nan, so use a large negative.
     legs, up = np.nan_to_num(ready["legs"], nan=-1e9), np.nan_to_num(ready["up"], nan=-1e9)
     late_source, late_station = (late or delays(ready, lat, lon)) if ready["model"] else (np.empty((0, 0, 0)),) * 2
-    return _stack(d_source, d_station, ready["event"], ready["number"], legs, up, late_source, late_station, ready["latest"], ready["traces"], ready["live"], ready["zero"], w, P.DT, TT.GRID[1])
+    return _stack(d_source, d_station, ready["event"], ready["number"], legs, up, late_source, late_station, ready["latest"], *ready["last"], ready["late"], ready["traces"], ready["live"], ready["zero"], w, P.DT, TT.GRID[1])
 
 
 PAPER_SIZE = 270                    # seismograms in the paper: images are scaled to this number, so that colors compare

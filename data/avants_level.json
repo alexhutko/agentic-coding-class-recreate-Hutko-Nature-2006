@@ -1,0 +1,374 @@
+[
+ {
+  "choice": "Version 2: wavelet filtered like the records, corners 0.015–0.03 Hz",
+  "used": 298,
+  "median_level": -0.118,
+  "median_correlation": 0.69,
+  "bins": {
+   "A": {
+    "used": 9,
+    "at_290_km": -0.04,
+    "level": -0.041,
+    "correlation": 0.68
+   },
+   "B": {
+    "used": 15,
+    "at_290_km": 0.18,
+    "level": -0.118,
+    "correlation": 0.63
+   },
+   "C": {
+    "used": 41,
+    "at_290_km": -0.03,
+    "level": -0.127,
+    "correlation": 0.36
+   },
+   "D": {
+    "used": 37,
+    "at_290_km": 0.29,
+    "level": -0.004,
+    "correlation": 0.77
+   },
+   "E": {
+    "used": 62,
+    "at_290_km": 0.09,
+    "level": -0.119,
+    "correlation": 0.7
+   },
+   "F": {
+    "used": 31,
+    "at_290_km": -0.02,
+    "level": -0.118,
+    "correlation": 0.57
+   },
+   "G": {
+    "used": 18,
+    "at_290_km": 0.86,
+    "level": 0.134,
+    "correlation": 0.69
+   },
+   "H": {
+    "used": 34,
+    "at_290_km": 0.21,
+    "level": -0.076,
+    "correlation": 0.72
+   },
+   "I": {
+    "used": 30,
+    "at_290_km": 0.28,
+    "level": -0.264,
+    "correlation": 0.86
+   }
+  }
+ },
+ {
+  "choice": "wavelet not filtered, corners 0.005–0.02 Hz (as printed in the paper)",
+  "used": 314,
+  "median_level": -0.053,
+  "median_correlation": 0.6,
+  "bins": {
+   "A": {
+    "used": 9,
+    "at_290_km": -0.23,
+    "level": -0.044,
+    "correlation": 0.55
+   },
+   "B": {
+    "used": 16,
+    "at_290_km": 0.03,
+    "level": -0.053,
+    "correlation": -0.56
+   },
+   "C": {
+    "used": 41,
+    "at_290_km": 0.05,
+    "level": -0.104,
+    "correlation": 0.64
+   },
+   "D": {
+    "used": 38,
+    "at_290_km": 0.32,
+    "level": 0.05,
+    "correlation": 0.61
+   },
+   "E": {
+    "used": 67,
+    "at_290_km": -0.04,
+    "level": -0.062,
+    "correlation": 0.59
+   },
+   "F": {
+    "used": 34,
+    "at_290_km": -0.1,
+    "level": -0.119,
+    "correlation": 0.6
+   },
+   "G": {
+    "used": 18,
+    "at_290_km": 0.67,
+    "level": 0.152,
+    "correlation": 0.49
+   },
+   "H": {
+    "used": 34,
+    "at_290_km": 0.27,
+    "level": -0.049,
+    "correlation": 0.75
+   },
+   "I": {
+    "used": 34,
+    "at_290_km": 0.11,
+    "level": -0.154,
+    "correlation": 0.66
+   }
+  }
+ },
+ {
+  "choice": "wavelet filtered, corners 0.005–0.02 Hz",
+  "used": 290,
+  "median_level": -0.123,
+  "median_correlation": 0.71,
+  "bins": {
+   "A": {
+    "used": 9,
+    "at_290_km": -0.15,
+    "level": -0.121,
+    "correlation": 0.71
+   },
+   "B": {
+    "used": 15,
+    "at_290_km": 0.32,
+    "level": -0.149,
+    "correlation": 0.01
+   },
+   "C": {
+    "used": 40,
+    "at_290_km": 0.1,
+    "level": -0.152,
+    "correlation": 0.73
+   },
+   "D": {
+    "used": 36,
+    "at_290_km": 0.26,
+    "level": 0.009,
+    "correlation": 0.62
+   },
+   "E": {
+    "used": 58,
+    "at_290_km": 0.03,
+    "level": -0.123,
+    "correlation": 0.73
+   },
+   "F": {
+    "used": 30,
+    "at_290_km": 0.02,
+    "level": -0.124,
+    "correlation": 0.51
+   },
+   "G": {
+    "used": 18,
+    "at_290_km": 0.63,
+    "level": 0.15,
+    "correlation": 0.73
+   },
+   "H": {
+    "used": 33,
+    "at_290_km": 0.25,
+    "level": -0.1,
+    "correlation": 0.71
+   },
+   "I": {
+    "used": 30,
+    "at_290_km": 0.22,
+    "level": -0.263,
+    "correlation": 0.76
+   }
+  }
+ },
+ {
+  "choice": "wavelet not filtered, corners 0.015–0.03 Hz",
+  "used": 313,
+  "median_level": 0.039,
+  "median_correlation": 0.6,
+  "bins": {
+   "A": {
+    "used": 9,
+    "at_290_km": -0.11,
+    "level": 0.039,
+    "correlation": 0.62
+   },
+   "B": {
+    "used": 16,
+    "at_290_km": -0.09,
+    "level": 0.066,
+    "correlation": 0.35
+   },
+   "C": {
+    "used": 41,
+    "at_290_km": -0.18,
+    "level": 0.037,
+    "correlation": 0.35
+   },
+   "D": {
+    "used": 37,
+    "at_290_km": 0.17,
+    "level": 0.147,
+    "correlation": 0.73
+   },
+   "E": {
+    "used": 68,
+    "at_290_km": -0.11,
+    "level": 0.072,
+    "correlation": 0.49
+   },
+   "F": {
+    "used": 35,
+    "at_290_km": -0.21,
+    "level": 0.011,
+    "correlation": 0.33
+   },
+   "G": {
+    "used": 18,
+    "at_290_km": 0.72,
+    "level": 0.252,
+    "correlation": 0.6
+   },
+   "H": {
+    "used": 34,
+    "at_290_km": 0.08,
+    "level": 0.036,
+    "correlation": 0.73
+   },
+   "I": {
+    "used": 34,
+    "at_290_km": 0.05,
+    "level": -0.011,
+    "correlation": 0.81
+   }
+  }
+ },
+ {
+  "choice": "Version 2 with a water level of 0.0001 (printed for 38 of their events)",
+  "used": 276,
+  "median_level": -0.074,
+  "median_correlation": 0.71,
+  "bins": {
+   "A": {
+    "used": 9,
+    "at_290_km": -0.05,
+    "level": -0.074,
+    "correlation": 0.73
+   },
+   "B": {
+    "used": 15,
+    "at_290_km": 0.25,
+    "level": -0.152,
+    "correlation": 0.17
+   },
+   "C": {
+    "used": 38,
+    "at_290_km": 0.04,
+    "level": -0.121,
+    "correlation": 0.66
+   },
+   "D": {
+    "used": 33,
+    "at_290_km": 0.23,
+    "level": 0.024,
+    "correlation": 0.76
+   },
+   "E": {
+    "used": 51,
+    "at_290_km": 0.05,
+    "level": -0.115,
+    "correlation": 0.71
+   },
+   "F": {
+    "used": 30,
+    "at_290_km": -0.1,
+    "level": -0.058,
+    "correlation": 0.71
+   },
+   "G": {
+    "used": 18,
+    "at_290_km": 0.74,
+    "level": 0.123,
+    "correlation": 0.79
+   },
+   "H": {
+    "used": 34,
+    "at_290_km": 0.43,
+    "level": -0.026,
+    "correlation": 0.65
+   },
+   "I": {
+    "used": 30,
+    "at_290_km": 0.15,
+    "level": -0.233,
+    "correlation": 0.72
+   }
+  }
+ },
+ {
+  "choice": "Version 2, noisy and ringing seismograms kept",
+  "used": 399,
+  "median_level": -0.071,
+  "median_correlation": 0.64,
+  "bins": {
+   "A": {
+    "used": 10,
+    "at_290_km": -0.05,
+    "level": -0.016,
+    "correlation": 0.64
+   },
+   "B": {
+    "used": 26,
+    "at_290_km": 0.05,
+    "level": -0.071,
+    "correlation": 0.34
+   },
+   "C": {
+    "used": 47,
+    "at_290_km": -0.06,
+    "level": -0.158,
+    "correlation": -0.02
+   },
+   "D": {
+    "used": 41,
+    "at_290_km": 0.27,
+    "level": 0.01,
+    "correlation": 0.76
+   },
+   "E": {
+    "used": 113,
+    "at_290_km": 0.17,
+    "level": -0.165,
+    "correlation": 0.46
+   },
+   "F": {
+    "used": 40,
+    "at_290_km": 0.03,
+    "level": -0.161,
+    "correlation": 0.25
+   },
+   "G": {
+    "used": 18,
+    "at_290_km": 0.86,
+    "level": 0.134,
+    "correlation": 0.69
+   },
+   "H": {
+    "used": 35,
+    "at_290_km": 0.23,
+    "level": -0.071,
+    "correlation": 0.72
+   },
+   "I": {
+    "used": 34,
+    "at_290_km": 0.23,
+    "level": -0.258,
+    "correlation": 0.85
+   }
+  }
+ }
+]

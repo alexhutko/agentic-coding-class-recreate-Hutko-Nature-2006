@@ -221,7 +221,7 @@ def fig_sections(numbers=(8, 2, 12, 14)):
                 ax.plot([g, g], [k - 0.25, k + 0.25], color=INK, lw=0.9)
         axes[0].set_yticks(range(len(order)), [f"{r[1].split('.')[1]}  {r[0]:.1f}\u00b0" for r in order], fontsize=6)
         fig.text(0.012, 1 - 0.07 / fig.get_figheight(), headline(event), fontsize=8, fontweight="bold", va="top")
-        fig.text(0.012, 1 - 0.23 / fig.get_figheight(), BANDS, fontsize=6, va="top")
+        fig.text(0.012, 1 - 0.23 / fig.get_figheight(), BANDS if first else BANDS[BANDS.index("Version 2"):], fontsize=6, va="top")
         save(fig, f"compare/section_{event['time'][:10]}")
 
 

@@ -1,92 +1,102 @@
 {
  "EarthScope": {
-  "first": 62239,
-  "received": 42108,
-  "good": 26851
+  "first": 84440,
+  "received": 57343,
+  "good": 34613
  },
  "SCEDC": {
-  "first": 13314,
-  "received": 11612,
-  "good": 7648
+  "first": 13906,
+  "received": 12092,
+  "good": 7798
  },
  "NCEDC": {
-  "first": 6885,
-  "received": 6245,
-  "good": 3839
+  "first": 7883,
+  "received": 7134,
+  "good": 4128
  },
  "GEOFON": {
-  "first": 2201,
-  "received": 2439,
-  "good": 820
+  "first": 3030,
+  "received": 3286,
+  "good": 1657
  },
  "NRCan": {
   "first": 0,
-  "received": 1421,
-  "good": 0
- },
- "KOERI": {
-  "first": 1972,
-  "received": 1350,
-  "good": 757
- },
- "INGV": {
-  "first": 1574,
-  "received": 1191,
-  "good": 599
- },
- "ORFEUS": {
-  "first": 1871,
-  "received": 1046,
-  "good": 424
+  "received": 2148,
+  "good": 1134
  },
  "EPOS-France": {
-  "first": 1071,
-  "received": 866,
-  "good": 509
+  "first": 2286,
+  "received": 1981,
+  "good": 1192
+ },
+ "INGV": {
+  "first": 2547,
+  "received": 1902,
+  "good": 964
+ },
+ "KOERI": {
+  "first": 2647,
+  "received": 1785,
+  "good": 972
+ },
+ "ORFEUS": {
+  "first": 2888,
+  "received": 1655,
+  "good": 773
  },
  "BGR": {
-  "first": 1024,
-  "received": 820,
-  "good": 504
+  "first": 1511,
+  "received": 1213,
+  "good": 705
  },
  "NIEP": {
-  "first": 1384,
-  "received": 677,
-  "good": 353
- },
- "Bergen": {
-  "first": 847,
-  "received": 676,
-  "good": 498
- },
- "IGN": {
-  "first": 611,
-  "received": 557,
-  "good": 271
+  "first": 2008,
+  "received": 1009,
+  "good": 453
  },
  "GeoNet": {
-  "first": 551,
-  "received": 548,
-  "good": 193
+  "first": 969,
+  "received": 961,
+  "good": 296
  },
- "NOA": {
-  "first": 519,
-  "received": 392,
-  "good": 224
+ "IGN": {
+  "first": 1018,
+  "received": 943,
+  "good": 436
  },
- "ETH": {
-  "first": 372,
-  "received": 389,
-  "good": 223
+ "Bergen": {
+  "first": 946,
+  "received": 769,
+  "good": 556
+ },
+ "BGS": {
+  "first": 864,
+  "received": 730,
+  "good": 405
  },
  "AusPass": {
-  "first": 437,
-  "received": 387,
-  "good": 184
+  "first": 804,
+  "received": 727,
+  "good": 302
+ },
+ "ETH": {
+  "first": 707,
+  "received": 721,
+  "good": 510
+ },
+ "NOA": {
+  "first": 681,
+  "received": 509,
+  "good": 273
  },
  "LMU": {
-  "first": 302,
-  "received": 296,
-  "good": 193
+  "first": 525,
+  "received": 497,
+  "good": 278
+ },
+ "ICGC": {
+  "first": 314,
+  "received": 258,
+  "good": 124
  }
 }

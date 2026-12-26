@@ -575,6 +575,14 @@ def fig_S7(d):
             ax.plot(time, r["distance"] + 0.7 * r["trace"], color=INK, lw=0.9)
             ax.plot([r["s"] - r["scs"]] * 2, [r["distance"] + 0.72, r["distance"] + 0.86], color="#1f6fd0", lw=1.2)
             ax.text(64, r["distance"], f"{name}", fontsize=7, va="center")
+    # Upper left: the traces that divided these seismograms, on the same time scale
+    z = np.load(RAW.parent / f"processed/original/{event}.npz")
+    corners = {float(c) for s, c in zip(z["station"], z["highpass"]) if str(s).split(".")[-1] in ("MHC", "PKD1", "ISA")}
+    ax.text(-73.5, 80.72, "divided by", fontsize=6.5, color=F.PULSE, va="center")
+    for k, (label, time, x) in enumerate(q for q in F.new_pulses(z) if float(q[0].split()[0]) in corners):
+        near = np.abs(time) <= 14
+        ax.plot(time[near] - 59, 80.1 - 0.5 * k + 0.4 * x[near], color=F.PULSE, lw=1.0)
+        ax.text(-43.5, 80.1 - 0.5 * k, label, fontsize=6.5, color=F.PULSE, va="center")
     ax.axvline(0, color=SOFT, lw=0.6, ls=(0, (4, 2)), zorder=0)
     ax.axvline(-7.3, color="#c22f1f", lw=0.6, ls=(0, (4, 2)), zorder=0)
     ax.text(0.6, 80.35, "ScS", fontsize=7)

@@ -29,12 +29,14 @@ CENTERS = {"EarthScope": "https://service.earthscope.org",
            "KOERI": "http://eida-service.koeri.boun.edu.tr",         # Istanbul, Turkey
            "IGN": "https://fdsnws.sismologia.ign.es",                # Spain
            "Bergen": "http://eida.geo.uib.no",                       # Norway
+           "BGS": "https://eida.bgs.ac.uk",                          # British Geological Survey
+           "ICGC": "https://ws.icgc.cat",                            # Catalonia, Spain
            "AusPass": "http://auspass.edu.au",                       # Australia
            "GeoNet": "https://service.geonet.org.nz"}                # New Zealand
 # The control minute: a permanent station that runs for many years at each center
 HEARTBEAT = {"EarthScope": "IU ANMO 00 BHZ", "NCEDC": "BK BKS 00 BHZ", "SCEDC": "CI GSC -- BHZ", "NRCan": "CN PGC -- HHZ", "GEOFON": "GE STU -- BHZ", "EPOS-France": "G SSB 00 BHZ",
              "ORFEUS": "NL HGN 02 BHZ", "INGV": "MN AQU -- BHZ", "ETH": "CH DAVOX -- BHZ", "BGR": "GR GRA1 -- BHZ", "LMU": "BW FFB2 -- BHZ", "NOA": "HL ATH -- HHZ",
-             "NIEP": "BS JMB -- HHZ", "KOERI": "KO ISK -- HHZ", "IGN": "ES EMIN -- HHZ", "Bergen": "NO NAO01 00 BHZ", "AusPass": "S1 AUDHS -- BHZ", "GeoNet": "NZ RTZ 10 HHZ"}
+             "NIEP": "BS JMB -- HHZ", "KOERI": "KO ISK -- HHZ", "IGN": "ES EMIN -- HHZ", "Bergen": "NO NAO01 00 BHZ", "BGS": "GB EDI 00 HHZ", "ICGC": "CA CFON -- HHZ", "AusPass": "S1 AUDHS -- BHZ", "GeoNet": "NZ RTZ 10 HHZ"}
 HEARTBEAT_MINUTE = "2025-06-01T00:00:00 2025-06-01T00:01:00"
 AT_ONCE = {"EarthScope": 4, "AusPass": 1, "NRCan": 1}   # requests running at one time at one center; 3 at the others. These two soon say "too many requests"
 PAUSE = {"AusPass": 2.0, "NRCan": 2.0}             # seconds between the starts of two requests; 0.1 at the others

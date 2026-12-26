@@ -27,10 +27,10 @@
 
 | | Version 1 | Version 2 |
 |---|---|---|
-| Earthquakes | South America only: 36 used | around the Pacific: 242 used |
+| Earthquakes | South America only: 36 used | around the Pacific: 249 used |
 | Stations | 30–49°N, 105–126°W, six networks. This leaves out most of USArray's path across the country | all permanent broadband stations of North America, with all of USArray's Transportable Array |
 | Neighboring stations | at most one new station per network in each cell of 1° | one per 0.3° |
-| Seismograms used | 913 | 33,766 |
-| Cells of 2° with a reflection point | 55 | 1095 |
+| Seismograms used | 913 | 34,621 |
+| Cells of 2° with a reflection point | 55 | 1206 |
 
 [Landing page](../README.md) · [Decisions](../Working_Decisions.md) · [Open questions](../Open_questions.md) · [References](../REFERENCES.md)

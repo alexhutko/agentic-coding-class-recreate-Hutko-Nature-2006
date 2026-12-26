@@ -24,7 +24,7 @@
 
 ![The two cross-sections, from seismograms that can reflect near each point.](figure2_near.png)
 
-**The two cross-sections, from seismograms that can reflect near each point.** Mean amplitude (S peak = 100%) at each point of the seismograms whose scattered wave would arrive there at most 3 s after a mirror reflection from the same depth. This keeps seismograms that reflect far beside a section out of it. **a**, **b**, ScS as the reference phase. **c**, **d**, S as the reference phase. Gray: fewer than ten seismograms.
+**The two cross-sections, from seismograms that can reflect near each point.** Mean amplitude (S peak = 100%) at each point of the seismograms whose scattered wave would arrive there at most 3 s after a mirror reflection from the same depth. This keeps seismograms that reflect far beside a section out of it. The weight of a seismogram fades to zero over the last 1.5 s of this limit, and over the last 3° before the turning point of its rays. **a**, **b**, ScS as the reference phase. **c**, **d**, S as the reference phase. Gray: the weights add up to fewer than ten seismograms.
 
 ## Effect of three-dimensional velocity models on the image.
 
@@ -128,7 +128,7 @@
 
 ![A negative arrival ahead of ScS, and synthetics for a slow layer above the core.](supplementary7.png)
 
-**A negative arrival ahead of ScS, and synthetics for a slow layer above the core.** **a**, SH seismograms of the earthquake of 24 May 1993 after deconvolution by the average ScS wavelet of the earthquake (high-pass 0.015, 0.02, 0.025 or 0.03 Hz (the lowest that passes the checks), low-pass 0.3 Hz, water level 0.001 of the peak power), aligned on ScS; blue ticks: S; red line: the negative arrival that the paper calls S*2. **b**, Synthetic seismograms at 80° (finite differences, processed like the data) for the velocity models in **c**: a jump of 2.6% at 264 km above the core (bin 1), and the same with a slow layer in the lowest 90 km (LVZ 1–4). Scd: wave that turns below the jump; Sbc: reflection from the jump; SdS: reflection from the top of the slow layer. The velocities were read from the paper's figure. The paper does not print the distance; at 80° the times agree with its figure.
+**A negative arrival ahead of ScS, and synthetics for a slow layer above the core.** **a**, SH seismograms of the earthquake of 24 May 1993 after deconvolution by the average ScS wavelet of the earthquake (high-pass 0.015, 0.02, 0.025 or 0.03 Hz (the lowest that passes the checks), low-pass 0.3 Hz, water level 0.001 of the peak power), aligned on ScS; blue ticks: S; red line: the negative arrival that the paper calls S*2. Green: the traces that divided them, on the same time scale. **b**, Synthetic seismograms at 80° (finite differences, processed like the data) for the velocity models in **c**: a jump of 2.6% at 264 km above the core (bin 1), and the same with a slow layer in the lowest 90 km (LVZ 1–4). Scd: wave that turns below the jump; Sbc: reflection from the jump; SdS: reflection from the top of the slow layer. The velocities were read from the paper's figure. The paper does not print the distance; at 80° the times agree with its figure.
 
 ## Synthetic seismograms for a step in the reflector.
 

@@ -10,10 +10,11 @@ One page for each earthquake (and, for stations outside North America, for each 
 | Data set | Pages | As pictures | As one file |
 |---|---|---|---|
 | The paper's earthquakes, 1991–2000 | 15 | [Pictures](original/README.md) | [PDF](data_original.pdf?raw=true) (1 MB) |
-| The earthquakes of Avants et al. (2006), 1990–2001 | 20 | [Pictures](avants/README.md) | [PDF](data_avants.pdf?raw=true) (1 MB) |
+| The earthquakes of Avants et al. (2006), 1990–2001 | 27 | [Pictures](avants/README.md) | [PDF](data_avants.pdf?raw=true) (1 MB) |
 | All records since 1991 that reflect in the paper's region | 51 | [Pictures](modern/README.md) | [PDF](data_modern.pdf?raw=true) (7 MB) |
-| Stations of North America, all earthquakes | 258 | [Pictures](expanded/README.md) | [PDF](data_expanded.pdf?raw=true) (32 MB) |
-| Stations of the other continents | 280 | [Pictures](world/README.md) | [PDF](data_world.pdf?raw=true) (25 MB) |
+| Stations of North America, all earthquakes | 264 | [Pictures](expanded/README.md) | [PDF](data_expanded.pdf?raw=true) (33 MB) |
+| Stations of the other continents | 285 | [Pictures](world/README.md) | [PDF](data_world.pdf?raw=true) (25 MB) |
+| Earthquakes 100 to 218 km deep, all continents | 257 | [Pictures](middle/README.md) | [PDF](data_middle.pdf?raw=true) (28 MB) |
 
 The pictures show in every browser. A PDF link hands over the file itself, to be opened on the reader's computer: GitHub's own PDF viewer uses another web address, which some networks and browser extensions block. How the seismograms are made: [Methods](../METHODS.md). Which records are missing, and why: [Data](../DATA.md).
 

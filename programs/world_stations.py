@@ -26,8 +26,9 @@ import numpy as np
 import fdsn
 from stations import CELL, DISTANCE, FIELDS, HERE, RADIATION, RAW, REGION, horizontal_pairs, pair_rows, permanent
 
-# When several centers list a station, the first of this order is asked.
-ORDER = ["EarthScope", "GEOFON", "EPOS-France", "ORFEUS", "INGV", "ETH", "BGR", "LMU", "NOA", "NIEP", "KOERI", "IGN", "Bergen", "AusPass", "GeoNet"]
+# When several centers list a station, the first of this order is asked. The British and the Catalan center come first, because
+# EarthScope lists many of their stations, but holds only part of the records.
+ORDER = ["BGS", "ICGC", "EarthScope", "GEOFON", "EPOS-France", "ORFEUS", "INGV", "ETH", "BGR", "LMU", "NOA", "NIEP", "KOERI", "IGN", "Bergen", "AusPass", "GeoNet"]
 SPANS = [("1991-01-01", "2002-12-31"), ("2003-01-01", "2008-12-31"), ("2009-01-01", "2014-12-31"), ("2015-01-01", "2026-12-01")]
 RADIUS, LEAST, LEAST_EVENTS, LEAST_EACH = 2.5, 30, 3, 5        # as in figures_expanded.py
 WORKERS = min(24, int(os.environ.get("PROJECT_CPUS", 24)))

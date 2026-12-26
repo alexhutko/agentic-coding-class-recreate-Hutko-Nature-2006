@@ -18,7 +18,7 @@
 
 ![Record section](../figures/compare/newer_section.png)
 
-*Version 1 used 19 seismograms of this earthquake, version 2 uses 189.*
+*Version 1 used 19 seismograms of this earthquake, version 2 uses 219.*
 
 ## Earthquakes of the paper
 

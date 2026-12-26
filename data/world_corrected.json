@@ -1,0 +1,102 @@
+{
+ "rule": {
+  "S": {
+   "at_zero_km": 8.4,
+   "km_per_s": 1.1,
+   "misfit_km": 1
+  },
+  "ScS": {
+   "at_zero_km": 13.9,
+   "km_per_s": 26.8,
+   "misfit_km": 6
+  }
+ },
+ "gained_above": {
+  "time_s": -1.87,
+  "model_km": 65.0,
+  "places": 68,
+  "data_km": 48,
+  "fewer": 94
+ },
+ "models_from_s": -3.74,
+ "models_to_s": 1.96,
+ "places": 894,
+ "both": 527,
+ "slope_km_per_s": 23.5,
+ "at_zero_km": -1,
+ "expected_slope_km_per_s": 25.7,
+ "correlation": -0.9,
+ "before_km": 35,
+ "after_km": 8,
+ "error_if_gained_above_km": {
+  "S": 64,
+  "ScS": 41
+ },
+ "regions": {
+  "North Pacific\u2013Alaska": {
+   "places": 165,
+   "S": 240,
+   "ScS": 242
+  },
+  "Cocos\u2013Caribbean": {
+   "places": 139,
+   "S": 228,
+   "ScS": 220
+  },
+  "Siberia": {
+   "places": 86,
+   "S": 307,
+   "ScS": 305
+  },
+  "Arctic Ocean": {
+   "places": 54,
+   "S": 249,
+   "ScS": 250
+  },
+  "Central Asia": {
+   "places": 32,
+   "S": 277,
+   "ScS": 284
+  },
+  "Northern Japan": {
+   "places": 24,
+   "S": 259,
+   "ScS": 249
+  },
+  "Canada": {
+   "places": 16,
+   "S": 192,
+   "ScS": 192
+  },
+  "South America": {
+   "places": 4,
+   "S": 263,
+   "ScS": 270
+  },
+  "Philippine Sea": {
+   "places": 2,
+   "S": 336,
+   "ScS": 292
+  },
+  "South Asia": {
+   "places": 2,
+   "S": 197,
+   "ScS": 184
+  },
+  "Central Atlantic": {
+   "places": 1,
+   "S": 291,
+   "ScS": 285
+  },
+  "Central Pacific": {
+   "places": 1,
+   "S": 114,
+   "ScS": 72
+  },
+  "South Pacific": {
+   "places": 1,
+   "S": 297,
+   "ScS": 302
+  }
+ }
+}

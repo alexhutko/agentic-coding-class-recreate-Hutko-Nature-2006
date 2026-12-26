@@ -50,25 +50,39 @@ ABOVE, BELOW, SLOW = 7.19, 7.375, dict(lvz1=7.19, lvz2=7.00, lvz3=6.81, lvz4=6.6
 JUMP, FAST_JUMP = 1.015, 1.025
 FAST = ("south210fast", "north310fast")
 SIDES = dict(south=("step_South", 80.0, -1.4, (130, 170, 210, 250)), north=("step_Central", 77.0, -2.5, (230, 270, 310, 350)))
+# Layered models for the rest of the globe (general_heights.py): height of the reflector (km), ScS-S minus PREM (s) at
+# 77 degrees, and factor on the velocity just above the reflector, which fades out over 300 km without a jump. Jump at the
+# reflector 1.5%, source 500 km deep. In the last model part of the time is gained above the reflector.
+GENERAL = dict(general_early4=(270, -4.0, 1.0), general_early2=(270, -2.0, 1.0), general_even=(270, 0.0, 1.0), general_late2=(270, 2.0, 1.0),
+               general_low=(200, -2.0, 1.0), general_high=(340, -2.0, 1.0), general_above=(270, -2.0, 1.01))
+GENERAL_DEPTH, GENERAL_DISTANCE = 500.0, 77.0
 
 
-def layered(top, base, jump=JUMP):
-    """Factor on the velocity of PREM at a height above the core (km): 'base' at the core, 'jump' at the top of the layer."""
-    return lambda height: np.where(height < top, base + (jump - base) * height / top, 1.0)
+def layered(top, base, jump=JUMP, above=1.0):
+    """Factor on the velocity of PREM at a height above the core (km): 'base' at the core, 'jump' at the top of the layer.
+
+    above: factor just above the layer. It fades to 1 over 300 km, because a jump there would be a second reflector.
+    """
+    return lambda height: np.where(height < top, base + (jump - base) * height / top, 1 + (above - 1) * np.clip((top + 300 - height) / 300, 0, 1))
 
 
 @lru_cache(maxsize=None)
 def base_factor(side, top, jump=JUMP):
     """Factor at the core that gives the observed ScS-S time for a layer of this thickness."""
     group, distance, late, _ = SIDES[side]
-    depth = clusters()[group][0]
+    return base_for(clusters()[group][0], distance, late, top, jump)
+
+
+@lru_cache(maxsize=None)
+def base_for(depth, distance, late, top, jump=JUMP, above=1.0):
+    """The same for any source depth (km), distance (degrees) and ScS-S time minus PREM (s)."""
     z, vs = TT.read_model()
     fine = np.r_[z[z < 2400], np.arange(2400, 2891.01, 1.0)]
     v = np.interp(fine, z, vs)
     height = fine[-1] - fine
     time = lambda v: float(TT.scs_time(TT.Shells(fine, v, extra=[depth]), depth, np.array([distance]))[0])
-    bases = np.arange(0.96, 1.0301, 0.005)
-    early = np.array([time(v * layered(top, b, jump)(height)) for b in bases]) - time(v)
+    bases = np.arange(0.90, 1.0701, 0.005)
+    early = np.array([time(v * layered(top, b, jump, above)(height)) for b in bases]) - time(v)
     some = np.isfinite(early)                               # one value can be missing where a ray just grazes a shell
     return float(np.interp(-late, -early[some], bases[some]))
 
@@ -95,6 +109,10 @@ def profile(name):
     elif name.startswith(("south", "north")):               # layered model, for example south170
         top, jump = int(name[5:8]), FAST_JUMP if name.endswith("fast") else JUMP
         both[:] = v * layered(top, base_factor(name[:5], top, jump), jump)(height)
+    elif name in GENERAL:
+        top, late, above = GENERAL[name]
+        jump = above * JUMP
+        both[:] = v * layered(top, base_for(GENERAL_DEPTH, GENERAL_DISTANCE, late, top, jump, above), jump, above)(height)
     return radius, both, rho
 
 
@@ -227,7 +245,7 @@ def main():
     # Supplementary Figure 8: in print, ScS follows S equally late before and behind the step, so both sources are equally deep.
     jobs["step_second"] = (where["step_South"][0], where["step_Central"][1])
     jobs |= {f"{side}{top}": (where[group][0], 180.0) for side, (group, _, _, tops) in SIDES.items() for top in tops}
-    jobs |= {name: jobs[name[:8]] for name in FAST}
+    jobs |= {name: jobs[name[:8]] for name in FAST} | {name: (GENERAL_DEPTH, 180.0) for name in GENERAL}
     numba.set_num_threads(min(numba.config.NUMBA_NUM_THREADS, int(os.environ.get("PROJECT_CPUS", 24)), 40))
     FOLDER.mkdir(parents=True, exist_ok=True)
     if sys.argv[1:] == ["again"]:                            # only the processing, from the stored displacement

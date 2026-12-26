@@ -1,0 +1,30 @@
+{
+ "P2 hard": {
+  "km": 2004,
+  "before": 65,
+  "after": 59,
+  "jump": 2.6,
+  "spacing_km": 12
+ },
+ "P2 soft": {
+  "km": 1810,
+  "before": 117,
+  "after": 109,
+  "jump": 0.7,
+  "spacing_km": 12
+ },
+ "Arctic hard": {
+  "km": 194,
+  "before": 168,
+  "after": 141,
+  "jump": 1.6,
+  "spacing_km": 12
+ },
+ "Arctic soft": {
+  "km": 207,
+  "before": 64,
+  "after": 66,
+  "jump": 0.4,
+  "spacing_km": 12
+ }
+}

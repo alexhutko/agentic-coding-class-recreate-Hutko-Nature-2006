@@ -1,0 +1,800 @@
+[
+ {
+  "date": "1990-06-08",
+  "station": "IU.COR",
+  "bin": "",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1990-06-23",
+  "station": "BK.MHC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1990-06-23",
+  "station": "BK.SAO",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1990-06-23",
+  "station": "BK.BKS",
+  "bin": "E",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "1991-04-18",
+  "station": "CI.ISA",
+  "bin": "H",
+  "reason": "no record"
+ },
+ {
+  "date": "1991-04-18",
+  "station": "CI.PAS",
+  "bin": "",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1991-04-18",
+  "station": "CI.SBC",
+  "bin": "G",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1992-01-13",
+  "station": "BK.BKS",
+  "bin": "D",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1992-01-13",
+  "station": "IU.COR",
+  "bin": "",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1993-08-07",
+  "station": "BK.CMB",
+  "bin": "G",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1993-08-07",
+  "station": "CI.GSC",
+  "bin": "",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1993-08-21",
+  "station": "BK.CMB",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1993-08-21",
+  "station": "CI.MLAC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1993-08-21",
+  "station": "IU.TUC",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1993-10-11",
+  "station": "CI.USC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1993-10-11",
+  "station": "CI.PAS",
+  "bin": "E",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "1993-10-11",
+  "station": "CI.VTV",
+  "bin": "E",
+  "reason": "no positive S peak"
+ },
+ {
+  "date": "1993-11-10",
+  "station": "BK.YBH",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1993-11-10",
+  "station": "CI.GSC",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-01-19",
+  "station": "BK.ARC",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-01-19",
+  "station": "BK.BKS",
+  "bin": "C",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-01-19",
+  "station": "BK.MIN",
+  "bin": "A",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-01-19",
+  "station": "BK.SAO",
+  "bin": "C",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-01-19",
+  "station": "CI.PFO",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-01-19",
+  "station": "CI.CALB",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-03-09",
+  "station": "BK.MIN",
+  "bin": "B",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "1994-03-09",
+  "station": "CI.USC",
+  "bin": "E",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "1994-03-09",
+  "station": "CI.RPV",
+  "bin": "E",
+  "reason": "no record"
+ },
+ {
+  "date": "1994-03-31",
+  "station": "CI.DGR",
+  "bin": "",
+  "reason": "no record"
+ },
+ {
+  "date": "1994-04-18",
+  "station": "BK.BKS",
+  "bin": "D",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-04-18",
+  "station": "BK.ORV",
+  "bin": "D",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-04-18",
+  "station": "BK.WDC",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1994-04-18",
+  "station": "CI.SBC",
+  "bin": "G",
+  "reason": "no record"
+ },
+ {
+  "date": "1994-07-05",
+  "station": "BK.ORV",
+  "bin": "A",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1994-07-05",
+  "station": "BK.WDC",
+  "bin": "A",
+  "reason": "fewer than three records of this earthquake"
+ },
+ {
+  "date": "1994-08-11",
+  "station": "CI.MLAC",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-08-25",
+  "station": "BK.ARC",
+  "bin": "C",
+  "reason": "no clear ScS"
+ },
+ {
+  "date": "1995-08-25",
+  "station": "CI.BAR",
+  "bin": "I",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-09-14",
+  "station": "BK.BKS",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-09-14",
+  "station": "IU.TUC",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-09-14",
+  "station": "CI.CALB",
+  "bin": "E",
+  "reason": "no record"
+ },
+ {
+  "date": "1995-09-14",
+  "station": "CI.OSI",
+  "bin": "E",
+  "reason": "no record"
+ },
+ {
+  "date": "1995-09-14",
+  "station": "CI.PAS",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-09-14",
+  "station": "CI.USC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-10-06",
+  "station": "BK.MIN",
+  "bin": "C",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1995-10-06",
+  "station": "BK.SAO",
+  "bin": "E",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "1995-10-06",
+  "station": "CI.ISA",
+  "bin": "F",
+  "reason": "no positive S peak"
+ },
+ {
+  "date": "1996-07-20",
+  "station": "BK.ARC",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1996-07-20",
+  "station": "BK.SAO",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1996-07-20",
+  "station": "CI.SOT",
+  "bin": "H",
+  "reason": "no record"
+ },
+ {
+  "date": "1996-07-20",
+  "station": "CI.PAS",
+  "bin": "H",
+  "reason": "no record"
+ },
+ {
+  "date": "1996-08-27",
+  "station": "BK.ARC",
+  "bin": "",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "1996-10-19",
+  "station": "BK.MIN",
+  "bin": "C",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "1999-04-13",
+  "station": "CI.RUS",
+  "bin": "I",
+  "reason": "no record"
+ },
+ {
+  "date": "1999-04-13",
+  "station": "CI.SMS",
+  "bin": "I",
+  "reason": "no record"
+ },
+ {
+  "date": "1999-04-13",
+  "station": "CI.USC",
+  "bin": "I",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "BK.CVS",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "BK.FARB",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "BK.PKD",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.BLA",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.DGR",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.DJJ",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.GSC",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.ISA",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.MLAC",
+  "bin": "C",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.PHL",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.RPV",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.SCZ",
+  "bin": "E",
+  "reason": "no positive S peak"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "BK.JRSC",
+  "bin": "C",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.BTP",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.DEV",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.LKL",
+  "bin": "E",
+  "reason": "no positive S peak"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.MOP",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.PDE",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.SBC",
+  "bin": "E",
+  "reason": "no positive S peak"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.SPG",
+  "bin": "E",
+  "reason": "no positive S peak"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.STC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-05-04",
+  "station": "CI.TOV",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "BK.BKS",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "BK.BRK",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "BK.WDC",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "BK.WENL",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "CI.BAR",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "CI.DGR",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "CI.SNCC",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "CI.DAN",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-10-21",
+  "station": "CI.GLA",
+  "bin": "",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-12-18",
+  "station": "BK.MHC",
+  "bin": "D",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2000-12-18",
+  "station": "CI.DEV",
+  "bin": "H",
+  "reason": "no record"
+ },
+ {
+  "date": "2000-12-18",
+  "station": "CI.USC",
+  "bin": "H",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "2001-04-28",
+  "station": "CI.STS",
+  "bin": "F",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "2001-05-26",
+  "station": "BK.BDM",
+  "bin": "E",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "2001-05-26",
+  "station": "BK.HOPS",
+  "bin": "D",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-05-26",
+  "station": "CI.RCT",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-05-26",
+  "station": "CI.SAL",
+  "bin": "I",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-07-04",
+  "station": "BK.POTR",
+  "bin": "E",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "2001-07-04",
+  "station": "CI.RUS",
+  "bin": "I",
+  "reason": "rings after ScS"
+ },
+ {
+  "date": "2001-07-04",
+  "station": "CI.TA2",
+  "bin": "I",
+  "reason": "no clear ScS"
+ },
+ {
+  "date": "2001-09-12",
+  "station": "BK.BDM",
+  "bin": "D",
+  "reason": "no record"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "BK.BDM",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "BK.CVS",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "BK.FARB",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "BK.POTR",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.FMP",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.GLA",
+  "bin": "F",
+  "reason": "no clear ScS"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.JCS",
+  "bin": "F",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.MOP",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.SDD",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.SES",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "BK.HOPS",
+  "bin": "B",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.BFS",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.BRE",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.CHN",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.DEC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.DLA",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.GR2",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.HLL",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LAF",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LCG",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LGB",
+  "bin": "E",
+  "reason": "no clear ScS"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LGU",
+  "bin": "E",
+  "reason": "no clear ScS"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LKL",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LLS",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.LTP",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.OLI",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.PLS",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.RIO",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.RUS",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.SMS",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.STG",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.TA2",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.USC",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ },
+ {
+  "date": "2001-11-05",
+  "station": "CI.WLT",
+  "bin": "E",
+  "reason": "noisy ahead of S"
+ }
+]

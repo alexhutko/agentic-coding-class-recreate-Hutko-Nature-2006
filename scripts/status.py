@@ -38,9 +38,10 @@ SLICE = "hutko2006.slice"                             # Linux adds up the CPU ti
 NEW_FOLDERS = ("raw", "processed", "work", "references/papers", "github_copy/data", "github_copy/figures", "github_copy/programs")
 
 DONE = ("**Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. "
-        "[Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) \u00b7 [Results of version 1](version1/README.md)")
-RUNNING = "The last Canadian records for earthquakes 100 to 218 km deep (until about 03:45 PST). Then all steps once more with the complete records, about 40 minutes."
-NEXT = "Publication of the worldwide results, and the closing check of every page and picture."
+        "[Results](RESULTS.md). Stations of all continents show where else the reflector is found: [the whole globe](questions/3_globe.md). "
+        "Two more questions are answered: [the red band](questions/1_red_band.md) and [the data of Avants et al.](questions/2_avants_2006.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) \u00b7 [Results of version 1](version1/README.md)")
+RUNNING = "Nothing"
+NEXT = "The approved work is finished. What could follow: a test of how wide the step is with records that cross it in other directions, and models made for Siberia. [Handoff](HANDOFF.md)"
 QUESTIONS = []
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.

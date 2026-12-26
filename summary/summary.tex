@@ -54,7 +54,7 @@ Earthquakes that the original study did not use show the same step.
 Their apparent heights depend on the reference phase, because ScS arrives \mscsSouth{} to \mscsNorth{}~s earlier after S than in PREM.
 Corrected with synthetic seismograms, the reflector lies at \mqsouthspan{}~km in the south and at \mqnorthspan{}~km in the north, a step of \mqstepspan{}~km.
 The same processing was applied to \mglobeUsed{} seismograms of \mglobeEvents{} earthquakes at stations of all continents.
-They show the reflector at \mglobeScS{} of \mglobePlaces{} places with enough data, most of them between the Cocos plate and the Caribbean, between the North Pacific and Alaska, and beneath Siberia and the Arctic Ocean.
+They show the reflector at \mglobeScS{} of \mglobePlaces{} places with enough data, most of them between the Cocos plate and the Caribbean, between the North Pacific and northwestern Canada, and beneath Siberia and the Arctic Ocean.
 It is seen mostly where the lowermost mantle is fast, and hardly ever beneath the slow central Pacific.
 The step is a robust feature of the data. Its width is not known: the newer records agree with a rise over \mtiltedRange{}~km.\par
 \vspace{8pt}\hrule height 0.5pt\vspace{16pt}}]
@@ -103,7 +103,7 @@ Moment tensors of the Global CMT project \citep{gcmt1981,gcmt2012} were used to 
 
 \subsection{The whole globe}
 
-Stations outside North America were taken from \mglobeCenters{} public data centers.
+The records come from \mglobeCenters{} public data centers.
 A pair was requested only if its reflection point lies where all listed stations together can reach 30 seismograms from three earthquakes.
 \ifnum\mglobeDepth<200 Earthquakes between 100 and 218~km deep were added where the deeper ones leave gaps, if sS follows ScS by at least 20~s. \fi
 In all, \mglobeUsed{} seismograms of \mglobeEvents{} earthquakes at \mglobeStations{} stations pass the checks (Supplementary Figs.~\ref{fig:worldmap} and~\ref{fig:coverage}).
@@ -162,6 +162,7 @@ These rules are printed in the original study, and their details were inferred f
 The reflection points of the original data set lie close together, so every seismogram may count at every point.
 Those of the expanded data set spread over thousands of kilometers.
 There, a seismogram counts only at points where the scattered wave arrives at most 3~s after a mirror reflection from the same depth.
+Its weight fades to zero before this limit and before the turning point of its rays.
 
 Heights are measured in stacks for flat reflectors: seismograms with nearby reflection points are read at the time of a mirror reflection from each height and averaged, as in the double-array stacks of \citet{revenaugh1997} that the original study uses.
 Uncertainties are 95\% ranges of random resamplings of the seismograms.
@@ -243,6 +244,7 @@ The corrected heights are \mqsouthStrue{} (S) and \mqsouthScStrue{}~km (ScS) in 
 The step is \mqstepS{} or \mqstepScS{}~km.
 The two reference phases now agree within \mqagree{}~km.
 This agreement is not independent evidence, because the models were given the observed ScS–S times, but it shows that these times explain the difference.
+As a check, the general layered models used for the whole globe (Section~\ref{sec:globe}) give \mgeneralStepNewS{} or \mgeneralStepNewScS{}~km for the same data, and \mgeneralStepPaperS{} or \mgeneralStepPaperScS{}~km for the 15 earthquakes of the original study.
 
 \subsection{New regions}
 
@@ -251,7 +253,7 @@ This agreement is not independent evidence, because the models were given the ob
 The expanded data set reaches the core–mantle boundary beneath the central and northern Pacific, the Cocos plate, northern South America and the Caribbean.
 Reflections from D″ can be seen in the averaged seismograms (Supplementary Fig.~\ref{fig:records}) and in cross-sections (Supplementary Fig.~\ref{fig:sections}).
 A steady reflector is found at \mfoundScS{} of \mplaces{} places with ScS as the reference and at \mfoundS{} with S (Fig.~\ref{fig:heights}).
-Heights in these regions are apparent heights: no correction for velocity has been made outside the region of the original study.
+Heights in this section are apparent heights, read with PREM travel times.
 
 From the North Pacific to Alaska the reflector is steady at \malaskafoundS{} of \malaskaplaces{} places with S as the reference, at a median height of \malaskaheightS{}~km.
 \citet{young1990} placed it 243~km above the core beneath Alaska.
@@ -272,16 +274,18 @@ In the newer data most of this amplitude is the tail of S and not a reflection: 
 
 One of the sections beneath the central Pacific is bright at all heights over a width of 500~km, with sharp sides (P2 in Supplementary Fig.~\ref{fig:sections}).
 It is not a reflector.
+Hard limits in the imaging program, now replaced by soft ones, made such sides look even sharper (Supplementary Fig.~\ref{fig:limits}).
 The band comes from Tonga–Fiji earthquakes at stations on the coast of British Columbia and southeast Alaska, where S is broadened: between S and ScS the seismograms stay at \mcoastLevel{}\% of the S peak, against \minteriorLevel{}\% at stations in the interior of Alaska (Supplementary Fig.~\ref{fig:edge}).
 \citet{zhao2015} measured the same broadening on such paths, and explain it with waves that travel along several paths at the margins and the top of the Pacific low-velocity province, about 600~km above the core.
 Finite-difference seismograms support this: a province 600~km high and 3\% slower raises the level to \mprovinceTall{}\% of S, one 300~km high to \mprovinceLow{}\% (Supplementary Fig.~\ref{fig:province}).
 The northern edge of the province lies here in tomography models and in the travel times of \citet{he2012}.
+Along a profile farther west, \citet{he2009} found it at least 740~km high, and 3.0 to 3.5\% slow above its lowest 100~km.
 A test tells a broadened S wave from a reflection: when every seismogram is read at the delays that belong to the distance of another one, a reflection is lost, but a tail of S stays.
 The red band loses nothing (\mkeptBand{}\% of its amplitude is left), but the reflector beneath the Cocos plate falls to \mkeptCocos{}\% (Supplementary Figs.~\ref{fig:control} and~\ref{fig:moveout}).
 In the other sections, most of the image is the tail of S beneath \mtailRegions{}.
 In the rest \mreflectorShares{}\% stays, as expected for a reflection with some noise.
 
-\subsection{The whole globe}
+\subsection{The whole globe}\label{sec:globe}
 
 \fig{world/heights}{\capt{world}{heights}}{fig:world}{0.8\textwidth}
 
@@ -291,9 +295,15 @@ With mixed delays, as in the test of the red band, \mmixedScS{} and \mmixedS{} p
 The reflector is found where the lowermost mantle is fast.
 Where ScS comes at least 1~s earlier after S than in PREM, \mearlyS{}\% of the places have a reflector with S as the reference; where it comes at least 1~s later, \mlateS{}\% have one (Supplementary Fig.~\ref{fig:speed}).
 European stations add most: they record the deep earthquakes between Japan and the Sea of Okhotsk at the right distances, and the waves reflect beneath Siberia and the Arctic Ocean.
-The reflector there is continuous over more than 2,000~km (Supplementary Fig.~\ref{fig:worldsections}).
+The reflection can be seen there directly in averaged seismograms (Supplementary Fig.~\ref{fig:worldrecords}).
+The reflector is continuous over more than 2,000~km (Supplementary Fig.~\ref{fig:worldsections}).
 Its median height beneath Siberia is \msiberiaheightS{}~km with S and \msiberiaheightScS{}~km with ScS.
+The two reference phases differ by an amount that follows the ScS–S time (correlation \mcorrectedFit{} at \mcorrectedBoth{} places), as synthetic seismograms predict when both see the same arrival.
+With a correction from seven layered models they agree within \mcorrectedAfter{}~km (median; \mcorrectedBefore{}~km before), and the reflector lies \msiberiaTrue{}~km above the core beneath Siberia, \marcticTrue{}~km beneath the Arctic Ocean and \malaskaTrue{}~km from the North Pacific to Alaska (Supplementary Fig.~\ref{fig:corrected}).
+The correction assumes that the wave gains its time below the reflector.
+If the mantle just above it were 1\% fast as well, the corrected heights would be \mcorrectedWrong{}~km too high, but the two phases would then differ by more than they do at \mcorrectedFewer\% of the places.
 \citet{weber1990} placed it about 290~km above the core beneath northern Siberia, and \citet{gaherty1992} found the same height for Eurasia, with places where the reflection is missing.
+Shallower earthquakes of the Kuril Islands and Kamchatka, recorded in the central and eastern United States, add northwestern Canada, where the reflector lies \mcanadaheightS{}~km (S) and \mcanadaheightScS{}~km (ScS) above the core.
 Stations in Alaska became dense when USArray moved there. They add the western and northern margins of the central Pacific and the North Pacific.
 Africa, South America and the southern oceans remain poorly covered.
 
@@ -339,7 +349,7 @@ The reflector is found mostly where the lowermost mantle is fast.
 
 \section*{Data and programs}
 
-All records are public: EarthScope Data Services, the Northern California Earthquake Data Center \citep{ncedc}, the Southern California Earthquake Data Center \citep{scedc}, and data centers in Europe, Australia and New Zealand, which are listed with all networks in the repository (\texttt{DATA.md}, \texttt{REFERENCES.md}).
+All records are public: EarthScope Data Services, the Northern California Earthquake Data Center \citep{ncedc}, the Southern California Earthquake Data Center \citep{scedc}, and data centers in Canada, Europe, Australia and New Zealand, which are listed with all networks in the repository (\texttt{DATA.md}, \texttt{REFERENCES.md}).
 A free EarthScope account is needed for the download.
 Earthquake locations are from the U.S. Geological Survey.
 Coastlines: Natural Earth.
@@ -378,12 +388,15 @@ Neither the authors' programs nor their data files were used.
 \sfig{expanded/central}{\capt{expanded}{central}}{fig:central}{0.95\textwidth}
 \sfig{expanded/avants}{\capt{expanded}{avants}}{fig:avants}{0.8\textwidth}
 \sfig{expanded/edge}{\capt{expanded}{edge}}{fig:edge}{0.88\textwidth}
+\sfig{expanded/edge_limits}{\capt{expanded}{edge_limits}}{fig:limits}{0.95\textwidth}
 \sfig{expanded/province}{\capt{expanded}{province}}{fig:province}{0.95\textwidth}
 \sfig{expanded/control}{\capt{expanded}{control}}{fig:control}{0.95\textwidth}
 \sfig{world/moveout}{\capt{world}{moveout}}{fig:moveout}{0.95\textwidth}
 \sfig{world/map}{\capt{world}{map}}{fig:worldmap}{0.95\textwidth}
 \sfig{world/coverage}{\capt{world}{coverage}}{fig:coverage}{0.95\textwidth}
+\sfig{world/corrected}{\capt{world}{corrected}}{fig:corrected}{0.95\textwidth}
 \sfig{world/speed}{\capt{world}{speed}}{fig:speed}{0.95\textwidth}
+\sfig{world/records}{\capt{world}{records}}{fig:worldrecords}{0.95\textwidth}
 \sfig{world/sections}{\capt{world}{sections}}{fig:worldsections}{0.95\textwidth}
 \sfig{world/stacks}{\capt{world}{stacks}}{fig:worldstacks}{0.88\textwidth}
 \sfig{expanded/slope}{\capt{expanded}{slope}}{fig:slope}{0.95\textwidth}

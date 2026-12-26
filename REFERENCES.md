@@ -18,8 +18,11 @@ Every reference is cited on at least one page. Links were opened and checked in 
 
 ## Earlier studies of the new regions
 
+- Ford, S. R., Garnero, E. J. & McNamara, A. K. (2006). A strong lateral shear velocity gradient and anisotropy heterogeneity in the lowermost mantle beneath the southern Pacific. *J. Geophys. Res.* 111. [doi:10.1029/2004JB003574](https://doi.org/10.1029/2004JB003574). *Width of the southern margin of the Pacific province, for comparison.*
 - Gaherty, J. B. & Lay, T. (1992). Investigation of laterally heterogeneous shear velocity structure in D″ beneath Eurasia. *J. Geophys. Res.* 97, 417–435. [doi:10.1029/91JB02347](https://doi.org/10.1029/91JB02347). *Height of the reflector beneath Eurasia, for comparison.*
+- He, Y. & Wen, L. (2009). Structural features and shear-velocity structure of the "Pacific Anomaly". *J. Geophys. Res.* 114. [doi:10.1029/2008JB005814](https://doi.org/10.1029/2008JB005814). *Height and velocity of the Pacific province, for comparison.*
 - He, Y. & Wen, L. (2012). Geographic boundary of the "Pacific Anomaly" and its geometry and transitional structure in the north. *J. Geophys. Res.* 117. [doi:10.1029/2012JB009436](https://doi.org/10.1029/2012JB009436). *Northern edge of the Pacific low-velocity province.*
+- Ni, S., Tan, E., Gurnis, M. & Helmberger, D. (2002). Sharp sides to the African superplume. *Science* 296, 1850–1852. [doi:10.1126/science.1070698](https://doi.org/10.1126/science.1070698). *Width of the side of the African province, for comparison.*
 - Ritsema, J., Garnero, E. & Lay, T. (1997). A strongly negative shear velocity gradient and lateral variability in the lowermost mantle beneath the Pacific. *J. Geophys. Res.* 102, 20395–20411. [doi:10.1029/97JB01507](https://doi.org/10.1029/97JB01507). *Model M1, the reference model of Avants et al. (2006).*
 - Weber, M. & Davis, J. P. (1990). Evidence of a laterally variable lower mantle structure from *P*- and *S*-waves. *Geophys. J. Int.* 102, 231–255. [doi:10.1111/j.1365-246X.1990.tb00544.x](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x). *Height of the reflector beneath northern Siberia, for comparison.*
 - Zhao, C., Garnero, E. J., McNamara, A. K., Schmerr, N. & Carlson, R. W. (2015). Seismic evidence for a chemically distinct thermochemical reservoir in Earth's deep mantle beneath Hawaii. *Earth Planet. Sci. Lett.* 426, 143–153. [doi:10.1016/j.epsl.2015.06.012](https://doi.org/10.1016/j.epsl.2015.06.012). *Broadened S waves at the edges of the Pacific low-velocity province.*
@@ -32,319 +35,411 @@ Every reference is cited on at least one page. Links were opened and checked in 
 
 ## Networks
 
-- **CI**: Southern California Seismic Network. [doi:10.7914/SN/CI](https://doi.org/10.7914/SN/CI). 8,031 seismograms.
-- **TA**: USArray Transportable Array. [doi:10.7914/SN/TA](https://doi.org/10.7914/SN/TA). 6,116 seismograms.
-- **BK**: Berkeley Digital Seismograph Network. [doi:10.7932/BDSN](https://doi.org/10.7932/BDSN). 3,256 seismograms.
-- **UW**: Pacific Northwest Seismic Network - University of Washington. [doi:10.7914/SN/UW](https://doi.org/10.7914/SN/UW). 1,716 seismograms.
-- **CN**: Canadian National Seismograph Network. [doi:10.7914/SN/CN](https://doi.org/10.7914/SN/CN). 1,543 seismograms.
-- **US**: United States National Seismic Network. [doi:10.7914/SN/US](https://doi.org/10.7914/SN/US). 1,526 seismograms.
-- **AK**: Alaska Geophysical Network. [doi:10.7914/SN/AK](https://doi.org/10.7914/SN/AK). 1,421 seismograms.
-- **N4**: Central and Eastern US Network. [doi:10.7914/SN/N4](https://doi.org/10.7914/SN/N4). 1,019 seismograms.
-- **UU**: University of Utah Regional Seismic Network. [doi:10.7914/SN/UU](https://doi.org/10.7914/SN/UU). 992 seismograms.
-- **IU**: Global Seismograph Network (GSN - IRIS/USGS). [doi:10.7914/SN/IU](https://doi.org/10.7914/SN/IU). 860 seismograms.
-- **NN**: Nevada Seismic Network. [doi:10.7914/SN/NN](https://doi.org/10.7914/SN/NN). 836 seismograms.
-- **KO**: Kandilli Observatory And Earthquake Research Institute (KOERI). [doi:10.7914/SN/KO](https://doi.org/10.7914/SN/KO). 822 seismograms.
-- **UO**: Pacific Northwest Seismic Network - University of Oregon. [doi:10.7914/SN/UO](https://doi.org/10.7914/SN/UO). 759 seismograms.
-- **AV**: Alaska Volcano Observatory. [doi:10.7914/SN/AV](https://doi.org/10.7914/SN/AV). 626 seismograms.
-- **NC**: USGS Northern California Seismic Network. [doi:10.7914/SN/NC](https://doi.org/10.7914/SN/NC). 586 seismograms.
-- **IV**: Italian National Seismic Network. [doi:10.13127/sd/x0fxnh7qfy](https://doi.org/10.13127/sd/x0fxnh7qfy). 455 seismograms.
-- **AE**: Arizona Broadband Seismic Network. [doi:10.7914/SN/AE](https://doi.org/10.7914/SN/AE). 429 seismograms.
-- **GR**: German Regional Seismic Network. [doi:10.25928/mbx6-hr74](https://doi.org/10.25928/mbx6-hr74). 415 seismograms.
-- **II**: Global Seismograph Network - II. [doi:10.7914/SN/II](https://doi.org/10.7914/SN/II). 384 seismograms.
-- **YT** (2007–2028): IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets. [doi:10.7914/SN/YT_2007](https://doi.org/10.7914/SN/YT_2007). 384 seismograms.
-- **TX**: Texas Seismological Network. [doi:10.7914/SN/TX](https://doi.org/10.7914/SN/TX). 377 seismograms.
-- **Z3** (2015–2022): AlpArray. [doi:10.12686/alparray/z3_2015](https://doi.org/10.12686/alparray/z3_2015). 313 seismograms.
-- **IW**: Intermountain West Seismic Network. [doi:10.7914/SN/IW](https://doi.org/10.7914/SN/IW). 308 seismograms.
-- **NS**: University of Bergen Seismic Network. [doi:10.7914/SN/NS](https://doi.org/10.7914/SN/NS). 303 seismograms.
-- **RO**: Romanian Seismic Network. [doi:10.7914/SN/RO](https://doi.org/10.7914/SN/RO). 302 seismograms.
-- **FR**: RESIF and other broad-band and accelerometric permanent networks in metropolitan France. [doi:10.15778/RESIF.FR](https://doi.org/10.15778/RESIF.FR). 293 seismograms.
-- **CC**: Cascade Chain Volcano Monitoring. [doi:10.7914/SN/CC](https://doi.org/10.7914/SN/CC). 273 seismograms.
-- **GE**: GEOFON. [doi:10.14470/TR560404](https://doi.org/10.14470/TR560404). 273 seismograms.
-- **ES**: Spanish Digital Seismic Network. [doi:10.7914/SN/ES](https://doi.org/10.7914/SN/ES). 271 seismograms.
-- **LD**: Lamont-Doherty Cooperative Seismographic Network. [doi:10.7914/SN/LD](https://doi.org/10.7914/SN/LD). 265 seismograms.
-- **CH**: Switzerland Seismological Network. [doi:10.12686/sed/networks/ch](https://doi.org/10.12686/sed/networks/ch). 239 seismograms.
-- **NZ**: New Zealand National Seismograph Network. [doi:10.21420/G19Y-9D40](https://doi.org/10.21420/G19Y-9D40). 238 seismograms.
-- **O2**: Oklahoma Consolidated Temporary Seismic Networks. [doi:10.7914/SN/O2](https://doi.org/10.7914/SN/O2). 211 seismograms.
-- **NM**: Cooperative New Madrid Seismic Network. [doi:10.7914/8q4p-eq15](https://doi.org/10.7914/8q4p-eq15). 197 seismograms.
-- **AU**: Australian National Seismograph Network. [doi:10.26186/144675](https://doi.org/10.26186/144675). 190 seismograms.
-- **G**: GEOSCOPE - French Global Network of Seismological Broadband Stations. [doi:10.18715/GEOSCOPE.G](https://doi.org/10.18715/GEOSCOPE.G). 161 seismograms.
-- **AT**: National Tsunami Warning Center Alaska Seismic Network. [doi:10.7914/SN/AT](https://doi.org/10.7914/SN/AT). 161 seismograms.
-- **PE**: Pennsylvania State Seismic Network. [doi:10.7914/SN/PE](https://doi.org/10.7914/SN/PE). 160 seismograms.
-- **HE**: Finnish National Seismic Network. [doi:10.14470/UR044600](https://doi.org/10.14470/UR044600). 158 seismograms.
-- **TD**: TransAlta Monitoring Network. No DOI. 153 seismograms.
-- **NO**: NORSAR Station Network. [doi:10.21348/d.no.0001](https://doi.org/10.21348/d.no.0001). 151 seismograms.
+- **CI**: Southern California Seismic Network. [doi:10.7914/SN/CI](https://doi.org/10.7914/SN/CI). 8,196 seismograms.
+- **TA**: USArray Transportable Array. [doi:10.7914/SN/TA](https://doi.org/10.7914/SN/TA). 7,458 seismograms.
+- **BK**: Berkeley Digital Seismograph Network. [doi:10.7932/BDSN](https://doi.org/10.7932/BDSN). 3,584 seismograms.
+- **CN**: Canadian National Seismograph Network. [doi:10.7914/SN/CN](https://doi.org/10.7914/SN/CN). 2,731 seismograms.
+- **AK**: Alaska Geophysical Network. [doi:10.7914/SN/AK](https://doi.org/10.7914/SN/AK). 2,251 seismograms.
+- **US**: United States National Seismic Network. [doi:10.7914/SN/US](https://doi.org/10.7914/SN/US). 1,856 seismograms.
+- **UW**: Pacific Northwest Seismic Network - University of Washington. [doi:10.7914/SN/UW](https://doi.org/10.7914/SN/UW). 1,837 seismograms.
+- **N4**: Central and Eastern US Network. [doi:10.7914/SN/N4](https://doi.org/10.7914/SN/N4). 1,524 seismograms.
+- **IU**: Global Seismograph Network (GSN - IRIS/USGS). [doi:10.7914/SN/IU](https://doi.org/10.7914/SN/IU). 1,118 seismograms.
+- **KO**: Kandilli Observatory And Earthquake Research Institute (KOERI). [doi:10.7914/SN/KO](https://doi.org/10.7914/SN/KO). 1,053 seismograms.
+- **UU**: University of Utah Regional Seismic Network. [doi:10.7914/SN/UU](https://doi.org/10.7914/SN/UU). 1,016 seismograms.
+- **NN**: Nevada Seismic Network. [doi:10.7914/SN/NN](https://doi.org/10.7914/SN/NN). 853 seismograms.
+- **AV**: Alaska Volcano Observatory. [doi:10.7914/SN/AV](https://doi.org/10.7914/SN/AV). 812 seismograms.
+- **UO**: Pacific Northwest Seismic Network - University of Oregon. [doi:10.7914/SN/UO](https://doi.org/10.7914/SN/UO). 803 seismograms.
+- **FR**: RESIF and other broad-band and accelerometric permanent networks in metropolitan France. [doi:10.15778/RESIF.FR](https://doi.org/10.15778/RESIF.FR). 760 seismograms.
+- **IV**: Italian National Seismic Network. [doi:10.13127/sd/x0fxnh7qfy](https://doi.org/10.13127/sd/x0fxnh7qfy). 685 seismograms.
+- **GE**: GEOFON. [doi:10.14470/TR560404](https://doi.org/10.14470/TR560404). 668 seismograms.
+- **NC**: USGS Northern California Seismic Network. [doi:10.7914/SN/NC](https://doi.org/10.7914/SN/NC). 642 seismograms.
+- **GR**: German Regional Seismic Network. [doi:10.25928/mbx6-hr74](https://doi.org/10.25928/mbx6-hr74). 565 seismograms.
+- **TX**: Texas Seismological Network. [doi:10.7914/SN/TX](https://doi.org/10.7914/SN/TX). 540 seismograms.
+- **II**: Global Seismograph Network - II. [doi:10.7914/SN/II](https://doi.org/10.7914/SN/II). 529 seismograms.
+- **CH**: Switzerland Seismological Network. [doi:10.12686/sed/networks/ch](https://doi.org/10.12686/sed/networks/ch). 517 seismograms.
+- **AE**: Arizona Broadband Seismic Network. [doi:10.7914/SN/AE](https://doi.org/10.7914/SN/AE). 469 seismograms.
+- **Z3** (2015–2022): AlpArray. [doi:10.12686/alparray/z3_2015](https://doi.org/10.12686/alparray/z3_2015). 445 seismograms.
+- **ES**: Spanish Digital Seismic Network. [doi:10.7914/SN/ES](https://doi.org/10.7914/SN/ES). 437 seismograms.
+- **YT** (2007–2028): IPY POLENET-Antarctica: Investigating links between geodynamics and ice sheets. [doi:10.7914/SN/YT_2007](https://doi.org/10.7914/SN/YT_2007). 435 seismograms.
+- **PO**: Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity. [doi:10.7914/h981-v432](https://doi.org/10.7914/h981-v432). 427 seismograms.
+- **LD**: Lamont-Doherty Cooperative Seismographic Network. [doi:10.7914/SN/LD](https://doi.org/10.7914/SN/LD). 387 seismograms.
+- **RO**: Romanian Seismic Network. [doi:10.7914/SN/RO](https://doi.org/10.7914/SN/RO). 366 seismograms.
+- **NZ**: New Zealand National Seismograph Network. [doi:10.21420/G19Y-9D40](https://doi.org/10.21420/G19Y-9D40). 363 seismograms.
+- **NM**: Cooperative New Madrid Seismic Network. [doi:10.7914/8q4p-eq15](https://doi.org/10.7914/8q4p-eq15). 353 seismograms.
+- **GB**: Great Britain Seismograph Network. [doi:10.7914/av8j-nc83](https://doi.org/10.7914/av8j-nc83). 351 seismograms.
+- **NS**: University of Bergen Seismic Network. [doi:10.7914/SN/NS](https://doi.org/10.7914/SN/NS). 344 seismograms.
+- **IW**: Intermountain West Seismic Network. [doi:10.7914/SN/IW](https://doi.org/10.7914/SN/IW). 321 seismograms.
+- **O2**: Oklahoma Consolidated Temporary Seismic Networks. [doi:10.7914/SN/O2](https://doi.org/10.7914/SN/O2). 297 seismograms.
+- **AU**: Australian National Seismograph Network. [doi:10.26186/144675](https://doi.org/10.26186/144675). 286 seismograms.
+- **CC**: Cascade Chain Volcano Monitoring. [doi:10.7914/SN/CC](https://doi.org/10.7914/SN/CC). 283 seismograms.
+- **PE**: Pennsylvania State Seismic Network. [doi:10.7914/SN/PE](https://doi.org/10.7914/SN/PE). 268 seismograms.
+- **AT**: National Tsunami Warning Center Alaska Seismic Network. [doi:10.7914/SN/AT](https://doi.org/10.7914/SN/AT). 244 seismograms.
+- **TD**: TransAlta Monitoring Network. No DOI. 237 seismograms.
+- **G**: GEOSCOPE - French Global Network of Seismological Broadband Stations. [doi:10.18715/GEOSCOPE.G](https://doi.org/10.18715/GEOSCOPE.G). 229 seismograms.
+- **CZ**: Czech Regional Seismic Network. [doi:10.7914/SN/CZ](https://doi.org/10.7914/SN/CZ). 229 seismograms.
+- **MN**: Mediterranean Very Broadband Seismographic Network. [doi:10.13127/sd/fbbbtdtd6q](https://doi.org/10.13127/sd/fbbbtdtd6q). 211 seismograms.
+- **OE**: Austrian Seismic Network. [doi:10.7914/SN/OE](https://doi.org/10.7914/SN/OE). 200 seismograms.
+- **IC**: New China Digital Seismograph Network. [doi:10.7914/SN/IC](https://doi.org/10.7914/SN/IC). 194 seismograms.
+- **TW**: Broadband Array in Taiwan for Seismology. [doi:10.7914/SN/TW](https://doi.org/10.7914/SN/TW). 178 seismograms.
+- **NR**: NARS. [doi:10.7914/SN/NR](https://doi.org/10.7914/SN/NR). 175 seismograms.
+- **HE**: Finnish National Seismic Network. [doi:10.14470/UR044600](https://doi.org/10.14470/UR044600). 169 seismograms.
+- **RV**: Regional Alberta Observatory for Earthquake Studies Network. [doi:10.7914/SN/RV](https://doi.org/10.7914/SN/RV). 168 seismograms.
+- **NO**: NORSAR Station Network. [doi:10.21348/d.no.0001](https://doi.org/10.21348/d.no.0001). 166 seismograms.
+- **WG**: WA Array. [doi:10.7914/xagc-se62](https://doi.org/10.7914/xagc-se62). 160 seismograms.
+- **SL**: Seismic Network of the Republic of Slovenia. [doi:10.7914/SN/SL](https://doi.org/10.7914/SN/SL). 156 seismograms.
+- **ZM** (2007–2013): A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica. [doi:10.7914/SN/ZM_2007](https://doi.org/10.7914/SN/ZM_2007). 153 seismograms.
+- **JP**: Japan Meteorological Agency Seismic Network. No DOI. 146 seismograms.
 - **YB** (2013–2015): Continental Dynamics/Central Anatolian Tectonics: Surface to mantle dynamics during collision to escape. [doi:10.7914/SN/YB_2013](https://doi.org/10.7914/SN/YB_2013). 146 seismograms.
-- **TW**: Broadband Array in Taiwan for Seismology. [doi:10.7914/SN/TW](https://doi.org/10.7914/SN/TW). 145 seismograms.
-- **ZM** (2007–2013): A Broadband Seismic Experiment to Image the Lithosphere beneath the Gamburtsev Mountains, East Antarctica. [doi:10.7914/SN/ZM_2007](https://doi.org/10.7914/SN/ZM_2007). 144 seismograms.
-- **OE**: Austrian Seismic Network. [doi:10.7914/SN/OE](https://doi.org/10.7914/SN/OE). 126 seismograms.
-- **IC**: New China Digital Seismograph Network. [doi:10.7914/SN/IC](https://doi.org/10.7914/SN/IC). 125 seismograms.
-- **MY**: Malaysian National Seismic Network. No DOI. 125 seismograms.
-- **JP**: Japan Meteorological Agency Seismic Network. No DOI. 125 seismograms.
-- **DK**: Danish Seismological Network. [doi:10.7914/nw3x-df02](https://doi.org/10.7914/nw3x-df02). 117 seismograms.
+- **C8**: Canadian Seismic Research Network. [doi:10.7914/601s-ak68](https://doi.org/10.7914/601s-ak68). 145 seismograms.
+- **MY**: Malaysian National Seismic Network. No DOI. 141 seismograms.
+- **DK**: Danish Seismological Network. [doi:10.7914/nw3x-df02](https://doi.org/10.7914/nw3x-df02). 139 seismograms.
+- **XA** (2017–2023): The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus. [doi:10.7914/SN/XA_2017](https://doi.org/10.7914/SN/XA_2017). 135 seismograms.
+- **IM**: International Miscellaneous Stations. [doi:10.7914/vefq-vh75](https://doi.org/10.7914/vefq-vh75). 124 seismograms.
+- **NE**: New England Seismic Network. [doi:10.7914/SN/NE](https://doi.org/10.7914/SN/NE). 124 seismograms.
+- **YC** (2018–2020): Northern Borneo Orogeny Seismic Survey. [doi:10.7914/SN/YC_2018](https://doi.org/10.7914/SN/YC_2018). 121 seismograms.
+- **MX**: Mexican National Seismic Network. [doi:10.21766/SSNMX/SN/MX](https://doi.org/10.21766/SSNMX/SN/MX). 117 seismograms.
+- **OH**: Ohio Seismic Network. [doi:10.7914/SN/OH](https://doi.org/10.7914/SN/OH). 117 seismograms.
 - **WY**: Yellowstone National Park Seismograph Network. [doi:10.7914/SN/WY](https://doi.org/10.7914/SN/WY). 116 seismograms.
-- **NR**: NARS. [doi:10.7914/SN/NR](https://doi.org/10.7914/SN/NR). 113 seismograms.
-- **YC** (2018–2020): Northern Borneo Orogeny Seismic Survey. [doi:10.7914/SN/YC_2018](https://doi.org/10.7914/SN/YC_2018). 113 seismograms.
-- **RV**: Regional Alberta Observatory for Earthquake Studies Network. [doi:10.7914/SN/RV](https://doi.org/10.7914/SN/RV). 112 seismograms.
-- **BC**: Red Sísmica del Noroeste de México. [doi:10.7914/SN/BC](https://doi.org/10.7914/SN/BC). 110 seismograms.
-- **MN**: Mediterranean Very Broadband Seismographic Network. [doi:10.13127/sd/fbbbtdtd6q](https://doi.org/10.13127/sd/fbbbtdtd6q). 105 seismograms.
-- **MX**: Mexican National Seismic Network. [doi:10.21766/SSNMX/SN/MX](https://doi.org/10.21766/SSNMX/SN/MX). 104 seismograms.
-- **GB**: Great Britain Seismograph Network. [doi:10.7914/av8j-nc83](https://doi.org/10.7914/av8j-nc83). 102 seismograms.
-- **AZ**: ANZA Regional Network. [doi:10.7914/SN/AZ](https://doi.org/10.7914/SN/AZ). 101 seismograms.
-- **LB**: Leo Brady Network. No DOI. 100 seismograms.
-- **YP** (2009–2011): Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China. [doi:10.7914/SN/YP_2009](https://doi.org/10.7914/SN/YP_2009). 100 seismograms.
-- **XA** (2017–2023): The Caucasus Seismic Network: The Uplift and Structure of the Greater and Lesser Caucasus. [doi:10.7914/SN/XA_2017](https://doi.org/10.7914/SN/XA_2017). 94 seismograms.
-- **C8**: Canadian Seismic Research Network. [doi:10.7914/601s-ak68](https://doi.org/10.7914/601s-ak68). 90 seismograms.
-- **NE**: New England Seismic Network. [doi:10.7914/SN/NE](https://doi.org/10.7914/SN/NE). 86 seismograms.
-- **HT**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HT](https://doi.org/10.7914/SN/HT). 85 seismograms.
-- **IM**: International Miscellaneous Stations. [doi:10.7914/vefq-vh75](https://doi.org/10.7914/vefq-vh75). 81 seismograms.
-- **PQ**: Public Safety Geoscience Program Canadian Research Network. [doi:10.7914/SN/PQ](https://doi.org/10.7914/SN/PQ). 81 seismograms.
-- **GS**: US Geological Survey Networks. [doi:10.7914/SN/GS](https://doi.org/10.7914/SN/GS). 80 seismograms.
-- **MB**: Montana Regional Seismic Network. [doi:10.7914/SN/MB](https://doi.org/10.7914/SN/MB). 79 seismograms.
-- **OK**: Oklahoma Seismic Network. [doi:10.7914/SN/OK](https://doi.org/10.7914/SN/OK). 79 seismograms.
-- **OH**: Ohio Seismic Network. [doi:10.7914/SN/OH](https://doi.org/10.7914/SN/OH). 79 seismograms.
-- **CB**: China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA. [doi:10.7914/SN/CB](https://doi.org/10.7914/SN/CB). 79 seismograms.
-- **HL**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HL](https://doi.org/10.7914/SN/HL). 77 seismograms.
-- **1G** (2012–2017): ScanArray core. [doi:10.14470/6T569239](https://doi.org/10.14470/6T569239). 77 seismograms.
-- **7E** (2006–2008): PASSEQ. [doi:10.14470/2R383989](https://doi.org/10.14470/2R383989). 75 seismograms.
-- **WG**: WA Array. [doi:10.7914/xagc-se62](https://doi.org/10.7914/xagc-se62). 74 seismograms.
-- **PO**: Portable Observatories for Lithospheric Analysis and Research Investigating Seismicity. [doi:10.7914/h981-v432](https://doi.org/10.7914/h981-v432). 73 seismograms.
-- **PL**: Polish Seismological Network. [doi:10.7914/90rh-0q80](https://doi.org/10.7914/90rh-0q80). 71 seismograms.
+- **BC**: Red Sísmica del Noroeste de México. [doi:10.7914/SN/BC](https://doi.org/10.7914/SN/BC). 114 seismograms.
+- **AG**: Arkansas Seismic Network. [doi:10.7914/2eyr-kd92](https://doi.org/10.7914/2eyr-kd92). 108 seismograms.
+- **LB**: Leo Brady Network. No DOI. 107 seismograms.
+- **CB**: China National Seismic Network, Data Management Centre of China National Seismic Network at Institute of Geophysics, CEA. [doi:10.7914/SN/CB](https://doi.org/10.7914/SN/CB). 107 seismograms.
+- **GU**: Regional Seismic Network of North Western Italy. [doi:10.7914/SN/GU](https://doi.org/10.7914/SN/GU). 105 seismograms.
+- **AZ**: ANZA Regional Network. [doi:10.7914/SN/AZ](https://doi.org/10.7914/SN/AZ). 104 seismograms.
+- **OK**: Oklahoma Seismic Network. [doi:10.7914/SN/OK](https://doi.org/10.7914/SN/OK). 104 seismograms.
+- **PQ**: Public Safety Geoscience Program Canadian Research Network. [doi:10.7914/SN/PQ](https://doi.org/10.7914/SN/PQ). 103 seismograms.
+- **GS**: US Geological Survey Networks. [doi:10.7914/SN/GS](https://doi.org/10.7914/SN/GS). 102 seismograms.
+- **HL**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HL](https://doi.org/10.7914/SN/HL). 101 seismograms.
+- **YP** (2009–2011): Collaborative Research: Northeast China Extended Seismic Array: Deep subduction, mantle dynamics and lithospheric evolution beneath Northeast China. [doi:10.7914/SN/YP_2009](https://doi.org/10.7914/SN/YP_2009). 99 seismograms.
+- **IB**: IberArray. [doi:10.7914/SN/IB](https://doi.org/10.7914/SN/IB). 98 seismograms.
+- **CA**: Catalan Seismic Network. [doi:10.7914/SN/CA](https://doi.org/10.7914/SN/CA). 96 seismograms.
+- **HT**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HT](https://doi.org/10.7914/SN/HT). 96 seismograms.
+- **7E** (2006–2008): PASSEQ. [doi:10.14470/2R383989](https://doi.org/10.14470/2R383989). 91 seismograms.
+- **HU**: Hungarian National Seismological Network. [doi:10.14470/UH028726](https://doi.org/10.14470/UH028726). 87 seismograms.
+- **PL**: Polish Seismological Network. [doi:10.7914/90rh-0q80](https://doi.org/10.7914/90rh-0q80). 86 seismograms.
+- **1G** (2012–2017): ScanArray core. [doi:10.14470/6T569239](https://doi.org/10.14470/6T569239). 86 seismograms.
+- **MB**: Montana Regional Seismic Network. [doi:10.7914/SN/MB](https://doi.org/10.7914/SN/MB). 82 seismograms.
+- **NL**: Netherlands Seismic and Acoustic Network. [doi:10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5](https://doi.org/10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5). 80 seismograms.
+- **GO**: National Seismic Network of Georgia. [doi:10.7914/1yx9-8844](https://doi.org/10.7914/1yx9-8844). 79 seismograms.
+- **GT**: Global Telemetered Seismograph Network (USAF/USGS). [doi:10.7914/SN/GT](https://doi.org/10.7914/SN/GT). 76 seismograms.
+- **TH**: Thüringer Seismologisches Netz. [doi:10.7914/SN/TH](https://doi.org/10.7914/SN/TH). 76 seismograms.
+- **FN**: Northern Finland Seismological Network. [doi:10.14470/SA879454](https://doi.org/10.14470/SA879454). 76 seismograms.
+- **XB** (2009–2013): Program to Investigate Convective Alboran Sea System Overturn. [doi:10.7914/SN/XB_2009](https://doi.org/10.7914/SN/XB_2009). 73 seismograms.
+- **C0**: Colorado Geological Survey Seismic Network. [doi:10.7914/SN/C0](https://doi.org/10.7914/SN/C0). 72 seismograms.
+- **SC**: New Mexico Tech Seismic Network. [doi:10.7914/0abk-1345](https://doi.org/10.7914/0abk-1345). 69 seismograms.
+- **KZ**: Kazakhstan Network. [doi:10.7914/SN/KZ](https://doi.org/10.7914/SN/KZ). 68 seismograms.
 - **YD** (2009–2011): South Carpathian Project. No DOI. 68 seismograms.
-- **FN**: Northern Finland Seismological Network. [doi:10.14470/SA879454](https://doi.org/10.14470/SA879454). 66 seismograms.
-- **GU**: Regional Seismic Network of North Western Italy. [doi:10.7914/SN/GU](https://doi.org/10.7914/SN/GU). 65 seismograms.
-- **AG**: Arkansas Seismic Network. [doi:10.7914/2eyr-kd92](https://doi.org/10.7914/2eyr-kd92). 64 seismograms.
 - **IE**: INL Seismic Monitoring Program. [doi:10.7914/SN/IE](https://doi.org/10.7914/SN/IE). 63 seismograms.
-- **TH**: Thüringer Seismologisches Netz. [doi:10.7914/SN/TH](https://doi.org/10.7914/SN/TH). 62 seismograms.
-- **SC**: New Mexico Tech Seismic Network. [doi:10.7914/0abk-1345](https://doi.org/10.7914/0abk-1345). 61 seismograms.
-- **C0**: Colorado Geological Survey Seismic Network. [doi:10.7914/SN/C0](https://doi.org/10.7914/SN/C0). 60 seismograms.
-- **IB**: IberArray. [doi:10.7914/SN/IB](https://doi.org/10.7914/SN/IB). 53 seismograms.
-- **KZ**: Kazakhstan Network. [doi:10.7914/SN/KZ](https://doi.org/10.7914/SN/KZ). 52 seismograms.
-- **RU**: Seismic network of the European part of the Russian Federation. [doi:10.7914/040r-yt67](https://doi.org/10.7914/040r-yt67). 48 seismograms.
-- **GT**: Global Telemetered Seismograph Network (USAF/USGS). [doi:10.7914/SN/GT](https://doi.org/10.7914/SN/GT). 47 seismograms.
-- **NL**: Netherlands Seismic and Acoustic Network. [doi:10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5](https://doi.org/10.21944/e970fd34-23b9-3411-b366-e4f72877d2c5). 47 seismograms.
-- **UP**: Swedish National Seismic Network. [doi:10.18159/SNSN](https://doi.org/10.18159/SNSN). 47 seismograms.
-- **SB**: UC Santa Barbara Engineering Seismology Network. [doi:10.7914/SN/SB](https://doi.org/10.7914/SN/SB). 44 seismograms.
-- **EE**: Estonian National Seismic Network (EESN). [doi:10.14470/RR425351](https://doi.org/10.14470/RR425351). 42 seismograms.
-- **SI**: Province Südtirol. No DOI. 42 seismograms.
-- **GM**: U.S. Geological Survey Networks. [doi:10.7914/SN/GM](https://doi.org/10.7914/SN/GM). 41 seismograms.
-- **Y8** (2022–2026): AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine. [doi:10.7914/b1sc-0n71](https://doi.org/10.7914/b1sc-0n71). 40 seismograms.
-- **YG** (2005–2007): Carpathian Basins Project Regional Array. No DOI. 39 seismograms.
-- **X7** (2010–2014): PYRenean Observational Portable Experiment. [doi:10.15778/RESIF.X72010](https://doi.org/10.15778/RESIF.X72010). 38 seismograms.
-- **GO**: National Seismic Network of Georgia. [doi:10.7914/1yx9-8844](https://doi.org/10.7914/1yx9-8844). 37 seismograms.
+- **RD**: CEA/DASE Seismic Network. [doi:10.15778/RESIF.RD](https://doi.org/10.15778/RESIF.RD). 62 seismograms.
+- **Y8** (2022–2026): AdriaArray Temporary Network: Bulgaria, Moldova, Poland, Romania, Ukraine. [doi:10.7914/b1sc-0n71](https://doi.org/10.7914/b1sc-0n71). 60 seismograms.
+- **PM**: Portuguese National Seismic Network. [doi:10.7914/SN/PM](https://doi.org/10.7914/SN/PM). 58 seismograms.
+- **KR**: Kyrgyz Digital Network. [doi:10.7914/SN/KR](https://doi.org/10.7914/SN/KR). 55 seismograms.
+- **BW**: BayernNetz. [doi:10.7914/SN/BW](https://doi.org/10.7914/SN/BW). 55 seismograms.
+- **RU**: Seismic network of the European part of the Russian Federation. [doi:10.7914/040r-yt67](https://doi.org/10.7914/040r-yt67). 55 seismograms.
+- **GM**: U.S. Geological Survey Networks. [doi:10.7914/SN/GM](https://doi.org/10.7914/SN/GM). 54 seismograms.
+- **KN**: Kyrgyz Seismic Telemetry Network. [doi:10.7914/SN/KN](https://doi.org/10.7914/SN/KN). 53 seismograms.
+- **UP**: Swedish National Seismic Network. [doi:10.18159/SNSN](https://doi.org/10.18159/SNSN). 53 seismograms.
+- **XG** (1999–2001): Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone. [doi:10.7914/SN/XG_1999](https://doi.org/10.7914/SN/XG_1999). 52 seismograms.
+- **SI**: Province Südtirol. No DOI. 52 seismograms.
+- **X7** (2010–2014): PYRenean Observational Portable Experiment. [doi:10.15778/RESIF.X72010](https://doi.org/10.15778/RESIF.X72010). 52 seismograms.
+- **EI**: Irish National Seismic Network. [doi:10.7914/SN/EI](https://doi.org/10.7914/SN/EI). 50 seismograms.
+- **A2**: Armenian Seismological Network. [doi:10.7914/SN/A2](https://doi.org/10.7914/SN/A2). 50 seismograms.
+- **SB**: UC Santa Barbara Engineering Seismology Network. [doi:10.7914/SN/SB](https://doi.org/10.7914/SN/SB). 49 seismograms.
+- **XA** (1997–1999): Anatomy of an Archean Craton, South Africa, A Multidisciplinary Experiment across the Kaapvaal Craton. [doi:10.7914/SN/XA_1997](https://doi.org/10.7914/SN/XA_1997). 49 seismograms.
+- **XR** (2008–2011): Seismic Investigation of Edge Driven Convection Associated with the Rio Grande Rift.. [doi:10.7914/SN/XR_2008](https://doi.org/10.7914/SN/XR_2008). 48 seismograms.
+- **EE**: Estonian National Seismic Network (EESN). [doi:10.14470/RR425351](https://doi.org/10.14470/RR425351). 47 seismograms.
+- **XP** (2023–2027): AdriaArray Temporary Network: France - MACIV backbone (Multiscale seismic imaging of Massif Central). [doi:10.15778/RESIF.XP2023](https://doi.org/10.15778/RESIF.XP2023). 47 seismograms.
+- **NY**: Yukon-Northwest Seismic Network. [doi:10.7914/SN/NY](https://doi.org/10.7914/SN/NY). 45 seismograms.
+- **AB**: National Seismic Network of Azerbaijan. No DOI. 42 seismograms.
+- **Z6** (2022–2026): AdriaArray Temporary Network: Albania, Austria, Czech Rep., Germany, Hungary, Kosovo, Montenegro, Slovakia, Poland. [doi:10.7914/2cat-tq59](https://doi.org/10.7914/2cat-tq59). 41 seismograms.
+- **TU**: Turkish National Seismic Network. [doi:10.7914/SN/TU](https://doi.org/10.7914/SN/TU). 37 seismograms.
 - **4N** (2017–2022): China-Western Australia Seismic array. [doi:10.7914/SN/4N_2017](https://doi.org/10.7914/SN/4N_2017). 37 seismograms.
-- **NY**: Yukon-Northwest Seismic Network. [doi:10.7914/SN/NY](https://doi.org/10.7914/SN/NY). 36 seismograms.
-- **BW**: BayernNetz. [doi:10.7914/SN/BW](https://doi.org/10.7914/SN/BW). 36 seismograms.
-- **OO**: Ocean Observatories Initiative. [doi:10.7914/SN/OO](https://doi.org/10.7914/SN/OO). 34 seismograms.
-- **CZ**: Czech Regional Seismic Network. [doi:10.7914/SN/CZ](https://doi.org/10.7914/SN/CZ). 33 seismograms.
-- **KN**: Kyrgyz Seismic Telemetry Network. [doi:10.7914/SN/KN](https://doi.org/10.7914/SN/KN). 31 seismograms.
-- **KR**: Kyrgyz Digital Network. [doi:10.7914/SN/KR](https://doi.org/10.7914/SN/KR). 31 seismograms.
-- **5T** (2010–2022): Ireland Array. [doi:10.14470/0G7565901444](https://doi.org/10.14470/0G7565901444). 31 seismograms.
+- **OO**: Ocean Observatories Initiative. [doi:10.7914/SN/OO](https://doi.org/10.7914/SN/OO). 36 seismograms.
+- **SX**: SXNET Saxon Seismic Network. [doi:10.7914/SN/SX](https://doi.org/10.7914/SN/SX). 36 seismograms.
+- **YG** (2005–2007): Carpathian Basins Project Regional Array. No DOI. 36 seismograms.
+- **LE**: Erdbebendienst Südwest. [doi:10.7914/SN/LE](https://doi.org/10.7914/SN/LE). 36 seismograms.
+- **XI** (2011–2013): Superior Province Rifting Earthscope Experiment. [doi:10.7914/SN/XI_2011](https://doi.org/10.7914/SN/XI_2011). 36 seismograms.
+- **PS**: Pacific21. No DOI. 35 seismograms.
+- **CO**: South Carolina Seismic Network. [doi:10.7914/SN/CO](https://doi.org/10.7914/SN/CO). 34 seismograms.
+- **HP**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HP](https://doi.org/10.7914/SN/HP). 34 seismograms.
+- **YL** (2005–2008): Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey. [doi:10.7914/SN/YL_2005](https://doi.org/10.7914/SN/YL_2005). 34 seismograms.
+- **5T** (2010–2022): Ireland Array. [doi:10.14470/0G7565901444](https://doi.org/10.14470/0G7565901444). 34 seismograms.
+- **BE**: Belgian Seismic Network. [doi:10.7914/SN/BE](https://doi.org/10.7914/SN/BE). 33 seismograms.
+- **BS**: National Seismic Network of Bulgaria. [doi:10.7914/SN/BS](https://doi.org/10.7914/SN/BS). 33 seismograms.
+- **XM** (1999–2001): Colorado Plateau/Rio Grand Rift/Great Plains Seismic Transect. [doi:10.7914/SN/XM_1999](https://doi.org/10.7914/SN/XM_1999). 33 seismograms.
+- **XP** (2005–2007): Discrete vs. Continuous Continental Deformation and the Role of the Lower Crust in the Tien Shan. [doi:10.7914/SN/XP_2005](https://doi.org/10.7914/SN/XP_2005). 32 seismograms.
+- **XY** (2007–2009): Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain. [doi:10.15778/RESIF.XY2007](https://doi.org/10.15778/RESIF.XY2007). 32 seismograms.
+- **ZJ** (2012–2015): Transantarctic Mountains Northern Network. [doi:10.7914/SN/ZJ_2012](https://doi.org/10.7914/SN/ZJ_2012). 32 seismograms.
+- **BX**: Botswana Seismological Network. [doi:10.7914/SN/BX](https://doi.org/10.7914/SN/BX). 32 seismograms.
+- **ZE** (2012–2014): SELASOMA Project,  Madagascar 2012-2014. [doi:10.14470/MR7567431421](https://doi.org/10.14470/MR7567431421). 32 seismograms.
+- **ET**: CERI Southern Appalachian Seismic Network. [doi:10.7914/878r-3059](https://doi.org/10.7914/878r-3059). 31 seismograms.
+- **WM**: Western Mediterranean Seismic Network. [doi:10.14470/JZ581150](https://doi.org/10.14470/JZ581150). 31 seismograms.
 - **2D** (2013–2016): Neonor2. [doi:10.7914/ctax-ca85](https://doi.org/10.7914/ctax-ca85). 31 seismograms.
+- **OX**: North-East Italy Seismic Network. [doi:10.7914/SN/OX](https://doi.org/10.7914/SN/OX). 31 seismograms.
+- **XE** (1999–2001): Broadband Experiment Across the Alaska Range. [doi:10.7914/SN/XE_1999](https://doi.org/10.7914/SN/XE_1999). 31 seismograms.
 - **TO**: Tectonic Observatory - MASE, VEOX , PeruSE, CCSE. [doi:10.7909/C3RN35SP](https://doi.org/10.7909/C3RN35SP). 30 seismograms.
-- **XY** (2007–2009): Seismic Imagining of the Mantle Beneath the Anatolian-Aegan Domain. [doi:10.15778/RESIF.XY2007](https://doi.org/10.15778/RESIF.XY2007). 30 seismograms.
-- **TU**: Turkish National Seismic Network. [doi:10.7914/SN/TU](https://doi.org/10.7914/SN/TU). 30 seismograms.
-- **HP**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HP](https://doi.org/10.7914/SN/HP). 29 seismograms.
-- **PS**: Pacific21. No DOI. 28 seismograms.
-- **SX**: SXNET Saxon Seismic Network. [doi:10.7914/SN/SX](https://doi.org/10.7914/SN/SX). 28 seismograms.
-- **PM**: Portuguese National Seismic Network. [doi:10.7914/SN/PM](https://doi.org/10.7914/SN/PM). 28 seismograms.
-- **AB**: National Seismic Network of Azerbaijan. No DOI. 28 seismograms.
-- **RE**: US Bureau of Reclamation Seismic Networks. No DOI. 27 seismograms.
+- **3D** (2010–2013): Morocco-Muenster. [doi:10.7914/SN/3D_2010](https://doi.org/10.7914/SN/3D_2010). 30 seismograms.
+- **XO** (2011–2015): Ozark Illinois Indiana Kentucky (OIINK) Flexible Array Experiment. [doi:10.7914/SN/XO_2011](https://doi.org/10.7914/SN/XO_2011). 30 seismograms.
+- **XR** (2018–2022): Tripartite-BIMA (Bangladesh-India-Myanmar Array). [doi:10.7914/SN/XR_2018](https://doi.org/10.7914/SN/XR_2018). 29 seismograms.
+- **6C** (2018–2022): Myanmar subduction to collision imaging array. [doi:10.14470/1P7564636194](https://doi.org/10.14470/1P7564636194). 29 seismograms.
+- **Y5** (2006–2018): Canadian Rockies and Alberta Network. No DOI. 29 seismograms.
+- **RE**: US Bureau of Reclamation Seismic Networks. No DOI. 28 seismograms.
+- **UR**: UKArray. [doi:10.7914/SN/UR](https://doi.org/10.7914/SN/UR). 28 seismograms.
 - **6K** (2020–2022): AusArray SA. [doi:10.7914/SN/6K_2020](https://doi.org/10.7914/SN/6K_2020). 27 seismograms.
-- **XG** (1999–2001): Eastern Turkey Seismic Experiment: Lithospheric Structure in an Active Continental Collision Zone. [doi:10.7914/SN/XG_1999](https://doi.org/10.7914/SN/XG_1999). 26 seismograms.
 - **Z6** (2004–2004): Meramex. No DOI. 26 seismograms.
+- **IS**: Israel Seismic Network. No DOI. 26 seismograms.
 - **ZR** (2013–2014): SCANLIPS3D. [doi:10.7914/SN/ZR_2013](https://doi.org/10.7914/SN/ZR_2013). 26 seismograms.
+- **CQ**: Cyprus Broadband Seismological Network. [doi:10.7914/SN/CQ](https://doi.org/10.7914/SN/CQ). 26 seismograms.
+- **BN**: UK-Net, Blacknest Array. [doi:10.7914/nz1t-5w85](https://doi.org/10.7914/nz1t-5w85). 25 seismograms.
+- **SP**: South Carolina Earth Physics Project. [doi:10.7914/SN/SP](https://doi.org/10.7914/SN/SP). 25 seismograms.
+- **UM**: University of Montana Seismic Network. [doi:10.7914/SN/UM](https://doi.org/10.7914/SN/UM). 24 seismograms.
 - **WW**: Idaho Seismic Network. [doi:10.7914/SN/WW](https://doi.org/10.7914/SN/WW). 24 seismograms.
-- **RD**: CEA/DASE Seismic Network. [doi:10.15778/RESIF.RD](https://doi.org/10.15778/RESIF.RD). 24 seismograms.
+- **SK**: Slovak National Seismic Network. [doi:10.14470/FX099882](https://doi.org/10.14470/FX099882). 24 seismograms.
 - **AR**: Northern Arizona Network. No DOI. 23 seismograms.
-- **IS**: Israel Seismic Network. No DOI. 23 seismograms.
-- **ZJ** (2012–2015): Transantarctic Mountains Northern Network. [doi:10.7914/SN/ZJ_2012](https://doi.org/10.7914/SN/ZJ_2012). 23 seismograms.
-- **CQ**: Cyprus Broadband Seismological Network. [doi:10.7914/SN/CQ](https://doi.org/10.7914/SN/CQ). 23 seismograms.
+- **NX**: Nanometrics Research Network. [doi:10.7914/SN/NX](https://doi.org/10.7914/SN/NX). 23 seismograms.
+- **C1**: Red Sismologica Nacional. [doi:10.7914/SN/C1](https://doi.org/10.7914/SN/C1). 23 seismograms.
+- **MM**: Myanmar National Seismic Network. [doi:10.7914/SN/MM](https://doi.org/10.7914/SN/MM). 23 seismograms.
+- **YV** (2006–2009): Multidisciplinary Observations Of Subduction. [doi:10.7914/SN/YV_2006](https://doi.org/10.7914/SN/YV_2006). 23 seismograms.
+- **I0**: The Scientific Induced Seismicity Monitoring Network. [doi:10.7914/eeh3-2y80](https://doi.org/10.7914/eeh3-2y80). 22 seismograms.
+- **XG** (2002–2008): A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area. [doi:10.7914/SN/XG_2002](https://doi.org/10.7914/SN/XG_2002). 22 seismograms.
+- **NI**: North-East Italy Broadband Network. [doi:10.7914/SN/NI](https://doi.org/10.7914/SN/NI). 22 seismograms.
+- **7C** (2015–2019): The Mackenzie Mountains Transect: Active Deformation from Margin to Craton. [doi:10.7914/SN/7C_2015](https://doi.org/10.7914/SN/7C_2015). 22 seismograms.
 - **HW**: Hanford Washington Seismic Network. No DOI. 21 seismograms.
-- **UM**: University of Montana Seismic Network. [doi:10.7914/SN/UM](https://doi.org/10.7914/SN/UM). 21 seismograms.
-- **SK**: Slovak National Seismic Network. [doi:10.14470/FX099882](https://doi.org/10.14470/FX099882). 21 seismograms.
-- **A2**: Armenian Seismological Network. [doi:10.7914/SN/A2](https://doi.org/10.7914/SN/A2). 21 seismograms.
+- **ZV** (2001–2005): BOHEMA. No DOI. 21 seismograms.
+- **QZ**: Seismic network of the Seismological Experience and Methodology Expedition CS MES RK. [doi:10.7914/SN/QZ](https://doi.org/10.7914/SN/QZ). 21 seismograms.
+- **XV** (2011–2013): INVESTIGATION OF SOURCES OF INTRAPLATE VOLCANISM USING PASSCAL BROADBAND INSTRUMENTS IN MADAGASCAR, THE COMORES, AND MOZAMBIQUE. [doi:10.7914/SN/XV_2011](https://doi.org/10.7914/SN/XV_2011). 21 seismograms.
 - **XS** (2006–2009): Multi-disciplinary Experiments for Dynamic Understanding of Subduction under the Aegean Sea. [doi:10.7914/SN/XS_2006](https://doi.org/10.7914/SN/XS_2006). 20 seismograms.
-- **YL** (2005–2008): Continental lithospheric deformation along a major strike-slip fault zone: the central North Anatolian Fault Zone, Turkey. [doi:10.7914/SN/YL_2005](https://doi.org/10.7914/SN/YL_2005). 20 seismograms.
-- **BE**: Belgian Seismic Network. [doi:10.7914/SN/BE](https://doi.org/10.7914/SN/BE). 19 seismograms.
+- **LU**: Luxembourg National Seismic Network. [doi:10.7914/haet-1d18](https://doi.org/10.7914/haet-1d18). 20 seismograms.
+- **MD**: Moldova Digital Seismic Network. [doi:10.7914/SN/MD](https://doi.org/10.7914/SN/MD). 20 seismograms.
+- **HK**: Hong Kong Seismograph Network. No DOI. 20 seismograms.
+- **TJ**: Tajikistan National Seismic Network. [doi:10.7914/SN/TJ](https://doi.org/10.7914/SN/TJ). 20 seismograms.
+- **1D** (2016–2018): UKANET: UK Antarctic Network. [doi:10.7914/SN/1D_2016](https://doi.org/10.7914/SN/1D_2016). 20 seismograms.
+- **5G** (2018–2022): Lake Eyre Basin. [doi:10.7914/SN/5G_2018](https://doi.org/10.7914/SN/5G_2018). 20 seismograms.
+- **EO**: EON-ROSE. [doi:10.7914/SN/EO](https://doi.org/10.7914/SN/EO). 19 seismograms.
+- **XP** (2000–2004): A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary. [doi:10.7914/SN/XP_2000](https://doi.org/10.7914/SN/XP_2000). 19 seismograms.
+- **ZX** (2003–2004): NCISP3. [doi:10.7914/SN/ZX_2003](https://doi.org/10.7914/SN/ZX_2003). 19 seismograms.
 - **Y2** (2007–2011): Collaborative Research: Imaging the Upper Mantle Beneath the Western Tibetan Plateau. [doi:10.7914/SN/Y2_2007](https://doi.org/10.7914/SN/Y2_2007). 19 seismograms.
-- **EI**: Irish National Seismic Network. [doi:10.7914/SN/EI](https://doi.org/10.7914/SN/EI). 19 seismograms.
+- **ND**: New CaleDonia Broadband Seismic Network. [doi:10.15778/RESIF.ND](https://doi.org/10.15778/RESIF.ND). 19 seismograms.
+- **CR**: Croatian Seismograph Network. [doi:10.7914/SN/CR](https://doi.org/10.7914/SN/CR). 19 seismograms.
+- **ZS** (2017–2020): The SWATH. [doi:10.14470/MF7562601148](https://doi.org/10.14470/MF7562601148). 19 seismograms.
+- **XR** (2004–2007): CSEDI: Observational and Theoretical Constraints on the Structure and Rotation of the Inner Core. [doi:10.7914/SN/XR_2004](https://doi.org/10.7914/SN/XR_2004). 19 seismograms.
+- **NV**: NEPTUNE. [doi:10.7914/SN/NV](https://doi.org/10.7914/SN/NV). 18 seismograms.
 - **SN**: Southern Great Basin Network. [doi:10.7914/SN/SN](https://doi.org/10.7914/SN/SN). 18 seismograms.
-- **C1**: Red Sismologica Nacional. [doi:10.7914/SN/C1](https://doi.org/10.7914/SN/C1). 18 seismograms.
-- **WM**: Western Mediterranean Seismic Network. [doi:10.14470/JZ581150](https://doi.org/10.14470/JZ581150). 17 seismograms.
-- **MD**: Moldova Digital Seismic Network. [doi:10.7914/SN/MD](https://doi.org/10.7914/SN/MD). 17 seismograms.
+- **TM**: Thai Seismic Monitoring Network. [doi:10.1186/s40562-023-00278-7](https://doi.org/10.1186/s40562-023-00278-7). 18 seismograms.
+- **KG**: Korean Seismic Network - KIGAM. No DOI. 18 seismograms.
+- **1P** (2018–2021): Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat. [doi:10.7914/SN/1P_2018](https://doi.org/10.7914/SN/1P_2018). 18 seismograms.
+- **YW** (2007–2010): Resolving structural control of episodic tremor and slip along the length of Cascadia. [doi:10.7914/SN/YW_2007](https://doi.org/10.7914/SN/YW_2007). 18 seismograms.
+- **XP** (2008–2009): Colorado Rockies Experiment and Seismic Transect. [doi:10.7914/SN/XP_2008](https://doi.org/10.7914/SN/XP_2008). 18 seismograms.
+- **XO** (2018–2019): AACSE: Alaska Amphibious Community seismic Experiment. [doi:10.7914/SN/XO_2018](https://doi.org/10.7914/SN/XO_2018). 18 seismograms.
+- **XK** (2001–2003): Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland. [doi:10.7914/SN/XK_2001](https://doi.org/10.7914/SN/XK_2001). 17 seismograms.
 - **5C** (2012–2014): TIPTIMON TAJIKISTAN. [doi:10.14470/0P7567352807](https://doi.org/10.14470/0P7567352807). 17 seismograms.
-- **ET**: CERI Southern Appalachian Seismic Network. [doi:10.7914/878r-3059](https://doi.org/10.7914/878r-3059). 16 seismograms.
-- **NV**: NEPTUNE. [doi:10.7914/SN/NV](https://doi.org/10.7914/SN/NV). 16 seismograms.
-- **6E** (2007–2011): Nisyros network. No DOI. 16 seismograms.
-- **XR** (2018–2022): Tripartite-BIMA (Bangladesh-India-Myanmar Array). [doi:10.7914/SN/XR_2018](https://doi.org/10.7914/SN/XR_2018). 16 seismograms.
-- **6C** (2018–2022): Myanmar subduction to collision imaging array. [doi:10.14470/1P7564636194](https://doi.org/10.14470/1P7564636194). 16 seismograms.
-- **BX**: Botswana Seismological Network. [doi:10.7914/SN/BX](https://doi.org/10.7914/SN/BX). 16 seismograms.
+- **ZR** (2000–2004): DESERT. No DOI. 16 seismograms.
+- **S1**: Australian Seismometers in Schools. [doi:10.7914/SN/S1](https://doi.org/10.7914/SN/S1). 16 seismograms.
+- **ZX** (2021–2023): Southern Alps Long Skinny Array; Along-fault array for virtual earthquake analysis of the Alpine Fault. [doi:10.7914/SN/ZX_2021](https://doi.org/10.7914/SN/ZX_2021). 16 seismograms.
+- **YG** (2016–2018): Fate and consequences of Yakutat terrane subduction beneath eastern Alaska and the Wrangell Volcanic Field. [doi:10.7914/SN/YG_2016](https://doi.org/10.7914/SN/YG_2016). 16 seismograms.
+- **MU**: Miami University Seismic Network. No DOI. 15 seismograms.
+- **CD**: China Digital Seismograph Network. [doi:10.7914/SN/CD](https://doi.org/10.7914/SN/CD). 15 seismograms.
 - **ZH** (2003–2003): NW Zagros Transet. [doi:10.15778/RESIF.ZH2003](https://doi.org/10.15778/RESIF.ZH2003). 15 seismograms.
-- **ZV** (2001–2005): BOHEMA. No DOI. 15 seismograms.
 - **5G** (2004–2010): Dongbei Broadband Network. [doi:10.7914/SN/5G_2004](https://doi.org/10.7914/SN/5G_2004). 15 seismograms.
-- **XP** (2005–2007): Discrete vs. Continuous Continental Deformation and the Role of the Lower Crust in the Tien Shan. [doi:10.7914/SN/XP_2005](https://doi.org/10.7914/SN/XP_2005). 15 seismograms.
-- **BS**: National Seismic Network of Bulgaria. [doi:10.7914/SN/BS](https://doi.org/10.7914/SN/BS). 15 seismograms.
+- **6E** (2007–2011): Nisyros network. No DOI. 15 seismograms.
+- **HA**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HA](https://doi.org/10.7914/SN/HA). 15 seismograms.
 - **AW**: AWI Network Antarctica. [doi:10.14470/NJ617293](https://doi.org/10.14470/NJ617293). 15 seismograms.
-- **KG**: Korean Seismic Network - KIGAM. No DOI. 15 seismograms.
-- **OX**: North-East Italy Seismic Network. [doi:10.7914/SN/OX](https://doi.org/10.7914/SN/OX). 15 seismograms.
-- **CA**: Catalan Seismic Network. [doi:10.7914/SN/CA](https://doi.org/10.7914/SN/CA). 15 seismograms.
-- **EO**: EON-ROSE. [doi:10.7914/SN/EO](https://doi.org/10.7914/SN/EO). 14 seismograms.
-- **I0**: The Scientific Induced Seismicity Monitoring Network. [doi:10.7914/eeh3-2y80](https://doi.org/10.7914/eeh3-2y80). 14 seismograms.
-- **XK** (2001–2003): Reflections Under the Scottish Highlands: A Broadband Investigation of Upper Mantle Reflectors in Scotland. [doi:10.7914/SN/XK_2001](https://doi.org/10.7914/SN/XK_2001). 14 seismograms.
-- **ZX** (2003–2004): NCISP3. [doi:10.7914/SN/ZX_2003](https://doi.org/10.7914/SN/ZX_2003). 14 seismograms.
-- **ND**: New CaleDonia Broadband Seismic Network. [doi:10.15778/RESIF.ND](https://doi.org/10.15778/RESIF.ND). 14 seismograms.
-- **CR**: Croatian Seismograph Network. [doi:10.7914/SN/CR](https://doi.org/10.7914/SN/CR). 14 seismograms.
-- **1D** (2016–2018): UKANET: UK Antarctic Network. [doi:10.7914/SN/1D_2016](https://doi.org/10.7914/SN/1D_2016). 14 seismograms.
-- **ZS** (2017–2020): The SWATH. [doi:10.14470/MF7562601148](https://doi.org/10.14470/MF7562601148). 14 seismograms.
-- **5G** (2018–2022): Lake Eyre Basin. [doi:10.7914/SN/5G_2018](https://doi.org/10.7914/SN/5G_2018). 14 seismograms.
-- **LE**: Erdbebendienst Südwest. [doi:10.7914/SN/LE](https://doi.org/10.7914/SN/LE). 14 seismograms.
-- **CO**: South Carolina Seismic Network. [doi:10.7914/SN/CO](https://doi.org/10.7914/SN/CO). 13 seismograms.
-- **NX**: Nanometrics Research Network. [doi:10.7914/SN/NX](https://doi.org/10.7914/SN/NX). 13 seismograms.
-- **NI**: North-East Italy Broadband Network. [doi:10.7914/SN/NI](https://doi.org/10.7914/SN/NI). 13 seismograms.
-- **HK**: Hong Kong Seismograph Network. No DOI. 13 seismograms.
+- **LX**: University of Lisbon Seismic Network. [doi:10.7914/SN/LX](https://doi.org/10.7914/SN/LX). 15 seismograms.
+- **2M** (2015–2018): MISTERIOS. [doi:10.7914/SN/2M_2015](https://doi.org/10.7914/SN/2M_2015). 15 seismograms.
+- **XK** (1999–2000): Lithospheric Structure and Evolution of the Rocky Mountain Transect. [doi:10.7914/SN/XK_1999](https://doi.org/10.7914/SN/XK_1999). 15 seismograms.
+- **XC** (2000–2001): Geodynamics of the Yellowstone Hotspot from Seismic and GPS imaging. [doi:10.7914/SN/XC_2000](https://doi.org/10.7914/SN/XC_2000). 15 seismograms.
+- **ZT** (2015–2020): REU: Imaging the Bushveld Complex, South Africa. [doi:10.7914/SN/ZT_2015](https://doi.org/10.7914/SN/ZT_2015). 15 seismograms.
+- **ZQ** (2001–2003): NCISP2. [doi:10.7914/SN/ZQ_2001](https://doi.org/10.7914/SN/ZQ_2001). 14 seismograms.
+- **KY**: Kentucky Seismic and Strong Motion Network. [doi:10.7914/SN/KY](https://doi.org/10.7914/SN/KY). 13 seismograms.
+- **DY**: Polar Seismic Italian Network. [doi:10.13127/sd/n2im7z-ttv](https://doi.org/10.13127/sd/n2im7z-ttv). 13 seismograms.
+- **6F** (2008–2011): BILBY. [doi:10.7914/SN/6F_2008](https://doi.org/10.7914/SN/6F_2008). 13 seismograms.
+- **1G** (2010–2011): Seismic Imaging of the Ordos Plateau. [doi:10.7914/SN/1G_2010](https://doi.org/10.7914/SN/1G_2010). 13 seismograms.
 - **XH** (2014–2017): Collaborative Research: Collaborative Research: Dynamic Response of the Ross Ice Shelf to Ocean Waves and Structure and Dynamics of the Ross Sea from a Passive Seismic Deployment on the Ross Ice Shelf. [doi:10.7914/SN/XH_2014](https://doi.org/10.7914/SN/XH_2014). 13 seismograms.
+- **Y5** (2022–2026): Swiss Contribution to AdriaArray Temporary Network. [doi:10.12686/SED/NETWORKS/Y5](https://doi.org/10.12686/SED/NETWORKS/Y5). 13 seismograms.
+- **XR** (2001–2002): The Florida to Edmonton Broadband Experiment. [doi:10.7914/SN/XR_2001](https://doi.org/10.7914/SN/XR_2001). 13 seismograms.
+- **2O** (2019–2026): Beetaloo Seismic Monitoring Project. [doi:10.7914/SN/2O_2019](https://doi.org/10.7914/SN/2O_2019). 13 seismograms.
+- **SS**: SINGLE STATION. [doi:10.7914/SN/SS](https://doi.org/10.7914/SN/SS). 12 seismograms.
+- **LM**: Michigan Seismic Network. [doi:10.7914/SN/LM](https://doi.org/10.7914/SN/LM). 12 seismograms.
+- **C**: Chilean National Seismic Network. No DOI. 12 seismograms.
+- **6R** (2019–2021): Turkana Rift Arrays to Investigate Lithospheric Strains - UK component. [doi:10.7914/SN/6R_2019](https://doi.org/10.7914/SN/6R_2019). 12 seismograms.
+- **YS** (2004–2007): Plume Lithosphere Undersea Melt Experiment. No DOI. 12 seismograms.
+- **ZI** (2011–2013): CoMITAC Morocco-Bristol Network. [doi:10.7914/SN/ZI_2011](https://doi.org/10.7914/SN/ZI_2011). 12 seismograms.
+- **YX** (2016–2027): Raton Basin UNM Broadband Network. [doi:10.7914/SN/YX_2016](https://doi.org/10.7914/SN/YX_2016). 12 seismograms.
+- **XF** (2024–2027): MACIV profiles (Multiscale seismic imaging of Massif Central). [doi:10.15778/RESIF.XF2024](https://doi.org/10.15778/RESIF.XF2024). 12 seismograms.
 - **PB**: Plate Boundary Observatory Borehole Seismic Network. No DOI. 11 seismograms.
+- **XB** (1997–1999): Seismic Experiment in Patagonia and Antarctica, A Broadband study of the tectonics and structure of the Antarctic Peninsula and Scotia Sea Regions. [doi:10.7914/SN/XB_1997](https://doi.org/10.7914/SN/XB_1997). 11 seismograms.
+- **XJ** (1998–1999): Side Edge of Kamchatka Subduction. [doi:10.7914/SN/XJ_1998](https://doi.org/10.7914/SN/XJ_1998). 11 seismograms.
+- **YY** (2000–2001): NCISP1. [doi:10.7914/SN/YY_2000](https://doi.org/10.7914/SN/YY_2000). 11 seismograms.
 - **ZU** (2006–2007): PASSEQ. No DOI. 11 seismograms.
-- **CL**: Corinth Riff Laboratory. [doi:10.15778/RESIF.CL](https://doi.org/10.15778/RESIF.CL). 11 seismograms.
-- **HA**: Hellenic Unified Seismological Network. [doi:10.7914/SN/HA](https://doi.org/10.7914/SN/HA). 11 seismograms.
-- **TJ**: Tajikistan National Seismic Network. [doi:10.7914/SN/TJ](https://doi.org/10.7914/SN/TJ). 11 seismograms.
-- **LM**: Michigan Seismic Network. [doi:10.7914/SN/LM](https://doi.org/10.7914/SN/LM). 10 seismograms.
-- **YY** (2000–2001): NCISP1. [doi:10.7914/SN/YY_2000](https://doi.org/10.7914/SN/YY_2000). 10 seismograms.
-- **XP** (2000–2004): A Broadband Seismic Investigation of Deep Continental Structure Across the East-West Antarctic Boundary. [doi:10.7914/SN/XP_2000](https://doi.org/10.7914/SN/XP_2000). 10 seismograms.
-- **XG** (2002–2008): A Comparative Study of Natural and Man-Induced Seismicity in the Yanquing-Huailai Basin and the Haicheng Area. [doi:10.7914/SN/XG_2002](https://doi.org/10.7914/SN/XG_2002). 10 seismograms.
-- **DY**: Polar Seismic Italian Network. [doi:10.13127/sd/n2im7z-ttv](https://doi.org/10.13127/sd/n2im7z-ttv). 10 seismograms.
+- **RM**: Regional Integrated Multi-Hazard Early Warning System. [doi:10.7914/SN/RM](https://doi.org/10.7914/SN/RM). 11 seismograms.
+- **YP** (2012–2013): CIFALPS. [doi:10.15778/RESIF.YP2012](https://doi.org/10.15778/RESIF.YP2012). 11 seismograms.
+- **BQ**: Bensberg Earthquake Network. [doi:10.7914/SN/BQ](https://doi.org/10.7914/SN/BQ). 11 seismograms.
+- **4O** (2018–2020): Longmen P. [doi:10.14470/9B7563261622](https://doi.org/10.14470/9B7563261622). 11 seismograms.
 - **Y1** (2007–2009): SCANLIPS2. No DOI. 10 seismograms.
-- **XB** (2009–2013): Program to Investigate Convective Alboran Sea System Overturn. [doi:10.7914/SN/XB_2009](https://doi.org/10.7914/SN/XB_2009). 10 seismograms.
-- **LU**: Luxembourg National Seismic Network. [doi:10.7914/haet-1d18](https://doi.org/10.7914/haet-1d18). 10 seismograms.
-- **3R** (2018–2021): Kongsberg experiment. [doi:10.7914/SN/3R_2018](https://doi.org/10.7914/SN/3R_2018). 10 seismograms.
+- **CL**: Corinth Riff Laboratory. [doi:10.15778/RESIF.CL](https://doi.org/10.15778/RESIF.CL). 10 seismograms.
+- **MP**: Iraqi Seismic Observatory. [doi:10.7914/SN/MP](https://doi.org/10.7914/SN/MP). 10 seismograms.
 - **YL** (2021–2022): MangyStaU ARray (MSUAR) Feasibility Study. [doi:10.7914/SN/YL_2021](https://doi.org/10.7914/SN/YL_2021). 10 seismograms.
-- **QZ**: Seismic network of the Seismological Experience and Methodology Expedition CS MES RK. [doi:10.7914/SN/QZ](https://doi.org/10.7914/SN/QZ). 10 seismograms.
-- **KY**: Kentucky Seismic and Strong Motion Network. [doi:10.7914/SN/KY](https://doi.org/10.7914/SN/KY). 9 seismograms.
+- **AF**: AfricaArray. [doi:10.7914/SN/AF](https://doi.org/10.7914/SN/AF). 10 seismograms.
+- **YV** (2011–2016): RUM-RHUM. [doi:10.15778/RESIF.YV2011](https://doi.org/10.15778/RESIF.YV2011). 10 seismograms.
+- **Z7** (2019–2022): Induced Seismicity in Louisiana. [doi:10.7914/SN/Z7_2019](https://doi.org/10.7914/SN/Z7_2019). 10 seismograms.
+- **4P** (2022–2026): AdriaArray Temporary Network: Italy - north, south. [doi:10.13127/sd/ytma1d_9q9](https://doi.org/10.13127/sd/ytma1d_9q9). 10 seismograms.
+- **NW**: Northwestern University Distributed Seismometers. [doi:10.7914/bbsy-k258](https://doi.org/10.7914/bbsy-k258). 9 seismograms.
 - **QN**: Community Environmental Monitoring Program (CEMP) Seismic Network, Nevada, USA. [doi:10.7914/83nm-ra17](https://doi.org/10.7914/83nm-ra17). 9 seismograms.
 - **Z8** (2006–2008): NCISP5. [doi:10.7914/SN/Z8_2006](https://doi.org/10.7914/SN/Z8_2006). 9 seismograms.
-- **6F** (2008–2011): BILBY. [doi:10.7914/SN/6F_2008](https://doi.org/10.7914/SN/6F_2008). 9 seismograms.
-- **TM**: Thai Seismic Monitoring Network. [doi:10.1186/s40562-023-00278-7](https://doi.org/10.1186/s40562-023-00278-7). 9 seismograms.
+- **AI**: Antarctic Seismographic Argentinean Italian Network - ASAIN. [doi:10.7914/SN/AI](https://doi.org/10.7914/SN/AI). 9 seismograms.
+- **KC**: Central Asian Seismic Network of CAIAG. [doi:10.7914/SN/KC](https://doi.org/10.7914/SN/KC). 9 seismograms.
 - **YH** (2012–2013): Dense Array for North Anatolia. [doi:10.7914/SN/YH_2012](https://doi.org/10.7914/SN/YH_2012). 9 seismograms.
 - **XF** (2014–2016): Understanding Precambrian to Present Assembly of Greenland. [doi:10.7914/SN/XF_2014](https://doi.org/10.7914/SN/XF_2014). 9 seismograms.
-- **2M** (2015–2018): MISTERIOS. [doi:10.7914/SN/2M_2015](https://doi.org/10.7914/SN/2M_2015). 9 seismograms.
-- **Z6** (2022–2026): AdriaArray Temporary Network: Albania, Austria, Czech Rep., Germany, Hungary, Kosovo, Montenegro, Slovakia, Poland. [doi:10.7914/2cat-tq59](https://doi.org/10.7914/2cat-tq59). 9 seismograms.
+- **3R** (2018–2021): Kongsberg experiment. [doi:10.7914/SN/3R_2018](https://doi.org/10.7914/SN/3R_2018). 9 seismograms.
+- **Y1** (2018–2021): Crust and mantle structure and the expression of extension in the Turkana Depression of Kenya and Ethiopia. [doi:10.7914/SN/Y1_2018](https://doi.org/10.7914/SN/Y1_2018). 9 seismograms.
+- **XV** (2009–2010): Bighorn Arch Seismic Experiment. [doi:10.7914/SN/XV_2009](https://doi.org/10.7914/SN/XV_2009). 9 seismograms.
 - **PR**: Puerto Rico Seismic Network & Puerto Rico Strong Motion Program. [doi:10.7914/SN/PR](https://doi.org/10.7914/SN/PR). 8 seismograms.
 - **7B** (1993–1996): SKIPPY. [doi:10.7914/SN/7B_1993](https://doi.org/10.7914/SN/7B_1993). 8 seismograms.
-- **ZQ** (2001–2003): NCISP2. [doi:10.7914/SN/ZQ_2001](https://doi.org/10.7914/SN/ZQ_2001). 8 seismograms.
 - **ZS** (2007–2008): Seismological Network in Northern Tanzania. [doi:10.15778/RESIF.ZS2007](https://doi.org/10.15778/RESIF.ZS2007). 8 seismograms.
+- **CK**: CAREMON Central Asian Cross-border network. No DOI. 8 seismograms.
 - **Z7** (2010–2015): Northern Volcanic Zone. [doi:10.7914/SN/Z7_2010](https://doi.org/10.7914/SN/Z7_2010). 8 seismograms.
 - **YY** (2013–2016): Exploring extensional tectonics beyond the Ethiopian Rift. [doi:10.7914/SN/YY_2013](https://doi.org/10.7914/SN/YY_2013). 8 seismograms.
 - **X9** (2015–2016): Klyuchevskoy volcanic group experiment. [doi:10.14470/K47560642124](https://doi.org/10.14470/K47560642124). 8 seismograms.
-- **S1**: Australian Seismometers in Schools. [doi:10.7914/SN/S1](https://doi.org/10.7914/SN/S1). 8 seismograms.
-- **SS**: SINGLE STATION. [doi:10.7914/SN/SS](https://doi.org/10.7914/SN/SS). 7 seismograms.
+- **M8**: Australian Semi-Permanent Support Network. [doi:10.7914/6e8t-6g37](https://doi.org/10.7914/6e8t-6g37). 8 seismograms.
+- **XA** (1995–1996): Missouri to Massachusetts Array. [doi:10.7914/SN/XA_1995](https://doi.org/10.7914/SN/XA_1995). 8 seismograms.
+- **XE** (2003–2004): Geodynamics of Indentor Corners. [doi:10.7914/SN/XE_2003](https://doi.org/10.7914/SN/XE_2003). 8 seismograms.
+- **8A** (2015–2018): AfricaArray - Namibia. [doi:10.7914/SN/8A_2015](https://doi.org/10.7914/SN/8A_2015). 8 seismograms.
+- **8X** (2016–2019): Central Adriatic Seismic Experiment. [doi:10.12686/alparray/8x_2016](https://doi.org/10.12686/alparray/8x_2016). 8 seismograms.
+- **EP**: UTEP Seismic Network. No DOI. 7 seismograms.
 - **CU**: Caribbean Network. [doi:10.7914/SN/CU](https://doi.org/10.7914/SN/CU). 7 seismograms.
-- **NW**: Northwestern University Distributed Seismometers. [doi:10.7914/bbsy-k258](https://doi.org/10.7914/bbsy-k258). 7 seismograms.
-- **MU**: Miami University Seismic Network. No DOI. 7 seismograms.
-- **XB** (1997–1999): Seismic Experiment in Patagonia and Antarctica, A Broadband study of the tectonics and structure of the Antarctic Peninsula and Scotia Sea Regions. [doi:10.7914/SN/XB_1997](https://doi.org/10.7914/SN/XB_1997). 7 seismograms.
 - **YB** (2000–2001): Central Zagros 2001 transect. [doi:10.15778/RESIF.YB2000](https://doi.org/10.15778/RESIF.YB2000). 7 seismograms.
 - **ZE** (2007–2009): AFAR07. [doi:10.7914/SN/ZE_2007](https://doi.org/10.7914/SN/ZE_2007). 7 seismograms.
-- **AI**: Antarctic Seismographic Argentinean Italian Network - ASAIN. [doi:10.7914/SN/AI](https://doi.org/10.7914/SN/AI). 7 seismograms.
-- **C**: Chilean National Seismic Network. No DOI. 7 seismograms.
+- **4V** (2011–2020): Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs). [doi:10.14470/9I744537](https://doi.org/10.14470/9I744537). 7 seismograms.
 - **Y6** (2016–2017): Rift valley volcanism past present and future. [doi:10.7914/SN/Y6_2016](https://doi.org/10.7914/SN/Y6_2016). 7 seismograms.
-- **1P** (2018–2021): Solid Earth response of the Patagonia Andes to post-Little Ice Age glacial retreat. [doi:10.7914/SN/1P_2018](https://doi.org/10.7914/SN/1P_2018). 7 seismograms.
-- **ZX** (2021–2023): Southern Alps Long Skinny Array; Along-fault array for virtual earthquake analysis of the Alpine Fault. [doi:10.7914/SN/ZX_2021](https://doi.org/10.7914/SN/ZX_2021). 7 seismograms.
-- **EP**: UTEP Seismic Network. No DOI. 6 seismograms.
-- **CD**: China Digital Seismograph Network. [doi:10.7914/SN/CD](https://doi.org/10.7914/SN/CD). 6 seismograms.
+- **VI**: Icelandic National Digital Seismograph Network. [doi:10.7914/zkjm-tj71](https://doi.org/10.7914/zkjm-tj71). 7 seismograms.
+- **1N** (2015–2027): French Landslide Observatory – OMIV (Temporary data). [doi:10.15778/RESIF.1N2015](https://doi.org/10.15778/RESIF.1N2015). 7 seismograms.
+- **YA** (2003–2004): Collaborative research in Eastern Tibet: Evolution and dynamics of the crust and mantle, and surface topography.. [doi:10.7914/SN/YA_2003](https://doi.org/10.7914/SN/YA_2003). 7 seismograms.
+- **YI** (2003–2006): Retreating-Trench, Extension, and Accretion LTectonics: A Multidisciplinary Study of the Northern Apennines. [doi:10.7914/SN/YI_2003](https://doi.org/10.7914/SN/YI_2003). 7 seismograms.
+- **XY** (2005–2006): Magma Accretion and the Formation of Batholiths. [doi:10.7914/SN/XY_2005](https://doi.org/10.7914/SN/XY_2005). 7 seismograms.
+- **Z3** (2005–2007): EGELADOS network. [doi:10.14470/M87550267382](https://doi.org/10.14470/M87550267382). 7 seismograms.
+- **XU** (2006–2012): Collaborative Research: Earthscope integrated investigations of Cascadia subduction zone tremor, structure and process. [doi:10.7914/SN/XU_2006](https://doi.org/10.7914/SN/XU_2006). 7 seismograms.
+- **XA** (2013–2016): GANSSER: Swiss BB seismic experiment in Bhutan. [doi:10.12686/sed/networks/xa](https://doi.org/10.12686/sed/networks/xa). 7 seismograms.
+- **CT**: California Transect Network. No DOI. 6 seismograms.
+- **PN**: PEPP-Indiana. No DOI. 6 seismograms.
+- **JW**: Lake Valley. No DOI. 6 seismograms.
 - **ZS** (2002–2005): CENMOVE. No DOI. 6 seismograms.
 - **XZ** (2003–2004): DHOFAR Seismic Experiment. [doi:10.7914/SN/XZ_2003](https://doi.org/10.7914/SN/XZ_2003). 6 seismograms.
-- **HU**: Hungarian National Seismological Network. [doi:10.14470/UH028726](https://doi.org/10.14470/UH028726). 6 seismograms.
+- **ZO** (2002–2004): Transalp II. No DOI. 6 seismograms.
+- **ER**: Mount Erebus Volcano Observatory Seismic Network. [doi:10.7914/bm06-aw19](https://doi.org/10.7914/bm06-aw19). 6 seismograms.
 - **2J** (2009–2010): South Coast. [doi:10.7914/64n9-ft63](https://doi.org/10.7914/64n9-ft63). 6 seismograms.
-- **4F** (2007–2011): Askja 2007. [doi:10.7914/SN/4F_2007](https://doi.org/10.7914/SN/4F_2007). 6 seismograms.
 - **CX**: Plate Boundary Observatory Network Northern Chile. [doi:10.14470/PK615318](https://doi.org/10.14470/PK615318). 6 seismograms.
-- **KC**: Central Asian Seismic Network of CAIAG. [doi:10.7914/SN/KC](https://doi.org/10.7914/SN/KC). 6 seismograms.
-- **LX**: University of Lisbon Seismic Network. [doi:10.7914/SN/LX](https://doi.org/10.7914/SN/LX). 6 seismograms.
-- **YP** (2012–2013): CIFALPS. [doi:10.15778/RESIF.YP2012](https://doi.org/10.15778/RESIF.YP2012). 6 seismograms.
+- **ZW** (2010–2012): JULS. [doi:10.14470/MJ7565224230](https://doi.org/10.14470/MJ7565224230). 6 seismograms.
 - **3G** (2018–2019): Marla Line. [doi:10.7914/SN/3G_2018](https://doi.org/10.7914/SN/3G_2018). 6 seismograms.
-- **4O** (2018–2020): Longmen P. [doi:10.14470/9B7563261622](https://doi.org/10.14470/9B7563261622). 6 seismograms.
 - **KV**: Kivu Seismological Network. [doi:10.14470/XI058335](https://doi.org/10.14470/XI058335). 6 seismograms.
-- **6R** (2019–2021): Turkana Rift Arrays to Investigate Lithospheric Strains - UK component. [doi:10.7914/SN/6R_2019](https://doi.org/10.7914/SN/6R_2019). 6 seismograms.
-- **MP**: Iraqi Seismic Observatory. [doi:10.7914/SN/MP](https://doi.org/10.7914/SN/MP). 6 seismograms.
+- **KQ**: Kiel University Earthquake Monitoring. [doi:10.7914/SN/KQ](https://doi.org/10.7914/SN/KQ). 6 seismograms.
 - **7U** (2019–2021): Thwaites Margins Seismic Broadband. [doi:10.7914/tjps-zt28](https://doi.org/10.7914/tjps-zt28). 6 seismograms.
-- **Y5** (2022–2026): Swiss Contribution to AdriaArray Temporary Network. [doi:10.12686/SED/NETWORKS/Y5](https://doi.org/10.12686/SED/NETWORKS/Y5). 6 seismograms.
 - **ZP** (2021–2023): Physically Understanding Localized Slip Episodisity. [doi:10.7914/SN/ZP_2021](https://doi.org/10.7914/SN/ZP_2021). 6 seismograms.
-- **CT**: California Transect Network. No DOI. 5 seismograms.
-- **PN**: PEPP-Indiana. No DOI. 5 seismograms.
+- **7I** (2003–2005): TASMAL. [doi:10.7914/SN/7I_2003](https://doi.org/10.7914/SN/7I_2003). 6 seismograms.
+- **XE** (2005–2007): Sierra Nevada EarthScope Project. [doi:10.7914/SN/XE_2005](https://doi.org/10.7914/SN/XE_2005). 6 seismograms.
+- **ZG** (2006–2009): Origin of the Columbia River Basalts and Uplift of the Wallowa Mountains. [doi:10.7914/SN/ZG_2006](https://doi.org/10.7914/SN/ZG_2006). 6 seismograms.
+- **XC** (2006–2010): Collaborative Research: Understanding the causes of continental intraplate tectonomagmatism: A case study in the Pacific Northwest. [doi:10.7914/SN/XC_2006](https://doi.org/10.7914/SN/XC_2006). 6 seismograms.
+- **3J** (2016–2018): Broadband Array in Longmenshan Seismic Gap. [doi:10.7914/SN/3J_2016](https://doi.org/10.7914/SN/3J_2016). 6 seismograms.
 - **KP**: Korea Polar Observation Network. [doi:10.7914/SN/KP](https://doi.org/10.7914/SN/KP). 5 seismograms.
 - **RC**: BYU-Idaho Network. [doi:10.7914/SN/RC](https://doi.org/10.7914/SN/RC). 5 seismograms.
 - **7F** (1999–1999): QUOLL. [doi:10.7914/SN/7F_1999](https://doi.org/10.7914/SN/7F_1999). 5 seismograms.
 - **MS**: Singapore Seismological Network. No DOI. 5 seismograms.
 - **YM** (2006–2009): Taiwan Supplement #2 to TAIGER project. [doi:10.7914/SN/YM_2006](https://doi.org/10.7914/SN/YM_2006). 5 seismograms.
-- **XK** (2007–2009): POLENET/LAPNET. [doi:10.15778/RESIF.XK2007](https://doi.org/10.15778/RESIF.XK2007). 5 seismograms.
-- **RM**: Regional Integrated Multi-Hazard Early Warning System. [doi:10.7914/SN/RM](https://doi.org/10.7914/SN/RM). 5 seismograms.
-- **ZW** (2010–2012): JULS. [doi:10.14470/MJ7565224230](https://doi.org/10.14470/MJ7565224230). 5 seismograms.
-- **4V** (2011–2020): Towards ocean wave energy-potential quantification from a terrestrially-based seismic observation system (Wave-Obs). [doi:10.14470/9I744537](https://doi.org/10.14470/9I744537). 5 seismograms.
+- **4F** (2007–2011): Askja 2007. [doi:10.7914/SN/4F_2007](https://doi.org/10.7914/SN/4F_2007). 5 seismograms.
 - **ZV** (2016–2016): Seismic Noise Survey of Western Kazakhstan. [doi:10.7914/SN/ZV_2016](https://doi.org/10.7914/SN/ZV_2016). 5 seismograms.
+- **ME**: Montenegrin Seismic Network. [doi:10.7914/SN/ME](https://doi.org/10.7914/SN/ME). 5 seismograms.
 - **XT** (2018–2020): Cifalps (China-Italy-France Alps seismic transect) - 2. [doi:10.15778/RESIF.XT2018](https://doi.org/10.15778/RESIF.XT2018). 5 seismograms.
+- **XG** (1992–1992): Rocky Mountain Front II. [doi:10.7914/SN/XG_1992](https://doi.org/10.7914/SN/XG_1992). 5 seismograms.
+- **YT** (2001–2001): West Kunlun 2001 transect. [doi:10.15778/RESIF.YT2001](https://doi.org/10.15778/RESIF.YT2001). 5 seismograms.
+- **LI**: Laser Interferometer Gravitational-Wave Experiment. [doi:10.7914/SN/LI](https://doi.org/10.7914/SN/LI). 5 seismograms.
+- **8A** (2010–2012): West Iberia Lithosphere and Astenosphere Structure. [doi:10.14470/3N7565750319](https://doi.org/10.14470/3N7565750319). 5 seismograms.
+- **XT** (2014–2017): EASI - Eastern Alpine Seismic Investigation. [doi:10.12686/alparray/xt_2014](https://doi.org/10.12686/alparray/xt_2014). 5 seismograms.
+- **YO** (2016–2025): Yukon Observatory. No DOI. 5 seismograms.
+- **1E** (2018–2030): GSC-BCOGC Induced Seismicity Study. [doi:10.7914/fz33-f679](https://doi.org/10.7914/fz33-f679). 5 seismograms.
 - **MG**: Permanent Seismic Network of Queretaro State, Mexico. [doi:10.7914/SN/MG](https://doi.org/10.7914/SN/MG). 4 seismograms.
 - **XC** (1995–1996): Cooperative Project on South Island New Zealand. [doi:10.7914/SN/XC_1995](https://doi.org/10.7914/SN/XC_1995). 4 seismograms.
-- **XA** (1997–1999): Anatomy of an Archean Craton, South Africa, A Multidisciplinary Experiment across the Kaapvaal Craton. [doi:10.7914/SN/XA_1997](https://doi.org/10.7914/SN/XA_1997). 4 seismograms.
 - **ZZ** (2002–2005): CYCLADES. [doi:10.14470/MM7557265463](https://doi.org/10.14470/MM7557265463). 4 seismograms.
-- **ER**: Mount Erebus Volcano Observatory Seismic Network. [doi:10.7914/bm06-aw19](https://doi.org/10.7914/bm06-aw19). 4 seismograms.
+- **HF**: Swedish Seismic Array Network. [doi:10.7914/m2ac-eq81](https://doi.org/10.7914/m2ac-eq81). 4 seismograms.
+- **YY** (2009–2011): KRAFLA-09. No DOI. 4 seismograms.
+- **XK** (2007–2009): POLENET/LAPNET. [doi:10.15778/RESIF.XK2007](https://doi.org/10.15778/RESIF.XK2007). 4 seismograms.
 - **5F** (2010–2011): CASE-IPY. No DOI. 4 seismograms.
-- **CK**: CAREMON Central Asian Cross-border network. No DOI. 4 seismograms.
+- **Y7** (2011–2012): Deep OCean Test ARray experiment. No DOI. 4 seismograms.
+- **RN**: RuhrNet - Seismic Network of the Ruhr-University Bochum. [doi:10.7914/SN/RN](https://doi.org/10.7914/SN/RN). 4 seismograms.
+- **6G** (2013–2016): MARsite Project. [doi:10.7914/SN/6G_2013](https://doi.org/10.7914/SN/6G_2013). 4 seismograms.
 - **5M** (2018–2020): BRAVOSEIS Onshore Seismic Array. [doi:10.14470/0Z7563857972](https://doi.org/10.14470/0Z7563857972). 4 seismograms.
-- **MM**: Myanmar National Seismic Network. [doi:10.7914/SN/MM](https://doi.org/10.7914/SN/MM). 4 seismograms.
-- **VI**: Icelandic National Digital Seismograph Network. [doi:10.7914/zkjm-tj71](https://doi.org/10.7914/zkjm-tj71). 4 seismograms.
+- **EB**: Ebre Observatory Regional Seismic Network. [doi:10.7914/SN/EB](https://doi.org/10.7914/SN/EB). 4 seismograms.
+- **1Y** (2022–2026): AdriaArray Temporary Network: Greece, North Macedonia. [doi:10.7914/y0t2-3b67](https://doi.org/10.7914/y0t2-3b67). 4 seismograms.
+- **7G** (2000–2004): West Australian Cratons. [doi:10.7914/SN/7G_2000](https://doi.org/10.7914/SN/7G_2000). 4 seismograms.
+- **ZP** (1999–2001): ISSA. No DOI. 4 seismograms.
+- **Y4** (2004–2007): W-ALPS 2004-2007 temporary experiment. [doi:10.15778/RESIF.Y42004](https://doi.org/10.15778/RESIF.Y42004). 4 seismograms.
+- **GH**: Ghana Digital Seismic Network. [doi:10.7914/SN/GH](https://doi.org/10.7914/SN/GH). 4 seismograms.
+- **5A** (2014–2016): Subduction Reversal and the Ontong Java Plateau. [doi:10.7914/SN/5A_2014](https://doi.org/10.7914/SN/5A_2014). 4 seismograms.
+- **7A** (2013–2016): Mid-Atlantic Geophysical Integrative Collaboration. [doi:10.7914/SN/7A_2013](https://doi.org/10.7914/SN/7A_2013). 4 seismograms.
+- **7D** (2018–2021): Lake-induced earthquakes in Lake Erie. [doi:10.7914/SN/7D_2018](https://doi.org/10.7914/SN/7D_2018). 4 seismograms.
+- **Z5** (2018–2021): A four-dimensional view of deformation in the Eastern Alaska Range - where did the slip on the Denali fault go?. [doi:10.7914/SN/Z5_2018](https://doi.org/10.7914/SN/Z5_2018). 4 seismograms.
+- **YB** (2023–2025): Eastern Anatolian Fault Zone Afershock Deployment for the. [doi:10.7914/qgkp-7521](https://doi.org/10.7914/qgkp-7521). 4 seismograms.
 - **XI** (1995–1997): Broadband Seismic Characterization of the Arabian Shield. [doi:10.7914/SN/XI_1995](https://doi.org/10.7914/SN/XI_1995). 3 seismograms.
-- **ZR** (2000–2004): DESERT. No DOI. 3 seismograms.
 - **YJ** (2001–2003): Ethiopia-Afar Geoscientific Lithospheric Experiment. No DOI. 3 seismograms.
 - **XH** (2002–2003): Integrated Seismological Studies of Crust and Upper Mantle Structure in Western Anatolia. [doi:10.7914/SN/XH_2002](https://doi.org/10.7914/SN/XH_2002). 3 seismograms.
-- **HF**: Swedish Seismic Array Network. [doi:10.7914/m2ac-eq81](https://doi.org/10.7914/m2ac-eq81). 3 seismograms.
-- **7K** (2007–2008): SOC - Southern Craton. [doi:10.7914/SN/7K_2007](https://doi.org/10.7914/SN/7K_2007). 3 seismograms.
+- **YV** (2000–2003): North East Atlantic Tomography. No DOI. 3 seismograms.
 - **XW** (2007–2008): Seismic Imaging of the Mantle Beneath the Anatolian-Aegan Domain. [doi:10.15778/RESIF.XW2007](https://doi.org/10.15778/RESIF.XW2007). 3 seismograms.
-- **YY** (2009–2011): KRAFLA-09. No DOI. 3 seismograms.
+- **7K** (2007–2008): SOC - Southern Craton. [doi:10.7914/SN/7K_2007](https://doi.org/10.7914/SN/7K_2007). 3 seismograms.
+- **BA**: UniBAS. No DOI. 3 seismograms.
 - **1M** (2003–2015): Irish Seismological Lithospheric Experi­ment /  Irish Seismological Upper Mantle Experiment. [doi:10.14470/6Z7558576550](https://doi.org/10.14470/6Z7558576550). 3 seismograms.
-- **1G** (2010–2011): Seismic Imaging of the Ordos Plateau. [doi:10.7914/SN/1G_2010](https://doi.org/10.7914/SN/1G_2010). 3 seismograms.
 - **1P** (2011–2013): Bass Strait. [doi:10.7914/SN/1P_2011](https://doi.org/10.7914/SN/1P_2011). 3 seismograms.
-- **RN**: RuhrNet - Seismic Network of the Ruhr-University Bochum. [doi:10.7914/SN/RN](https://doi.org/10.7914/SN/RN). 3 seismograms.
-- **6G** (2013–2016): MARsite Project. [doi:10.7914/SN/6G_2013](https://doi.org/10.7914/SN/6G_2013). 3 seismograms.
 - **1U** (2013–2015): Mt. Paektu Seismic Network. [doi:10.7914/SN/1U_2013](https://doi.org/10.7914/SN/1U_2013). 3 seismograms.
-- **YR** (2013–2015): DOMERAPI. [doi:10.15778/RESIF.YR2013](https://doi.org/10.15778/RESIF.YR2013). 3 seismograms.
 - **5H** (2013–2016): Crust of the Oman Ophiolite and its Lithosphere. [doi:10.7914/SN/5H_2013](https://doi.org/10.7914/SN/5H_2013). 3 seismograms.
-- **ME**: Montenegrin Seismic Network. [doi:10.7914/SN/ME](https://doi.org/10.7914/SN/ME). 3 seismograms.
-- **Y1** (2018–2021): Crust and mantle structure and the expression of extension in the Turkana Depression of Kenya and Ethiopia. [doi:10.7914/SN/Y1_2018](https://doi.org/10.7914/SN/Y1_2018). 3 seismograms.
-- **KQ**: Kiel University Earthquake Monitoring. [doi:10.7914/SN/KQ](https://doi.org/10.7914/SN/KQ). 3 seismograms.
-- **1Y** (2022–2026): AdriaArray Temporary Network: Greece, North Macedonia. [doi:10.7914/y0t2-3b67](https://doi.org/10.7914/y0t2-3b67). 3 seismograms.
+- **8H** (2015–2017): East Pamir. [doi:10.14470/3U7560589977](https://doi.org/10.14470/3U7560589977). 3 seismograms.
+- **C4**: CERN Seismic Network. [doi:10.12686/sed/networks/c4](https://doi.org/10.12686/sed/networks/c4). 3 seismograms.
+- **HC**: Seismological Network of Crete. [doi:10.7914/SN/HC](https://doi.org/10.7914/SN/HC). 3 seismograms.
 - **8E** (2022–2028): Erebus low-noise broadband network. [doi:10.7914/SN/8E_2022](https://doi.org/10.7914/SN/8E_2022). 3 seismograms.
 - **8J** (2023–2025): Halden local seismic network. [doi:10.7914/mefk-9j78](https://doi.org/10.7914/mefk-9j78). 3 seismograms.
-- **JW**: Lake Valley. No DOI. 2 seismograms.
+- **XT** (2001–2002): Tonga-Fiji Dual Array Experiment. [doi:10.7914/SN/XT_2001](https://doi.org/10.7914/SN/XT_2001). 3 seismograms.
+- **7H** (2001–2002): TIGGER BB. [doi:10.7914/SN/7H_2001](https://doi.org/10.7914/SN/7H_2001). 3 seismograms.
+- **XN** (2003–2005): Collaborative Research: Canadian Northwest Seismic Experiment. [doi:10.7914/SN/XN_2003](https://doi.org/10.7914/SN/XN_2003). 3 seismograms.
+- **YJ** (2004–2006): Studies of crust and upper mantle structure, mantle flow and geodynamics of the Chile Ridge subduction zone. [doi:10.7914/SN/YJ_2004](https://doi.org/10.7914/SN/YJ_2004). 3 seismograms.
+- **X8** (2012–2017): Deep Structure of Three Continental Sutures in Eastern North America. [doi:10.7914/SN/X8_2012](https://doi.org/10.7914/SN/X8_2012). 3 seismograms.
+- **3J** (2013–2015): HIRE-II. [doi:10.14470/8W7568280780](https://doi.org/10.14470/8W7568280780). 3 seismograms.
+- **7M** (2014–2018): Capricorn Orogen Passive-source Array. [doi:10.7914/SN/7M_2014](https://doi.org/10.7914/SN/7M_2014). 3 seismograms.
+- **ZE** (2015–2017): Southern Alaska Lithosphere and Mantle Observation Network. [doi:10.7914/SN/ZE_2015](https://doi.org/10.7914/SN/ZE_2015). 3 seismograms.
+- **4T** (2018–2099): Texas Seismological Network. [doi:10.7914/SN/4T_2018](https://doi.org/10.7914/SN/4T_2018). 3 seismograms.
+- **XL** (2017–2030): McGill Dawson-Septimus Induced Seismicity Study. [doi:10.7914/fj0y-da31](https://doi.org/10.7914/fj0y-da31). 3 seismograms.
+- **9H** (2020–2021): MAGma in ICeland. [doi:10.14470/4U7575229166](https://doi.org/10.14470/4U7575229166). 3 seismograms.
+- **YU** (2019–2026): Cornell University Earth Source Heat seismic network. [doi:10.7914/SN/YU_2019](https://doi.org/10.7914/SN/YU_2019). 3 seismograms.
+- **9H** (2022–2026): CRONOS - Croatia/Norway Contribution to AdriaArray Temporary Network. No DOI. 3 seismograms.
+- **UI**: North Idaho Seismic Network. No DOI. 2 seismograms.
 - **CW**: Servicio Sismologico Nacional de Cuba. [doi:10.7914/SN/CW](https://doi.org/10.7914/SN/CW). 2 seismograms.
+- **DW**: Digital World-Wide Standardized Seismograph Network. [doi:10.7914/SN/DW](https://doi.org/10.7914/SN/DW). 2 seismograms.
 - **ZA** (1996–2000): TOR-TE. No DOI. 2 seismograms.
 - **ZB** (1998–1999): Svekalapko. No DOI. 2 seismograms.
 - **YR** (1999–2002): Horn of Africa (Ethiopa, Yemen) broad-band experiment. [doi:10.15778/RESIF.YR1999](https://doi.org/10.15778/RESIF.YR1999). 2 seismograms.
-- **YV** (2000–2003): North East Atlantic Tomography. No DOI. 2 seismograms.
-- **BA**: UniBAS. No DOI. 2 seismograms.
 - **ZB** (2007–2009): Sumatra Segmentation and Aftershocks Deployment. [doi:10.7914/h3xt-a129](https://doi.org/10.7914/h3xt-a129). 2 seismograms.
 - **Y3** (2009–2010): Collaborative Research: Constraining Mantle Rheology, Mantle Flow, and Crust/Mantle coupling Beneath New Zealand. [doi:10.7914/SN/Y3_2009](https://doi.org/10.7914/SN/Y3_2009). 2 seismograms.
 - **ZX** (2008–2010): Boulby Cliffs. No DOI. 2 seismograms.
-- **Y7** (2011–2012): Deep OCean Test ARray experiment. No DOI. 2 seismograms.
+- **AC**: Albanian Seismological Network. [doi:10.7914/SN/AC](https://doi.org/10.7914/SN/AC). 2 seismograms.
+- **KW**: Kuwait National Seismic Network. No DOI. 2 seismograms.
 - **ZX** (2011–2014): Gisborne-Mahia Seismic Tremor Array. [doi:10.7914/SN/ZX_2011](https://doi.org/10.7914/SN/ZX_2011). 2 seismograms.
-- **8H** (2015–2017): East Pamir. [doi:10.14470/3U7560589977](https://doi.org/10.14470/3U7560589977). 2 seismograms.
+- **YR** (2013–2015): DOMERAPI. [doi:10.15778/RESIF.YR2013](https://doi.org/10.15778/RESIF.YR2013). 2 seismograms.
 - **9H** (2016–2017): Sarez Pamir aftershock seismic network. [doi:10.14470/4U7561589984](https://doi.org/10.14470/4U7561589984). 2 seismograms.
-- **BQ**: Bensberg Earthquake Network. [doi:10.7914/SN/BQ](https://doi.org/10.7914/SN/BQ). 2 seismograms.
-- **HC**: Seismological Network of Crete. [doi:10.7914/SN/HC](https://doi.org/10.7914/SN/HC). 2 seismograms.
+- **LC**: LSC (Laboratorio Subterraneo Canfranc). [doi:10.7914/SN/LC](https://doi.org/10.7914/SN/LC). 2 seismograms.
 - **1Q** (2019–2021): Northern Lake Abaya Broadband Network. [doi:10.7914/SN/1Q_2019](https://doi.org/10.7914/SN/1Q_2019). 2 seismograms.
 - **Y7** (2020–2021): DARE: Dense ARray for seismic site effect Estimation. [doi:10.14470/L27575187372](https://doi.org/10.14470/L27575187372). 2 seismograms.
-- **1N** (2015–2027): French Landslide Observatory – OMIV (Temporary data). [doi:10.15778/RESIF.1N2015](https://doi.org/10.15778/RESIF.1N2015). 2 seismograms.
 - **DU**: Seismological Association of Australia. [doi:10.7914/SN/DU](https://doi.org/10.7914/SN/DU). 2 seismograms.
+- **XF** (2002–2005): Collaborative Research: Lithospheric Scale Dynamics of Active Mountain Building along the Himalayan-Tibetan Collision Zone. [doi:10.7914/SN/XF_2002](https://doi.org/10.7914/SN/XF_2002). 2 seismograms.
+- **XA** (2008–2009): Central Oregon Locked Zone Array, Monitoring seismicity associated with a possible asperity on the Cascadia megathrust. [doi:10.7914/SN/XA_2008](https://doi.org/10.7914/SN/XA_2008). 2 seismograms.
+- **XT** (2011–2013): Deformation and Magmatic Modification of a Steep Continental Margin, Western ID-Eastern OR. [doi:10.7914/SN/XT_2011](https://doi.org/10.7914/SN/XT_2011). 2 seismograms.
+- **7O** (2018–2025): New England Seismic Transect. [doi:10.7914/SN/7O_2018](https://doi.org/10.7914/SN/7O_2018). 2 seismograms.
+- **HS**: Hessischer Erdbebendienst. [doi:10.7914/SN/HS](https://doi.org/10.7914/SN/HS). 2 seismograms.
+- **ZZ** (2023–2023): SAGE 2023 investigations of the Valles Caldera. [doi:10.7914/pb7n-pv53](https://doi.org/10.7914/pb7n-pv53). 2 seismograms.
+- **Z4** (2023–2023): La Laigne post-seismic. [doi:10.15778/RESIF.Z42023](https://doi.org/10.15778/RESIF.Z42023). 2 seismograms.
 - **GI**: Red Sismologica Nacional. [doi:10.7914/SN/GI](https://doi.org/10.7914/SN/GI). 1 seismograms.
-- **UI**: North Idaho Seismic Network. No DOI. 1 seismograms.
 - **WU**: The Southern Ontario Seismic Network. No DOI. 1 seismograms.
-- **DW**: Digital World-Wide Standardized Seismograph Network. [doi:10.7914/SN/DW](https://doi.org/10.7914/SN/DW). 1 seismograms.
+- **WI**: West Indies French Seismic Network. [doi:10.18715/antilles.WI](https://doi.org/10.18715/antilles.WI). 1 seismograms.
 - **XU** (1996–1997): Broadband Crust/Upper Mantle Studies Around New Zealand. [doi:10.7914/SN/XU_1996](https://doi.org/10.7914/SN/XU_1996). 1 seismograms.
-- **XJ** (1998–1999): Side Edge of Kamchatka Subduction. [doi:10.7914/SN/XJ_1998](https://doi.org/10.7914/SN/XJ_1998). 1 seismograms.
 - **XI** (2000–2002): Seismic Investigation of Deep Structure Beneath the Ethiopian Plateau and Afar Depression. [doi:10.7914/SN/XI_2000](https://doi.org/10.7914/SN/XI_2000). 1 seismograms.
 - **YF** (1999–2002): Midsea - Mantle Investigation of the Deep Suture between Eurasia and Africa. [doi:10.7914/SN/YF_1999](https://doi.org/10.7914/SN/YF_1999). 1 seismograms.
 - **YQ** (2003–2003): Katla 2003. No DOI. 1 seismograms.
 - **YR** (2003–2003): Petrophysical and Seismic Properties of Faroes Basalts. No DOI. 1 seismograms.
-- **ZO** (2002–2004): Transalp II. No DOI. 1 seismograms.
 - **ZC** (2001–2004): TEDESE. No DOI. 1 seismograms.
-- **XN** (2006–2006): TaskForce_Java. No DOI. 1 seismograms.
 - **YZ** (2005–2007): Boina Broadband Network. No DOI. 1 seismograms.
 - **YY** (2005–2007): Norway 05. No DOI. 1 seismograms.
 - **ZQ** (2006–2010): Africa Array- S.Africa mine network. No DOI. 1 seismograms.
@@ -357,12 +452,9 @@ Every reference is cited on at least one page. Links were opened and checked in 
 - **XI** (2007–2010): Collision of the Burma Arc accretionary prism and foldbelt with the Ganges-Brahmaputra Delta in Bangladesh. [doi:10.7914/SN/XI_2007](https://doi.org/10.7914/SN/XI_2007). 1 seismograms.
 - **IQ**: Inquique Local Network. [doi:10.14470/VD070092](https://doi.org/10.14470/VD070092). 1 seismograms.
 - **Z8** (2009–2011): Deep Geothermal HADES seismic array. [doi:10.7914/SN/Z8_2009](https://doi.org/10.7914/SN/Z8_2009). 1 seismograms.
-- **KW**: Kuwait National Seismic Network. No DOI. 1 seismograms.
 - **6G** (2008–2012): Ketzin Seismic Monitoring Network. [doi:10.14470/1T7566735694](https://doi.org/10.14470/1T7566735694). 1 seismograms.
 - **1E** (2010–2012): ELLITE. No DOI. 1 seismograms.
 - **YP** (2017–2018): Margin Afar. [doi:10.15778/resif.yp2017](https://doi.org/10.15778/resif.yp2017). 1 seismograms.
-- **LC**: LSC (Laboratorio Subterraneo Canfranc). [doi:10.7914/SN/LC](https://doi.org/10.7914/SN/LC). 1 seismograms.
-- **C4**: CERN Seismic Network. [doi:10.12686/sed/networks/c4](https://doi.org/10.12686/sed/networks/c4). 1 seismograms.
 - **YZ** (2017–2021): East Pollino Experiment. [doi:10.14470/LM582526](https://doi.org/10.14470/LM582526). 1 seismograms.
 - **3K** (2016–2019): TROODOS:  Tomography and Receiver function Observations of an Ophiolite using Data Obtained from Seismology. [doi:10.7914/SN/3K_2016](https://doi.org/10.7914/SN/3K_2016). 1 seismograms.
 - **7S** (2019–2021): Dense Westland Arrays Researching Fault Segmentation: What controls earthquake segmentation along New Zealand's Alpine Fault?. [doi:10.7914/SN/8N_2019](https://doi.org/10.7914/SN/8N_2019). 1 seismograms.
@@ -371,12 +463,40 @@ Every reference is cited on at least one page. Links were opened and checked in 
 - **9J** (2019–2020): Seismic and Infrasound Networks to study the volcano Oldoinyo Lengai. [doi:10.14470/4W7564850022](https://doi.org/10.14470/4W7564850022). 1 seismograms.
 - **NK**: Nepal Kathmandu. [doi:10.7914/SN/NK](https://doi.org/10.7914/SN/NK). 1 seismograms.
 - **UD**: Seismic Network Main Center of Special Monitoring. [doi:10.7914/SN/UD](https://doi.org/10.7914/SN/UD). 1 seismograms.
+- **9U** (2019–2021): GWatt temporary seismic network at UDDGP. [doi:10.7914/hpf0-6r63](https://doi.org/10.7914/hpf0-6r63). 1 seismograms.
 - **9M** (2019–2021): Mugello Temporary Seismic Deployment. [doi:10.7914/SN/9M_2019](https://doi.org/10.7914/SN/9M_2019). 1 seismograms.
 - **XK** (2020–2020): Temporary network seismic in Central Calabria. No DOI. 1 seismograms.
 - **YF** (2012–2027): Observation of a glacier calving event using a network of GPS and Seismic sensors. [doi:10.7914/SN/YF_2012](https://doi.org/10.7914/SN/YF_2012). 1 seismograms.
-- **AF**: AfricaArray. [doi:10.7914/SN/AF](https://doi.org/10.7914/SN/AF). 1 seismograms.
 - **1P** (2022–2027): DB MISS. [doi:10.7914/SN/1P_2022](https://doi.org/10.7914/SN/1P_2022). 1 seismograms.
 - **7D** (2022–2026): Puysegur Tremor And Nucleation Geophysical Observatory. [doi:10.7914/SN/7D_2022](https://doi.org/10.7914/SN/7D_2022). 1 seismograms.
 - **XV** (2024–2024): Semipalatinsk Seismo-Acoustic Monitoring. [doi:10.7914/afjx-pe22](https://doi.org/10.7914/afjx-pe22). 1 seismograms.
+- **XZ** (1993–1994): Cascadia/SEED reformat. No DOI. 1 seismograms.
+- **XW** (1997–2001): Multidisciplinary Investigation of the Mountain Building in the Tien Shan. [doi:10.7914/SN/XW_1997](https://doi.org/10.7914/SN/XW_1997). 1 seismograms.
+- **XE** (1997–1998): Eifel Plume. No DOI. 1 seismograms.
+- **XR** (1997–1999): INDEPTH-III. [doi:10.7914/SN/XR_1997](https://doi.org/10.7914/SN/XR_1997). 1 seismograms.
+- **XN** (2000–2002): Parkfield Passive Seismic Array. [doi:10.7914/SN/XN_2000](https://doi.org/10.7914/SN/XN_2000). 1 seismograms.
+- **YS** (2001–2003): Observational Constraints on Persistent Water Level Changes Generated by Seismic Waves. [doi:10.7914/SN/YS_2001](https://doi.org/10.7914/SN/YS_2001). 1 seismograms.
+- **XL** (2002–2007): COnsortium for Arizona Reconnaissance Seismic Experiment. No DOI. 1 seismograms.
+- **7J** (2005–2008): CAPRA - Linkage. [doi:10.7914/SN/7J_2005](https://doi.org/10.7914/SN/7J_2005). 1 seismograms.
+- **YH** (2008–2009): LaBarge Experiment. [doi:10.7914/SN/YH_2008](https://doi.org/10.7914/SN/YH_2008). 1 seismograms.
+- **XF** (2009–2011): Collaborative Research: Relating glacier-generated seismicity to ice motion, basal processes and iceberg calving.. [doi:10.7914/SN/XF_2009](https://doi.org/10.7914/SN/XF_2009). 1 seismograms.
+- **YO** (2010–2011): Tidewater glacier and ice marginal dynamic behavior. [doi:10.7914/SN/YO_2010](https://doi.org/10.7914/SN/YO_2010). 1 seismograms.
+- **9C** (2010–2011): High Resolution Seismological Profiling across Sierra Nevad. [doi:10.14470/4P7565788335](https://doi.org/10.14470/4P7565788335). 1 seismograms.
+- **X4** (2010–2014): Texas Gulf Coastal Plain, USA. [doi:10.7914/SN/X4_2010](https://doi.org/10.7914/SN/X4_2010). 1 seismograms.
+- **ZL** (2011–2015): Northern Embayment Lithospheric Experiment. [doi:10.7914/SN/ZL_2011](https://doi.org/10.7914/SN/ZL_2011). 1 seismograms.
+- **IO**: International OGS Network. [doi:10.7914/SN/IO](https://doi.org/10.7914/SN/IO). 1 seismograms.
+- **9H** (2013–2015): TRANSCORBE. [doi:10.14470/4U7568470291](https://doi.org/10.14470/4U7568470291). 1 seismograms.
+- **ZO** (2014–2016): HiK-NET temporary experiment (RESIF-SISMOB). [doi:10.15778/RESIF.ZO2014](https://doi.org/10.15778/RESIF.ZO2014). 1 seismograms.
+- **UK**: UK Schools Seismic Network. No DOI. 1 seismograms.
+- **5P** (2013–2033): Structural health monitoring of rock arches and towers. [doi:10.7914/SN/5P_2013](https://doi.org/10.7914/SN/5P_2013). 1 seismograms.
+- **XI** (2018–2023): Instrumentation for Multidisciplinary Monitoring of an Alaskan Peatland. [doi:10.7914/SN/XI_2018](https://doi.org/10.7914/SN/XI_2018). 1 seismograms.
+- **X9** (2019–2022): Bedload Monitoring of Ephemeral Streams (seed). [doi:10.7914/SN/X9_2019](https://doi.org/10.7914/SN/X9_2019). 1 seismograms.
+- **YG** (2020–2023): Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA. [doi:10.7914/SN/YG_2020](https://doi.org/10.7914/SN/YG_2020). 1 seismograms.
+- **XM** (2022–2024): TANGO-BB. [doi:10.7914/SN/XM_2022](https://doi.org/10.7914/SN/XM_2022). 1 seismograms.
+- **E3**: Einstein Telescope Sardinia Geophysical Network (ET Sardinia). No DOI. 1 seismograms.
+- **6O** (2016–2025): The Ohio State University School of Earth Sciences FanQuakes Project. [doi:10.7914/SN/6O_2016](https://doi.org/10.7914/SN/6O_2016). 1 seismograms.
+- **MK**: Seismological network of the Republic of North Macedonia. [doi:10.7914/v6tz-xh04](https://doi.org/10.7914/v6tz-xh04). 1 seismograms.
+- **1W** (2024–2025): Passive Seismic Observations of a glacier surge: Turner Glacier, Alaska, USA (Turner Glacier). [doi:10.7914/t59y-k271](https://doi.org/10.7914/t59y-k271). 1 seismograms.
+- **3B** (2024–2025): Wyalkatchem Temporary Network. [doi:10.7914/xy0z-bx66](https://doi.org/10.7914/xy0z-bx66). 1 seismograms.
 
 [Landing page](README.md) · [Decisions](Working_Decisions.md) · [Open questions](Open_questions.md) · [References](REFERENCES.md)

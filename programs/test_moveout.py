@@ -44,7 +44,7 @@ MIXED = 100                       # mixed stacks for each place
 ALARMS = 4                        # of these, the number to which the complete rules of the map are applied
 ABOVE = X.KM >= 90                # km: heights that are read with mixed times; below, ScS sets the scale of the stack
 CONFIRMED = 0.95
-RED, BLUE = "#c22f1f", "#1f6fd0"
+RED, BLUE, CALCULATED = "#c22f1f", "#1f6fd0", "#8e44ad"
 # Places of the example stacks: name, region (its best covered place) or latitude and longitude
 EXAMPLES = (("Cocos\u2013Caribbean", "Cocos\u2013Caribbean"), ("Siberia", "Siberia"), ("Red band, central Pacific", (18.0, -160.5)))
 MODELS = dict(south="south210", north="north310")          # layered models with reflectors near the true heights (step_height.py)
@@ -178,12 +178,16 @@ def both_sides():
     paper = set(F.NUMBER.values())
     sets = {"paper": [r for r in M.load_traces("original", F.EVENTS) if R.inside(r)], "newer": [r for r in X.data() if r["event"] not in paper]}
     sets["calculated"] = sets["newer"]
-    out = dict(heights=X.KM.tolist())
+    out, pulses = dict(heights=X.KM.tolist()), X.all_pulses()
     for label, rows in sets.items():
         for side in H.BOXES:
             part, random = H.in_box(rows, side), np.random.default_rng(1)
             if label == "calculated":                       # not data: seismograms of the layered model of this side, at the stations of the newer earthquakes
                 part = H.synthetic_rows(MODELS[side], side, part)
+            if label == "newer":                            # the traces that divided these seismograms: mean, and range of 80% of them
+                traces = np.array([pulses[r["group"], r["highpass"]] for r in part])
+                at = lambda v: np.interp(AFTER, P.DT * np.arange(len(v)) - P.BEFORE, v).round(3).tolist()
+                out[f"pulse {side}"] = dict(mean=at(traces.mean(0)), low=at(np.percentile(traces, 10, 0)), high=at(np.percentile(traces, 90, 0)))
             ready = M.prepare(part, "S", hide_scs=True)
             STATE["step"], near = (ready["traces"], ready["live"]), np.arange(len(part))
             for ref in ("S", "ScS"):
@@ -238,7 +242,7 @@ def step_figure():
     fig = plt.figure(figsize=(WIDTH, 6.6))
     for n, side in enumerate(("south", "north")):
         ax = fig.add_axes([0.075 + 0.47 * n, 0.44, 0.44, 0.53])
-        for label, color in (("calculated", RED), ("newer", INK)):
+        for label, color in (("calculated", CALCULATED), ("newer", INK)):
             for q in d[f"averages {label} {side}"]:
                 y = q["gap"] - SCALE * np.array(q["mean"])
                 if label == "newer":
@@ -252,8 +256,18 @@ def step_figure():
         height = d[f"newer {side} S"]["height"]
         ax.text(line[-1][0], line[-1][1] + 0.35, f"{height:.0f} km", color=BLUE, fontsize=7, ha="center", va="top")
         ax.text(28.4, 28.0, "ScS", color=SOFT, fontsize=7, ha="left", va="center")
+        if n == 0:
+            for name, color, y in (("data", INK, 26.4), ("calculated, not data", CALCULATED, 27.4)):
+                ax.plot([-4.8, -2.3], [y, y], color=color, lw=1.2)
+                ax.text(-1.6, y, name, fontsize=7, va="center")
         ax.set_xlim(-6, 32)
-        ax.set_ylim(28.5, 3.2)
+        q, base = d.get(f"pulse {side}"), 30.7                 # at the bottom: the mean of the traces that divided the seismograms
+        if q:
+            ax.fill_between(AFTER, *(base - 0.5 * SCALE * np.array(q[k]) for k in ("low", "high")), color="#b9dccd", lw=0)
+            ax.plot(AFTER, base - 0.5 * SCALE * np.array(q["mean"]), color=F.PULSE, lw=1.1)
+            ax.text(31.5, base - 0.35, "trace used for the deconvolution", fontsize=6.3, ha="right", va="bottom", color=F.PULSE)
+        ax.set_yticks([5, 10, 15, 20, 25])
+        ax.set_ylim(31.3, 3.2)
         ax.set_xlabel("Time after S (s)")
         if n == 0:
             ax.set_ylabel("Time between S and ScS (s)")
@@ -313,7 +327,7 @@ def control(where):
                 q.set_ylabel("Height (km)")
             if line == len(used) - 1 and side == 0 and left == 0:
                 q.set_xlabel("Distance (km)")
-            title = f"{label}, {part} times" if width < 1.9 else f"{label}, {region}: {part} times"
+            title = f"{label}, {part} times" if width < 2.1 else f"{label}, {region}: {part} times"
             panel(q, next(letter), title)
     R.bars(fig, im, [6.62 / WIDTH, 0.45 / high, 0.09 / WIDTH, (high - 0.75) / high], "Mean amplitude (% of S)", X.MEAN_TICKS)
     save(fig, f"{where}/control")

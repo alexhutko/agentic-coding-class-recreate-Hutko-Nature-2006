@@ -1,80 +1,106 @@
 [
  {
   "name": "W1",
-  "region": "Siberia",
+  "region": "Siberia and Arctic Ocean",
   "start": [
-   79.5,
-   49.39
+   76.5,
+   51.4
   ],
   "end": [
-   43.5,
-   93.06
+   42.0,
+   96.89
   ],
   "length_km": 2393
  },
  {
   "name": "W2",
-  "region": "Siberia",
+  "region": "Siberia and Arctic Ocean",
   "start": [
-   54.0,
-   74.01
+   51.0,
+   76.27
   ],
   "end": [
-   60.0,
-   123.0
+   58.5,
+   123.45
   ],
-  "length_km": 1616
+  "length_km": 1676
  },
  {
   "name": "W3",
+  "region": "Arctic Ocean and Canada",
+  "start": [
+   69.0,
+   -171.65
+  ],
+  "end": [
+   66.0,
+   -120.29
+  ],
+  "length_km": 1166
+ },
+ {
+  "name": "W4",
   "region": "New Guinea",
   "start": [
    -10.5,
    147.98
   ],
   "end": [
-   4.5,
-   154.98
+   9.0,
+   159.46
   ],
-  "length_km": 996
- },
- {
-  "name": "W4",
-  "region": "Western Pacific",
-  "start": [
-   7.5,
-   163.4
-  ],
-  "end": [
-   13.5,
-   152.72
-  ],
-  "length_km": 729
+  "length_km": 1361
  },
  {
   "name": "W5",
   "region": "Northern Japan",
   "start": [
-   43.5,
-   142.68
+   46.5,
+   141.64
   ],
   "end": [
-   33.0,
-   146.66
+   31.5,
+   146.02
   ],
-  "length_km": 656
+  "length_km": 923
  },
  {
   "name": "W6",
-  "region": "South Pacific",
+  "region": "Philippine Sea and New Guinea",
   "start": [
-   -57.0,
-   -172.72
+   10.5,
+   126.62
   ],
   "end": [
-   -48.0,
-   -167.21
+   6.0,
+   143.28
   ],
-  "length_km": 571
+  "length_km": 1033
+ },
+ {
+  "name": "W7",
+  "region": "Central Atlantic",
+  "start": [
+   15.0,
+   -44.76
+  ],
+  "end": [
+   3.0,
+   -40.06
+  ],
+  "length_km": 777
+ },
+ {
+  "name": "W8",
+  "region": "Northwest Pacific",
+  "start": [
+   27.0,
+   164.98
+  ],
+  "end": [
+   31.5,
+   175.92
+  ],
+  "length_km": 632
  }
 ]

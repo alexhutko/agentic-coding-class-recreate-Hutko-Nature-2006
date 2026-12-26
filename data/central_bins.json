@@ -1,171 +1,171 @@
 {
  "A": {
-  "seismograms": 399,
+  "seismograms": 398,
   "earthquakes": 41,
   "published_km": 189,
   "published_jump": 1.7,
   "published_seen_in_prem_km": 217,
   "expected_late": [
-   0.103,
-   0.066,
-   0.144
+   0.087,
+   0.044,
+   0.124
   ],
   "expected_clear": [
-   0.07,
-   0.032,
-   0.113
+   0.052,
+   0.013,
+   0.093
   ],
-  "peak_near_km": 245.0,
+  "peak_near_km": 220.0,
   "chance_of_a_near_peak": 0.24,
-  "disturbed_from_km": 410.0,
+  "disturbed_from_km": 415.0,
   "height": 205.0,
   "low": 175.0,
-  "high": 435.0,
-  "amplitude": 0.102,
-  "height_clear": 245.0,
+  "high": 440.0,
+  "amplitude": 0.089,
+  "height_clear": 220.0,
   "low_clear": 205.0,
-  "high_clear": 435.0,
-  "amplitude_clear": 0.074
+  "high_clear": 445.0,
+  "amplitude_clear": 0.053
  },
  "B": {
-  "seismograms": 579,
+  "seismograms": 580,
   "earthquakes": 45,
   "published_km": 323,
   "published_jump": 1.5,
   "published_seen_in_prem_km": 321,
   "expected_late": [
-   0.072,
-   0.024,
-   0.109
+   0.04,
+   -0.001,
+   0.081
   ],
   "expected_clear": [
-   0.006,
-   -0.036,
-   0.044
+   -0.029,
+   -0.069,
+   0.013
   ],
   "peak_near_km": null,
-  "chance_of_a_near_peak": 0.38,
+  "chance_of_a_near_peak": 0.36,
   "disturbed_from_km": 345.0,
   "height": 445.0,
   "low": 155.0,
   "high": 445.0,
-  "amplitude": 0.233,
-  "height_clear": 375.0,
-  "low_clear": 165.0,
-  "high_clear": 400.125,
-  "amplitude_clear": 0.177
+  "amplitude": 0.231,
+  "height_clear": 390.0,
+  "low_clear": 135.0,
+  "high_clear": 405.0,
+  "amplitude_clear": 0.139
  },
  "C": {
-  "seismograms": 460,
+  "seismograms": 459,
   "earthquakes": 53,
   "published_km": 172,
   "published_jump": 0.8,
   "published_seen_in_prem_km": 233,
   "expected_late": [
-   0.098,
-   0.066,
-   0.128
+   0.094,
+   0.058,
+   0.13
   ],
   "expected_clear": [
-   0.061,
-   0.026,
-   0.091
+   0.055,
+   0.03,
+   0.084
   ],
-  "peak_near_km": 235.0,
-  "chance_of_a_near_peak": 0.29,
+  "peak_near_km": 230.0,
+  "chance_of_a_near_peak": 0.53,
   "disturbed_from_km": 500.0,
   "height": 230.0,
-  "low": 210.0,
-  "high": 245.125,
-  "amplitude": 0.104,
-  "height_clear": 235.0,
-  "low_clear": 139.875,
-  "high_clear": 271.75,
-  "amplitude_clear": 0.061
+  "low": 209.875,
+  "high": 265.0,
+  "amplitude": 0.101,
+  "height_clear": 230.0,
+  "low_clear": 130.0,
+  "high_clear": 340.0,
+  "amplitude_clear": 0.056
  },
  "D": {
-  "seismograms": 625,
+  "seismograms": 620,
   "earthquakes": 55,
   "published_km": 339,
   "published_jump": 1.6,
   "published_seen_in_prem_km": 342,
   "expected_late": [
-   0.083,
-   0.037,
-   0.13
+   0.068,
+   0.02,
+   0.121
   ],
   "expected_clear": [
-   -0.007,
-   -0.057,
-   0.033
+   -0.025,
+   -0.07,
+   0.019
   ],
   "peak_near_km": null,
-  "chance_of_a_near_peak": 0.4,
+  "chance_of_a_near_peak": 0.47,
   "disturbed_from_km": 350.0,
-  "height": 405.0,
+  "height": 435.0,
   "low": 400.0,
   "high": 445.0,
-  "amplitude": 0.255,
+  "amplitude": 0.252,
   "height_clear": 205.0,
-  "low_clear": 185.0,
-  "high_clear": 435.125,
+  "low_clear": 179.875,
+  "high_clear": 435.0,
   "amplitude_clear": 0.098
  },
  "E": {
-  "seismograms": 830,
+  "seismograms": 826,
   "earthquakes": 62,
   "published_km": 239,
   "published_jump": 0.7,
   "published_seen_in_prem_km": 335,
   "expected_late": [
-   0.091,
-   0.056,
-   0.125
+   0.087,
+   0.049,
+   0.124
   ],
   "expected_clear": [
-   0.015,
-   -0.023,
-   0.054
+   0.011,
+   -0.025,
+   0.05
   ],
   "peak_near_km": 305.0,
   "chance_of_a_near_peak": 0.47,
   "disturbed_from_km": 460.0,
-  "height": 195.0,
+  "height": 190.0,
   "low": 175.0,
-  "high": 405.0,
-  "amplitude": 0.139,
-  "height_clear": 195.0,
+  "high": 435.0,
+  "amplitude": 0.135,
+  "height_clear": 185.0,
   "low_clear": 170.0,
   "high_clear": 205.0,
-  "amplitude_clear": 0.087
+  "amplitude_clear": 0.085
  },
  "F": {
-  "seismograms": 950,
+  "seismograms": 948,
   "earthquakes": 55,
   "published_km": 156,
   "published_jump": 0.9,
   "published_seen_in_prem_km": 191,
   "expected_late": [
-   0.066,
-   0.039,
-   0.09
+   0.067,
+   0.042,
+   0.091
   ],
   "expected_clear": [
-   0.049,
-   0.022,
+   0.05,
+   0.019,
    0.073
   ],
-  "peak_near_km": 185.0,
+  "peak_near_km": 190.0,
   "chance_of_a_near_peak": 0.71,
   "disturbed_from_km": null,
   "height": 295.0,
-  "low": 275.0,
-  "high": 390.0,
-  "amplitude": 0.128,
-  "height_clear": 280.0,
+  "low": 285.0,
+  "high": 410.0,
+  "amplitude": 0.125,
+  "height_clear": 295.0,
   "low_clear": 185.0,
-  "high_clear": 306.875,
-  "amplitude_clear": 0.054
+  "high_clear": 380.0,
+  "amplitude_clear": 0.051
  },
  "G": {
   "seismograms": 806,
@@ -174,54 +174,54 @@
   "published_jump": 2.3,
   "published_seen_in_prem_km": 315,
   "expected_late": [
-   0.136,
-   0.074,
-   0.199
+   0.124,
+   0.064,
+   0.196
   ],
   "expected_clear": [
-   0.02,
-   -0.051,
-   0.093
+   0.005,
+   -0.073,
+   0.081
   ],
   "peak_near_km": null,
   "chance_of_a_near_peak": 0.36,
   "disturbed_from_km": 305.0,
-  "height": 360.0,
+  "height": 375.0,
   "low": 345.0,
   "high": 445.0,
-  "amplitude": 0.302,
+  "amplitude": 0.292,
   "height_clear": 420.0,
   "low_clear": 415.0,
   "high_clear": 440.0,
-  "amplitude_clear": 0.231
+  "amplitude_clear": 0.221
  },
  "H": {
-  "seismograms": 1565,
+  "seismograms": 1564,
   "earthquakes": 62,
   "published_km": 199,
   "published_jump": 0.5,
   "published_seen_in_prem_km": 295,
   "expected_late": [
-   0.226,
-   0.197,
-   0.257
+   0.191,
+   0.16,
+   0.225
   ],
   "expected_clear": [
-   0.111,
-   0.076,
-   0.143
+   0.072,
+   0.03,
+   0.1
   ],
-  "peak_near_km": 285.0,
-  "chance_of_a_near_peak": 0.47,
+  "peak_near_km": 275.0,
+  "chance_of_a_near_peak": 0.71,
   "disturbed_from_km": 380.0,
   "height": 445.0,
-  "low": 290.0,
+  "low": 289.875,
   "high": 445.0,
   "amplitude": 0.315,
-  "height_clear": 285.0,
-  "low_clear": 179.875,
-  "high_clear": 290.125,
-  "amplitude_clear": 0.121
+  "height_clear": 185.0,
+  "low_clear": 180.0,
+  "high_clear": 285.0,
+  "amplitude_clear": 0.11
  },
  "I": {
   "seismograms": 350,
@@ -230,25 +230,25 @@
   "published_jump": 0.5,
   "published_seen_in_prem_km": 382,
   "expected_late": [
-   0.07,
-   0.011,
-   0.138
+   0.081,
+   0.026,
+   0.146
   ],
   "expected_clear": [
-   0.006,
-   -0.052,
-   0.065
+   0.014,
+   -0.036,
+   0.076
   ],
   "peak_near_km": null,
-  "chance_of_a_near_peak": 0.58,
+  "chance_of_a_near_peak": 0.56,
   "disturbed_from_km": 485.0,
   "height": 355.0,
-  "low": 249.75,
+  "low": 275.0,
   "high": 390.125,
-  "amplitude": 0.159,
+  "amplitude": 0.172,
   "height_clear": 335.0,
-  "low_clear": 140.0,
+  "low_clear": 144.875,
   "high_clear": 350.0,
-  "amplitude_clear": 0.071
+  "amplitude_clear": 0.083
  }
 }

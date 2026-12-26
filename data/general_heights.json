@@ -1,0 +1,156 @@
+{
+ "rule": {
+  "S": {
+   "at_zero_km": 8.4,
+   "km_per_s": 1.1,
+   "misfit_km": 1
+  },
+  "ScS": {
+   "at_zero_km": 13.9,
+   "km_per_s": 26.8,
+   "misfit_km": 6
+  }
+ },
+ "models": {
+  "general_early4": {
+   "true": 270,
+   "wanted_s": -4.0,
+   "factor_above": 1.0,
+   "near": {
+    "scs_minus_s": -3.28,
+    "S": 0.0,
+    "ScS": -55.0
+   },
+   "middle": {
+    "scs_minus_s": -3.74,
+    "S": 5.0,
+    "ScS": -85.0
+   },
+   "far": {
+    "scs_minus_s": -4.31,
+    "S": 10.0,
+    "ScS": -95.0
+   }
+  },
+  "general_early2": {
+   "true": 270,
+   "wanted_s": -2.0,
+   "factor_above": 1.0,
+   "near": {
+    "scs_minus_s": -1.62,
+    "S": 0.0,
+    "ScS": -25.0
+   },
+   "middle": {
+    "scs_minus_s": -1.85,
+    "S": 5.0,
+    "ScS": -35.0
+   },
+   "far": {
+    "scs_minus_s": -2.09,
+    "S": 10.0,
+    "ScS": -40.0
+   }
+  },
+  "general_even": {
+   "true": 270,
+   "wanted_s": 0.0,
+   "factor_above": 1.0,
+   "near": {
+    "scs_minus_s": 0.03,
+    "S": 5.0,
+    "ScS": 5.0
+   },
+   "middle": {
+    "scs_minus_s": 0.06,
+    "S": 10.0,
+    "ScS": 10.0
+   },
+   "far": {
+    "scs_minus_s": 0.07,
+    "S": 15.0,
+    "ScS": 15.0
+   }
+  },
+  "general_late2": {
+   "true": 270,
+   "wanted_s": 2.0,
+   "factor_above": 1.0,
+   "near": {
+    "scs_minus_s": 1.72,
+    "S": 5.0,
+    "ScS": 35.0
+   },
+   "middle": {
+    "scs_minus_s": 1.96,
+    "S": 10.0,
+    "ScS": 70.0
+   },
+   "far": {
+    "scs_minus_s": 2.24,
+    "S": 20.0,
+    "ScS": 120.0
+   }
+  },
+  "general_low": {
+   "true": 200,
+   "wanted_s": -2.0,
+   "factor_above": 1.0,
+   "near": {
+    "scs_minus_s": -1.61,
+    "S": 0.0,
+    "ScS": -25.0
+   },
+   "middle": {
+    "scs_minus_s": -1.83,
+    "S": 5.0,
+    "ScS": -35.0
+   },
+   "far": {
+    "scs_minus_s": -2.16,
+    "S": 15.0,
+    "ScS": -45.0
+   }
+  },
+  "general_high": {
+   "true": 340,
+   "wanted_s": -2.0,
+   "factor_above": 1.0,
+   "near": {
+    "scs_minus_s": -1.68,
+    "S": 5.0,
+    "ScS": -30.0
+   },
+   "middle": {
+    "scs_minus_s": -1.85,
+    "S": 10.0,
+    "ScS": -35.0
+   },
+   "far": {
+    "scs_minus_s": -2.02,
+    "S": 15.0,
+    "ScS": -45.0
+   }
+  },
+  "general_above": {
+   "true": 270,
+   "wanted_s": -2.0,
+   "factor_above": 1.01,
+   "near": {
+    "scs_minus_s": -1.72,
+    "S": 30.0,
+    "ScS": 0.0
+   },
+   "middle": {
+    "scs_minus_s": -1.87,
+    "S": 70.0,
+    "ScS": 5.0
+   },
+   "far": {
+    "scs_minus_s": -1.92,
+    "S": 75.0,
+    "ScS": 15.0
+   }
+  }
+ }
+}

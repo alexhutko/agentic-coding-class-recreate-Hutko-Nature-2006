@@ -1,4 +1,4 @@
-About 7 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md)
+About 9 hours for the download of all records, then about 47 minutes for everything else. Synthetic seismograms, made once: 89 min. A new earthquake: about half an hour. [Timeline](TIMELINE.md)
 
 ## Results of version 2
 
@@ -12,8 +12,8 @@ About 7 hours for the download of all records, then about 24 minutes for everyth
 | Data set | Earthquakes | Seismograms used |
 |---|---|---|
 | Original, as in the paper | 15 | 228 (paper: 270) |
-| All records since 1991, same region | 51 | 8,898 |
-| Expanded: stations of North America | 242 | 33,766 |
-| The whole globe: stations of all continents | 339 | 44,087 |
+| All records since 1991, same region | 51 | 8,937 |
+| Expanded: stations of North America | 249 | 34,621 |
+| The whole globe: stations of all continents | 588 | 57,390 |
 
 [Results with figures](RESULTS.md) · [Open questions](Open_questions.md) · [Decisions](Working_Decisions.md)

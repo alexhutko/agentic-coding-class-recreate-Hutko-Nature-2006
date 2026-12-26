@@ -92,6 +92,9 @@ def old_stations(event):
 def captions(n):
     events, rows = {e["id"]: e for e in READ("events.json")}, TABLE("traces_original.csv")
     band = f"high-pass corner {MT.CORNERS[0]} Hz, or up to {MT.CORNERS[-1]} Hz for noisier records; low-pass {P.LOWPASS} Hz"
+    first = "high-pass 0.01 Hz, low-pass 0.3 Hz, water level 0.0001"          # recipe of version 1
+    best = "At the right the traces of version 2 deconvolved with themselves: the sharpest pulse this recipe can give. "
+    green = f"Green, at the top: the trace that version 1 divided by ({first}), and those of version 2, one for each high-pass corner. " + best
     out = {
         "map_original": (
             "Earthquakes, stations and reflection points of the recovered data set.",
@@ -102,7 +105,7 @@ def captions(n):
         "published_wiggles": (
             "Published deconvolved SH seismograms, and the same records processed in two ways.",
             f"Black: seismograms printed by Lay et al. (2004; stations PFO and BKS) and by {PAPER} (MHC, PKD1 and ISA). **a**, The same records with the recipe of version 1 (orange). **b**, With the recipe of version 2 (blue). "
-            "Above each row: station, epicentral distance, date and magnitude of the earthquake. In each panel: rms difference between the two lines, as a share of the S peak. S is at time zero with a peak of 1, after the mean level "
+            "Above each row: station, epicentral distance, date and magnitude of the earthquake. Green, at the left of each panel: the trace used for the deconvolution, with the high-pass corner and the water level below it (low-pass 0.3 Hz in all). In each panel: rms difference between the two lines, as a share of the S peak. S is at time zero with a peak of 1, after the mean level "
             "ahead of S was removed. The largest peak from 14 to 26 s is ScS; the peaks between S and ScS include the reflection from the top of D\u2033. The published lines were traced for this comparison only and are not used as data."),
         "recipe": (
             "Choice of the processing recipe.",
@@ -152,11 +155,12 @@ def captions(n):
         out["newer_sections"] = (
             "Two newer earthquakes in both versions.",
             f"Deconvolved SH seismograms that pass the checks of each version, in order of epicentral distance; each row is one seismogram. Color: amplitude (S peak = 1 at time zero). Black lines: ScS expected in PREM. "
+            f"Green, above each panel: the traces used for the deconvolution (version 1: {first}; version 2: {band}, water level {MT.WATER}, one trace for each high-pass corner). "
             f"**a**, **b**, {name(e[0])}: version 1 and version 2. **c**, **d**, {name(e[1])}: version 1 and version 2.")
         out["newer_section"] = (
             f"Record section of the earthquake of {name(e[2])}.",
             f"The {both['both']} stations that both versions used. **a**, Deconvolved SH seismograms as stored by version 1. **b**, SH ground displacement in version 2. **c**, The same records after deconvolution by the average ScS wavelet of the earthquake "
-            f"(water level {MT.WATER}; {band}). Every line is scaled to its S peak. At the left: station and epicentral distance. Black ticks: ScS expected in PREM. Version 1 used {both['old']} seismograms of this earthquake, version 2 uses {both['new']}.")
+            f"(water level {MT.WATER}; {band}). Every line is scaled to its S peak. At the left: station and epicentral distance. Black ticks: ScS expected in PREM. {green}Version 1 used {both['old']} seismograms of this earthquake, version 2 uses {both['new']}.")
         out["newer_images"] = (
             "The paper's region from all records since 1991, in both versions.",
             f"Cross-sections A\u2013A\u2032 (left) and B\u2013B\u2032 (right) with ScS as the reference phase, made as in the paper: every seismogram counts at every point. **a**, **b**, Version 1. **c**, **d**, Version 2. "
@@ -179,7 +183,8 @@ def captions(n):
             ("**a**, Deconvolved SH seismograms as stored by version 1. " if before else "Version 1 did not use this earthquake. ")
             + f"**{letters[0]}**, SH ground displacement in version 2. **{letters[1]}**, The same records after deconvolution by the average ScS wavelet of the earthquake "
             f"(water level {MT.WATER}; {band}). Every line is scaled to its S peak. At the left: station and epicentral distance. Black ticks: ScS expected in PREM. "
-            f"Version 2: the {sum(mine.values())} of {len(mine)} recovered seismograms that pass the quality checks."
+            + (green if before else f"Green, at the top: the traces used for the deconvolution, one for each high-pass corner. {best}")
+            + f"Version 2: the {sum(mine.values())} of {len(mine)} recovered seismograms that pass the quality checks."
             + (f" Empty rows in **{letters[0]}** and **{letters[1]}**: {' and '.join(empty)}." if empty else ""))
     return out
 

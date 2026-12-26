@@ -37,6 +37,8 @@ if from records; then              # earthquakes, stations, records: hours the f
     run "download, world" download.py data/pairs_world.csv
     run "station pairs, 100-218 km" middle_events.py
     run "download, 100-218 km" download.py data/pairs_middle.csv
+    # What the web service of the Northern California center could not deliver comes from its public copy in the cloud.
+    run "download, NCEDC cloud copy" ncedc_cloud.py data/pairs_original.csv data/pairs_all.csv data/pairs_avants.csv data/pairs_world.csv data/pairs_middle.csv
     run "instrument responses" responses.py
     run "splitting values" splitting.py
 fi
@@ -56,11 +58,13 @@ if from original; then             # the paper's own data set and the tests of t
     wait
 fi
 if from synthetics; then           # finite-difference seismograms: four at a time
-    for m in prem bin1 lvz1 lvz2 lvz3 lvz4 jump2 step_South step_Central step_North step_second south170 south210 south250 south210fast north230 north270 north310 north350 north310fast; do
+    for m in prem bin1 lvz1 lvz2 lvz3 lvz4 jump2 step_South step_Central step_North step_second south170 south210 south250 south210fast north230 north270 north310 north350 north310fast \
+             general_early4 general_early2 general_even general_late2 general_low general_high general_above; do
         while [ "$(jobs -rp | wc -l)" -ge 4 ]; do sleep 1; done
         [ -f ../processed/synthetic/$m.npz ] || run "synthetic seismograms $m" wavefield.py $m &
     done
     wait
+    run "errors of the heights, general models" general_heights.py
 fi
 if from expanded; then
     run "seismograms, expanded" make_traces.py expanded data/pairs_all.csv
@@ -80,13 +84,18 @@ if from figures; then              # figures and data supplements, several at a 
     run "figures, newer earthquakes" figures_newer.py &
     wait
     { run "figures, edge" figures_edge.py; run "figures, edge from Vanuatu" figures_edge.py crossing; } &
-    run "figures, Avants" figures_avants.py &
+    { run "test of the level, Avants" test_avants_level.py; run "figures, Avants" figures_avants.py; } &
     run "figures, world" figures_world.py &
     wait
-    run "test of the moveout" test_moveout.py          # needs the table of heights of the step before
+    run "test of the moveout" test_moveout.py          # needs the table of heights and the lines of the sections of the step before
+    run "cross-sections with their strips" figures_expanded.py sections &      # once more: the strips show the result of the test
+    run "cross-sections with their strips, world" figures_world.py sections &
+    run "corrected heights, world" figures_world.py corrected &               # needs the table of heights
+    { run "red band with its strip" figures_edge.py; run "figures, hard and soft limits" figures_edge.py limits; } &
+    wait
     if [ -f ../processed/synthetic_province/PREM.npz ]; then run "figures, slow province" province.py figure
     else run "synthetic seismograms, slow province" province.py; fi
-    run "figures, modern" figures_region.py modern 1 2 3 4 S1 S2 S3 S5 S6 S7 S8 S9 S10 S11 S12 &
+    run "figures, modern" figures_region.py modern 1 2 2near 3 4 S1 S2 S3 S5 S6 S7 S8 S9 S10 S11 S12 &
     run "figures, modern, four models" figures_region.py modern S4 &               # half of the work by itself
     run "supplement, modern" supplement.py modern &
     run "supplement, avants" supplement.py avants &

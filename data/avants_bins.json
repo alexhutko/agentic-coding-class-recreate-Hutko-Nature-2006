@@ -1,290 +1,317 @@
 {
  "A": {
   "published": 17,
-  "used": 5,
-  "failed": 2,
+  "used": 9,
+  "failed": 3,
   "missing": 0,
-  "waiting": 5,
-  "earthquakes": 3,
-  "correlation_60_400_km": 0.78,
-  "published_inside_range": 0.88,
-  "newer": 389,
+  "waiting": 0,
+  "published_peak_km": 165.0,
+  "same_data_peak_km": 190.0,
+  "published_minus_same_60_400_km": -0.04,
+  "earthquakes": 6,
+  "correlation_60_400_km": 0.68,
+  "published_inside_range": 0.94,
+  "newer": 388,
   "newer_earthquakes": 34,
   "less_than_6_s_after_S_above_km": null,
   "published_at_290_km": -0.17,
-  "same_data_at_290_km": -0.16,
-  "newer_at_290_km": 0.18,
+  "same_data_at_290_km": -0.04,
+  "newer_at_290_km": 0.15,
   "newer_range_at_290_km": [
-   0.1,
-   0.26
+   0.08,
+   0.23
   ],
-  "same_data_reflection_would_keep": -0.02,
+  "same_data_reflection_would_keep": 0.0,
   "same_data_mixed_at_290_km": [
-   -0.05,
-   -0.29,
-   0.18
+   0.05,
+   -0.2,
+   0.28
   ],
   "newer_reflection_would_keep": 0.12,
   "newer_mixed_at_290_km": [
-   0.19,
+   0.18,
    0.12,
-   0.26
+   0.24
   ]
  },
  "B": {
   "published": 46,
-  "used": 7,
-  "failed": 0,
+  "used": 15,
+  "failed": 11,
   "missing": 0,
-  "waiting": 19,
-  "earthquakes": 3,
-  "correlation_60_400_km": -0.1,
-  "published_inside_range": 0.54,
-  "newer": 561,
+  "waiting": 0,
+  "published_peak_km": 260.0,
+  "same_data_peak_km": 235.0,
+  "published_minus_same_60_400_km": -0.12,
+  "earthquakes": 8,
+  "correlation_60_400_km": 0.63,
+  "published_inside_range": 0.78,
+  "newer": 562,
   "newer_earthquakes": 37,
-  "less_than_6_s_after_S_above_km": 225.0,
+  "less_than_6_s_after_S_above_km": 205.0,
   "published_at_290_km": 0.17,
-  "same_data_at_290_km": 0.34,
-  "newer_at_290_km": 0.33,
+  "same_data_at_290_km": 0.18,
+  "newer_at_290_km": 0.31,
   "newer_range_at_290_km": [
-   0.28,
-   0.4
+   0.26,
+   0.37
   ],
-  "same_data_reflection_would_keep": 0.11,
+  "same_data_reflection_would_keep": 0.14,
   "same_data_mixed_at_290_km": [
-   0.33,
-   0.09,
-   0.6
+   0.19,
+   -0.03,
+   0.35
   ],
-  "newer_reflection_would_keep": 0.14,
+  "newer_reflection_would_keep": 0.13,
   "newer_mixed_at_290_km": [
-   0.23,
-   0.17,
-   0.27
+   0.22,
+   0.16,
+   0.26
   ]
  },
  "C": {
   "published": 48,
-  "used": 15,
-  "failed": 5,
+  "used": 41,
+  "failed": 7,
   "missing": 0,
-  "waiting": 28,
-  "earthquakes": 7,
-  "correlation_60_400_km": 0.85,
-  "published_inside_range": 0.67,
-  "newer": 419,
+  "waiting": 0,
+  "published_peak_km": 170.0,
+  "same_data_peak_km": 190.0,
+  "published_minus_same_60_400_km": -0.13,
+  "earthquakes": 17,
+  "correlation_60_400_km": 0.36,
+  "published_inside_range": 0.49,
+  "newer": 417,
   "newer_earthquakes": 40,
-  "less_than_6_s_after_S_above_km": null,
+  "less_than_6_s_after_S_above_km": 390.0,
   "published_at_290_km": -0.06,
-  "same_data_at_290_km": -0.08,
-  "newer_at_290_km": 0.19,
+  "same_data_at_290_km": -0.03,
+  "newer_at_290_km": 0.2,
   "newer_range_at_290_km": [
    0.14,
-   0.25
+   0.26
   ],
-  "same_data_reflection_would_keep": 0.34,
+  "same_data_reflection_would_keep": 0.25,
   "same_data_mixed_at_290_km": [
-   -0.03,
-   -0.15,
-   0.07
+   0.04,
+   -0.05,
+   0.15
   ],
   "newer_reflection_would_keep": 0.11,
   "newer_mixed_at_290_km": [
    0.13,
-   0.08,
-   0.18
+   0.07,
+   0.19
   ]
  },
  "D": {
   "published": 48,
-  "used": 21,
-  "failed": 1,
+  "used": 37,
+  "failed": 5,
   "missing": 1,
-  "waiting": 20,
-  "earthquakes": 5,
-  "correlation_60_400_km": 0.92,
-  "published_inside_range": 1.0,
-  "newer": 578,
+  "waiting": 0,
+  "published_peak_km": 275.0,
+  "same_data_peak_km": 340.0,
+  "published_minus_same_60_400_km": -0.0,
+  "earthquakes": 10,
+  "correlation_60_400_km": 0.77,
+  "published_inside_range": 0.68,
+  "newer": 574,
   "newer_earthquakes": 45,
-  "less_than_6_s_after_S_above_km": 295.0,
+  "less_than_6_s_after_S_above_km": 255.0,
   "published_at_290_km": 0.38,
-  "same_data_at_290_km": 0.38,
-  "newer_at_290_km": 0.2,
+  "same_data_at_290_km": 0.29,
+  "newer_at_290_km": 0.18,
   "newer_range_at_290_km": [
    0.13,
-   0.26
+   0.24
   ],
-  "same_data_reflection_would_keep": 0.31,
+  "same_data_reflection_would_keep": 0.21,
   "same_data_mixed_at_290_km": [
-   0.21,
-   -0.0,
-   0.4
+   0.25,
+   0.13,
+   0.37
   ],
   "newer_reflection_would_keep": 0.15,
   "newer_mixed_at_290_km": [
-   0.22,
-   0.16,
-   0.28
+   0.21,
+   0.15,
+   0.26
   ]
  },
  "E": {
   "published": 82,
-  "used": 29,
-  "failed": 53,
+  "used": 62,
+  "failed": 58,
   "missing": 3,
-  "waiting": 38,
-  "earthquakes": 9,
-  "correlation_60_400_km": 0.53,
-  "published_inside_range": 0.68,
-  "newer": 770,
+  "waiting": 0,
+  "published_peak_km": 250.0,
+  "same_data_peak_km": 240.0,
+  "published_minus_same_60_400_km": -0.12,
+  "earthquakes": 16,
+  "correlation_60_400_km": 0.7,
+  "published_inside_range": 0.39,
+  "newer": 766,
   "newer_earthquakes": 46,
-  "less_than_6_s_after_S_above_km": 375.0,
+  "less_than_6_s_after_S_above_km": 380.0,
   "published_at_290_km": -0.04,
-  "same_data_at_290_km": 0.07,
+  "same_data_at_290_km": 0.09,
   "newer_at_290_km": 0.16,
   "newer_range_at_290_km": [
-   0.12,
-   0.22
+   0.11,
+   0.21
   ],
-  "same_data_reflection_would_keep": 0.28,
+  "same_data_reflection_would_keep": 0.29,
   "same_data_mixed_at_290_km": [
-   -0.02,
-   -0.13,
-   0.11
+   0.09,
+   -0.0,
+   0.15
   ],
   "newer_reflection_would_keep": 0.14,
   "newer_mixed_at_290_km": [
    0.13,
-   0.09,
+   0.08,
    0.17
   ]
  },
  "F": {
   "published": 47,
-  "used": 27,
-  "failed": 12,
+  "used": 31,
+  "failed": 11,
   "missing": 0,
-  "waiting": 3,
-  "earthquakes": 8,
-  "correlation_60_400_km": 0.68,
-  "published_inside_range": 0.75,
-  "newer": 862,
+  "waiting": 0,
+  "published_peak_km": 145.0,
+  "same_data_peak_km": 210.0,
+  "published_minus_same_60_400_km": -0.12,
+  "earthquakes": 10,
+  "correlation_60_400_km": 0.57,
+  "published_inside_range": 0.58,
+  "newer": 858,
   "newer_earthquakes": 42,
   "less_than_6_s_after_S_above_km": null,
   "published_at_290_km": -0.18,
   "same_data_at_290_km": -0.02,
   "newer_at_290_km": 0.07,
   "newer_range_at_290_km": [
-   0.04,
+   0.03,
    0.11
   ],
-  "same_data_reflection_would_keep": 0.14,
+  "same_data_reflection_would_keep": 0.16,
   "same_data_mixed_at_290_km": [
-   -0.02,
-   -0.13,
+   0.02,
+   -0.09,
    0.11
   ],
   "newer_reflection_would_keep": 0.13,
   "newer_mixed_at_290_km": [
-   0.06,
+   0.05,
    0.02,
-   0.1
+   0.08
   ]
  },
  "G": {
   "published": 31,
-  "used": 15,
+  "used": 18,
   "failed": 2,
   "missing": 1,
-  "waiting": 3,
-  "earthquakes": 4,
-  "correlation_60_400_km": 0.66,
-  "published_inside_range": 0.48,
+  "waiting": 0,
+  "published_peak_km": 300.0,
+  "same_data_peak_km": 295.0,
+  "published_minus_same_60_400_km": 0.13,
+  "earthquakes": 5,
+  "correlation_60_400_km": 0.69,
+  "published_inside_range": 0.63,
   "newer": 757,
   "newer_earthquakes": 46,
   "less_than_6_s_after_S_above_km": 225.0,
   "published_at_290_km": 0.63,
-  "same_data_at_290_km": 0.79,
-  "newer_at_290_km": 0.12,
+  "same_data_at_290_km": 0.86,
+  "newer_at_290_km": 0.11,
   "newer_range_at_290_km": [
-   0.06,
+   0.02,
    0.19
   ],
   "same_data_reflection_would_keep": 0.6,
   "same_data_mixed_at_290_km": [
-   0.67,
-   0.54,
-   0.8
+   0.73,
+   0.62,
+   0.83
   ],
   "newer_reflection_would_keep": 0.15,
   "newer_mixed_at_290_km": [
    0.22,
-   0.14,
-   0.3
+   0.11,
+   0.31
   ]
  },
  "H": {
   "published": 41,
-  "used": 33,
-  "failed": 2,
+  "used": 34,
+  "failed": 1,
   "missing": 4,
   "waiting": 0,
-  "earthquakes": 11,
-  "correlation_60_400_km": 0.74,
-  "published_inside_range": 0.83,
-  "newer": 1428,
+  "published_peak_km": 275.0,
+  "same_data_peak_km": 255.0,
+  "published_minus_same_60_400_km": -0.08,
+  "earthquakes": 12,
+  "correlation_60_400_km": 0.72,
+  "published_inside_range": 0.65,
+  "newer": 1427,
   "newer_earthquakes": 45,
-  "less_than_6_s_after_S_above_km": 335.0,
+  "less_than_6_s_after_S_above_km": 340.0,
   "published_at_290_km": 0.09,
-  "same_data_at_290_km": 0.28,
+  "same_data_at_290_km": 0.21,
   "newer_at_290_km": 0.4,
   "newer_range_at_290_km": [
-   0.36,
+   0.34,
    0.45
   ],
-  "same_data_reflection_would_keep": 0.18,
+  "same_data_reflection_would_keep": 0.22,
   "same_data_mixed_at_290_km": [
-   0.1,
-   -0.07,
-   0.26
+   0.15,
+   -0.03,
+   0.29
   ],
-  "newer_reflection_would_keep": 0.2,
+  "newer_reflection_would_keep": 0.19,
   "newer_mixed_at_290_km": [
-   0.34,
-   0.3,
-   0.38
+   0.33,
+   0.29,
+   0.37
   ]
  },
  "I": {
   "published": 36,
-  "used": 28,
-  "failed": 7,
+  "used": 30,
+  "failed": 5,
   "missing": 2,
   "waiting": 0,
-  "earthquakes": 5,
-  "correlation_60_400_km": 0.53,
-  "published_inside_range": 0.3,
+  "published_peak_km": 270.0,
+  "same_data_peak_km": 265.0,
+  "published_minus_same_60_400_km": -0.26,
+  "earthquakes": 7,
+  "correlation_60_400_km": 0.86,
+  "published_inside_range": 0.07,
   "newer": 332,
   "newer_earthquakes": 40,
   "less_than_6_s_after_S_above_km": 385.0,
   "published_at_290_km": 0.03,
-  "same_data_at_290_km": 0.06,
-  "newer_at_290_km": 0.17,
+  "same_data_at_290_km": 0.28,
+  "newer_at_290_km": 0.15,
   "newer_range_at_290_km": [
-   0.08,
-   0.24
+   0.06,
+   0.23
   ],
-  "same_data_reflection_would_keep": 0.47,
+  "same_data_reflection_would_keep": 0.44,
   "same_data_mixed_at_290_km": [
-   0.03,
-   -0.06,
-   0.13
+   0.17,
+   0.09,
+   0.26
   ],
   "newer_reflection_would_keep": 0.17,
   "newer_mixed_at_290_km": [
-   0.2,
-   0.13,
-   0.28
+   0.19,
+   0.12,
+   0.25
   ]
  }
 }

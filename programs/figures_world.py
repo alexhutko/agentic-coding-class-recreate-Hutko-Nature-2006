@@ -1,7 +1,7 @@
 """Reflectors above the core for the whole globe: the stations of North America and of all other continents together.
 
   python3 programs/figures_world.py                 all of them
-  python3 programs/figures_world.py map heights     one of: map coverage heights stacks sections
+  python3 programs/figures_world.py map heights     one of: map coverage heights records speed stacks sections corrected
 
 The method is that of figures_expanded.py: seismograms whose ScS reflection point lies within 2.5 degrees of a place are
 stacked along the times of flat reflectors at all heights, with ScS and with S as reference. A place needs 30
@@ -19,6 +19,7 @@ import sys
 import numpy as np
 
 from style import HERE, INK, NEW, SOFT, STACK_COLORS, WIDTH, ccrs, cfeature, distance_scale, map_axes, panel, plt, save
+import figures_compare as F
 import figures_expanded as X
 import figures_region as R
 import migrate as M
@@ -242,6 +243,74 @@ def fig_speed():
     (HERE / "data/world_speed.json").write_text(json.dumps(out, indent=1))
 
 
+def fig_corrected():
+    """Corrected heights, and the difference between the heights with S and with ScS against the ScS-S time.
+
+    A height read with PREM is off by an amount that follows the ScS-S time. The rule comes from seven layered models
+    (general_heights.py). Both phases look at the same arrival, but count its time from different waves, so the two
+    heights must differ by the difference of the two rules. When they do, both have read the same arrival. This does not
+    tell where the wave gains its time: the rule assumes that it does so below the reflector.
+    """
+    table = list(csv.DictReader(open(HERE / "data/reflector_heights_world.csv")))
+    general = json.loads((HERE / "data/general_heights.json").read_text())
+    error = lambda ref, t: general["rule"][ref]["at_zero_km"] + general["rule"][ref]["km_per_s"] * t
+    late = np.array([float(t["scs_minus_s_against_prem"]) for t in table])
+    seen = {ref: np.array([float(t[f"{ref}_height"]) if t[f"{ref}_found"] == "True" else np.nan for t in table]) for ref in ("S", "ScS")}
+    true = {ref: seen[ref] - error(ref, late) for ref in seen}
+    height = np.nanmean([true["S"], true["ScS"]], 0)
+    both, good = np.isfinite(seen["S"] + seen["ScS"]), np.isfinite(height)
+    region = np.array([t["region"] for t in table])
+    lon, lat = (np.array([float(t[k]) for t in table]) for k in ("lon", "lat"))
+    fig = plt.figure(figsize=(WIDTH, 2.75))
+    ax = globe(fig, [0.03, 0.18, 0.58, 0.78])
+    ax.scatter(lon[~good], lat[~good], s=1.8, marker="s", color="#b4b4b0", lw=0, transform=FLAT, zorder=2)
+    im = ax.scatter(lon[good], lat[good], c=height[good], s=4.5, marker="s", lw=0, cmap=X.HEIGHT_COLORS, vmin=120, vmax=400, transform=FLAT, zorder=3)
+    panel(ax, "a", f"Corrected heights at {good.sum():,} places")
+    R.bars(fig, im, [0.17, 0.088, 0.3, 0.025], "Height above the core (km)", extend="max")
+    ax = fig.add_axes([0.71, 0.2, 0.28, 0.7])
+    gap, cocos = seen["S"] - seen["ScS"], region == "Cocos\u2013Caribbean"
+    for k, color, label in ((both & ~cocos, NEW, "other regions"), (both & cocos, "#c22f1f", "Cocos\u2013Caribbean")):
+        ax.plot(late[k], gap[k], "o", ms=2.6, color=color, mew=0, alpha=0.5, label=label)
+    made = [(m["middle"]["scs_minus_s"], m["middle"]["S"] - m["middle"]["ScS"], m["factor_above"]) for m in general["models"].values() if None not in (m["middle"]["S"], m["middle"]["ScS"])]
+    ends = min(m[0] for m in made), max(m[0] for m in made)
+    for a, b, style in ((-6, ends[0], (0, (4, 2))), (*ends, "-"), (ends[1], 6, (0, (4, 2)))):
+        ax.plot([a, b], [error("S", t) - error("ScS", t) for t in (a, b)], color=INK, lw=1.2, ls=style, zorder=4)
+    for above in (False, True):
+        part = np.array([m[:2] for m in made if (m[2] != 1) == above])
+        ax.plot(*part.T, "D", ms=4.5, color=INK, mfc="white" if above else INK, mew=1, zorder=5, label="models" if not above else None)
+    ax.axhline(0, color=SOFT, lw=0.5)
+    ax.axvline(0, color=SOFT, lw=0.5)
+    ax.set_xlim(-5.2, 3.7)
+    ax.set_ylim(-110, 170)
+    ax.set_xlabel("ScS\u2013S time minus PREM (s)")
+    ax.set_ylabel("Height with S minus ScS (km)")
+    ax.legend(loc="upper right", handletextpad=0.3, borderaxespad=0.3, frameon=True, framealpha=0.95, edgecolor="none", facecolor="white")
+    panel(ax, "b", f"Both find it: {both.sum():,} places")
+    save(fig, "world/corrected")
+    slope = np.polyfit(late[both], gap[both], 1)
+    after = (true["S"] - true["ScS"])[both]
+    other = general["models"]["general_above"]                    # part of the time gained above the reflector: how wrong is the rule then?
+    wrong = {ref: round(other["middle"][ref] - error(ref, other["middle"]["scs_minus_s"])) for ref in seen}
+    here = both & (np.abs(late - other["middle"]["scs_minus_s"]) < 0.3)            # places with the ScS-S time of that model
+    above = dict(time_s=other["middle"]["scs_minus_s"], model_km=other["middle"]["S"] - other["middle"]["ScS"], places=int(here.sum()), data_km=round(float(np.median(gap[here]))),
+                 fewer=round(100 * float(np.mean(gap[here] < other["middle"]["S"] - other["middle"]["ScS"]))))
+    out = dict(rule=general["rule"], gained_above=above, models_from_s=ends[0], models_to_s=ends[1], places=int(good.sum()), both=int(both.sum()), slope_km_per_s=round(float(-slope[0]), 1), at_zero_km=round(float(slope[1])),
+               expected_slope_km_per_s=round(general["rule"]["ScS"]["km_per_s"] - general["rule"]["S"]["km_per_s"], 1), correlation=round(float(np.corrcoef(late[both], gap[both])[0, 1]), 2),
+               before_km=round(float(np.median(np.abs(gap[both])))), after_km=round(float(np.median(np.abs(after)))), error_if_gained_above_km=wrong, regions={})
+    for name in sorted(set(region[both]), key=lambda q: -(both & (region == q)).sum()):
+        k = both & (region == name)
+        out["regions"][name] = dict(places=int(k.sum()), **{ref: round(float(np.median(true[ref][k]))) for ref in true})
+    print("  ", {k: v for k, v in out.items() if k != "regions"})
+    for name, q in out["regions"].items():
+        print(f"  {name:28s}", q)
+    (HERE / "data/world_corrected.json").write_text(json.dumps(out, indent=1))
+    with open(HERE / "data/reflector_heights_corrected.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["region", "lat", "lon", "height_km", "height_from_S_km", "height_from_ScS_km", "scs_minus_s_against_prem_s"])
+        text = lambda x: f"{x:.0f}" if np.isfinite(x) else ""
+        w.writerows([region[k], lat[k], lon[k], text(height[k]), text(true["S"][k]), text(true["ScS"][k]), late[k]] for k in np.flatnonzero(good))
+
+
 def covered():
     """The covered places of the last table of heights, and the number of their connected group."""
     table = list(csv.DictReader(open(HERE / "data/reflector_heights_world.csv")))
@@ -291,12 +360,48 @@ def new_groups(least=15):
     """[(name, places)] of the connected groups with enough places outside the regions of figures_expanded.py, largest first."""
     table, lat, lon, group = covered()
     out = []
-    for g in np.argsort([-np.sum(group == g) for g in range(group.max() + 1)]):
+    for g in range(group.max() + 1):
         k = np.array([i for i in np.flatnonzero(group == g) if table[i]["region"] not in X.REGIONS])
         if len(k) >= least:
             names = [name for name, c in Counter(table[i]["region"] for i in k).most_common(2) if c >= 0.25 * len(k)]
             out.append((" and ".join(names), k))
-    return out, table, lat, lon
+    return sorted(out, key=lambda q: -len(q[1])), table, lat, lon
+
+
+def regions_of(lat, lon):
+    """Name of the region of every reflection point: the box that holds it, or else the nearest of the points of CENTERS."""
+    west = np.where(lon > 0, lon - 360, lon)
+    centers = [(name, *point) for name, points in CENTERS.items() for point in points]
+    far = np.array([R.distance_azimuth(p, q, lat, lon)[0] for _, p, q in centers])
+    out = np.array([name for name, _, _ in centers], object)[far.argmin(0)]
+    for name, box in ({name: box for name, (box, _) in X.REGIONS.items()} | X.MORE_REGIONS).items():
+        out[(west > box[0]) & (west < box[1]) & (lat > box[2]) & (lat < box[3])] = name
+    return out
+
+
+def fig_records(names=("Siberia", "Arctic Ocean", "Central Asia", "Northern Japan", "New Guinea", "Western Pacific")):
+    """Averaged seismograms of six new regions, sorted by the time between S and ScS, like expanded/records: four with a reflector, two without."""
+    b = np.array([r["bounce"] for r in X.data()])
+    where = regions_of(b[:, 0], b[:, 1])
+    print("  good seismograms:", ", ".join(f"{name} {count:,}" for name, count in Counter(where).most_common()))
+    fig = plt.figure(figsize=(WIDTH, 8.3))
+    high = fig.get_figheight()
+    halves = fig.add_gridspec(2, 1, left=0.07, right=0.91, top=1 - 0.41 / high, bottom=0.45 / high, hspace=0.17)
+    for k, name in enumerate(names):
+        if k % 3 == 0:
+            grid = halves[k // 3].subgridspec(2, 3, height_ratios=[0.5, 3.0], wspace=0.07, hspace=0.07).subplots(sharex=True)
+        top, ax = grid[0, k % 3], grid[1, k % 3]
+        im = X.averaged_records(top, ax, "abcdef"[k], name, where == name)
+        if k % 3:
+            ax.set_yticklabels([])
+        else:
+            top.set_ylabel("Divided\nby", fontsize=6.5)
+            ax.set_ylabel("Time between S and ScS (s)")
+        if k > 2:
+            ax.set_xlabel("Time after S (s)")
+    fig.text(0.012, 1 - 0.04 / high, f"Filters: {F.NEW_BANDS}.", fontsize=6.5, va="top")
+    R.bars(fig, im, [0.925, 0.35, 0.013, 0.3], "Mean amplitude (S peak = 1)")
+    save(fig, "world/records")
 
 
 def fig_stacks(most=6):
@@ -328,14 +433,14 @@ def fig_stacks(most=6):
             panel(ax, "abcdefghijkl"[2 * r + c], f"{name}, {ref} as reference")
             if c == 0:
                 ax.set_ylabel("Amplitude\n(ScS = 1)")
-                ax.text(-190, 1.36, f"{len(part):,} seismograms\n{abs(lat[k]):.0f}\u00b0{'N' if lat[k] >= 0 else 'S'}, {abs(lon[k]):.0f}\u00b0{'E' if lon[k] >= 0 else 'W'}", fontsize=6.3, va="center")
+                ax.text(-190, 1.36, f"{len(part):,} seismograms\n{abs(lat[k]):.0f}\u00b0{'N' if lat[k] >= 0 else 'S'}, {abs(lon[k]):.0f}\u00b0{'E' if lon[k] >= 0 else 'W'}", fontsize=6.3, va="center", bbox=dict(fc="white", ec="none", pad=0.8))
     for ax in axes[-1]:
         ax.set_xlabel("Height of the reflector above the core (km)")
     fig.subplots_adjust(hspace=0.27, wspace=0.05, left=0.09, right=0.99, top=1 - 0.2 / fig.get_figheight(), bottom=0.42 / fig.get_figheight())
     save(fig, "world/stacks")
 
 
-def fig_sections(most=6):
+def fig_sections(most=8):
     """Cross-sections through the new regions, along the longest lines over covered places."""
     groups, table, lat, lon = new_groups()
     lines = []
@@ -377,7 +482,9 @@ def fig_sections(most=6):
         row, left, km = slots[n]
         q = fig.add_axes([0.075 + left / WIDTH, (0.5 + 1.12 * (down - 1 - row)) / high, km * inch_per_km / WIDTH, 579 * inch_per_km / high])
         im = X.one_section(q, la, lo, d, norm, km, name=f"W{n + 1}")
-        panel(q, "bcdefghi"[n], f"W{n + 1}, {name if km > 1000 else name.split(DASH)[0]}")          # a long name does not fit above a short section
+        room_for = max(km * inch_per_km, 1.33) / 0.052 - 5.5            # letters that fit above the panel after its number
+        title = next((t for t in (name, name.split(" and ")[0], name.split(DASH)[0]) if len(t) <= room_for), "")
+        panel(q, "bcdefghi"[n], f"W{n + 1}{', ' * bool(title)}{title}")
         if left == 0:
             q.set_ylabel("Height above\nthe core (km)")
         else:
@@ -396,8 +503,8 @@ def main():
     X.SETS[:] = ["expanded", "world"] + ["middle"] * (HERE / "data/traces_middle.csv").is_file()
     X.LATITUDES[:] = [-85.5, 85.5]
     X.CENTERS.update(CENTERS)
-    figures = {"map": fig_map, "coverage": fig_coverage, "heights": fig_heights, "speed": fig_speed, "stacks": fig_stacks, "sections": fig_sections}
-    for name in sys.argv[1:] or figures:
+    figures = {"map": fig_map, "coverage": fig_coverage, "heights": fig_heights, "records": fig_records, "speed": fig_speed, "stacks": fig_stacks, "sections": fig_sections, "corrected": fig_corrected}
+    for name in sys.argv[1:] or [n for n in figures if n != "corrected"]:            # the corrected heights need general_heights.py first
         figures[name]()
 
 

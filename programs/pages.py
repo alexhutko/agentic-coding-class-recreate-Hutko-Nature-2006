@@ -46,12 +46,12 @@ def tails_of_sections():
 def runs():
     """The last complete run of every step: {label: (seconds, CPU-seconds, GB)}.
 
-    Of a download the longest run counts: later ones only find that everything is on disk.
+    Of a download the longest run counts, also when it was interrupted: later ones only fetch what is left.
     """
     out = {}
     for r in csv.DictReader(open(HERE / "logs/runs.csv")):
         label, seconds = r["label"], float(r["wall_seconds"])
-        if r["exit_code"] == "0" and not (label.startswith("download") and label in out and out[label][0] > seconds):
+        if (r["exit_code"] == "0" or label.startswith("download")) and not (label.startswith("download") and label in out and out[label][0] > seconds):
             out[label] = seconds, float(r["cpu_seconds"]), float(r["peak_memory_gb"])
     return out
 
@@ -115,7 +115,7 @@ def numbers():
     n["slopeUsed"] = f"{slope['total']:,}"
     n["checkDifference"] = f"{abs(slope['check']['finite differences'] - slope['check']['sums']):.1f}"
     n["checkHeight"] = f"{slope['check']['largest difference in height (km)']:.0f}"
-    if slope["tilted"]["range_95_km"][0] != 100 or slope["tilted"]["range_95_km"][1] < 300 or slope["level"]["range_95_km"][0] < 200:
+    if slope["tilted"]["range_95_km"][0] < 100 or slope["tilted"]["range_95_km"][1] < 300 or slope["level"]["range_95_km"][0] < 200:
         print("!! the test of slopes gives something else now: change its texts in pages.py, summary.tex, report.tex, Open_questions.md, Working_Decisions.md and HANDOFF.md")
     bins = READ("central_bins.json")
     signed = lambda x: f"{x:.2f}".replace("-", "\u2212").replace("\u22120.00", "0.00")
@@ -138,17 +138,26 @@ def globe_numbers():
     """Numbers of the worldwide data set (all seismograms together) and of the data of Avants et al. (2006)."""
     sets = [name for name in question_pages.WORLD if (HERE / f"data/traces_{name}.csv").is_file()]
     used = [r for name in sets for r in TABLE(f"traces_{name}.csv") if r["used"] == "1"]
-    pairs = [r for name in sets if name != "expanded" for r in TABLE(f"pairs_{name}.csv")]
     regions = READ("world_regions.json")
-    n = dict(globeUsed=f"{len(used):,}", globeEvents=str(len({r["event"] for r in used})), globeStations=f"{len({r['station'] for r in used}):,}", globeCenters=str(len({r["center"] for r in pairs} | {"EarthScope", "NCEDC", "SCEDC"})),
+    n = dict(globeUsed=f"{len(used):,}", globeEvents=str(len({r["event"] for r in used})), globeStations=f"{len({r['station'] for r in used}):,}", globeCenters=str(sum(q["received"] > 0 for q in READ("deliveries.json").values())),
              globePlaces=f"{sum(q['places'] for q in regions.values()):,}", globeDepth="100" if "middle" in sets else "218", globeWanted=f"{sum(sum(1 for _ in TABLE(f'traces_{name}.csv')) for name in sets):,}")
     for ref in ("S", "ScS"):
         n[f"globe{ref}"] = f"{sum(q[ref]['found'] for q in regions.values()):,}"
-    for key, name in (("siberia", "Siberia"), ("arctic", "Arctic Ocean"), ("inner", "Central Asia")):
+    for key, name in (("siberia", "Siberia"), ("arctic", "Arctic Ocean"), ("inner", "Central Asia"), ("canada", "Canada")):
         q = regions.get(name, dict(places=0, S=dict(found=0, median_height=None), ScS=dict(found=0, median_height=None)))
         n[f"{key}_places"] = str(q["places"])
         for ref in ("S", "ScS"):
             n[f"{key}_found_{ref}"], n[f"{key}_height_{ref}"] = str(q[ref]["found"]), f"{q[ref]['median_height']}" if q[ref]["found"] >= 5 else "\u2013"
+    right = READ("world_corrected.json")
+    for key, label in (("New", "other earthquakes"), ("Paper", "paper's 15 earthquakes")):          # the step, corrected with the general models: a check
+        sides = READ("step_height.json")["sets"][label]
+        for ref in ("S", "ScS"):
+            south, north = (sides[side][ref]["height"] - right["rule"][ref]["at_zero_km"] - right["rule"][ref]["km_per_s"] * sides[side]["scs_minus_s"] for side in ("south", "north"))
+            n[f"generalStep{key}{ref}"] = f"{north - south:.0f}"
+    n |= dict(correctedBoth=f"{right['both']:,}", correctedBefore=str(right["before_km"]), correctedAfter=str(right["after_km"]), correctedSlope=f"{right['slope_km_per_s']:.0f}",
+              correctedFewer=str(right["gained_above"]["fewer"]), correctedFit=question_pages.signed(right["correlation"], 2), correctedRule=f"{right['expected_slope_km_per_s']:.0f}", correctedWrong=" to ".join(str(q) for q in sorted(set(right["error_if_gained_above_km"].values()))))
+    for key, name in (("siberia", "Siberia"), ("arctic", "Arctic Ocean"), ("alaska", "North Pacific\u2013Alaska"), ("inner", "Central Asia"), ("japan", "Northern Japan")):
+        n[f"{key}True"] = " to ".join(str(h) for h in sorted({right["regions"][name][ref] for ref in ("S", "ScS")})) if name in right["regions"] else "\u2013"
     mixed, speed = READ("test_moveout.json")["all"], READ("world_speed.json")
     for key in ("early", "late"):
         n |= {f"{key}{ref}": str(speed[key][ref]) for ref in ("S", "ScS")} | {f"{key}Places": str(speed[key]["places"])}
@@ -217,7 +226,7 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 | The same, ScS as reference | {n['q_south_ScS_true']} km | {n['q_north_ScS_true']} km | **{n['q_step_ScS']} km** |
 
 - **The width of the step is open.** A rise over {n['tiltedRange']} km fits the newer records. The paper gave less than about 100 km. [Test](figures/expanded/slope.png)
-- **The whole globe.** {n['globeUsed']} seismograms of {n['globeEvents']} earthquakes cover {n['globePlaces']} places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, beneath northern Japan, and beneath Siberia and the Arctic Ocean. It is found at {n['earlyS']}% of the places where ScS comes early, that is, where the lowermost mantle is fast, and at {n['lateS']}% where it is slow. Beneath the slow central Pacific it is hardly ever found. [Map](figures/world/heights.png) \u00b7 [fast and slow places](figures/world/speed.png)
+- **The whole globe.** {n['globeUsed']} seismograms of {n['globeEvents']} earthquakes cover {n['globePlaces']} places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska and northwestern Canada, beneath northern Japan, and beneath Siberia and the Arctic Ocean. It is found at {n['earlyS']}% of the places where ScS comes early, that is, where the lowermost mantle is fast, and at {n['lateS']}% where it is slow. Beneath the slow central Pacific it is hardly ever found. [Map](figures/world/heights.png) \u00b7 [fast and slow places](figures/world/speed.png)
 
 ![Height of the reflector on the whole globe](figures/world/heights.png)
 
@@ -252,7 +261,7 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 
 **One new earthquake takes about half an hour, most of it waiting for the waves.** ScS has been recorded everywhere about 25 minutes after the origin time. The download then takes {t['smallDownload']} for 20 stations and {t['bigDownload']} for 700. Processing takes {t['bigProcess']}, and a new image with its figures {t['image']}. Some stations send their records only hours or days later.
 
-The whole project: {t['downloadAll']} to download, then {t['rest']} for everything else. [Timeline](TIMELINE.md)
+The whole project: {t['downloadAll']} to download, then {t['rest']} for everything else. The synthetic seismograms are made once, in another {t['synthetics']}. [Timeline](TIMELINE.md)
 
 ## Run it
 
@@ -267,7 +276,7 @@ The download needs a free EarthScope account. **The user must add their own logi
 
 Programs, figures and text of version 2: Claude Opus 5.6 (Anthropic), December 2026. Direction, decisions and review: Alexander R. Hutko, first author of the 2006 paper. Version 1 was made by Codex (OpenAI) in October 2026 and is kept in [version1](version1/README.md).
 
-Records: EarthScope Data Services, the Northern and Southern California Earthquake Data Centers, and the data centers of Europe, Australia and New Zealand listed under [Data](DATA.md). Earthquakes: U.S. Geological Survey and the Global CMT project. [Networks and credits](DATA.md#credits)
+Records: EarthScope Data Services, the Northern and Southern California Earthquake Data Centers, and the data centers of Canada, Europe, Australia and New Zealand listed under [Data](DATA.md). Earthquakes: U.S. Geological Survey and the Global CMT project. [Networks and credits](DATA.md#credits)
 """)
 
 
@@ -300,7 +309,7 @@ Every figure of the paper: [Figure-by-figure record](Figure_record.md).
 
 Earthquakes that the paper did not use give {n['q_south_n']} seismograms south of 5\u00b0N and {n['q_north_n']} north of it, between 92\u00b0 and 88\u00b0W. Their stacks for flat reflectors have peaks at {n['q_south_S']} and {n['q_north_S']} km with S as reference, and at {n['q_south_ScS']} and {n['q_north_ScS']} km with ScS.
 
-The two reference phases disagree because PREM is not the true velocity: ScS comes {n['scsSouth']} s (south) and {n['scsNorth']} s (north) earlier after S than in PREM. Synthetic seismograms for layered models with these times show how far each height is off. After this correction the reflector lies at {n['q_south_span']} km in the south and at {n['q_north_span']} km in the north. **The step is {n['q_step_span']} km.**
+The two reference phases disagree because PREM is not the true velocity: ScS comes {n['scsSouth']} s (south) and {n['scsNorth']} s (north) earlier after S than in PREM. Synthetic seismograms for layered models with these times show how far each height is off. After this correction the reflector lies at {n['q_south_span']} km in the south and at {n['q_north_span']} km in the north. **The step is {n['q_step_span']} km.** The general models that correct the heights of the whole globe (section 7) give a step of {n['generalStepNewS']} km (S) and {n['generalStepNewScS']} km (ScS) for the same data, and {n['generalStepPaperS']} and {n['generalStepPaperScS']} km for the paper's own earthquakes.
 
 A weak band follows S by 3 to 5 s at all distances. It is the end of the source pulse. Without it, and with only the readings at least 6 s after S, the step changes by no more than {n['tailChange']} km.
 
@@ -334,7 +343,7 @@ The measured height jumps within 1° of latitude in every case. The strong south
 
 ## 6. New regions seen from North America
 
-{n['bigUsed']} seismograms from {n['bigEvents']} earthquakes pass the checks. They sample the core\u2013mantle boundary from Japan and the southwest Pacific to the Caribbean. The table counts places with at least 30 seismograms from at least three earthquakes that reflect within 2.5\u00b0. Heights are read with PREM and not corrected.
+{n['bigUsed']} seismograms from {n['bigEvents']} earthquakes pass the checks. They sample the core\u2013mantle boundary from Japan and the southwest Pacific to the Caribbean. The table counts places with at least 30 seismograms from at least three earthquakes that reflect within 2.5\u00b0. Heights are read with PREM; section 7 gives corrected ones.
 
 | Region | Places | With a reflector: S / ScS as reference | Median height: S / ScS |
 |---|---|---|---|
@@ -362,7 +371,17 @@ With stations of all continents and earthquakes {n['globeDepth']} to 610 km deep
 
 **European stations are the best addition.** They record the deep earthquakes between Japan and the Sea of Okhotsk at the right distance, and the waves reflect beneath Siberia and the Arctic Ocean. The median height beneath Siberia is {n['siberia_height_S']} km (S) and {n['siberia_height_ScS']} km (ScS), at {n['siberia_found_S']} and {n['siberia_found_ScS']} of {n['siberia_places']} places. Earlier studies found about 290 km there ([Weber & Davis, 1990](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x); [Gaherty & Lay, 1992](https://doi.org/10.1029/91JB02347)).
 
+**Earthquakes 100 to 218 km deep add northwestern Canada.** Their waves from the Kuril Islands and Kamchatka to the central and eastern United States reflect there. The median height is {n['canada_height_S']} km (S) and {n['canada_height_ScS']} km (ScS), at {n['canada_found_S']} and {n['canada_found_ScS']} of {n['canada_places']} places.
+
+![Averaged seismograms of six new regions](figures/world/records.png)
+
+*The reflection can be seen directly in averaged seismograms: beneath Siberia, the Arctic Ocean, Central Asia and northern Japan (a\u2013d) it draws away from S as ScS does. Beneath New Guinea and the western Pacific (e, f) there is only the tail of S. [Full caption](figures/world/README.md)*
+
 ![Height of the reflector on the whole globe](figures/world/heights.png)
+
+**Corrected heights.** With PREM travel times S and ScS give different heights. At the {n['correctedBoth']} places where both find a reflector the difference follows the ScS\u2013S time: {n['correctedSlope']} km for each second, correlation {n['correctedFit']}. Synthetic seismograms of layered models predict {n['correctedRule']} km. So both phases read the same arrival. With a correction from these models the two heights agree within {n['correctedAfter']} km (median; {n['correctedBefore']} km before). The reflector then lies {n['siberiaTrue']} km above the core beneath Siberia, {n['arcticTrue']} km beneath the Arctic Ocean, and {n['alaskaTrue']} km from the North Pacific to Alaska. The correction assumes that the wave gains its time below the reflector, and the difference between the two heights supports this. [All regions, and the models](questions/3_globe.md#height-of-the-reflector)
+
+![Corrected heights, and the difference between the two heights](figures/world/corrected.png)
 
 **The reflector is found where the lowermost mantle is fast.** Where ScS comes at least 1 s earlier after S than in PREM, {n['earlyS']}% of the places have a reflector (S as reference). Where it comes at least 1 s late, it is {n['lateS']}%. A phase change that rises in cold mantle would do this. [Figure](figures/world/speed.png)
 
@@ -412,7 +431,7 @@ $$A(x)=\\frac{{N(x)}}{{N_{{\\max}}}}\\sum_k d_k\\left(t_k+T_{{source\\to x}}+T_{
 
 $N$ is the number of seismograms that contribute at the point, and $N_{{\\max}}$ the largest number in the image: the paper weights its sums "according to the hitcount". $t_k$ is the observed time of the reference phase (S or ScS), and $T_k$ its time in PREM ([Dziewonski & Anderson, 1981](https://doi.org/10.1016/0031-9201\\(81\\)90046-7)). S, sS and SS, and for some images ScS, are removed first with a taper of 4 s. A reading in a removed part is not counted. Program: [migrate.py](programs/migrate.py).
 
-For the newer and wider data sets, a seismogram counts only at points where the scattered wave arrives at most 3 s after a mirror reflection from the same depth. Otherwise, seismograms that reflect far away would blur the image.
+For the newer and wider data sets, a seismogram counts only at points where the scattered wave arrives at most 3 s after a mirror reflection from the same depth. Otherwise, seismograms that reflect far away would blur the image. The weight of a seismogram fades out over the last 1.5 s of this limit, and over the last 3\u00b0 before the turning point of its rays. With hard limits all seismograms of an earthquake would stop at the same line, which looks like a sharp vertical edge.
 
 **Stacks for flat reflectors.** Seismograms with nearby reflection points are read at the time of a mirror reflection from each height and averaged, as in the double-array stacks of the paper. On the map of heights, a place needs 30 seismograms from at least three earthquakes. A reflector counts there only when 95% of the resamplings give the same height within 30 km, when the stack falls below 70% of its peak on both sides, and when the readings at least 6 s after S, with the end of the S pulse taken off, give the same height and at least half of the strength. How often the tail of S or noise passes these rules is tested with mixed reading times ([test_moveout.py](programs/test_moveout.py), [figure](figures/world/moveout.png)): every seismogram is read at the delays that belong to another station of the same place. A reflection is lost, anything with a fixed delay stays. Then {n['mixedS']} (S as reference) and {n['mixedScS']} (ScS) of {n['globePlaces']} places pass, instead of {n['globeS']} and {n['globeScS']}. The same test along every cross-section gives the strip on top of it, and [control images](figures/expanded/control.png) of all sections. Uncertainties are 95% ranges of random resamplings of the seismograms.
 
@@ -451,6 +470,7 @@ The steps above are the same for all data sets. What is different for the newer 
 - **Travel times** ([travel_times.py](programs/travel_times.py)): the mantle is cut into 5 km shells with exact formulas for time and distance in each.
 - **Tomography** ([tomography.py](programs/tomography.py)): times along PREM rays are corrected with the models UT ([Grand, 2002](https://doi.org/10.1098/rsta.2002.1077)), CIT ([Ritsema & van Heijst, 2000](https://pubmed.ncbi.nlm.nih.gov/11077479/)) and UCB ([M\u00e9gnin & Romanowicz, 2000](https://doi.org/10.1046/j.1365-246X.2000.00298.x)), as in the paper.
 - **Synthetic seismograms** ([wavefield.py](programs/wavefield.py)): SH waves in a slice through the mantle that is turned around the axis through the source, by finite differences. The paper used programs that are not public.
+- **Corrected heights** ([general_heights.py](programs/general_heights.py), [figures_world.py](programs/figures_world.py)): seven layered models with a reflector at a known height bring ScS 4 s early to 2 s late. Their synthetic seismograms (source 500 km deep, stations at 70 to 80\u00b0) are stacked and read like the data. The error of the height is a straight line against the ScS\u2013S time, one for S and one for ScS. [Models and errors](questions/3_globe.md#height-of-the-reflector)
 - **Slow province** ([province.py](programs/province.py)): the same finite differences for PREM with a slow block above the core, to test [the red band](questions/1_red_band.md) beneath the central Pacific.
 - **True heights** ([step_height.py](programs/step_height.py)): synthetic seismograms for layered models are stacked like the data. The models have the observed ScS\u2013S times.
 
@@ -467,7 +487,7 @@ The steps above are the same for all data sets. What is different for the newer 
 | Synthetic ScS\u2013S times against PREM | agree within 0.25 s from 62\u00b0 to 88\u00b0 |
 | Only readings at least 6 s after S, with the end of the S pulse taken off | the step changes by no more than {n['tailChange']} km |
 | Stacks from the data of Avants et al. (2006) alone against their nine published stacks | correlation 0.5 or higher in {n['avantsAgree']} of nine ([figure](figures/expanded/avants.png)) |
-| Height beneath Siberia against published ones (about 290 km: [Weber & Davis, 1990](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x); [Gaherty & Lay, 1992](https://doi.org/10.1029/91JB02347)) | {n['siberia_height_S']} km (S) and {n['siberia_height_ScS']} km (ScS), [apparent heights](figures/world/heights.png) |
+| Height beneath Siberia against published ones (about 290 km: [Weber & Davis, 1990](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x); [Gaherty & Lay, 1992](https://doi.org/10.1029/91JB02347)) | {n['siberia_height_S']} km (S) and {n['siberia_height_ScS']} km (ScS) with PREM; [corrected](figures/world/corrected.png): {n['siberiaTrue']} km |
 | Synthetic seismograms of a 100 km step | the step is found, but [underestimated](figures/original/supplementary9.png), as in the paper |
 
 ## 7. Assumptions
@@ -500,7 +520,6 @@ All records are public. They come from [EarthScope](https://www.earthscope.org),
 | **Original**: the paper's own | {n['earthquakes']} | {n['pairs']} (paper: 270) | {n['received']} | {n['used']} | [Pictures](supplements/original/README.md) \u00b7 [PDF](supplements/data_original.pdf) |
 | **Same region**: all records since 1991 that reflect inside the paper's imaging grid | {n['modernEvents']} | part of the next line | | {n['modern']} | [Pictures](supplements/modern/README.md) \u00b7 [PDF](supplements/data_modern.pdf) |
 | **Expanded**: all of North America, earthquakes worldwide | {n['bigWantedEvents']} | {n['bigWanted']} | {n['bigReceived']} | {n['bigUsed']} | [Pictures](supplements/expanded/README.md) \u00b7 [PDF](supplements/data_expanded.pdf) |
-
 {more_sets(n)}
 All use magnitudes 6.0\u20137.2 and distances of 65\u201385\u00b0, as printed in the paper. The depths are 218\u2013610 km, as in the paper, except where the table says so. (The catalog of today gives some of the paper's own earthquakes magnitudes from 5.7 to 7.3.)
 
@@ -537,6 +556,7 @@ Groups are those of the paper's Supplementary Figure 2. It has 54, 180 and 36 se
 - [data/pairs_original.csv](data/pairs_original.csv), [data/pairs_all.csv](data/pairs_all.csv): earthquake\u2013station pairs with distance, azimuth, PREM times and SH radiation.
 - [data/traces_original.csv](data/traces_original.csv), [data/traces_expanded.csv](data/traces_expanded.csv): one line per pair with the quality numbers, and the reason when a seismogram is left out.
 - [data/reflector_heights.csv](data/reflector_heights.csv), [data/reflector_heights_world.csv](data/reflector_heights_world.csv): height of the reflector at every place, with its range, for the expanded data set and for the whole globe.
+- [data/reflector_heights_corrected.csv](data/reflector_heights_corrected.csv): the heights of the whole globe, corrected for the velocity in D\u2033, with the ScS\u2013S time that the correction uses.
 - [data/world_coverage.csv](data/world_coverage.csv): good seismograms and places reached, for stations in each part of the world and earthquakes in each source region.
 
 ## Credits
@@ -563,7 +583,8 @@ CENTERS = {"EarthScope": ("EarthScope Data Services", "United States", "https://
            "BGR": ("Federal Institute for Geosciences and Natural Resources", "Germany", "https://eida.bgr.de"), "LMU": ("Ludwig Maximilian University, Munich", "Germany", "https://erde.geophysik.uni-muenchen.de"),
            "NOA": ("National Observatory of Athens", "Greece", "https://eida.gein.noa.gr"), "NIEP": ("National Institute for Earth Physics", "Romania", "https://eida-sc3.infp.ro"),
            "KOERI": ("Kandilli Observatory, Istanbul", "Turkey", "https://eida.koeri.boun.edu.tr"), "IGN": ("Instituto Geogr\u00e1fico Nacional", "Spain", "https://www.ign.es"),
-           "Bergen": ("University of Bergen and NORSAR", "Norway", "https://eida.geo.uib.no"), "AusPass": ("AusPass, Australian National University", "Australia", "https://auspass.edu.au"),
+           "Bergen": ("University of Bergen and NORSAR", "Norway", "https://eida.geo.uib.no"),
+           "BGS": ("British Geological Survey", "United Kingdom", "https://eida.bgs.ac.uk"), "ICGC": ("Institut Cartogr\u00e0fic i Geol\u00f2gic de Catalunya", "Spain", "https://www.icgc.cat"), "AusPass": ("AusPass, Australian National University", "Australia", "https://auspass.edu.au"),
            "GeoNet": ("GeoNet", "New Zealand", "https://www.geonet.org.nz")}
 
 
@@ -571,7 +592,8 @@ def centers():
     """Table of the data centers: who was asked first, who delivered, and how many of these records are used."""
     lines = [f"| [{CENTERS[c][0]}]({CENTERS[c][2]}) | {CENTERS[c][1]} | {q['first']:,} | {q['received']:,} | {q['good']:,} |" for c, q in READ("deliveries.json").items()]
     return ("Each pair was asked at the first center that lists the station. When that center had no record, one other center was asked. For Canada this is the home center of the network, "
-            "which holds records that EarthScope lacks.\n\n| Data center | Country | Pairs asked first here | Records received | Good seismograms |\n|---|---|---:|---:|---:|\n"
+            "which holds records that EarthScope lacks. The British and the Catalan center are asked first for their own stations, because EarthScope lists these too, but holds only part of the records. The web service of the Northern California center did not answer from 25 December 2026 on; its last records came from its "
+            "[public copy in the cloud](https://ncedc.org/db/cloud.html), which holds the same samples ([program](programs/ncedc_cloud.py)).\n\n| Data center | Country | Pairs asked first here | Records received | Good seismograms |\n|---|---|---:|---:|---:|\n"
             + "\n".join(lines) + "\n\nNot used: F-net (Japan), which needs an account of its own that the user would have to add, and the center in Taiwan, which could not be reached.\n")
 
 
@@ -617,9 +639,9 @@ def timeline(n, t):
              ("Tests of the processing choices", ("test of choices, step", "test of choices, noise")), ("Synthetic seismograms, 20 models", tuple(k for k in use if k.startswith("synthetic seismograms ") or k.startswith("layered model"))),
              ("Seismograms of the expanded data set", ("seismograms, expanded",)), ("Step heights", ("step heights",)),
              ("Figures of the original data set", ("figures, original", "figures, comparison")), ("Figures of the same region, all records", ("figures, modern", "figures, modern, four models")), ("Figures of the expanded data set", ("figures, expanded", "figures, newer earthquakes")),
-             ("Stations of other continents: download", ("download, world",)), ("Shallower earthquakes: download", ("download, 100-218 km",)),
-             ("Seismograms of the other continents and of the shallower earthquakes", ("seismograms, world", "seismograms, 100-218 km")), ("Worldwide figures and their test", ("figures, world", "test of the moveout")),
-             ("Test of the red band and data of Avants et al. (2006)", ("figures, edge", "figures, Avants", "synthetic seismograms, slow province")),
+             ("Stations of other continents: download", ("download, world",)), ("Shallower earthquakes: download", ("download, 100-218 km",)), ("Last records of Northern California, from the cloud copy", ("download, NCEDC cloud copy",)),
+             ("Seismograms of the other continents and of the shallower earthquakes", ("seismograms, world", "seismograms, 100-218 km")), ("Worldwide figures and their test", ("figures, world", "test of the moveout", "cross-sections with their strips", "cross-sections with their strips, world")),
+             ("Test of the red band and data of Avants et al. (2006)", ("figures, edge", "figures, edge from Vanuatu", "red band with its strip", "figures, hard and soft limits", "test of the level, Avants", "figures, Avants", "synthetic seismograms, slow province")),
              ("Data supplements", ("supplement, original", "supplement, avants", "supplement, modern", "supplement, expanded", "supplement, world", "supplement, middle")), ("PDF files as pictures", ("pictures of PDF files",)))
     lines = []
     for title, labels in steps:
@@ -651,7 +673,7 @@ Measured on a shared computer with 96 CPUs, of which this project uses at most 4
 |---|---|---|---|
 {chr(10).join(lines)}
 
-Steps in one line partly run at the same time, so their times do not add up. The download is the slow step: EarthScope sends about {t['rate']} seismograms per minute. Everything after it takes {t['rest']}. Every run is in [logs/runs.csv](logs/runs.csv): start, seconds, CPU-seconds, memory and exit code.
+Steps in one line partly run at the same time, so their times do not add up. The download is the slow step: EarthScope sends about {t['rate']} seismograms per minute. Everything after it takes {t['rest']}, when the synthetic seismograms are there already. Every run is in [logs/runs.csv](logs/runs.csv): start, seconds, CPU-seconds, memory and exit code.
 """ + END)
 
 
@@ -871,8 +893,11 @@ Every reference is cited on at least one page. Links were opened and checked in 
 
 ## Earlier studies of the new regions
 
+- Ford, S. R., Garnero, E. J. & McNamara, A. K. (2006). A strong lateral shear velocity gradient and anisotropy heterogeneity in the lowermost mantle beneath the southern Pacific. *J. Geophys. Res.* 111. [doi:10.1029/2004JB003574](https://doi.org/10.1029/2004JB003574). *Width of the southern margin of the Pacific province, for comparison.*
 - Gaherty, J. B. & Lay, T. (1992). Investigation of laterally heterogeneous shear velocity structure in D\u2033 beneath Eurasia. *J. Geophys. Res.* 97, 417\u2013435. [doi:10.1029/91JB02347](https://doi.org/10.1029/91JB02347). *Height of the reflector beneath Eurasia, for comparison.*
+- He, Y. & Wen, L. (2009). Structural features and shear-velocity structure of the "Pacific Anomaly". *J. Geophys. Res.* 114. [doi:10.1029/2008JB005814](https://doi.org/10.1029/2008JB005814). *Height and velocity of the Pacific province, for comparison.*
 - He, Y. & Wen, L. (2012). Geographic boundary of the "Pacific Anomaly" and its geometry and transitional structure in the north. *J. Geophys. Res.* 117. [doi:10.1029/2012JB009436](https://doi.org/10.1029/2012JB009436). *Northern edge of the Pacific low-velocity province.*
+- Ni, S., Tan, E., Gurnis, M. & Helmberger, D. (2002). Sharp sides to the African superplume. *Science* 296, 1850\u20131852. [doi:10.1126/science.1070698](https://doi.org/10.1126/science.1070698). *Width of the side of the African province, for comparison.*
 - Ritsema, J., Garnero, E. & Lay, T. (1997). A strongly negative shear velocity gradient and lateral variability in the lowermost mantle beneath the Pacific. *J. Geophys. Res.* 102, 20395\u201320411. [doi:10.1029/97JB01507](https://doi.org/10.1029/97JB01507). *Model M1, the reference model of Avants et al. (2006).*
 - Weber, M. & Davis, J. P. (1990). Evidence of a laterally variable lower mantle structure from *P*- and *S*-waves. *Geophys. J. Int.* 102, 231\u2013255. [doi:10.1111/j.1365-246X.1990.tb00544.x](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x). *Height of the reflector beneath northern Siberia, for comparison.*
 - Zhao, C., Garnero, E. J., McNamara, A. K., Schmerr, N. & Carlson, R. W. (2015). Seismic evidence for a chemically distinct thermochemical reservoir in Earth's deep mantle beneath Hawaii. *Earth Planet. Sci. Lett.* 426, 143\u2013153. [doi:10.1016/j.epsl.2015.06.012](https://doi.org/10.1016/j.epsl.2015.06.012). *Broadened S waves at the edges of the Pacific low-velocity province.*
@@ -917,8 +942,9 @@ def times(n):
     more = sum(use.get(k, zero)[0] for k in ("download, world", "download, 100-218 km"))      # the other continents and the shallower earthquakes
     process = use.get("seismograms, expanded", zero)
     path = HERE / "logs/rebuilds.csv"                      # the last complete run of rebuild.sh with all records on disk
-    whole = [float(r["seconds"]) for r in csv.DictReader(open(path)) if r["first_step"] == "records" and r["outcome"] == "all steps finished"] if path.is_file() else []
-    return dict(smallDownload="less than a minute", bigDownload=f"about {max(1, round(700 / rate))} min", bigProcess=f"about {max(1, round(700 * process[1] / wanted))} s on one CPU" if process[1] else "seconds",
+    whole = [float(r["seconds"]) for r in csv.DictReader(open(path)) if r["first_step"] in ("records", "expanded") and r["outcome"] == "all steps finished"] if path.is_file() else []
+    made_once = wall(sum(v[0] for k, v in use.items() if k.startswith(("synthetic seismograms", "layered model"))))
+    return dict(synthetics=made_once, smallDownload="less than a minute", bigDownload=f"about {max(1, round(700 / rate))} min", bigProcess=f"about {max(1, round(700 * process[1] / wanted))} s on one CPU" if process[1] else "seconds",
                 image=f"about {max(1, round(use.get('figures, modern', zero)[0] / 60))} min", downloadAll=f"about {(down + more) / 3600:.0f} hours" if down else "hours", rest=f"about {round(whole[-1] / 60)} minutes" if whole else "less than an hour", rate=f"{rate:.0f}")
 
 
@@ -933,7 +959,7 @@ def macros(n, t):
 
 def status_results(n, t):
     """Main results for the status page. The first line is the time of a full run."""
-    write("data/status_results.txt", f"""{t['downloadAll'].capitalize()} for the download of all records, then {t['rest']} for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md)
+    write("data/status_results.txt", f"""{t['downloadAll'].capitalize()} for the download of all records, then {t['rest']} for everything else. Synthetic seismograms, made once: {t['synthetics']}. A new earthquake: about half an hour. [Timeline](TIMELINE.md)
 
 ## Results of version 2
 

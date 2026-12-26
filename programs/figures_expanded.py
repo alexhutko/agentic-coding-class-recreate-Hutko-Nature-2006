@@ -355,6 +355,7 @@ def fig_stacks():
     save(fig, "expanded/stacks")
 
 
+@lru_cache(maxsize=None)
 def all_pulses():
     """The trace that divided the records, for every group of stations and high-pass corner: {(group, corner): trace with its peak at BEFORE}."""
     out = {}
@@ -367,32 +368,38 @@ def all_pulses():
     return out
 
 
+def averaged_records(top, ax, letter, name, here):
+    """One region (here: which seismograms): the traces that divided its records (top), and the seismograms averaged in bins of the time between S and ScS (ax)."""
+    rows, pulses = data(), all_pulses()
+    gap = np.array([r["scs"] - r["s"] for r in rows])
+    t, bins = np.arange(-15, 60.01, 0.1), np.arange(4, 42.01, 1.0)
+    picture = np.full((len(bins) - 1, len(t)), np.nan)
+    for k in range(len(bins) - 1):
+        part = np.flatnonzero(here & (gap >= bins[k]) & (gap < bins[k + 1]))
+        if len(part) >= 10:
+            picture[k] = np.mean([np.interp(t + rows[i]["s"], P.DT * np.arange(len(rows[i]["trace"])), rows[i]["trace"]) for i in part], 0)
+    mine = np.array([pulses[rows[i]["group"], rows[i]["highpass"]] for i in np.flatnonzero(here)])
+    top.fill_between(np.arange(len(mine[0])) * P.DT - P.BEFORE, *np.percentile(mine, [10, 90], 0), color="#b9dccd", lw=0)
+    F.draw_pulses(top, [("", np.arange(len(mine[0])) * P.DT - P.BEFORE, mine.mean(0) / 0.8)], 49)
+    im = ax.pcolormesh(t, (bins[1:] + bins[:-1]) / 2, picture, cmap="RdBu_r", vmin=-0.4, vmax=0.4, shading="nearest", rasterized=True)
+    ax.plot(bins, bins, color=INK, lw=0.7, ls=(0, (4, 2)))
+    ax.set_xlim(-12, 50)
+    ax.set_ylim(4, 42)
+    end = bins[1 + np.flatnonzero(np.isfinite(picture[:, 0])).max()]              # the names stand at the upper end of the data
+    ax.text(1.5, end - 1.7, "S", fontsize=7)
+    ax.text(end - 0.5, end - 3.4, "ScS", fontsize=7, ha="left")
+    panel(top, letter, f"{name} ({here.sum():,})")
+    return im
+
+
 def fig_records():
     """Averaged seismograms of each region, sorted by the time between S and ScS."""
     fig, (top, axes) = plt.subplots(2, len(REGIONS), figsize=(WIDTH, 4.3), sharex=True, sharey="row", height_ratios=[0.5, 3.0])
-    rows, pulses = data(), all_pulses()
-    gap = np.array([r["scs"] - r["s"] for r in rows])
-    b = np.array([r["bounce"] for r in rows])
+    b = np.array([r["bounce"] for r in data()])
     west = np.where(b[:, 1] > 0, b[:, 1] - 360, b[:, 1])
-    t, bins = np.arange(-15, 60.01, 0.1), np.arange(4, 42.01, 1.0)
     for c, (name, (box, _)) in enumerate(REGIONS.items()):
-        ax, here = axes[c], (west > box[0]) & (west < box[1]) & (b[:, 0] > box[2]) & (b[:, 0] < box[3])
-        picture = np.full((len(bins) - 1, len(t)), np.nan)
-        for k in range(len(bins) - 1):
-            part = np.flatnonzero(here & (gap >= bins[k]) & (gap < bins[k + 1]))
-            if len(part) >= 10:
-                picture[k] = np.mean([np.interp(t + rows[i]["s"], P.DT * np.arange(len(rows[i]["trace"])), rows[i]["trace"]) for i in part], 0)
-        mine = np.array([pulses[rows[i]["group"], rows[i]["highpass"]] for i in np.flatnonzero(here)])
-        top[c].fill_between(np.arange(len(mine[0])) * P.DT - P.BEFORE, *np.percentile(mine, [10, 90], 0), color="#b9dccd", lw=0)
-        F.draw_pulses(top[c], [("", np.arange(len(mine[0])) * P.DT - P.BEFORE, mine.mean(0) / 0.8)], 49)
-        im = ax.pcolormesh(t, (bins[1:] + bins[:-1]) / 2, picture, cmap="RdBu_r", vmin=-0.4, vmax=0.4, shading="nearest", rasterized=True)
-        ax.plot(bins, bins, color=INK, lw=0.7, ls=(0, (4, 2)))
-        ax.set_xlim(-12, 50)
-        ax.set_ylim(4, 42)
-        ax.set_xlabel("Time after S (s)")
-        ax.text(1.5, 40.3, "S", fontsize=7)
-        ax.text(41.5, 38.6, "ScS", fontsize=7, ha="left")
-        panel(top[c], "abc"[c], f"{name} ({here.sum():,})")
+        im = averaged_records(top[c], axes[c], "abc"[c], name, (west > box[0]) & (west < box[1]) & (b[:, 0] > box[2]) & (b[:, 0] < box[3]))
+        axes[c].set_xlabel("Time after S (s)")
     top[0].set_ylabel("Divided\nby", fontsize=6.5)
     axes[0].set_ylabel("Time between S and ScS (s)")
     fig.text(0.012, 0.992, f"Filters: {F.NEW_BANDS}.", fontsize=6.5, va="top")

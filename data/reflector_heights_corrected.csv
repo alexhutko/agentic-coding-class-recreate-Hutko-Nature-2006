@@ -1,0 +1,895 @@
+region,lat,lon,height_km,height_from_S_km,height_from_ScS_km,scs_minus_s_against_prem_s
+Antarctica,-61.5,-77.08,384,384,,-2.3
+Antarctica,-60.0,-78.0,379,379,,-2.34
+Antarctica,-60.0,-75.0,384,384,,-2.23
+Antarctica,-58.5,-81.53,384,384,,-2.59
+Antarctica,-58.5,-78.66,399,399,,-2.46
+Tasman Sea–New Zealand,-57.0,173.51,285,285,,-2.99
+South Pacific,-57.0,-172.72,283,283,,-0.99
+Antarctica,-57.0,-76.33,394,394,,-2.39
+Tasman Sea–New Zealand,-55.5,172.14,296,296,,-3.57
+Tasman Sea–New Zealand,-55.5,174.79,290,290,,-3.19
+South Pacific,-55.5,-171.97,288,288,,-0.84
+South Pacific,-55.5,-169.32,303,,303,-0.07
+Tasman Sea–New Zealand,-54.0,170.98,300,300,,-3.45
+Tasman Sea–New Zealand,-54.0,173.53,300,300,,-3.21
+Tasman Sea–New Zealand,-54.0,176.08,310,310,,-3.07
+South Pacific,-54.0,-176.26,303,303,,-1.48
+South Pacific,-54.0,-173.71,298,298,,-0.89
+South Pacific,-54.0,-171.16,300,297,302,-0.41
+Tasman Sea–New Zealand,-52.5,172.48,305,305,,-3.02
+Tasman Sea–New Zealand,-52.5,174.95,305,305,,-2.93
+South Pacific,-52.5,-167.81,294,,294,0.06
+New Guinea,-9.0,148.83,133,133,,3.67
+New Guinea,-7.5,154.32,265,,265,3.79
+New Guinea,-6.0,152.33,256,,256,4.09
+New Guinea,-6.0,155.35,282,282,,4.24
+New Guinea,-4.5,153.47,282,282,,4.5
+New Guinea,-4.5,154.98,296,296,,4.77
+Cocos–Caribbean,-3.0,-80.62,179,,179,-1.23
+Cocos–Caribbean,-3.0,-79.12,204,,204,-2.17
+Cocos–Caribbean,-1.5,-85.41,161,161,,0.33
+Cocos–Caribbean,-1.5,-83.91,167,167,,-0.22
+Cocos–Caribbean,-1.5,-82.4,167,167,,-0.21
+Cocos–Caribbean,-1.5,-80.9,167,172,162,-0.41
+Cocos–Caribbean,-1.5,-79.4,166,,166,-0.57
+Cocos–Caribbean,-1.5,-77.9,183,188,179,-1.04
+Cocos–Caribbean,-1.5,-76.4,179,183,175,-0.91
+Cocos–Caribbean,0.0,-90.0,208,213,204,-1.4
+Cocos–Caribbean,0.0,-88.5,204,213,194,-1.24
+Cocos–Caribbean,0.0,-87.0,206,208,204,-1.03
+Cocos–Caribbean,0.0,-84.0,187,,187,-0.05
+Cocos–Caribbean,0.0,-82.5,171,171,,0.47
+Cocos–Caribbean,0.0,-81.0,171,171,,0.31
+Cocos–Caribbean,0.0,-79.5,172,177,167,-0.03
+Cocos–Caribbean,0.0,-78.0,176,182,171,-0.36
+Cocos–Caribbean,0.0,-76.5,173,182,164,-0.67
+Cocos–Caribbean,0.0,-75.0,166,182,151,-0.54
+Cocos–Caribbean,0.0,-73.5,169,,169,-1.22
+Cocos–Caribbean,1.5,-89.91,212,218,205,-1.27
+Cocos–Caribbean,1.5,-88.41,214,218,210,-1.28
+Cocos–Caribbean,1.5,-86.91,211,213,210,-1.26
+Cocos–Caribbean,1.5,-85.41,213,218,209,-1.03
+Cocos–Caribbean,1.5,-83.91,192,197,187,-0.21
+Cocos–Caribbean,1.5,-82.4,171,176,167,0.53
+Cocos–Caribbean,1.5,-80.9,171,176,166,0.58
+Cocos–Caribbean,1.5,-79.4,177,181,173,0.31
+Cocos–Caribbean,1.5,-77.9,184,182,186,-0.2
+Cocos–Caribbean,1.5,-76.4,182,182,,-0.69
+Cocos–Caribbean,1.5,-74.9,169,187,150,-0.52
+Cocos–Caribbean,1.5,-73.4,149,,149,-0.48
+Cocos–Caribbean,1.5,-71.9,169,,169,-1.43
+Cocos–Caribbean,1.5,-70.4,243,,243,-4.16
+Cocos–Caribbean,3.0,-91.13,230,228,231,-1.49
+Cocos–Caribbean,3.0,-89.63,221,223,220,-1.44
+Cocos–Caribbean,3.0,-88.13,221,223,219,-1.41
+Cocos–Caribbean,3.0,-86.63,220,223,217,-1.35
+Cocos–Caribbean,3.0,-85.12,217,223,212,-1.15
+Cocos–Caribbean,3.0,-83.62,189,197,182,-0.21
+Cocos–Caribbean,3.0,-82.12,171,181,162,0.54
+Cocos–Caribbean,3.0,-80.62,173,181,166,0.58
+Cocos–Caribbean,3.0,-79.12,180,182,179,0.07
+Cocos–Caribbean,3.0,-77.61,187,187,188,-0.25
+Cocos–Caribbean,3.0,-76.11,187,187,,-0.32
+Cocos–Caribbean,3.0,-74.61,157,186,128,0.11
+Cocos–Caribbean,3.0,-73.11,161,192,131,0.01
+Cocos–Caribbean,3.0,-68.6,255,,255,-3.13
+Cocos–Caribbean,4.5,-92.17,304,304,,-2.31
+Cocos–Caribbean,4.5,-90.67,273,,273,-1.95
+Cocos–Caribbean,4.5,-89.17,230,228,232,-1.72
+Cocos–Caribbean,4.5,-87.66,228,228,228,-1.56
+Cocos–Caribbean,4.5,-86.16,230,233,227,-1.53
+Cocos–Caribbean,4.5,-84.65,218,233,203,-1.19
+Cocos–Caribbean,4.5,-83.15,200,217,183,-0.45
+Cocos–Caribbean,4.5,-81.64,167,181,153,0.87
+Cocos–Caribbean,4.5,-80.14,175,181,170,0.6
+Cocos–Caribbean,4.5,-78.63,183,182,185,0.03
+Cocos–Caribbean,4.5,-77.13,187,186,188,0.1
+Cocos–Caribbean,4.5,-75.62,179,181,177,0.54
+Cocos–Caribbean,4.5,-74.12,179,181,178,0.68
+Cocos–Caribbean,4.5,-72.61,187,196,178,0.32
+Cocos–Caribbean,4.5,-71.11,215,213,216,-1.32
+Cocos–Caribbean,4.5,-69.6,239,230,249,-2.72
+Cocos–Caribbean,4.5,-68.1,245,230,260,-3.33
+Cocos–Caribbean,4.5,-66.6,238,225,250,-2.95
+Central Atlantic,4.5,-39.51,221,221,,0.33
+Central Atlantic,4.5,-38.01,226,226,,0.35
+Philippine Sea,6.0,135.74,195,195,,1.07
+New Guinea,6.0,137.25,195,195,,1.39
+Central Pacific,6.0,-147.33,413,413,,3.62
+Cocos–Caribbean,6.0,-93.04,309,309,,-2.34
+Cocos–Caribbean,6.0,-91.53,299,299,,-2.31
+Cocos–Caribbean,6.0,-90.02,295,,295,-2.21
+Cocos–Caribbean,6.0,-88.51,234,234,,-2.12
+Cocos–Caribbean,6.0,-87.0,243,239,246,-2.06
+Cocos–Caribbean,6.0,-85.5,232,244,220,-1.81
+Cocos–Caribbean,6.0,-83.99,223,243,203,-1.37
+Cocos–Caribbean,6.0,-82.48,191,232,150,-0.16
+Cocos–Caribbean,6.0,-80.97,171,181,161,0.55
+Cocos–Caribbean,6.0,-79.46,169,176,163,0.87
+Cocos–Caribbean,6.0,-77.95,166,166,167,0.89
+Cocos–Caribbean,6.0,-76.45,152,155,149,1.57
+Cocos–Caribbean,6.0,-74.94,152,155,148,1.6
+Cocos–Caribbean,6.0,-73.43,160,165,155,1.34
+Cocos–Caribbean,6.0,-71.92,196,,196,-0.36
+Cocos–Caribbean,6.0,-70.41,237,234,241,-2.22
+Cocos–Caribbean,6.0,-68.91,244,235,254,-2.89
+Cocos–Caribbean,6.0,-67.4,250,235,265,-3.49
+Cocos–Caribbean,6.0,-65.89,254,245,262,-3.38
+South America,6.0,-64.38,260,255,266,-3.34
+Central Atlantic,6.0,-40.25,227,227,,-0.01
+Central Atlantic,6.0,-38.74,226,226,,0.11
+Central Atlantic,6.0,-37.23,226,226,,0.16
+Central Atlantic,6.0,-35.72,231,,231,0.56
+Philippine Sea,7.5,136.16,197,197,,0.08
+Philippine Sea,7.5,137.68,201,201,,0.81
+Cocos–Caribbean,7.5,-93.72,310,319,301,-2.43
+Cocos–Caribbean,7.5,-92.21,305,309,301,-2.42
+Cocos–Caribbean,7.5,-90.7,300,299,301,-2.42
+Cocos–Caribbean,7.5,-89.18,295,294,295,-2.39
+Cocos–Caribbean,7.5,-87.67,282,274,290,-2.37
+Cocos–Caribbean,7.5,-86.16,266,,266,-2.44
+Cocos–Caribbean,7.5,-83.13,215,248,181,-1.49
+Cocos–Caribbean,7.5,-80.11,160,,160,0.99
+Cocos–Caribbean,7.5,-78.59,154,160,149,1.39
+Cocos–Caribbean,7.5,-77.08,146,155,137,1.83
+Cocos–Caribbean,7.5,-75.57,140,149,131,2.07
+Cocos–Caribbean,7.5,-74.05,144,154,134,1.94
+Cocos–Caribbean,7.5,-72.54,172,166,178,0.32
+Cocos–Caribbean,7.5,-71.03,230,233,226,-1.67
+Cocos–Caribbean,7.5,-69.51,243,239,246,-2.6
+Cocos–Caribbean,7.5,-68.0,250,240,261,-3.15
+Cocos–Caribbean,7.5,-66.49,277,281,273,-3.82
+South America,7.5,-64.98,272,266,279,-3.84
+South America,7.5,-63.46,267,260,274,-3.45
+Central Atlantic,7.5,-39.26,227,227,,-0.43
+Central Atlantic,7.5,-37.74,232,232,,-0.33
+Philippine Sea,9.0,132.13,301,,301,-2.04
+Philippine Sea,9.0,133.65,313,343,282,-1.35
+Western Pacific,9.0,157.94,321,321,,5.09
+Central Pacific,9.0,-142.83,122,,122,5.2
+Cocos–Caribbean,9.0,-94.23,332,335,329,-3.45
+Cocos–Caribbean,9.0,-92.71,301,305,297,-2.84
+Cocos–Caribbean,9.0,-91.19,303,305,302,-2.65
+Cocos–Caribbean,9.0,-89.67,298,295,302,-2.65
+Cocos–Caribbean,9.0,-88.15,289,285,294,-2.71
+Cocos–Caribbean,9.0,-86.63,285,285,285,-2.75
+Cocos–Caribbean,9.0,-82.08,200,,200,-1.45
+Cocos–Caribbean,9.0,-79.04,154,165,143,1.22
+Cocos–Caribbean,9.0,-77.52,140,155,126,1.87
+Cocos–Caribbean,9.0,-76.0,136,149,124,2.14
+Cocos–Caribbean,9.0,-74.48,139,149,129,1.93
+Cocos–Caribbean,9.0,-72.97,167,166,168,0.49
+Cocos–Caribbean,9.0,-71.45,232,233,230,-1.28
+Cocos–Caribbean,9.0,-69.93,238,239,237,-2.09
+Cocos–Caribbean,9.0,-68.41,246,244,247,-2.63
+Cocos–Caribbean,9.0,-66.89,260,265,254,-3.11
+Cocos–Caribbean,9.0,-65.37,273,276,270,-3.68
+South America,9.0,-63.85,278,,278,-3.82
+South America,9.0,-62.34,276,,276,-3.34
+Philippine Sea,10.5,132.72,303,,303,-2.14
+Philippine Sea,10.5,134.25,315,328,301,-1.49
+Cocos–Caribbean,10.5,-93.03,312,306,318,-4.18
+Cocos–Caribbean,10.5,-91.5,301,305,296,-3.18
+Cocos–Caribbean,10.5,-89.98,292,300,285,-2.93
+Cocos–Caribbean,10.5,-88.45,291,295,287,-3.02
+Cocos–Caribbean,10.5,-86.93,294,,294,-3.11
+Cocos–Caribbean,10.5,-79.3,150,161,140,0.96
+Cocos–Caribbean,10.5,-77.77,141,159,123,1.99
+Cocos–Caribbean,10.5,-76.25,128,149,108,2.36
+Cocos–Caribbean,10.5,-74.72,135,149,120,1.92
+Cocos–Caribbean,10.5,-73.2,160,,160,0.43
+Cocos–Caribbean,10.5,-71.67,232,228,236,-1.13
+Cocos–Caribbean,10.5,-70.15,243,239,246,-1.88
+Cocos–Caribbean,10.5,-68.62,244,239,249,-2.36
+Cocos–Caribbean,10.5,-67.1,253,,253,-2.86
+Cocos–Caribbean,10.5,-65.57,250,,250,-2.74
+South America,10.5,-64.04,265,,265,-3.33
+South America,10.5,-62.52,271,294,249,-2.33
+Philippine Sea,12.0,131.88,339,,339,-3.45
+Central Pacific,12.0,-151.44,96,,96,4.09
+Central Pacific,12.0,-143.77,298,298,,3.64
+Cocos–Caribbean,12.0,-93.17,321,307,336,-5.02
+Cocos–Caribbean,12.0,-91.64,305,301,309,-4.23
+Cocos–Caribbean,12.0,-90.1,291,305,277,-3.38
+Cocos–Caribbean,12.0,-88.57,299,310,287,-3.39
+Cocos–Caribbean,12.0,-79.37,170,170,,1.62
+Cocos–Caribbean,12.0,-77.83,128,154,102,2.56
+Cocos–Caribbean,12.0,-76.3,127,154,101,2.61
+Cocos–Caribbean,12.0,-74.77,124,145,103,1.79
+Cocos–Caribbean,12.0,-71.7,229,,229,-0.68
+Cocos–Caribbean,12.0,-70.17,259,,259,-1.99
+Cocos–Caribbean,12.0,-68.63,255,239,271,-2.43
+Cocos–Caribbean,12.0,-67.1,262,245,279,-2.71
+South America,12.0,-64.03,237,,237,-1.72
+Central Atlantic,12.0,-39.5,384,,384,-1.23
+Cocos–Caribbean,13.5,-94.67,343,,343,-5.47
+Cocos–Caribbean,13.5,-93.13,339,,339,-5.35
+Cocos–Caribbean,13.5,-91.58,317,307,328,-4.91
+Cocos–Caribbean,13.5,-90.04,313,321,306,-3.9
+Cocos–Caribbean,13.5,-88.5,305,321,290,-3.68
+Cocos–Caribbean,13.5,-86.96,317,336,298,-3.81
+Cocos–Caribbean,13.5,-76.16,164,164,,2.66
+Cocos–Caribbean,13.5,-73.07,196,196,,0.85
+Cocos–Caribbean,13.5,-71.53,197,187,207,-0.02
+Cocos–Caribbean,13.5,-68.44,284,,284,-2.92
+Cocos–Caribbean,13.5,-66.9,286,,286,-2.99
+Cocos–Caribbean,13.5,-65.36,273,,273,-2.49
+South America,13.5,-63.82,251,,251,-2.04
+Central Atlantic,13.5,-43.76,333,333,,-1.16
+Central Atlantic,13.5,-42.22,333,333,,-1.17
+Central Pacific,15.0,-168.99,333,,333,3.67
+Central Pacific,15.0,-162.78,93,114,72,2.39
+Central Pacific,15.0,-148.8,177,,177,5.37
+Cocos–Caribbean,15.0,-94.45,325,317,333,-5.1
+Cocos–Caribbean,15.0,-92.9,325,317,333,-5.12
+Cocos–Caribbean,15.0,-91.35,331,327,335,-5.19
+Cocos–Caribbean,15.0,-89.79,311,,311,-4.48
+Cocos–Caribbean,15.0,-82.03,210,210,,-2.92
+Cocos–Caribbean,15.0,-80.48,192,192,,-0.69
+Cocos–Caribbean,15.0,-78.92,150,164,136,2.26
+Cocos–Caribbean,15.0,-77.37,146,164,129,2.7
+Cocos–Caribbean,15.0,-66.5,283,,283,-2.67
+Central Atlantic,15.0,-64.95,274,,274,-2.55
+Central Atlantic,15.0,-44.76,338,338,,-1.0
+Central Atlantic,15.0,-43.21,338,338,,-1.13
+Southeast Asia,16.5,104.82,121,121,,0.12
+Cocos–Caribbean,16.5,-94.05,329,332,326,-4.84
+Cocos–Caribbean,16.5,-92.48,331,,331,-5.03
+Cocos–Caribbean,16.5,-90.92,331,,331,-5.22
+Cocos–Caribbean,16.5,-89.35,324,,324,-5.16
+South Asia,18.0,78.86,148,,148,0.11
+South Asia,18.0,80.44,132,,132,0.73
+South Asia,18.0,82.01,118,,118,1.41
+Central Pacific,18.0,-175.47,288,288,,3.41
+Cocos–Caribbean,18.0,-93.45,322,,322,-4.89
+Cocos–Caribbean,18.0,-91.88,348,367,329,-5.16
+Cocos–Caribbean,18.0,-90.3,354,373,336,-5.41
+Cocos–Caribbean,18.0,-88.72,349,362,335,-5.19
+Cocos–Caribbean,18.0,-87.15,347,,347,-4.89
+South Asia,19.5,77.97,171,,171,-0.94
+South Asia,19.5,79.56,153,,153,-0.07
+South Asia,19.5,81.15,136,141,132,0.73
+South Asia,19.5,82.75,139,,139,0.65
+Western Pacific,19.5,179.81,245,245,,1.47
+Central Pacific,19.5,-177.0,250,250,,1.88
+Central Pacific,19.5,-164.27,212,212,,4.59
+Central Pacific,19.5,-156.32,167,,167,5.55
+Cocos–Caribbean,19.5,-94.26,217,117,317,-4.5
+Cocos–Caribbean,19.5,-92.67,333,,333,-5.12
+Cocos–Caribbean,19.5,-91.07,359,373,345,-5.54
+Cocos–Caribbean,19.5,-89.48,355,363,348,-5.47
+Cocos–Caribbean,19.5,-87.89,350,357,343,-4.91
+Cocos–Caribbean,19.5,-86.3,338,,338,-4.53
+Cocos–Caribbean,19.5,-84.71,333,,333,-4.18
+South Asia,21.0,78.73,182,,182,-1.16
+South Asia,21.0,80.34,160,,160,-0.34
+Southeast Asia,21.0,107.65,258,,258,-1.37
+East China,21.0,117.29,263,,263,-2.69
+Philippine Sea,21.0,118.9,262,,262,-2.66
+Western Pacific,21.0,178.35,245,245,,1.43
+Western Pacific,21.0,179.95,250,250,,1.04
+Western Pacific,21.0,-178.44,251,251,,0.92
+Central Pacific,21.0,-176.83,261,261,,0.91
+Cocos–Caribbean,21.0,-93.28,347,,347,-5.44
+Cocos–Caribbean,21.0,-91.68,353,,353,-5.65
+Cocos–Caribbean,21.0,-90.07,343,333,354,-5.53
+Cocos–Caribbean,21.0,-88.46,336,322,349,-5.15
+Cocos–Caribbean,21.0,-86.86,325,331,318,-3.99
+Cocos–Caribbean,21.0,-85.25,322,321,324,-4.01
+East China,22.5,115.27,140,140,,-2.77
+East China,22.5,116.9,262,,262,-2.63
+East China,22.5,118.52,268,,268,-2.69
+Northwest Pacific,22.5,-179.78,245,245,,1.03
+Northwest Pacific,22.5,-178.16,266,266,,0.6
+Central Pacific,22.5,-171.66,294,294,,2.27
+Cocos–Caribbean,22.5,-93.73,333,333,,-5.64
+Cocos–Caribbean,22.5,-92.11,345,333,358,-5.66
+Cocos–Caribbean,22.5,-90.48,346,333,359,-5.72
+Cocos–Caribbean,22.5,-88.86,335,327,343,-4.91
+Cocos–Caribbean,22.5,-87.24,296,,296,-3.16
+Cocos–Caribbean,22.5,-85.61,303,310,296,-3.18
+South Asia,24.0,88.67,245,253,236,-1.67
+South Asia,24.0,90.31,254,254,,-1.73
+South Asia,24.0,91.95,243,243,,-1.67
+Cocos–Caribbean,24.0,-94.0,326,326,,-4.41
+Cocos–Caribbean,24.0,-92.36,327,327,,-4.63
+Cocos–Caribbean,24.0,-87.44,278,,278,-2.48
+South Asia,25.5,88.08,254,254,,-1.8
+South Asia,25.5,89.74,244,244,,-1.9
+South Asia,25.5,91.4,244,244,,-1.76
+South Asia,25.5,93.07,234,234,,-1.83
+South Asia,27.0,89.22,259,259,,-2.15
+South Asia,27.0,90.91,254,254,,-2.15
+South Asia,27.0,92.59,244,244,,-2.61
+South Asia,28.5,92.17,239,239,,-2.11
+Northwest Pacific,28.5,172.39,178,,178,1.62
+Central Atlantic,28.5,-44.23,288,291,285,0.23
+Central Atlantic,28.5,-42.53,291,291,,0.23
+Northwest Pacific,30.0,162.81,329,329,,-2.47
+Northwest Pacific,30.0,173.21,170,170,,1.24
+North Atlantic,30.0,-44.77,291,291,,0.23
+North Atlantic,30.0,-43.03,296,296,,0.25
+Northwest Pacific,31.5,174.16,170,170,,1.13
+Northwest Pacific,31.5,175.92,160,160,,1.32
+United States,33.0,-95.3,292,292,,-4.61
+United States,34.5,-97.9,311,311,,-4.17
+United States,34.5,-96.08,301,301,,-4.17
+North Atlantic,34.5,-45.12,293,,293,1.22
+Northern Japan,36.0,150.18,255,259,251,-2.42
+United States,36.0,-98.57,296,296,,-3.78
+United States,36.0,-96.72,296,296,,-3.94
+United States,36.0,-94.86,316,316,,-4.29
+Central Asia,37.5,83.19,288,288,,-1.1
+Central Asia,37.5,85.08,273,273,,-1.25
+Northern Japan,37.5,143.69,252,,252,-2.82
+Northern Japan,37.5,145.58,262,270,255,-2.76
+Northern Japan,37.5,147.48,266,270,263,-2.69
+Northern Japan,37.5,149.37,268,270,267,-2.64
+Northern Japan,37.5,151.26,254,259,249,-2.35
+Northwest Pacific,37.5,153.15,254,254,,-2.39
+North Pacific–Alaska,37.5,-176.6,261,273,248,-1.2
+North Pacific–Alaska,37.5,-174.71,241,,241,-0.93
+United States,37.5,-99.08,275,275,,-3.19
+United States,37.5,-97.19,295,295,,-3.24
+United States,37.5,-95.3,295,295,,-3.29
+Northern Japan,39.0,142.83,234,239,229,-1.99
+Northern Japan,39.0,144.76,256,264,248,-2.48
+Northern Japan,39.0,146.69,267,269,266,-2.59
+Northern Japan,39.0,148.62,271,270,272,-2.65
+Northern Japan,39.0,150.55,265,269,261,-2.41
+North Pacific–Alaska,39.0,-176.64,253,,253,-1.39
+North Pacific–Alaska,39.0,-174.71,258,273,244,-1.05
+North Pacific–Alaska,39.0,-172.78,243,,243,-0.83
+Northern Japan,40.5,140.06,216,219,214,-1.78
+Northern Japan,40.5,142.03,224,229,219,-1.79
+Northern Japan,40.5,144.0,237,244,230,-2.02
+Northern Japan,40.5,145.97,254,259,248,-2.14
+Northern Japan,40.5,147.95,266,269,263,-2.3
+Northern Japan,40.5,149.92,267,274,261,-2.22
+North Pacific–Alaska,40.5,-178.52,268,268,,-1.36
+North Pacific–Alaska,40.5,-176.55,247,,247,-1.17
+North Pacific–Alaska,40.5,-172.6,272,272,,-0.06
+Central Asia,42.0,96.89,313,313,,-0.9
+Northern Japan,42.0,141.29,213,218,207,-1.72
+Northern Japan,42.0,143.31,222,229,215,-1.83
+Northern Japan,42.0,145.33,239,244,234,-1.98
+Northern Japan,42.0,147.35,260,259,261,-2.24
+North Pacific–Alaska,42.0,179.64,263,263,,-1.15
+North Pacific–Alaska,42.0,-178.34,260,268,253,-1.0
+North Pacific–Alaska,42.0,-176.32,267,267,,-0.39
+Central Asia,43.5,93.06,285,277,292,-0.78
+Central Asia,43.5,95.12,293,297,288,-0.63
+Central Asia,43.5,97.19,290,292,288,-0.63
+Central Asia,43.5,99.26,295,302,289,-0.65
+Northern Japan,43.5,142.68,213,219,208,-1.74
+Northern Japan,43.5,144.75,223,234,212,-1.9
+Northern Japan,43.5,146.82,259,259,,-2.12
+North Pacific–Alaska,43.5,167.5,201,201,,0.63
+North Pacific–Alaska,43.5,179.91,262,262,,-0.71
+North Pacific–Alaska,43.5,-178.03,262,262,,-0.52
+North Pacific–Alaska,43.5,-175.96,262,262,,0.06
+North Pacific–Alaska,43.5,-173.89,261,261,,0.26
+Central Asia,45.0,91.22,281,278,284,-0.86
+Central Asia,45.0,93.34,281,277,284,-0.67
+Central Asia,45.0,95.46,289,292,286,-0.54
+Central Asia,45.0,97.58,288,292,283,-0.46
+Central Asia,45.0,99.7,289,292,286,-0.37
+Northern Japan,45.0,142.13,202,209,195,-1.82
+Northern Japan,45.0,144.25,321,,321,-1.69
+Northern Japan,45.0,148.49,282,282,,-0.7
+North Pacific–Alaska,45.0,167.58,206,206,,0.28
+North Pacific–Alaska,45.0,169.71,216,217,215,-0.13
+North Pacific–Alaska,45.0,173.95,232,232,,-0.08
+North Pacific–Alaska,45.0,176.07,247,247,,-0.07
+North Pacific–Alaska,45.0,178.19,240,247,234,-0.29
+North Pacific–Alaska,45.0,-179.69,252,252,,-0.38
+North Pacific–Alaska,45.0,-177.57,257,257,,-0.08
+North Pacific–Alaska,45.0,-175.45,261,261,,0.33
+North Pacific–Alaska,45.0,-173.32,261,261,,0.88
+Central Asia,46.5,87.16,271,,271,-0.38
+Central Asia,46.5,89.34,272,267,276,-0.74
+Central Asia,46.5,91.52,279,277,280,-0.72
+Central Asia,46.5,93.7,282,277,287,-0.61
+Central Asia,46.5,95.88,282,282,282,-0.41
+Central Asia,46.5,98.06,287,287,288,-0.43
+Central Asia,46.5,100.24,281,282,280,-0.32
+Northern Japan,46.5,141.64,313,,313,-1.56
+Northern Japan,46.5,143.82,298,288,308,-1.37
+Northern Japan,46.5,146.0,273,273,,-0.9
+North Pacific–Alaska,46.5,167.79,200,,200,0.41
+North Pacific–Alaska,46.5,172.15,217,217,,-0.26
+North Pacific–Alaska,46.5,176.51,241,241,,0.32
+North Pacific–Alaska,46.5,178.69,242,242,243,-0.07
+North Pacific–Alaska,46.5,-179.13,252,252,,-0.12
+North Pacific–Alaska,46.5,-176.95,265,262,269,0.07
+North Pacific–Alaska,46.5,-174.78,266,266,,0.88
+North Pacific–Alaska,46.5,-172.6,260,260,,1.07
+Central Asia,48.0,85.19,256,261,251,0.19
+Central Asia,48.0,87.43,265,267,264,-0.29
+Central Asia,48.0,89.67,270,267,273,-0.64
+Central Asia,48.0,91.91,275,272,278,-0.64
+Central Asia,48.0,94.15,281,277,285,-0.53
+Central Asia,48.0,96.39,281,277,285,-0.33
+Central Asia,48.0,98.64,287,292,283,-0.24
+Central Asia,48.0,100.88,281,,281,-0.18
+North Pacific–Alaska,48.0,177.1,249,241,256,0.37
+North Pacific–Alaska,48.0,179.34,249,241,258,0.32
+North Pacific–Alaska,48.0,-178.42,256,251,261,0.19
+North Pacific–Alaska,48.0,-176.18,266,261,271,0.56
+North Pacific–Alaska,48.0,-173.94,261,261,,0.96
+North Pacific–Alaska,48.0,-171.7,256,256,,0.96
+Central Asia,49.5,85.46,272,272,,0.08
+Central Asia,49.5,87.77,267,272,262,-0.58
+Central Asia,49.5,90.08,278,277,279,-0.67
+Central Asia,49.5,92.39,281,277,285,-0.53
+Central Asia,49.5,94.7,285,277,294,-0.47
+Central Asia,49.5,97.01,298,,298,-0.82
+Central Asia,49.5,99.32,322,333,311,-1.5
+North Pacific–Alaska,49.5,168.6,243,,243,0.32
+North Pacific–Alaska,49.5,175.53,241,,241,0.94
+North Pacific–Alaska,49.5,177.84,239,236,242,0.91
+North Pacific–Alaska,49.5,-179.85,250,241,259,0.63
+North Pacific–Alaska,49.5,-177.54,253,246,260,0.61
+North Pacific–Alaska,49.5,-175.23,261,261,,0.71
+North Pacific–Alaska,49.5,-172.92,276,276,,0.77
+North Pacific–Alaska,49.5,-165.99,431,,431,-0.55
+Central Asia,51.0,83.42,252,262,242,-0.02
+Central Asia,51.0,85.81,256,267,245,-0.15
+Central Asia,51.0,88.19,268,272,264,-0.66
+Central Asia,51.0,90.57,282,282,,-0.68
+Central Asia,51.0,92.96,293,287,299,-0.65
+Central Asia,51.0,95.34,299,,299,-0.65
+Central Asia,51.0,97.72,296,,296,-1.11
+North Pacific–Alaska,51.0,166.85,217,196,237,0.52
+North Pacific–Alaska,51.0,169.23,246,,246,0.37
+North Pacific–Alaska,51.0,176.38,225,225,,1.73
+North Pacific–Alaska,51.0,178.76,234,235,233,1.42
+North Pacific–Alaska,51.0,-178.85,244,240,247,1.09
+North Pacific–Alaska,51.0,-176.47,252,251,254,0.84
+North Pacific–Alaska,51.0,-174.09,261,261,,0.72
+North Pacific–Alaska,51.0,-171.7,272,272,,0.05
+North Pacific–Alaska,51.0,-169.32,345,272,417,-0.23
+North Pacific–Alaska,51.0,-162.17,302,,302,-1.15
+North Pacific–Alaska,51.0,-159.78,300,298,302,-0.96
+North Pacific–Alaska,51.0,-157.4,316,,316,-0.92
+North Pacific–Alaska,51.0,-150.25,296,303,289,-1.6
+North Pacific–Alaska,51.0,-147.87,294,303,285,-1.64
+North Pacific–Alaska,51.0,-145.48,294,289,299,-2.35
+North Pacific–Alaska,51.0,-143.1,289,284,294,-2.35
+Siberia,52.5,81.31,266,266,,0.37
+Siberia,52.5,83.78,259,267,250,-0.34
+Central Asia,52.5,86.24,266,272,259,-0.66
+Central Asia,52.5,88.7,283,283,,-0.86
+Central Asia,52.5,91.17,297,297,,-0.77
+Northwest Pacific,52.5,157.7,257,,257,-0.79
+North Pacific–Alaska,52.5,160.16,240,,240,-0.32
+North Pacific–Alaska,52.5,165.09,216,216,,0.65
+North Pacific–Alaska,52.5,174.95,214,214,,2.01
+North Pacific–Alaska,52.5,177.41,231,224,237,2.2
+North Pacific–Alaska,52.5,179.87,226,229,223,1.98
+North Pacific–Alaska,52.5,-177.66,245,245,,1.11
+North Pacific–Alaska,52.5,-175.2,261,261,,0.83
+North Pacific–Alaska,52.5,-172.73,266,266,,0.47
+North Pacific–Alaska,52.5,-170.27,267,267,,0.04
+North Pacific–Alaska,52.5,-167.81,267,267,,-0.28
+North Pacific–Alaska,52.5,-165.34,283,283,,-1.22
+North Pacific–Alaska,52.5,-162.88,298,293,304,-1.05
+North Pacific–Alaska,52.5,-160.41,301,293,309,-1.05
+North Pacific–Alaska,52.5,-155.49,304,304,,-1.73
+North Pacific–Alaska,52.5,-153.02,300,304,297,-1.89
+North Pacific–Alaska,52.5,-150.56,297,299,295,-1.82
+North Pacific–Alaska,52.5,-148.09,293,294,292,-2.07
+North Pacific–Alaska,52.5,-145.63,281,274,289,-2.33
+North Pacific–Alaska,52.5,-143.17,268,264,271,-2.42
+North Pacific–Alaska,52.5,-140.7,258,249,266,-2.42
+Siberia,54.0,74.01,224,,224,2.12
+Siberia,54.0,76.56,245,245,,1.37
+Siberia,54.0,79.11,253,256,251,0.58
+Siberia,54.0,81.66,256,261,252,0.17
+Siberia,54.0,84.21,268,267,268,-0.46
+Siberia,54.0,86.77,284,,284,-1.22
+Northwest Pacific,54.0,155.67,269,,269,-1.23
+Northwest Pacific,54.0,158.22,259,,259,-0.87
+North Pacific–Alaska,54.0,160.77,254,262,246,-0.55
+North Pacific–Alaska,54.0,165.88,206,206,,0.61
+North Pacific–Alaska,54.0,173.53,225,225,,1.43
+North Pacific–Alaska,54.0,176.08,219,219,,2.13
+North Pacific–Alaska,54.0,178.64,215,215,,1.72
+North Pacific–Alaska,54.0,-176.26,253,261,245,0.59
+North Pacific–Alaska,54.0,-173.71,261,261,,0.5
+North Pacific–Alaska,54.0,-171.16,261,261,,0.57
+North Pacific–Alaska,54.0,-168.6,261,261,,0.3
+North Pacific–Alaska,54.0,-166.05,280,267,294,-0.65
+North Pacific–Alaska,54.0,-163.5,300,298,303,-1.01
+North Pacific–Alaska,54.0,-160.95,297,293,302,-1.14
+North Pacific–Alaska,54.0,-158.4,293,293,,-0.98
+North Pacific–Alaska,54.0,-155.84,286,288,283,-1.56
+North Pacific–Alaska,54.0,-153.29,290,289,291,-1.86
+North Pacific–Alaska,54.0,-150.74,290,289,292,-1.9
+North Pacific–Alaska,54.0,-148.19,283,284,281,-2.06
+North Pacific–Alaska,54.0,-145.64,268,269,267,-2.26
+North Pacific–Alaska,54.0,-143.08,259,259,259,-2.34
+North Pacific–Alaska,54.0,-140.53,249,244,255,-2.19
+North Pacific–Alaska,54.0,-137.98,237,234,241,-1.86
+Siberia,55.5,74.15,230,230,,1.38
+Siberia,55.5,76.8,241,240,242,1.09
+Siberia,55.5,79.45,254,256,252,0.52
+Siberia,55.5,82.1,257,261,253,0.1
+Siberia,55.5,84.74,276,,276,-0.76
+Siberia,55.5,153.6,314,,314,-2.55
+Siberia,55.5,156.25,268,,268,-1.2
+Northwest Pacific,55.5,158.9,273,273,,-0.89
+North Pacific–Alaska,55.5,161.54,272,272,,-0.69
+North Pacific–Alaska,55.5,169.49,228,,228,1.05
+North Pacific–Alaska,55.5,-179.92,250,256,244,0.84
+North Pacific–Alaska,55.5,-177.27,255,261,250,0.6
+North Pacific–Alaska,55.5,-174.62,258,261,255,0.59
+North Pacific–Alaska,55.5,-171.97,258,256,260,0.77
+North Pacific–Alaska,55.5,-169.32,267,256,278,0.66
+North Pacific–Alaska,55.5,-166.68,251,251,,0.12
+North Pacific–Alaska,55.5,-164.03,289,,289,-0.65
+North Pacific–Alaska,55.5,-161.38,293,293,292,-0.98
+North Pacific–Alaska,55.5,-158.73,288,288,,-1.03
+North Pacific–Alaska,55.5,-156.08,281,283,279,-1.42
+North Pacific–Alaska,55.5,-153.43,280,278,281,-1.69
+North Pacific–Alaska,55.5,-150.79,282,279,285,-1.83
+North Pacific–Alaska,55.5,-148.14,270,269,272,-1.89
+North Pacific–Alaska,55.5,-145.49,256,259,254,-2.15
+North Pacific–Alaska,55.5,-142.84,255,254,256,-2.24
+North Pacific–Alaska,55.5,-140.19,245,244,246,-2.06
+Siberia,57.0,71.61,243,243,,-0.93
+Siberia,57.0,74.36,242,242,,-0.45
+Siberia,57.0,77.12,253,247,259,-0.11
+Siberia,57.0,79.87,253,252,254,-0.11
+Siberia,57.0,82.62,266,262,270,-0.69
+Siberia,57.0,85.38,292,288,295,-1.47
+Siberia,57.0,101.9,370,370,,-2.8
+Siberia,57.0,104.66,370,370,,-3.13
+Siberia,57.0,107.41,367,370,364,-3.28
+Siberia,57.0,110.16,366,366,,-3.83
+Siberia,57.0,112.92,367,361,373,-4.38
+Siberia,57.0,115.67,369,,369,-4.4
+Siberia,57.0,118.43,349,,349,-4.04
+Siberia,57.0,159.74,278,278,,-0.95
+North Pacific–Alaska,57.0,162.49,269,272,266,-0.38
+North Pacific–Alaska,57.0,173.51,231,231,,0.81
+North Pacific–Alaska,57.0,179.02,250,256,245,0.8
+North Pacific–Alaska,57.0,-178.23,251,256,247,0.72
+North Pacific–Alaska,57.0,-175.47,258,256,260,0.6
+North Pacific–Alaska,57.0,-172.72,259,256,262,0.71
+North Pacific–Alaska,57.0,-169.97,257,251,263,0.66
+North Pacific–Alaska,57.0,-167.21,246,246,,0.48
+North Pacific–Alaska,57.0,-164.46,258,247,268,-0.45
+North Pacific–Alaska,57.0,-161.7,271,,271,-0.74
+North Pacific–Alaska,57.0,-158.95,266,273,259,-1.03
+North Pacific–Alaska,57.0,-156.2,262,258,266,-1.31
+North Pacific–Alaska,57.0,-153.44,267,263,271,-1.48
+North Pacific–Alaska,57.0,-150.69,260,258,262,-1.52
+North Pacific–Alaska,57.0,-147.93,255,253,256,-1.67
+North Pacific–Alaska,57.0,-145.18,241,244,238,-1.75
+North Pacific–Alaska,57.0,-142.42,239,239,240,-2.0
+North Pacific–Alaska,57.0,-139.67,238,234,242,-1.9
+North Pacific–Alaska,57.0,-136.92,214,213,214,-1.23
+North Pacific–Alaska,57.0,-134.16,187,187,,-0.65
+Siberia,58.5,71.77,249,249,,-2.18
+Siberia,58.5,74.64,254,254,,-1.8
+Siberia,58.5,77.51,258,258,,-1.12
+Siberia,58.5,80.38,277,278,276,-1.1
+Siberia,58.5,83.25,287,283,290,-1.64
+Siberia,58.5,86.12,299,,299,-1.98
+Siberia,58.5,100.48,340,340,,-3.01
+Siberia,58.5,103.35,358,365,351,-3.17
+Siberia,58.5,106.22,361,365,357,-3.39
+Siberia,58.5,109.09,360,361,360,-3.86
+Siberia,58.5,111.96,361,356,365,-4.26
+Siberia,58.5,114.83,357,346,367,-4.33
+Siberia,58.5,117.7,358,,358,-4.17
+Siberia,58.5,120.57,333,,333,-3.61
+Siberia,58.5,123.45,313,,313,-2.68
+North Pacific–Alaska,58.5,160.77,278,278,,-1.26
+North Pacific–Alaska,58.5,172.25,231,231,,0.7
+North Pacific–Alaska,58.5,175.12,183,,183,1.41
+North Pacific–Alaska,58.5,177.99,230,230,,1.16
+North Pacific–Alaska,58.5,-179.14,245,251,240,0.99
+North Pacific–Alaska,58.5,-173.4,255,251,258,0.49
+North Pacific–Alaska,58.5,-170.53,260,251,270,0.42
+North Pacific–Alaska,58.5,-167.65,254,246,262,0.15
+North Pacific–Alaska,58.5,-164.78,252,247,257,-0.42
+North Pacific–Alaska,58.5,-161.91,251,252,250,-0.7
+North Pacific–Alaska,58.5,-159.04,258,258,259,-1.03
+North Pacific–Alaska,58.5,-156.17,258,258,259,-1.04
+North Pacific–Alaska,58.5,-153.3,256,,256,-1.1
+North Pacific–Alaska,58.5,-150.43,230,223,237,-0.98
+North Pacific–Alaska,58.5,-147.56,227,228,226,-1.11
+North Pacific–Alaska,58.5,-144.69,223,228,218,-1.38
+North Pacific–Alaska,58.5,-141.82,229,233,226,-1.48
+North Pacific–Alaska,58.5,-138.95,228,223,233,-1.57
+North Pacific–Alaska,58.5,-136.08,208,208,,-0.98
+North Pacific–Alaska,58.5,-133.21,170,172,168,-0.81
+North Pacific–Alaska,58.5,-130.33,178,177,178,-0.81
+Siberia,60.0,69.0,280,280,,-2.8
+Siberia,60.0,72.0,279,279,,-2.46
+Siberia,60.0,75.0,279,279,,-2.36
+Siberia,60.0,78.0,286,279,293,-2.31
+Siberia,60.0,81.0,290,294,287,-1.9
+Siberia,60.0,84.0,292,294,291,-2.05
+Siberia,60.0,87.0,311,310,313,-2.67
+Siberia,60.0,93.0,310,310,,-2.69
+Siberia,60.0,99.0,320,320,,-2.99
+Siberia,60.0,102.0,345,,345,-3.31
+Siberia,60.0,105.0,359,370,348,-3.24
+Siberia,60.0,108.0,358,361,354,-3.67
+Siberia,60.0,111.0,357,361,353,-3.81
+Siberia,60.0,114.0,350,351,350,-3.87
+Siberia,60.0,117.0,348,346,351,-3.9
+Siberia,60.0,120.0,333,,333,-3.61
+Siberia,60.0,123.0,314,,314,-2.72
+North Pacific–Alaska,60.0,165.0,224,226,223,0.68
+North Pacific–Alaska,60.0,174.0,200,200,,1.81
+North Pacific–Alaska,60.0,-180.0,214,,214,1.37
+North Pacific–Alaska,60.0,-177.0,242,246,238,0.88
+North Pacific–Alaska,60.0,-174.0,249,246,252,0.34
+North Pacific–Alaska,60.0,-171.0,251,252,250,0.04
+North Pacific–Alaska,60.0,-168.0,247,247,246,-0.2
+North Pacific–Alaska,60.0,-165.0,245,247,244,-0.47
+North Pacific–Alaska,60.0,-162.0,249,247,250,-0.72
+North Pacific–Alaska,60.0,-159.0,251,252,250,-0.7
+North Pacific–Alaska,60.0,-156.0,254,257,251,-0.76
+North Pacific–Alaska,60.0,-153.0,207,207,,-0.53
+North Pacific–Alaska,60.0,-150.0,212,212,,-0.56
+North Pacific–Alaska,60.0,-147.0,212,213,212,-0.95
+North Pacific–Alaska,60.0,-144.0,220,223,217,-1.17
+North Pacific–Alaska,60.0,-141.0,228,228,228,-1.37
+North Pacific–Alaska,60.0,-138.0,231,223,238,-1.38
+North Pacific–Alaska,60.0,-135.0,208,208,,-0.86
+North Pacific–Alaska,60.0,-132.0,179,182,176,-0.73
+Canada,60.0,-129.0,179,177,180,-0.72
+Canada,60.0,-126.0,185,187,182,-0.79
+Canada,60.0,-123.0,192,192,192,-0.78
+Siberia,61.5,72.3,295,295,,-2.67
+Siberia,61.5,75.45,299,300,298,-2.88
+Siberia,61.5,78.59,304,300,309,-2.89
+Siberia,61.5,81.73,307,305,310,-2.75
+Siberia,61.5,84.88,308,305,312,-2.83
+Siberia,61.5,88.02,315,310,321,-2.79
+Siberia,61.5,91.16,310,310,,-2.73
+Siberia,61.5,94.31,309,309,,-2.63
+Siberia,61.5,97.45,319,319,,-2.38
+Siberia,61.5,100.6,315,315,,-2.98
+Siberia,61.5,103.74,324,324,,-2.59
+Siberia,61.5,106.88,345,345,,-2.9
+Siberia,61.5,110.03,345,350,341,-3.15
+Siberia,61.5,113.17,338,340,336,-3.53
+Siberia,61.5,116.31,337,336,339,-3.66
+Siberia,61.5,119.46,341,341,341,-3.72
+North Pacific–Alaska,61.5,176.04,210,210,,1.72
+North Pacific–Alaska,61.5,179.19,209,225,192,1.63
+North Pacific–Alaska,61.5,-177.67,228,236,220,0.96
+North Pacific–Alaska,61.5,-174.53,245,246,243,0.12
+North Pacific–Alaska,61.5,-171.38,230,227,234,0.09
+North Pacific–Alaska,61.5,-168.24,230,222,239,-0.09
+North Pacific–Alaska,61.5,-165.1,229,212,246,-0.36
+North Pacific–Alaska,61.5,-155.67,212,,212,0.34
+North Pacific–Alaska,61.5,-152.52,197,196,198,0.29
+North Pacific–Alaska,61.5,-149.38,206,202,210,-0.35
+North Pacific–Alaska,61.5,-146.23,215,217,212,-0.77
+North Pacific–Alaska,61.5,-143.09,219,223,215,-1.09
+North Pacific–Alaska,61.5,-139.95,224,223,226,-1.29
+North Pacific–Alaska,61.5,-136.8,225,213,237,-1.35
+North Pacific–Alaska,61.5,-133.66,207,202,212,-0.79
+North Pacific–Alaska,61.5,-130.52,194,197,191,-0.75
+Canada,61.5,-127.37,195,197,192,-0.79
+Canada,61.5,-124.23,201,203,199,-0.87
+Canada,61.5,-121.09,194,,194,-1.03
+Siberia,63.0,72.69,310,310,,-2.74
+Siberia,63.0,75.99,309,310,309,-2.91
+Siberia,63.0,79.3,312,310,314,-2.89
+Siberia,63.0,82.6,310,310,310,-2.76
+Siberia,63.0,85.9,309,305,314,-2.72
+Siberia,63.0,89.21,316,310,323,-2.69
+Siberia,63.0,99.12,324,324,,-2.27
+Siberia,63.0,102.43,324,324,,-2.15
+Siberia,63.0,105.73,324,324,,-2.15
+Siberia,63.0,109.03,338,345,332,-2.66
+Siberia,63.0,112.34,343,345,340,-3.13
+Siberia,63.0,115.64,334,335,332,-3.39
+Siberia,63.0,118.95,341,,341,-3.72
+North Pacific–Alaska,63.0,178.42,205,220,190,1.71
+North Pacific–Alaska,63.0,-178.28,227,231,222,0.52
+North Pacific–Alaska,63.0,-174.97,231,231,230,0.24
+North Pacific–Alaska,63.0,-171.67,223,216,230,0.42
+North Pacific–Alaska,63.0,-168.37,218,211,225,0.4
+North Pacific–Alaska,63.0,-165.06,219,211,227,0.34
+North Pacific–Alaska,63.0,-158.45,226,226,,0.35
+North Pacific–Alaska,63.0,-155.15,226,226,,0.37
+North Pacific–Alaska,63.0,-151.85,202,201,203,0.32
+North Pacific–Alaska,63.0,-148.54,196,197,194,-0.12
+North Pacific–Alaska,63.0,-145.24,204,207,201,-0.55
+North Pacific–Alaska,63.0,-141.93,215,217,212,-0.79
+North Pacific–Alaska,63.0,-138.63,220,213,227,-0.96
+North Pacific–Alaska,63.0,-135.33,211,203,220,-0.89
+North Pacific–Alaska,63.0,-132.02,201,202,200,-0.71
+Canada,63.0,-128.72,203,208,199,-0.85
+Canada,63.0,-125.41,200,208,192,-0.96
+Canada,63.0,-122.11,199,203,195,-1.07
+Siberia,64.5,69.68,309,309,,-2.19
+Siberia,64.5,73.17,307,309,304,-2.54
+Siberia,64.5,76.65,310,314,305,-2.57
+Siberia,64.5,80.14,307,309,306,-2.59
+Siberia,64.5,83.62,307,309,305,-2.4
+Siberia,64.5,87.11,311,309,313,-2.31
+Siberia,64.5,90.59,317,314,320,-2.4
+Siberia,64.5,97.56,329,324,333,-2.31
+Siberia,64.5,101.04,323,324,323,-2.11
+Siberia,64.5,104.53,325,334,316,-2.05
+Siberia,64.5,108.01,323,,323,-2.11
+Siberia,64.5,111.5,319,319,,-2.59
+Siberia,64.5,114.98,320,325,315,-3.13
+North Pacific–Alaska,64.5,-178.82,226,231,221,0.76
+North Pacific–Alaska,64.5,-175.34,225,226,225,0.79
+North Pacific–Alaska,64.5,-171.85,218,216,220,0.99
+North Pacific–Alaska,64.5,-168.37,215,210,219,1.02
+North Pacific–Alaska,64.5,-164.88,210,206,214,0.84
+North Pacific–Alaska,64.5,-161.4,216,216,,0.38
+North Pacific–Alaska,64.5,-157.91,223,221,225,0.42
+North Pacific–Alaska,64.5,-154.43,210,211,209,0.47
+North Pacific–Alaska,64.5,-150.95,194,191,196,0.36
+North Pacific–Alaska,64.5,-147.46,195,197,193,-0.08
+North Pacific–Alaska,64.5,-143.98,198,202,194,-0.3
+North Pacific–Alaska,64.5,-140.49,204,207,200,-0.34
+North Pacific–Alaska,64.5,-137.01,204,202,206,-0.36
+North Pacific–Alaska,64.5,-133.53,193,192,194,-0.3
+North Pacific–Alaska,64.5,-130.04,190,192,189,-0.09
+Canada,64.5,-126.56,204,212,195,-0.53
+Canada,64.5,-123.07,212,212,,-0.52
+Siberia,66.0,70.07,289,289,,-1.8
+Siberia,66.0,73.76,304,304,304,-2.16
+Siberia,66.0,77.45,306,309,302,-2.09
+Siberia,66.0,81.13,308,309,307,-2.07
+Siberia,66.0,84.82,304,309,300,-1.82
+Siberia,66.0,88.51,308,309,307,-2.1
+Siberia,66.0,99.57,331,,331,-2.22
+Siberia,66.0,103.26,323,,323,-2.12
+Siberia,66.0,106.95,327,334,321,-2.04
+Siberia,66.0,110.64,325,,325,-2.19
+North Pacific–Alaska,66.0,-175.61,228,225,230,1.15
+North Pacific–Alaska,66.0,-171.92,217,215,218,1.22
+North Pacific–Alaska,66.0,-168.23,211,210,213,1.43
+North Pacific–Alaska,66.0,-164.54,207,200,214,1.21
+North Pacific–Alaska,66.0,-160.85,226,226,,0.67
+North Pacific–Alaska,66.0,-157.17,228,226,230,0.8
+North Pacific–Alaska,66.0,-153.48,210,211,209,0.64
+North Pacific–Alaska,66.0,-149.79,188,196,180,0.43
+North Pacific–Alaska,66.0,-146.1,191,192,190,0.03
+North Pacific–Alaska,66.0,-142.41,197,197,197,-0.22
+North Pacific–Alaska,66.0,-138.73,196,197,196,-0.18
+North Pacific–Alaska,66.0,-135.04,186,187,186,-0.0
+North Pacific–Alaska,66.0,-131.35,183,186,180,0.23
+Canada,66.0,-127.66,177,181,173,0.49
+Canada,66.0,-123.98,179,186,172,0.73
+Siberia,67.5,70.55,280,278,281,-1.13
+Siberia,67.5,74.47,287,288,285,-1.27
+Siberia,67.5,78.39,287,288,285,-1.28
+Siberia,67.5,82.31,290,293,286,-1.31
+Siberia,67.5,86.23,291,298,285,-1.25
+Siberia,67.5,97.99,319,319,318,-2.49
+Siberia,67.5,105.83,334,334,,-2.08
+Siberia,67.5,109.75,334,334,,-2.18
+North Pacific–Alaska,67.5,-175.77,236,230,242,1.07
+North Pacific–Alaska,67.5,-171.85,228,225,230,1.33
+North Pacific–Alaska,67.5,-167.94,218,,218,1.43
+North Pacific–Alaska,67.5,-160.1,230,230,,1.16
+North Pacific–Alaska,67.5,-156.18,225,225,,1.12
+North Pacific–Alaska,67.5,-152.26,210,211,210,0.97
+North Pacific–Alaska,67.5,-144.42,196,197,196,-0.01
+North Pacific–Alaska,67.5,-140.5,193,197,189,-0.12
+North Pacific–Alaska,67.5,-136.58,193,197,189,-0.09
+North Pacific–Alaska,67.5,-132.66,186,187,185,0.05
+Canada,67.5,-128.74,181,186,176,0.36
+Canada,67.5,-124.82,179,186,171,0.55
+Canada,67.5,-120.9,167,,167,0.73
+Siberia,69.0,71.16,269,272,266,-0.73
+Siberia,69.0,75.34,278,283,273,-0.82
+Siberia,69.0,79.53,286,288,283,-1.02
+Siberia,69.0,83.71,283,288,278,-1.01
+Siberia,69.0,87.9,288,288,288,-1.38
+Siberia,69.0,92.08,295,304,287,-2.08
+Siberia,69.0,96.27,308,,308,-2.32
+Siberia,69.0,104.64,329,329,,-1.84
+Siberia,69.0,108.83,328,328,,-1.65
+Arctic Ocean,69.0,-159.09,260,260,,1.18
+Arctic Ocean,69.0,-154.9,246,246,,0.83
+Arctic Ocean,69.0,-138.16,195,197,193,-0.46
+Arctic Ocean,69.0,-133.98,191,192,191,-0.36
+Canada,69.0,-129.79,188,187,189,-0.29
+Canada,69.0,-125.6,192,192,193,-0.25
+Canada,69.0,-121.42,184,,184,0.26
+Arctic Ocean,70.5,62.91,197,203,191,-0.93
+Arctic Ocean,70.5,67.4,196,202,189,-0.68
+Siberia,70.5,71.9,204,212,195,-0.72
+Siberia,70.5,76.39,271,273,270,-1.06
+Siberia,70.5,80.89,281,283,278,-1.2
+Siberia,70.5,85.38,274,283,266,-1.48
+Siberia,70.5,89.87,282,289,275,-1.81
+Siberia,70.5,94.37,302,309,295,-2.2
+Siberia,70.5,98.86,319,319,,-1.9
+Siberia,70.5,103.35,373,318,428,-1.58
+Arctic Ocean,70.5,-130.83,209,203,215,-1.06
+Arctic Ocean,70.5,-126.33,209,203,216,-0.93
+Canada,70.5,-121.84,210,207,213,-0.63
+Arctic Ocean,72.0,63.1,215,223,207,-0.96
+Arctic Ocean,72.0,67.96,218,228,208,-0.99
+Arctic Ocean,72.0,72.81,243,248,238,-1.39
+Siberia,72.0,77.67,249,253,245,-1.45
+Siberia,72.0,82.52,258,258,257,-1.72
+Siberia,72.0,87.37,264,264,264,-1.77
+Siberia,72.0,92.23,287,289,285,-2.02
+Arctic Ocean,72.0,-131.86,250,248,252,-1.54
+Arctic Ocean,72.0,-127.0,240,238,242,-1.34
+Arctic Ocean,72.0,-122.15,228,,228,-1.02
+Arctic Ocean,73.5,58.1,249,249,,-2.01
+Arctic Ocean,73.5,63.38,250,254,245,-2.02
+Arctic Ocean,73.5,68.66,261,269,254,-1.97
+Arctic Ocean,73.5,73.94,263,264,262,-1.89
+Arctic Ocean,73.5,79.22,262,264,260,-1.83
+Siberia,73.5,84.5,267,264,270,-1.82
+Siberia,73.5,89.78,269,,269,-1.59
+Siberia,73.5,95.07,276,,276,-1.69
+Arctic Ocean,73.5,-148.74,268,268,,-1.54
+Arctic Ocean,73.5,-132.9,248,248,,-1.52
+Arctic Ocean,73.5,-127.62,238,238,,-1.37
+Arctic Ocean,73.5,-122.34,233,233,234,-1.04
+Arctic Ocean,75.0,57.96,291,295,287,-3.19
+Arctic Ocean,75.0,63.75,285,290,280,-2.74
+Arctic Ocean,75.0,69.55,279,279,278,-2.5
+Arctic Ocean,75.0,75.34,279,279,279,-2.34
+Arctic Ocean,75.0,81.14,277,274,281,-2.23
+Arctic Ocean,75.0,86.93,283,279,288,-2.12
+Arctic Ocean,75.0,92.73,293,,293,-2.13
+Arctic Ocean,75.0,-145.56,263,263,,-1.14
+Arctic Ocean,75.0,-139.77,263,263,,-1.42
+Arctic Ocean,75.0,-133.97,248,248,,-1.53
+Arctic Ocean,75.0,-128.18,238,238,,-1.46
+Arctic Ocean,76.5,57.83,300,305,295,-2.96
+Arctic Ocean,76.5,64.25,292,295,290,-2.76
+Arctic Ocean,76.5,70.68,295,295,295,-2.74
+Arctic Ocean,76.5,77.11,294,290,299,-2.71
+Arctic Ocean,76.5,83.53,300,295,306,-2.79
+Arctic Ocean,76.5,89.96,312,,312,-2.83
+Arctic Ocean,76.5,96.38,312,,312,-2.64
+Arctic Ocean,76.5,-141.53,267,267,,-0.79
+Arctic Ocean,78.0,50.5,285,295,276,-2.98
+Arctic Ocean,78.0,57.72,303,310,296,-2.8
+Arctic Ocean,78.0,64.93,301,300,302,-2.82
+Arctic Ocean,78.0,72.15,306,305,307,-2.82
+Arctic Ocean,78.0,79.36,308,305,310,-2.95
+Arctic Ocean,78.0,86.58,316,310,321,-3.17
+Arctic Ocean,78.0,101.0,349,349,,-2.19
+Arctic Ocean,79.5,24.69,285,285,,-3.17
+Arctic Ocean,79.5,49.39,286,295,276,-2.81
+Arctic Ocean,79.5,57.62,290,300,280,-2.75
+Arctic Ocean,79.5,65.85,300,300,300,-2.75
+Arctic Ocean,79.5,74.08,304,305,304,-2.71
+Arctic Ocean,79.5,82.31,307,305,310,-2.77
+Arctic Ocean,81.0,47.94,270,,270,-2.75
+Arctic Ocean,81.0,57.53,272,,272,-2.64
+Arctic Ocean,81.0,67.12,272,,272,-2.45
+Arctic Ocean,81.0,76.71,274,,274,-2.36
+Arctic Ocean,81.0,86.3,270,,270,-1.83
+Arctic Ocean,82.5,57.46,239,229,249,-1.99
+Arctic Ocean,82.5,68.95,233,229,238,-1.74
+Arctic Ocean,82.5,80.44,225,218,231,-1.49
+Arctic Ocean,82.5,91.94,223,223,222,-1.17
+Arctic Ocean,82.5,103.43,213,212,214,-0.65
+Arctic Ocean,84.0,43.05,239,234,244,-1.96
+Arctic Ocean,84.0,57.4,231,229,234,-1.77
+Arctic Ocean,84.0,71.75,226,223,230,-1.62
+Arctic Ocean,84.0,86.1,220,218,221,-1.31
+Arctic Ocean,84.0,100.45,215,213,217,-1.17
+Arctic Ocean,84.0,114.8,230,229,231,-1.88
+Arctic Ocean,85.5,38.24,248,249,247,-2.45
+Arctic Ocean,85.5,57.35,231,229,234,-1.98
+Arctic Ocean,85.5,76.47,225,219,230,-1.84
+Arctic Ocean,85.5,95.59,223,218,227,-1.71
+Arctic Ocean,85.5,114.71,243,235,251,-2.8

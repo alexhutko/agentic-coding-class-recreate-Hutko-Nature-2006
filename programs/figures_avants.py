@@ -171,12 +171,16 @@ def main():
     listed = pairs()
     states = Counter(q["state"] for q in listed)
     print(states)
+    bin_of = lambda q: next((name for name in BINS if in_bin(q["lat"], q["lon"], name)), "")
+    lost = [dict(date=q["time"][:10], station=q["station"], bin=bin_of(q), reason=q["reason"]) for q in sorted(listed, key=lambda q: q["time"]) if q["state"] != "used"]
+    (HERE / "data/avants_missing.json").write_text(json.dumps(lost, indent=1))
     fig = plt.figure(figsize=(WIDTH, 8.9))
     # a: reflection points of the list, by state
     ax = fig.add_axes([0.075, 0.63, 0.41, 0.335])
     for state, label, color in STATES:
         k = [q for q in listed if q["state"] == state]
-        ax.plot([q["lon"] - 360 for q in k], [q["lat"] for q in k], "o", ms=2.8, mew=0.7, mfc="none" if state != "used" else color, mec=color)
+        look = dict(marker="X", ms=5.5, mew=0.5, mfc=color, mec="white", zorder=5) if state == "missing" else dict(marker="o", ms=2.8, mew=0.7, mfc=color if state == "used" else "none", mec=color)
+        ax.plot([q["lon"] - 360 for q in k], [q["lat"] for q in k], ls="", **look)
     for name, (w, e, s, n) in BINS.items():
         ax.plot(np.array([w, e, e, w, w]) - 360, [s, s, n, n, s], color=INK, lw=0.7)
         ax.text(w - 360 + 0.08, n - 0.12, name, fontsize=8, fontweight="bold", va="top")
@@ -235,8 +239,9 @@ def main():
         ax.fill_between(KM, *np.nanpercentile(again, [2.5, 97.5], 0), color="#eab3aa", lw=0, alpha=0.7)
         lines.append(ax.plot(KM, now, color="#c22f1f", lw=1.0)[0])
         ok = np.isfinite(theirs) & np.isfinite(here) & (KM >= 60)
+        top = lambda c: float(KM[np.nanargmax(np.where((KM >= 120) & (KM <= 350), c, np.nan))])          # height of the highest amplitude
         low, high = np.nanpercentile(some, [2.5, 97.5], 0)
-        out[name].update(earthquakes=len({rows[i]["event"] for i in mine}), correlation_60_400_km=round(float(np.corrcoef(theirs[ok], here[ok])[0, 1]), 2),
+        out[name].update(published_peak_km=top(theirs), same_data_peak_km=top(here), published_minus_same_60_400_km=round(float((theirs - here)[ok].mean()), 2), earthquakes=len({rows[i]["event"] for i in mine}), correlation_60_400_km=round(float(np.corrcoef(theirs[ok], here[ok])[0, 1]), 2),
                          published_inside_range=round(float(((theirs >= low) & (theirs <= high))[ok].mean()), 2), newer=len(others), newer_earthquakes=len({newer[i]["event"] for i in others}),
                          less_than_6_s_after_S_above_km=float(close.min()) if len(close) else None,
                          published_at_290_km=round(float(theirs[KM == 290][0]), 2), same_data_at_290_km=round(float(here[KM == 290][0]), 2), newer_at_290_km=round(float(now[KM == 290][0]), 2),

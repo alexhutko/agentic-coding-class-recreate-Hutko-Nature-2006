@@ -1,0 +1,29 @@
+{
+ "within_degrees": 5.0,
+ "stations_in": "the western United States",
+ "Tonga": {
+  "median": 0.123,
+  "low": 0.095,
+  "high": 0.163,
+  "seismograms": 477,
+  "earthquakes": 51,
+  "azimuth": [
+   17,
+   33
+  ],
+  "stations": 153
+ },
+ "Vanuatu": {
+  "median": 0.16,
+  "low": -0.003,
+  "high": 0.258,
+  "seismograms": 20,
+  "earthquakes": 4,
+  "azimuth": [
+   45,
+   48
+  ],
+  "stations": 17
+ },
+ "meaning": "The ranges overlap, so this test does not decide."
+}

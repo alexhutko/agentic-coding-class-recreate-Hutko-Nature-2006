@@ -188,7 +188,7 @@ def main():
     ax = fig.add_axes([0.065, 0.205, 0.44, 0.10])
     im = ax.pcolormesh(km, R.HEIGHTS, mean.T, cmap=STACK_COLORS, norm=norm, shading="nearest", rasterized=True)
     ax.set_facecolor("#e4e4e1")
-    ax.plot(X.BROAD_S["P2"], [545, 545], color="#8e44ad", lw=3, solid_capstyle="butt")
+    X.strip(ax, "P2", lat, lon, km[-1])                    # purple: this part follows S at a fixed delay (test_moveout.py)
     ax.set_ylim(0, 579)
     ax.set_yticks([0, 200, 400])
     ax.set_xlim(0, 2450)
@@ -210,7 +210,7 @@ def main():
     ax = fig.add_axes([0.655, 0.245, 0.335, 0.145])
     ax.semilogy(km[::4], np.maximum(number, 0.5), color=INK, lw=1.2)
     ax.axhline(X.LEAST, color=RED, lw=0.7, ls=(0, (3, 2)))
-    ax.text(2430, X.LEAST * 1.15, "least number drawn", fontsize=6.5, color=RED, ha="right", va="bottom")
+    ax.text(30, X.LEAST * 1.1, "least number drawn", fontsize=6.5, color=RED, ha="left", va="bottom")
     ax.set_xlim(0, 2450)
     ax.set_ylim(5, 9000)
     ax.set_xticklabels([])
@@ -290,7 +290,7 @@ def crossing():
         ax.plot(T, -1.3 * n + m, color=INK, lw=1.0)
         ax.plot([-9, 25], [-1.3 * n] * 2, color=SOFT, lw=0.4)
         q, label = out[name], "Tonga\u2013Fiji" if n == 0 else name
-        ax.text(24.6, -1.3 * n + 0.98, f"{label}, {use.sum()} seismograms\nlevel {100 * q['median']:.0f}% (95%: {100 * q['low']:.0f} to {100 * q['high']:.0f})".replace("-", "\u2212"),
+        ax.text(24.6, -1.3 * n + 0.98, f"{label}, {use.sum()} seismograms\nlevel {round(100 * q['median'])}% (95%: {round(100 * q['low'])} to {round(100 * q['high'])})".replace("-", "\u2212"),
                 fontsize=6.8, ha="right", va="top", color=color)
     ax.text(0, 1.05, "S", ha="center", va="bottom", fontsize=7)
     ax.set_xlim(-9, 25)
@@ -305,6 +305,49 @@ def crossing():
     (HERE / "data/edge_crossing.json").write_text(json.dumps(out, indent=1))
     print({k: v for k, v in out.items()})
     X.save(fig, "expanded/edge_crossing")
+
+
+ARCTIC = (69.0, -172.0), (66.0, -120.0)     # ends of a line along the Arctic coast of Alaska and Canada
+
+
+def limits():
+    """The same seismograms with hard limits of the image, as in the first version of the sections, and with the soft ones of migrate.py."""
+    lines = (("P2", "P2\u2013P2\u2032", ["expanded"], X.REGIONS["Central Pacific"][1]["P2"]), ("Arctic", "Arctic coast", ["expanded", "world", "middle"], ARCTIC))
+    fig, norm, out = plt.figure(figsize=(WIDTH, 2.5)), X.section_norm(), {}
+    letter, inch = iter("abcd"), 2.95 / 2450
+    for row, (name, title, sets, ends) in enumerate(lines):
+        X.SETS[:] = sets
+        X.data.cache_clear(), X.ready.cache_clear()
+        soft = X.ready()
+        hard = dict(soft, late=1e-9, last=[x + 1e9 for x in soft["last"]])          # every seismogram counts fully up to the limit, and stops there
+        lat, lon, d = M.great_circle(*ends[0], *ends[1])
+        km, level = d * M.KM_PER_DEGREE, np.argmin(np.abs(R.HEIGHTS - 260))
+        for column, (kind, ready) in enumerate((("hard limits", hard), ("soft limits", soft))):
+            total, count = M.stack(ready, lat, lon)
+            mean = 100 * M.mean_amplitude(total, count, X.LEAST)
+            ax = fig.add_axes([(0.5 + 3.13 * column) / WIDTH, (1.52 - 1.13 * row) / 2.5, km[-1] * inch / WIDTH, 579 * inch / 2.5])
+            im = ax.pcolormesh(km, R.HEIGHTS, mean.T, cmap=STACK_COLORS, norm=norm, shading="nearest", rasterized=True)
+            ax.set_facecolor("#e4e4e1")
+            ax.set_xlim(0, km[-1])
+            ax.set_ylim(0, 579)
+            ax.set_yticks([0, 200, 400])
+            ax.set_xticks(np.arange(0, km[-1], 400))
+            ax.tick_params(labelleft=column == 0)
+            if column == 0:
+                ax.set_ylabel("Height (km)")
+            if row == 1:
+                ax.set_xlabel("Distance (km)")
+            X.panel(ax, next(letter), f"{title}, {kind}")
+            # The sharpest vertical edge: the largest change between two neighboring points, averaged 110 to 450 km above the core, and the seismograms on both sides
+            band = mean[:, (R.HEIGHTS >= 110) & (R.HEIGHTS <= 450)]
+            full = np.isfinite(band).all(1)
+            jump = np.where(full[1:] & full[:-1], np.abs(np.diff(band, axis=0)).mean(1), 0)
+            k = int(np.argmax(jump))
+            out[f"{name} {kind.split()[0]}"] = dict(km=round(float(km[k])), before=round(float(count[k, level])), after=round(float(count[k + 1, level])), jump=round(float(jump[k]), 1), spacing_km=round(float(np.diff(km).mean())))
+    R.bars(fig, im, [0.945, 0.17, 0.012, 0.72], "Mean amplitude (% of S)", X.MEAN_TICKS)
+    (HERE / "data/edge_limits.json").write_text(json.dumps(out, indent=1))
+    print(out)
+    X.save(fig, "expanded/edge_limits")
 
 
 def along_line(rows, lat, lon, heights=(200, 350)):
@@ -323,4 +366,4 @@ def along_line(rows, lat, lon, heights=(200, 350)):
 
 
 if __name__ == "__main__":
-    crossing() if sys.argv[1:] == ["crossing"] else main()
+    crossing() if sys.argv[1:] == ["crossing"] else limits() if sys.argv[1:] == ["limits"] else main()

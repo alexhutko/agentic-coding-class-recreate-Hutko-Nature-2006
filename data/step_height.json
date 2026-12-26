@@ -79,7 +79,7 @@
     },
     "S": {
      "height": 230.0,
-     "amplitude": 0.997502330221872,
+     "amplitude": 0.9899832483927432,
      "low": 225.0,
      "high": 235.0,
      "same": 1.0,
@@ -87,7 +87,7 @@
     },
     "ScS": {
      "height": 195.0,
-     "amplitude": 0.5952512806493113,
+     "amplitude": 0.5968176464334413,
      "low": 190.0,
      "high": 205.0,
      "same": 1.0,
@@ -109,39 +109,39 @@
     }
    },
    "north": {
-    "seismograms": 1840,
-    "scs_minus_s": -2.48,
+    "seismograms": 1836,
+    "scs_minus_s": -2.46,
     "clear_of_s": {
      "S": 305.0,
      "ScS": 245.0
     },
     "S": {
      "height": 300.0,
-     "amplitude": 0.2729631845138094,
-     "low": 295.0,
-     "high": 310.0,
+     "amplitude": 0.27720852562963816,
+     "low": 300.0,
+     "high": 305.125,
      "same": 1.0,
      "found": true
     },
     "ScS": {
      "height": 245.0,
-     "amplitude": 0.1619439433118059,
-     "low": 240.0,
-     "high": 250.0,
+     "amplitude": 0.16065703503826906,
+     "low": 245.0,
+     "high": 255.0,
      "same": 1.0,
      "found": true
     },
     "true": {
      "S": {
       "height": 292,
-      "low": 288,
-      "high": 302,
+      "low": 292,
+      "high": 298,
       "correction": -8
      },
      "ScS": {
       "height": 295,
-      "low": 290,
-      "high": 300,
+      "low": 295,
+      "high": 305,
       "correction": 50
      }
     }

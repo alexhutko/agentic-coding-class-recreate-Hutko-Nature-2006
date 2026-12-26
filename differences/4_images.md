@@ -24,7 +24,7 @@
 
 ## New regions
 
-Version 1 widened the imaging grid by 4° to 7° on each side, but had no new earthquakes or stations for it. Version 2 maps the reflector at 268 places from the southwest Pacific to the Caribbean.
+Version 1 widened the imaging grid by 4° to 7° on each side, but had no new earthquakes or stations for it. Version 2 maps the reflector at 273 places from the southwest Pacific to the Caribbean.
 
 ![Height of the reflector](../figures/expanded/heights.png)
 

@@ -1,68 +1,81 @@
 stations_in,earthquakes_in,seismograms,earthquakes,stations,places,regions_reached
-Contiguous US and neighbors,Tonga–Fiji–Kermadec,12313,102,1323,108,Central Pacific (108)
-Contiguous US and neighbors,South America,12063,51,2824,226,Cocos–Caribbean (220); South America (6)
-Europe,Japan–Kuril–Okhotsk,4371,28,1671,203,Siberia (138); Arctic Ocean (53); Central Asia (12)
-Contiguous US and neighbors,Japan–Kuril–Okhotsk,3460,24,1679,99,North Pacific–Alaska (98); Arctic Ocean (1)
-Alaska and northwestern Canada,Tonga–Fiji–Kermadec,1966,76,376,82,Central Pacific (75); Western Pacific (7)
-Europe,Mariana–Izu–Bonin,1523,27,507,84,Siberia (50); Central Asia (34)
-Contiguous US and neighbors,Mariana–Izu–Bonin,1451,20,547,64,North Pacific–Alaska (64)
-East Asia,Tonga–Fiji–Kermadec,1231,106,315,50,New Guinea (25); Western Pacific (25)
-Antarctica,Tonga–Fiji–Kermadec,513,54,126,34,South Pacific (24); Tasman Sea–New Zealand (10)
-Contiguous US and neighbors,Mediterranean,454,2,442,0,
-Australia,Japan–Kuril–Okhotsk,437,18,270,5,Philippine Sea (4); New Guinea (1)
-Alaska and northwestern Canada,Mariana–Izu–Bonin,432,13,165,42,North Pacific–Alaska (42)
-Alaska and northwestern Canada,Philippines–Celebes,421,9,250,26,Northern Japan (25); Philippine Sea (1)
-Europe,South America,261,19,93,19,Central Atlantic (19)
-Europe,Taiwan–Ryukyu,254,2,234,0,
-Alaska and northwestern Canada,New Guinea,247,4,217,0,
-West Asia,Indonesia,233,15,129,10,Southeast Asia (10)
+Contiguous US and neighbors,South America,13825,89,3024,253,Cocos–Caribbean (243); South America (9); Central Atlantic (1)
+Contiguous US and neighbors,Tonga–Fiji–Kermadec,12925,123,1539,122,Central Pacific (122)
+Contiguous US and neighbors,Japan–Kuril–Okhotsk,5987,53,2396,264,North Pacific–Alaska (206); Arctic Ocean (37); Canada (21)
+Europe,Japan–Kuril–Okhotsk,5946,48,1891,225,Siberia (148); Arctic Ocean (65); Central Asia (12)
+Alaska and northwestern Canada,Tonga–Fiji–Kermadec,2301,100,428,90,Central Pacific (83); Western Pacific (7)
+Europe,Aleutians–Alaska,1747,13,1045,59,Arctic Ocean (50); Siberia (9)
+Contiguous US and neighbors,Mariana–Izu–Bonin,1673,30,627,80,North Pacific–Alaska (77); Northwest Pacific (3)
+Europe,Mariana–Izu–Bonin,1588,27,521,91,Siberia (57); Central Asia (34)
+East Asia,Tonga–Fiji–Kermadec,1502,141,335,58,New Guinea (33); Western Pacific (25)
+Alaska and northwestern Canada,Philippines–Celebes,911,23,327,50,Northern Japan (43); Northwest Pacific (5); Philippine Sea (2)
+Europe,South America,686,41,320,43,Central Atlantic (30); North Atlantic (13)
+Australia,Japan–Kuril–Okhotsk,609,35,331,25,Philippine Sea (18); New Guinea (7)
+Alaska and northwestern Canada,New Guinea,581,11,352,33,Northwest Pacific (32); North Pacific–Alaska (1)
+Antarctica,Tonga–Fiji–Kermadec,569,66,128,38,South Pacific (28); Tasman Sea–New Zealand (10)
+Contiguous US and neighbors,Mediterranean,460,2,447,0,
+Alaska and northwestern Canada,Mariana–Izu–Bonin,456,18,171,43,North Pacific–Alaska (43)
+Alaska and northwestern Canada,South America,455,31,243,38,Cocos–Caribbean (25); United States (13)
+Alaska and northwestern Canada,Vanuatu–Solomon Islands,444,13,243,22,Northwest Pacific (9); Western Pacific (8); Central Pacific (5)
+Europe,Philippines–Celebes,319,15,191,15,South Asia (15)
+Europe,Taiwan–Ryukyu,318,6,291,0,
+Africa,South America,297,40,110,14,Central Atlantic (12); South Atlantic (2)
+Contiguous US and neighbors,Taiwan–Ryukyu,286,10,193,20,North Pacific–Alaska (20)
+Antarctica,South America,268,41,76,8,Antarctica (8)
+West Asia,Indonesia,264,21,134,16,Southeast Asia (16)
+East Asia,Vanuatu–Solomon Islands,253,19,129,7,New Guinea (6); Philippine Sea (1)
 Australia,Mariana–Izu–Bonin,230,10,117,19,New Guinea (19)
-Antarctica,South America,221,31,69,3,Antarctica (3)
-Alaska and northwestern Canada,Vanuatu–Solomon Islands,189,4,163,0,
-Alaska and northwestern Canada,Mediterranean,149,3,133,0,
-Europe,Aleutians–Alaska,137,2,135,0,
-Contiguous US and neighbors,Vanuatu–Solomon Islands,122,2,121,0,
-Alaska and northwestern Canada,South America,118,5,78,6,Cocos–Caribbean (6)
-Africa,South America,118,22,50,0,
-Alaska and northwestern Canada,Central America–Caribbean,106,2,81,0,
-Alaska and northwestern Canada,Taiwan–Ryukyu,106,3,92,0,
-Contiguous US and neighbors,Taiwan–Ryukyu,105,3,91,0,
-Europe,Indonesia,103,4,83,3,South Asia (3)
-East Asia,Vanuatu–Solomon Islands,64,5,52,0,
-West Asia,New Guinea,57,5,45,0,
-Europe,Philippines–Celebes,53,5,44,0,
-Arctic,Mariana–Izu–Bonin,47,12,17,0,
-Middle East,Japan–Kuril–Okhotsk,46,7,28,0,
-South America,Tonga–Fiji–Kermadec,45,13,25,0,
-Africa,Indonesia,42,4,39,0,
-Australia,Philippines–Celebes,36,3,29,0,
-West Asia,Aleutians–Alaska,34,1,34,0,
+Alaska and northwestern Canada,Taiwan–Ryukyu,222,9,152,22,North Pacific–Alaska (15); Northwest Pacific (4); Siberia (3)
+Alaska and northwestern Canada,Hindu Kush–Pamir,214,7,191,8,Siberia (8)
+Contiguous US and neighbors,Vanuatu–Solomon Islands,183,8,138,5,Central Pacific (5)
+Alaska and northwestern Canada,Mediterranean,153,3,138,0,
+West Asia,New Guinea,146,11,95,8,East China (5); Philippine Sea (2); Southeast Asia (1)
+Africa,Hindu Kush–Pamir,136,8,103,12,Middle East (10); Africa (2)
+Europe,Indonesia,135,7,105,12,South Asia (12)
+Africa,Indonesia,124,10,93,0,
+Alaska and northwestern Canada,Central America–Caribbean,110,3,83,0,
+West Asia,Aleutians–Alaska,79,8,73,0,
+South America,Tonga–Fiji–Kermadec,78,23,40,0,
+Australia,Hindu Kush–Pamir,69,4,52,0,
+Alaska and northwestern Canada,Indonesia,61,9,31,0,
+Middle East,Japan–Kuril–Okhotsk,60,12,30,0,
+Australia,South Sandwich Islands,58,3,52,0,
+Arctic,Mariana–Izu–Bonin,49,12,17,0,
+Australia,South America,49,2,43,0,
+Antarctica,Indonesia,47,8,30,0,
+Middle East,Indonesia,47,9,34,1,South Asia (1)
+West Asia,Philippines–Celebes,45,5,31,0,
+Australia,Philippines–Celebes,42,3,30,1,Australia (1)
+West Asia,Japan–Kuril–Okhotsk,36,5,23,0,
 Middle East,Philippines–Celebes,32,3,28,0,
-West Asia,Japan–Kuril–Okhotsk,31,4,18,0,
-Antarctica,Indonesia,29,4,22,0,
-Middle East,Indonesia,29,7,20,0,
+West Asia,Vanuatu–Solomon Islands,28,7,17,0,
+Alaska and northwestern Canada,Japan–Kuril–Okhotsk,27,8,22,0,
 West Asia,Mariana–Izu–Bonin,27,4,23,0,
-Alaska and northwestern Canada,Indonesia,23,4,15,0,
+Australia,Indonesia,27,3,24,0,
+Contiguous US and neighbors,Hindu Kush–Pamir,23,2,21,0,
+Africa,Philippines–Celebes,23,2,22,0,
+Australia,Aleutians–Alaska,18,4,16,0,
 Antarctica,New Guinea,14,3,14,0,
-Alaska and northwestern Canada,Japan–Kuril–Okhotsk,13,4,12,0,
 Antarctica,Vanuatu–Solomon Islands,12,1,12,0,
 East Asia,New Guinea,12,4,9,0,
 Contiguous US and neighbors,Aleutians–Alaska,11,1,11,0,
 Arctic,Japan–Kuril–Okhotsk,11,3,8,0,
 East Asia,Mediterranean,10,2,6,0,
 Middle East,Mariana–Izu–Bonin,9,3,7,0,
-Africa,Philippines–Celebes,9,1,9,0,
-West Asia,Vanuatu–Solomon Islands,9,2,9,0,
 Africa,Taiwan–Ryukyu,8,1,8,0,
 South America,Mediterranean,8,1,8,0,
-Alaska and northwestern Canada,Hindu Kush–Pamir,6,2,3,0,
-Contiguous US and neighbors,Hindu Kush–Pamir,6,2,5,0,
-Australia,Indonesia,6,1,6,0,
+East Asia,Hindu Kush–Pamir,8,4,4,0,
+Contiguous US and neighbors,Indonesia,7,3,7,0,
+East Asia,Aleutians–Alaska,7,2,6,0,
+East Asia,Japan–Kuril–Okhotsk,5,2,3,0,
 Contiguous US and neighbors,New Guinea,3,1,3,0,
-Contiguous US and neighbors,Indonesia,2,2,2,0,
+Alaska and northwestern Canada,Myanmar–Tibet,3,1,3,0,
+Australia,Taiwan–Ryukyu,3,1,3,0,
 East Asia,Central America–Caribbean,2,1,2,0,
-East Asia,Japan–Kuril–Okhotsk,2,1,2,0,
 South America,Indonesia,2,1,2,0,
+Contiguous US and neighbors,Philippines–Celebes,2,2,1,0,
 South America,Japan–Kuril–Okhotsk,1,1,1,0,
+South America,Mariana–Izu–Bonin,1,1,1,0,
 Australia,Tonga–Fiji–Kermadec,1,1,1,0,
 East Asia,Indonesia,1,1,1,0,
+South America,Aleutians–Alaska,1,1,1,0,
