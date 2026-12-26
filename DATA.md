@@ -80,6 +80,7 @@ Each pair was asked at the first center that lists the station. When that center
 | [Istituto Nazionale di Geofisica e Vulcanologia](https://webservices.ingv.it) | Italy | 1,574 | 1,191 | 599 |
 | [ORFEUS Data Center, KNMI](https://www.orfeus-eu.org) | Netherlands | 1,871 | 1,046 | 424 |
 | [EPOS-France seismological data center (Résif)](https://seismology.epos-france.fr) | France | 1,071 | 866 | 509 |
+| [Natural Resources Canada](https://earthquakescanada.nrcan.gc.ca) | Canada | 0 | 846 | 0 |
 | [Federal Institute for Geosciences and Natural Resources](https://eida.bgr.de) | Germany | 1,024 | 820 | 504 |
 | [National Institute for Earth Physics](https://eida-sc3.infp.ro) | Romania | 1,384 | 677 | 353 |
 | [University of Bergen and NORSAR](https://eida.geo.uib.no) | Norway | 847 | 676 | 498 |
@@ -88,7 +89,6 @@ Each pair was asked at the first center that lists the station. When that center
 | [National Observatory of Athens](https://eida.gein.noa.gr) | Greece | 519 | 392 | 224 |
 | [Swiss Seismological Service, ETH Zurich](https://eida.ethz.ch) | Switzerland | 372 | 389 | 223 |
 | [AusPass, Australian National University](https://auspass.edu.au) | Australia | 437 | 387 | 184 |
-| [Natural Resources Canada](https://earthquakescanada.nrcan.gc.ca) | Canada | 0 | 387 | 0 |
 | [Ludwig Maximilian University, Munich](https://erde.geophysik.uni-muenchen.de) | Germany | 302 | 296 | 193 |
 
 Not used: F-net (Japan), which needs an account of its own that the user would have to add, and the center in Taiwan, which could not be reached.

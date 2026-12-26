@@ -55,6 +55,7 @@ Their apparent heights depend on the reference phase, because ScS arrives \mscsS
 Corrected with synthetic seismograms, the reflector lies at \mqsouthspan{}~km in the south and at \mqnorthspan{}~km in the north, a step of \mqstepspan{}~km.
 The same processing was applied to \mglobeUsed{} seismograms of \mglobeEvents{} earthquakes at stations of all continents.
 They show the reflector at \mglobeScS{} of \mglobePlaces{} places with enough data, most of them between the Cocos plate and the Caribbean, between the North Pacific and Alaska, and beneath Siberia and the Arctic Ocean.
+It is seen mostly where the lowermost mantle is fast, and hardly ever beneath the slow central Pacific.
 The step is a robust feature of the data. Its width is not known: the newer records agree with a rise over \mtiltedRange{}~km.\par
 \vspace{8pt}\hrule height 0.5pt\vspace{16pt}}]
 
@@ -255,6 +256,7 @@ The difference comes from the data and not from the processing.
 The seismograms of their own list, processed here, give their stacks again: the correlation with the published ones is 0.5 or higher in \mavantsAgree{} of the nine bins (Supplementary Fig.~\ref{fig:avants}).
 At 290~km the amplitude in bin G is \mavantsGPublished{} of ScS in print, \mavantsGSame{} with the same data and \mavantsGNewer{} with the earthquakes since 2002.
 The published stacks of the bins hold 17 to 82 seismograms, those of the newer data 330 to 1,430.
+In the newer data most of this amplitude is the tail of S and not a reflection: in \mavantsTail{} of the nine bins it stays when each seismogram is read at the delays of another one (the test of Supplementary Fig.~\ref{fig:moveout}), and at most \mavantsLeft{} of ScS is left for a reflection.
 
 \subsection{A red band that is not a reflector}
 
@@ -264,7 +266,8 @@ The band comes from Tonga–Fiji earthquakes at stations on the coast of British
 \citet{zhao2015} measured the same broadening on such paths, and explain it with waves that travel along several paths at the margins and the top of the Pacific low-velocity province, about 600~km above the core.
 Finite-difference seismograms support this: a province 600~km high and 3\% slower raises the level to \mprovinceTall{}\% of S, one 300~km high to \mprovinceLow{}\% (Supplementary Fig.~\ref{fig:province}).
 The northern edge of the province lies here in tomography models and in the travel times of \citet{he2012}.
-The image cannot tell a broadened S wave from a reflection, so such places are marked.
+A test tells a broadened S wave from a reflection: when every seismogram is read at the delays that belong to the distance of another one, a reflection is lost, but a tail of S stays.
+The red band loses nothing (\mkeptBand{}\% of its amplitude is left), but the reflector beneath the Cocos plate falls to \mkeptCocos{}\% (Supplementary Fig.~\ref{fig:moveout}).
 
 \subsection{The whole globe}
 
@@ -272,6 +275,9 @@ The image cannot tell a broadened S wave from a reflection, so such places are m
 
 Stations of all continents raise the number of places with enough data to \mglobePlaces{}.
 A reflector is found at \mglobeScS{} of them with ScS as the reference and at \mglobeS{} with S (Fig.~\ref{fig:world}).
+With mixed delays, as in the test of the red band, \mmixedScS{} and \mmixedS{} places pass the same rules, so few of the reflectors are false alarms.
+The reflector is found where the lowermost mantle is fast.
+Where ScS comes at least 1~s earlier after S than in PREM, \mearlyS{}\% of the places have a reflector with S as the reference; where it comes at least 1~s later, \mlateS{}\% have one (Supplementary Fig.~\ref{fig:speed}).
 European stations add most: they record the deep earthquakes between Japan and the Sea of Okhotsk at the right distances, and the waves reflect beneath Siberia and the Arctic Ocean.
 The reflector there is continuous over more than 2,000~km (Supplementary Fig.~\ref{fig:worldsections}).
 Its median height beneath Siberia is \msiberiaheightS{}~km with S and \msiberiaheightScS{}~km with ScS.
@@ -297,6 +303,10 @@ It does not depend on the processing choices that the original papers leave open
 Its size is \mqstepspan{}~km after correction, slightly less than the published 100~km.
 If temperature alone caused it, and if the height of the phase change varies with temperature as assumed by \citet{hutko2006}, it would require a difference of about \mkelvinLow{} to \mkelvinHigh{}~K instead of 700~K.
 
+On the globe the reflector is found mostly where ScS comes early, that is, where the lowermost mantle is fast.
+The phase change that \citet{hutko2006} propose would do this, because it lies higher in cold mantle.
+Part of the contrast may come from the longer tail of S in slow regions, which can hide a weak reflection.
+
 Three limits apply.
 First, the width of the step is not known.
 The original study gave less than about 100~km for it. Widths of \mtiltedRange{}~km agree with the newer records, and a wide rise needs a much gentler temperature gradient.
@@ -313,6 +323,7 @@ The step in the D″ reflector beneath the Cocos plate is confirmed.
 Independent programs recover it from the public records of the original study, and newer earthquakes show it at the same place.
 Its height is \mqstepspan{}~km after a correction for the velocity in D″.
 The records of USArray and of the networks of Europe now allow the same measurement at many places, from the Cocos plate to Alaska and beneath Siberia.
+The reflector is found mostly where the lowermost mantle is fast.
 
 \section*{Data and programs}
 
@@ -356,8 +367,10 @@ Neither the authors' programs nor their data files were used.
 \sfig{expanded/avants}{\capt{expanded}{avants}}{fig:avants}{0.8\textwidth}
 \sfig{expanded/edge}{\capt{expanded}{edge}}{fig:edge}{0.88\textwidth}
 \sfig{expanded/province}{\capt{expanded}{province}}{fig:province}{0.95\textwidth}
+\sfig{world/moveout}{\capt{world}{moveout}}{fig:moveout}{0.95\textwidth}
 \sfig{world/map}{\capt{world}{map}}{fig:worldmap}{0.95\textwidth}
 \sfig{world/coverage}{\capt{world}{coverage}}{fig:coverage}{0.95\textwidth}
+\sfig{world/speed}{\capt{world}{speed}}{fig:speed}{0.95\textwidth}
 \sfig{world/sections}{\capt{world}{sections}}{fig:worldsections}{0.95\textwidth}
 \sfig{world/stacks}{\capt{world}{stacks}}{fig:worldstacks}{0.88\textwidth}
 \sfig{expanded/slope}{\capt{expanded}{slope}}{fig:slope}{0.95\textwidth}

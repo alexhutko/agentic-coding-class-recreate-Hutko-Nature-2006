@@ -28,7 +28,21 @@ def km(value):
 
 
 def signed(x, digits=0):
-    return f"{x:+.{digits}f}".replace("-", "\u2212")
+    text = f"{x:+.{digits}f}"
+    return (text if text.strip("+-0.") else text[1:]).replace("-", "\u2212")              # a rounded zero gets no sign
+
+
+COCOS = "Cocos\u2013Caribbean"
+
+
+def kept(name):
+    """Share (%) of the amplitude that an example stack of test_moveout.py keeps with mixed times: at the peak of a reflector, or 150-300 km above the core at the red band."""
+    q, first = READ("test_moveout.json")["examples"][name], -200
+    at = lambda km: (km - first) // 5                                       # the stacks start 200 km below the core, in steps of 5 km
+    near = range(at(110), at(450))
+    peak = max((k for k in near if q["right"][k] is not None), key=lambda k: q["right"][k])
+    use = [peak] if name in ("Siberia", COCOS) else range(at(150), at(300) + 1)
+    return f"{100 * sum(q['mixed'][k] for k in use) / sum(q['right'][k] for k in use):.0f}"
 
 
 def crossing():
@@ -52,6 +66,9 @@ def red_band():
     share = lambda name: f"{100 * model[name]['level']:.0f}%"
     percent = lambda q: f"{signed(q['percent'])}% (95%: {signed(q['low'])} to {signed(q['high'])})"
     others = ", ".join(f"{name} {signed(100 * q['median'])}% ({q['seismograms']} seismograms of {q['earthquakes']} earthquakes)" for name, q in coast.items() if name != TONGA)
+    parts = {name: [q for q in d["sampling"] if a <= q["km"] <= b] for name, a, b in (("blue", 0, 300), ("red", 450, 750), ("middle", 1050, 1500), ("end", 1800, 2400))}
+    reach = lambda name: f"{min(q['distance'][0] for q in parts[name]):.0f}\u2013{max(q['distance'][1] for q in parts[name]):.0f}\u00b0"
+    end = parts["end"]
     return f"""# Is the red band in section P2\u2013P2\u2032 real?
 
 *Question of the investigator about panel e of the [cross-sections through the expanded image](../figures/expanded/sections.png): is it the large low-velocity province, or an artifact of the sampling?*
@@ -72,7 +89,14 @@ def red_band():
 | Shape of the seismograms | On the coast the level stays high all the way from S to ScS. A reflector would give a pulse that moves with distance | d |
 | Real change along the line, 200\u2013350 km above the core | {percent(before)} at {before['km']} km, {percent(peak)} at {peak['km']} km, {percent(middle)} at {middle['km']:,} km. The color scale is full red at +9% and full blue at \u22121.2%, so a smooth change of a few percent looks like a wall | e, f |
 | Number of seismograms | It drops to {min(q['seismograms'] for q in line if 300 < q['km'] < 800):,} at the edge between the Alaskan and the coastal stations | g |
+| The stack with mixed times | Every seismogram is read at the delays that belong to another station's distance. The red band loses nothing: its amplitude is {kept('Red band, central Pacific')}% of that with the right times. Where there is a reflector, {kept(COCOS)}% are left (Cocos plate) and {kept('Siberia')}% (Siberia). So the red energy follows S at a fixed delay. A reflection does not | [next figure](../figures/world/moveout.png) |
+| Distances of the stations | {reach('blue')} in the blue part at the left end and {reach('red')} in the red band. So the sharp boundary between them does not come from a change of distance. In the middle of the line it is {reach('middle')} | |
+| The right end, beyond {end[0]['km']:,} km | A sampling artifact. Only {end[0]['seismograms']} seismograms reflect near {end[0]['km']:,} km, and {end[-1]['seismograms']} near {end[-1]['km']:,} km. All come from Tonga\u2013Fiji to west Texas and Mexico, at nearly one distance ({reach('end')}), and ScS is unusually large there ({100 * end[0]['scs']:.0f}% of S near {end[0]['km']:,} km). From one distance the image cannot tell heights apart: ScS and its sidelobes are smeared along slanted lines | e, g |
 | Tomography | All three models enter the low-velocity province within the first few hundred kilometers of the line | h |
+
+![The test with mixed times](../figures/world/moveout.png)
+
+*Panel c is the red band: with mixed times (red line) nothing changes. In panels a and b the reflector is lost. [Full caption](../figures/world/README.md)*
 
 ## Can a slow province do this? A calculated test
 
@@ -94,7 +118,7 @@ Seismograms were calculated with finite differences for PREM with a slow provinc
 
 ## What is not settled
 
-- The right end of the line, beyond about 1,800 km, rests on few seismograms ({min(q['seismograms'] for q in line if q['km'] > 1800)} to {max(q['seismograms'] for q in line if q['km'] > 1800)}). Its 95% range is wide, and nothing should be read from its colors. It is now marked with crosses.
+- Nothing should be read from the colors of the right end of the line. It is now marked with crosses.
 - **The height of the province comes from the shape of S alone.** The test shows that a tall province is needed, and that it explains about half of the effect. The tomography models show slow material here only in the lowest 200 to 300 km. They are smooth, so a tall and narrow margin could be hidden in them. Three-dimensional synthetics would be the next step.
 {crossing()}
 **Changed in the figure:** a purple bar marks the band, and crosses mark every place where the 95% range is wider than 5% of S to both sides. [Cross-sections](../figures/expanded/sections.png)
@@ -103,18 +127,23 @@ Seismograms were calculated with finite differences for PREM with a slow provinc
 
 def avants():
     d, rows = READ("avants_bins.json"), TABLE("traces_avants.csv")
-    bins = "".join(f"| {k} | {q['published']} | {q['used']} | {q['failed']} | {q['missing']} | {q['waiting']} | {q['correlation_60_400_km']:.2f} | {signed(q['published_at_290_km'], 2)} | {signed(q['same_data_at_290_km'], 2)} | {signed(q['newer_at_290_km'], 2)} | {q['newer']:,} |\n".replace("+-", "-") for k, q in d.items())
+    bins = "".join(f"| {k} | {q['published']} | {q['used']} | {q['failed']} | {q['missing']} | {q['waiting']} | {signed(q['correlation_60_400_km'], 2).replace('+', '')} | {signed(q['published_at_290_km'], 2)} | {signed(q['same_data_at_290_km'], 2)} | {signed(q['newer_at_290_km'], 2)} | {q['newer']:,} |\n".replace("+-", "-") for k, q in d.items())
     used, waiting = sum(r["used"] == "1" for r in rows), sum(q["waiting"] for q in d.values())
     lost = Counter(r["reason"] for r in rows if r["used"] != "1")
     agree = sorted((q["correlation_60_400_km"], k) for k, q in d.items())
     good, bad = [k for c, k in agree if c >= 0.5], [k for c, k in agree if c < 0.5]
     text = "" if not waiting else f" **{waiting} more wait at the Northern California center (NCEDC), which has not answered since 25 December 2026, 21:43 PST.** The download goes on by itself when it answers."
     G, D = d["G"], d["D"]
+    three = lambda q: f"{signed(q[0], 2)} ({signed(q[1], 2)} to {signed(q[2], 2)})"
+    tail = "".join(f"| {k} | {signed(q['newer_at_290_km'], 2)} | {three(q['newer_mixed_at_290_km'])} | {signed(q['newer_at_290_km'] * q['newer_reflection_would_keep'], 2)} | {signed(q['same_data_at_290_km'], 2)} | {three(q['same_data_mixed_at_290_km'])} | {signed(q['same_data_at_290_km'] * q['same_data_reflection_would_keep'], 2)} |\n" for k, q in d.items())
+    above = [k for k, q in d.items() if q["newer_at_290_km"] > q["newer_mixed_at_290_km"][2]]
+    left = max(d, key=lambda k: d[k]["newer_at_290_km"] - d[k]["newer_mixed_at_290_km"][0])
+    most = d[left]["newer_at_290_km"] - d[left]["newer_mixed_at_290_km"][0]
     return f"""# Why do the stacks differ from Avants et al. (2006)?
 
 *Question of the investigator about the [nine bins beneath the central Pacific](../figures/expanded/central.png): make the figure again with only the data that {AVANTS} used, and show what is missing.*
 
-**Short answer. With their data, the stacks here look like theirs. The difference comes from the data, not from the processing.** Their bins held 17 to 82 seismograms from 1990\u20132001. Each bin now has {min(q['newer'] for q in d.values()):,} to {max(q['newer'] for q in d.values()):,} newer ones. They support the weak reflectors of some bins, but not the strong one of bin G.
+**Short answer. With their data, the stacks here look like theirs. The difference comes from the data, not from the processing.** Their bins held 17 to 82 seismograms from 1990\u20132001. Each bin now has {min(q['newer'] for q in d.values()):,} to {max(q['newer'] for q in d.values()):,} newer ones. In the newer stacks most of the amplitude at 290 km follows S at a fixed delay, like a tail of S and unlike a reflection. The strong peak of bin G is not in the newer data.
 
 ![The nine bins with the same data, with newer data, and as published](../figures/expanded/avants.png)
 
@@ -127,7 +156,7 @@ Their paper gives the number of seismograms (442) and earthquakes (37), but no l
 | | |
 |---|---|
 | Seismograms identified | {len(rows)} of 442, from {len({r['event'] for r in rows})} earthquakes (paper: 37) |
-| In the stacks here | {used} |
+| Pass the checks here | {used}, {sum(q['used'] for q in d.values())} of them in the nine bins |
 | Record here, but fails the checks (noise, ringing, unclear ScS) | {sum(v for k, v in lost.items() if k != 'no record')} |
 | No record at the data centers, or not received | {lost['no record']} |
 
@@ -140,11 +169,21 @@ Amplitudes are at 290 km above the core, as a share of ScS.
 | Bin | Published number | Used here | Fail | No record | Waiting | Correlation with the published stack (60\u2013400 km) | Published | Same data | Newer data | Newer seismograms |
 |---|---|---|---|---|---|---|---|---|---|---|
 {bins}
+## Reflection, or tail of S?
+
+The [red band](1_red_band.md) showed that a long tail of S can look like a reflector. The delay of a reflection after S changes with distance; a tail has the same delay everywhere. So every seismogram was also read at the delays that belong to another seismogram of its bin (mixed times). A reflection is mostly lost then, a tail stays. Amplitudes at 290 km, as a share of ScS, with the 95% range of 100 mixed stacks:
+
+| Bin | Newer data | Newer data, mixed times | A true reflection would leave | Same data | Same data, mixed times | A true reflection would leave |
+|---|---|---|---|---|---|---|
+{tail}
+- **In the newer data most of this amplitude is the tail of S.** In {9 - len(above)} of the nine bins the stack with the right times is not higher than the mixed stacks. At most {most:.2f} of ScS (bin {left}) can be a reflection.
+- **The strong peak of bin G is at least partly the tail of S too.** With mixed times {G['same_data_mixed_at_290_km'][0]:.2f} of its {G['same_data_at_290_km']:.2f} is left, where a true reflection would leave {G['same_data_at_290_km'] * G['same_data_reflection_would_keep']:.2f}. With {G['used']} seismograms from nearly the same distance the test cannot say how much is reflected.
+
 ## What follows
 
 - **The processing is not the cause.** In {len(good)} of nine bins the stack from the same data correlates with the published one at 0.5 or better{f"; the exception is bin {', '.join(bad)}, where only {', '.join(str(d[k]['used']) for k in bad)} of {', '.join(str(d[k]['published']) for k in bad)} seismograms are in the stack" if bad else ""}. In bins D and G the same peak appears at the same height.
 - **Bin G rests on few seismograms.** Its peak is {G['published_at_290_km']:.2f} of ScS in the paper and {G['same_data_at_290_km']:.2f} here from {G['used']} of the same seismograms. With {G['newer']:,} newer seismograms of {G['newer_earthquakes']} earthquakes it is {G['newer_at_290_km']:.2f} (95%: {G['newer_range_at_290_km'][0]:.2f} to {G['newer_range_at_290_km'][1]:.2f}). The paper itself says that stacks of fewer than 15 seismograms can change with a single one, and that more than 30 are needed for a stable stack.
-- **Bin D is weaker, not absent.** {D['published_at_290_km']:.2f} in the paper, {D['newer_at_290_km']:.2f} (95%: {D['newer_range_at_290_km'][0]:.2f} to {D['newer_range_at_290_km'][1]:.2f}) in the newer data.
+- **Bin D is weaker in the newer data.** {D['published_at_290_km']:.2f} in the paper, {D['newer_at_290_km']:.2f} (95%: {D['newer_range_at_290_km'][0]:.2f} to {D['newer_range_at_290_km'][1]:.2f}) in the newer data.
 - **Part of the peaks is the end of the S pulse.** In bins B, D, G and H the readings above {min(q['less_than_6_s_after_S_above_km'] for k, q in d.items() if k in 'BG'):.0f} to {d['H']['less_than_6_s_after_S_above_km']:.0f} km come less than 6 s after S (gray in the figure). A wavelet that is a little too short leaves energy there.
 
 ## Differences that remain
@@ -155,7 +194,8 @@ Amplitudes are at 290 km above the core, as a share of ScS.
 
 
 def globe():
-    regions, cover = READ("world_regions.json"), TABLE("world_coverage.csv")
+    regions, cover, mixed = READ("world_regions.json"), TABLE("world_coverage.csv"), READ("test_moveout.json")["all"]
+    speed = READ("world_speed.json")
     sets = [name for name in WORLD if (HERE / f"data/traces_{name}.csv").is_file()]
     lines = []
     total = Counter()
@@ -167,7 +207,7 @@ def globe():
         lines.append(f"| {LABELS[name]} | {len({r['event'] for r in rows})} | {len(rows):,} | {got:,} | {len(good):,} | {len({r['station'] for r in good}):,} |\n")
     every = [r for name in sets for r in TABLE(f"traces_{name}.csv") if r["used"] == "1"]
     lines.append(f"| **All** | {len({r['event'] for r in every})} with good seismograms | {total['wanted']:,} | {total['received']:,} | **{len(every):,}** | {len({r['station'] for r in every}):,} |\n")
-    show = "".join(f"| {name} | {q['places']} | {q['most_seismograms']:,} / {q['most_earthquakes']} | {q['S']['found']} / {q['ScS']['found']} | {km(q['S']['median_height']) if q['S']['found'] >= 5 else DASH} / {km(q['ScS']['median_height']) if q['ScS']['found'] >= 5 else DASH} |\n" for name, q in regions.items() if q["places"] >= 5)
+    show = "".join(f"| {name} | {q['places']} | {q['most_seismograms']:,} / {q['most_earthquakes']} | {q['S']['found']} / {q['ScS']['found']} | {km(q['S']['median_height']) if q['S']['found'] >= 5 else DASH} / {km(q['ScS']['median_height']) if q['ScS']['found'] >= 5 else DASH} | {signed(q['scs_minus_s_against_prem'], 1)} s |\n" for name, q in regions.items() if q["places"] >= 5)
     pick = lambda where: sorted((r for r in cover if r["stations_in"] == where), key=lambda r: (-int(r["places"]), -int(r["seismograms"])))
     row = lambda r: f"| {r['earthquakes_in']} | {int(r['seismograms']):,} | {r['earthquakes']} | {r['places']} | {r['regions_reached'] or 'none with enough data'} |\n"
     table = lambda where, most: "| Earthquakes in | Good seismograms | Earthquakes | Places reached | Where the waves reflect (places) |\n|---|---|---|---|---|\n" + "".join(row(r) for r in pick(where)[:most])
@@ -213,10 +253,18 @@ European stations are the best addition outside America. Their distance from the
 
 ![Height of the reflector on the whole globe](../figures/world/heights.png)
 
-| Region | Places | Most seismograms / earthquakes at one place | With a reflector: S / ScS as reference | Median height: S / ScS |
-|---|---|---|---|---|
+| Region | Places | Most seismograms / earthquakes at one place | With a reflector: S / ScS as reference | Median height: S / ScS | ScS\u2013S time against PREM (median) |
+|---|---|---|---|---|---|
 {show}
-Heights are read with PREM and not corrected. Regions with fewer than five places are left out. All places: [data/reflector_heights_world.csv](../data/reflector_heights_world.csv), one line per place with both heights, their 95% ranges and the numbers of seismograms and earthquakes.
+**Why S and ScS give different heights.** Heights are read with PREM and not corrected. Where ScS comes earlier after S than in PREM, the height with ScS as reference is too low, or the height with S is too high, by about 20 km for each second. Which of the two is wrong depends on where the wave gains the time. Beneath the Cocos plate it is gained below the reflector, and synthetic seismograms showed that the height with S is nearly right there (8 to 20 km too high).
+
+Regions with fewer than five places are left out. All places: [data/reflector_heights_world.csv](../data/reflector_heights_world.csv), one line per place with both heights, their 95% ranges and the numbers of seismograms and earthquakes.
+
+**The reflector is found where the lowermost mantle is fast.** Where ScS comes at least 1 s early, a reflector is found at {speed['early']['S']}% of {speed['early']['places']} places with S as reference and at {speed['early']['ScS']}% with ScS. Where ScS comes at least 1 s late, it is {speed['late']['S']}% and {speed['late']['ScS']}% of {speed['late']['places']} places. This is what a phase change does that sits higher in cold (fast) mantle and lies close to the core, or is missing, in hot (slow) mantle. Two cautions: in slow regions S has a longer tail, which can hide a weak reflection, and neighboring places share many seismograms.
+
+![ScS\u2013S times against PREM, and the share of places with a reflector](../figures/world/speed.png)
+
+**How often would noise or the tail of S pass for a reflector?** The delay of a reflection after S changes with distance, because it is a nearly fixed share of the time between S and ScS. Echoes and the tail of S have a fixed delay. So every seismogram was read at the delays that belong to another station of the same place. With these mixed times {mixed['S']['false_alarms']:.0f} places pass the rules with S as reference and {mixed['ScS']['false_alarms']:.0f} with ScS. With the right times it is {mixed['S']['found']} and {mixed['ScS']['found']}, and at {mixed['S']['confirmed']} and {mixed['ScS']['confirmed']} of these the peak is higher than in 95% of the mixed stacks. [Figure](../figures/world/moveout.png)
 
 **Compared with earlier work.** Beneath northern Siberia, [Weber & Davis (1990)](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x) placed the reflector about 290 km above the core, from Kuril earthquakes at the Gr\u00e4fenberg array in Germany. [Gaherty & Lay (1992)](https://doi.org/10.1029/91JB02347) found the same height from SH waves between the Arctic Ocean near Novaya Zemlya and northern India, with places where the reflection is missing. Here the median beneath Siberia is {km(regions['Siberia']['S']['median_height'])} with S as reference and {km(regions['Siberia']['ScS']['median_height'])} with ScS, from {regions['Siberia']['S']['found']} and {regions['Siberia']['ScS']['found']} of {regions['Siberia']['places']} places.
 

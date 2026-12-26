@@ -64,7 +64,7 @@ The measured height jumps within 1° of latitude in every case. The strong south
 
 **Comparison with earlier studies.** Beneath Alaska, [Young & Lay (1990)](https://doi.org/10.1029/JB095iB11p17385) placed the reflector 243 km above the core, close to the heights found here. Beneath the central Pacific, [Avants et al. (2006)](https://doi.org/10.1029/2004JB003270) found a strong reflector in the southwest of their region, 339 and 401 km above the core in their bins D and G. The new records do not confirm it. In stacks with PREM their models should appear at 342 and 315 km. The readings there that come at least 6 s after S average 0.08 and 0.14 of ScS, and nothing is left when the end of the S pulse is taken off (−0.01 and 0.02, both within their errors of zero). The weak reflector of bin H does appear, at 285 km (expected: 295 km). In all, five of the nine bins have a peak within 30 km of the expected height; chance alone would give about 4.
 
-**Their own data give their result.** 431 of their 442 seismograms could be identified. Processed here, they correlate with the published stacks at 0.5 or better in eight of the nine bins. In bin G the peak at 290 km is 0.63 of ScS in print, 0.79 with the same data, and 0.12 with the newer earthquakes. So the difference comes from the small number of seismograms before 2002, not from the processing. [Figure and list of missing data](questions/2_avants_2006.md)
+**Their own data give their result.** 431 of their 442 seismograms could be identified. Processed here, they correlate with the published stacks at 0.5 or better in eight of the nine bins. In bin G the peak at 290 km is 0.63 of ScS in print, 0.79 with the same data, and 0.12 with the newer earthquakes. So the difference comes from the small number of seismograms before 2002, not from the processing. In the newer data most of this amplitude is the tail of S: in six of the nine bins it stays when the reading times are mixed between seismograms, which destroys a reflection. [Figure, tests and list of missing data](questions/2_avants_2006.md)
 
 **The red band beneath the central Pacific is not a reflector.** In section P2–P2′ the image is red at all heights near 500 km. There S is broadened: between S and ScS the seismograms stay at 18% of S, against 1% at neighboring paths. Those waves graze the edge of the Pacific low-velocity province. [Tests](questions/1_red_band.md)
 
@@ -81,6 +81,10 @@ With stations of all continents and earthquakes 218 to 610 km deep there are 44,
 **European stations are the best addition.** They record the deep earthquakes between Japan and the Sea of Okhotsk at the right distance, and the waves reflect beneath Siberia and the Arctic Ocean. The median height beneath Siberia is 315 km (S) and 260 km (ScS), at 109 and 85 of 167 places. Earlier studies found about 290 km there ([Weber & Davis, 1990](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x); [Gaherty & Lay, 1992](https://doi.org/10.1029/91JB02347)).
 
 ![Height of the reflector on the whole globe](figures/world/heights.png)
+
+**The reflector is found where the lowermost mantle is fast.** Where ScS comes at least 1 s earlier after S than in PREM, 62% of the places have a reflector (S as reference). Where it comes at least 1 s late, it is 16%. A phase change that rises in cold mantle would do this. [Figure](figures/world/speed.png)
+
+**Few false alarms.** With wrong reading times, which destroy a reflection but keep the tail of S and the noise, only 12 (S) and 56 (ScS) places pass the same rules. [Test](figures/world/moveout.png)
 
 *[Which stations see which earthquakes](questions/3_globe.md) · [All worldwide figures](figures/world/README.md)*
 

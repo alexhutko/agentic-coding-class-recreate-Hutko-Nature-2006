@@ -246,3 +246,8 @@ start_utc,label,wall_seconds,cpu_seconds,peak_memory_gb,exit_code
 2026-12-26T08:05:16,"supplement, world",57.7,488.7,3.63,0
 2026-12-26T08:03:20,"figures, world",200.6,343.0,2.48,0
 2026-12-26T05:48:14,"download, world",8523.3,111.8,0.41,0
+2026-12-26T08:25:19,"seismograms, 100-218 km, test on a part",88.3,903.2,8.23,0
+2026-12-26T08:32:07,test of the moveout,190.6,1030.5,4.96,0
+2026-12-26T08:35:55,test of the moveout,185.5,1017.6,5.02,0
+2026-12-26T08:43:26,"figures, edge",81.3,99.3,1.72,0
+2026-12-26T08:55:11,"figures, Avants",40.6,40.4,0.9,0

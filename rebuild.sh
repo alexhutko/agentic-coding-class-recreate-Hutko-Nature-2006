@@ -79,10 +79,11 @@ if from figures; then              # figures and data supplements, several at a 
     run "figures, expanded" figures_expanded.py &
     run "figures, newer earthquakes" figures_newer.py &
     wait
-    run "figures, edge" figures_edge.py &
+    { run "figures, edge" figures_edge.py; run "figures, edge from Vanuatu" figures_edge.py crossing; } &
     run "figures, Avants" figures_avants.py &
     run "figures, world" figures_world.py &
     wait
+    run "test of the moveout" test_moveout.py          # needs the table of heights of the step before
     if [ -f ../processed/synthetic_province/PREM.npz ]; then run "figures, slow province" province.py figure
     else run "synthetic seismograms, slow province" province.py; fi
     run "figures, modern" figures_region.py modern 1 2 3 4 S1 S2 S3 S5 S6 S7 S8 S9 S10 S11 S12 &

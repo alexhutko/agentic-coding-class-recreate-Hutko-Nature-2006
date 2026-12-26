@@ -100,6 +100,17 @@ def region(name, f):
     return out
 
 
+def crossing():
+    """Caption of the red band seen from another direction, when the seismograms of the shallower earthquakes are there."""
+    path = HERE / "data/edge_crossing.json"
+    if not path.is_file():
+        return {}
+    q = json.loads(path.read_text())
+    return {"edge_crossing": ("not in the paper", "The place of the red band, crossed in two directions.",
+                              f"**a**, Great circles of the seismograms whose ScS reflects within {q['within_degrees']:g}\u00b0 of the red band (circle), from Tonga\u2013Fiji (red, {q['Tonga']['earthquakes']} earthquakes) and Vanuatu (blue, {q['Vanuatu']['earthquakes']} earthquakes). "
+                              "**b**, Mean deconvolved seismograms with ScS 12 to 18 s after S. Filled: amplitude between S and ScS. The level is the median over all seismograms in which ScS comes 9 to 20 s after S (S peak = 100%), with the 95% range when the earthquakes are drawn again.")}
+
+
 def expanded():
     """Captions of the expanded data set, or none before it is processed."""
     slope = json.loads((HERE / "data/slope_test.json").read_text())
@@ -138,6 +149,7 @@ def expanded():
                  "**c**, Level at these coastal stations for earthquakes of other regions, with the number of seismograms. **d**, Mean seismograms with ScS 13 to 17 s after S for three parts of the line; red: amplitude between S and ScS. "
                  "**e**, The section, as in the figure above. **f**, Mean of the section between 200 and 350 km height, with its 95% range. **g**, Number of seismograms at 250 km height. "
                  "**h**, Shear velocity along the line in three tomography models (UT, Grand, 2002; UCB, M\u00e9gnin & Romanowicz, 2000; CIT, Ritsema & van Heijst, 2000)."),
+        **crossing(),
         "province": ("not in the paper", "Can the edge of a slow province broaden S?",
                      "**a**, Model: PREM with a slow province above the core on the side of the earthquake, with a flat top and a sharp edge; paths of S and ScS in PREM. **b**, Observed ScS\u2013S times of Tonga\u2013Fiji earthquakes minus PREM against azimuth, with 95% ranges. Red area: coastal stations. "
                      "**c**, Black: observed mean seismograms with ScS 13 to 17 s after S. Blue: calculated seismograms (not data) at 78 to 80\u00b0 for PREM and five models, by finite differences, processed like the data. Red: amplitude from 2 to 12.5 s after S. "
@@ -203,6 +215,32 @@ def record(f):
     return [(a, b, c, d.format(**numbers)) for a, b, c, d in RECORD]
 
 
+def speed():
+    """Caption of the ScS-S times against PREM, or none before the figure is made."""
+    path = HERE / "data/world_speed.json"
+    if not path.is_file():
+        return {}
+    d = json.loads(path.read_text())
+    return {"speed": ("not in the paper", "The reflector is found where ScS is early.",
+                      "**a**, Observed time between S and ScS minus that of PREM, median of the seismograms that reflect within 2.5\u00b0 of each place. Blue: ScS comes early, so shear waves are faster than in PREM near the core. Red: late, slower. "
+                      f"**b**, Share of places with a reflector, in classes of 1 s, with S or ScS as the reference phase. Numbers: places in each class (classes with fewer than ten are left out). Where ScS is early by 1 s or more, a reflector is found at {d['early']['S']}% (S) and {d['early']['ScS']}% (ScS) of {d['early']['places']} places; "
+                      f"where it is late by 1 s or more, at {d['late']['S']}% and {d['late']['ScS']}% of {d['late']['places']}.")}
+
+
+def moveout():
+    """Caption of the test with mixed reading times, or none before it is made."""
+    path = HERE / "data/test_moveout.json"
+    if not path.is_file():
+        return {}
+    d = json.loads(path.read_text())
+    q = d["all"]
+    return {"moveout": ("not in the paper", "Reflector, or something that follows S at a fixed delay?",
+                        f"Every seismogram is also read at the delays that belong to the distance of another seismogram of the same place (mixed times). This destroys a reflection, but keeps the tail of S, echoes beneath the station and noise. "
+                        f"**a**\u2013**c**, Stacks with S as the reference phase at the best covered places beneath the Cocos plate and Siberia, and at the red band of section P2\u2013P2\u2032 (18\u00b0N, 160.5\u00b0W). Black: right times. Red: mean and 95% range of {d['mixed_stacks']} stacks with mixed times. In brackets: seismograms. "
+                        "**d**, Amplitude of the highest peak with mixed times as a share of that with the right times, for every place, against the spread of the times between S and ScS. "
+                        f"**e**, Number of places that pass the rules of the map of heights. With the right times, the peak is higher than in 95% of the mixed stacks at {q['S']['confirmed']} of {q['S']['found']} places (S) and {q['ScS']['confirmed']} of {q['ScS']['found']} (ScS).")}
+
+
 def world():
     """Captions of the worldwide figures, or none before they are made."""
     path = HERE / "data/world_regions.json"
@@ -223,6 +261,8 @@ def world():
         "heights": ("not in the paper", "Height of the D\u2033 reflector on the whole globe.",
                     f"Height of the largest reflection between 110 and 450 km above the core in stacks for flat reflectors, with ScS (**a**) or S (**b**) as the reference phase and PREM travel times, at {places:,} places. {rules} Small gray squares: no reflector found. "
                     f"The checks are those of the [expanded data set](../expanded/README.md). A reflector is found at {found['ScS']} (ScS) and {found['S']} (S) places."),
+        **speed(),
+        **moveout(),
         "stacks": ("not in the paper", "Stacks for flat reflectors in new regions.",
                    "Mean amplitude of the seismograms that reflect within 2.5\u00b0 of the best covered place of each region, at the time of a reflection from each height (ScS = 1; gray: 95% range of random resamplings), with S and ScS as reference phase. "
                    "Red, dashed: only readings at least 6 s after S, with the end of the S pulse taken off. Triangles: reflector."),

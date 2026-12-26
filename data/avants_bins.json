@@ -17,6 +17,18 @@
   "newer_range_at_290_km": [
    0.1,
    0.26
+  ],
+  "same_data_reflection_would_keep": -0.02,
+  "same_data_mixed_at_290_km": [
+   -0.05,
+   -0.29,
+   0.18
+  ],
+  "newer_reflection_would_keep": 0.12,
+  "newer_mixed_at_290_km": [
+   0.19,
+   0.12,
+   0.26
   ]
  },
  "B": {
@@ -27,7 +39,7 @@
   "waiting": 19,
   "earthquakes": 3,
   "correlation_60_400_km": -0.1,
-  "published_inside_range": 0.51,
+  "published_inside_range": 0.54,
   "newer": 561,
   "newer_earthquakes": 37,
   "less_than_6_s_after_S_above_km": 225.0,
@@ -37,6 +49,18 @@
   "newer_range_at_290_km": [
    0.28,
    0.4
+  ],
+  "same_data_reflection_would_keep": 0.11,
+  "same_data_mixed_at_290_km": [
+   0.33,
+   0.09,
+   0.6
+  ],
+  "newer_reflection_would_keep": 0.14,
+  "newer_mixed_at_290_km": [
+   0.23,
+   0.17,
+   0.27
   ]
  },
  "C": {
@@ -56,7 +80,19 @@
   "newer_at_290_km": 0.19,
   "newer_range_at_290_km": [
    0.14,
-   0.27
+   0.25
+  ],
+  "same_data_reflection_would_keep": 0.34,
+  "same_data_mixed_at_290_km": [
+   -0.03,
+   -0.15,
+   0.07
+  ],
+  "newer_reflection_would_keep": 0.11,
+  "newer_mixed_at_290_km": [
+   0.13,
+   0.08,
+   0.18
   ]
  },
  "D": {
@@ -67,7 +103,7 @@
   "waiting": 20,
   "earthquakes": 5,
   "correlation_60_400_km": 0.92,
-  "published_inside_range": 0.97,
+  "published_inside_range": 1.0,
   "newer": 578,
   "newer_earthquakes": 45,
   "less_than_6_s_after_S_above_km": 295.0,
@@ -75,8 +111,20 @@
   "same_data_at_290_km": 0.38,
   "newer_at_290_km": 0.2,
   "newer_range_at_290_km": [
-   0.14,
+   0.13,
    0.26
+  ],
+  "same_data_reflection_would_keep": 0.31,
+  "same_data_mixed_at_290_km": [
+   0.21,
+   -0.0,
+   0.4
+  ],
+  "newer_reflection_would_keep": 0.15,
+  "newer_mixed_at_290_km": [
+   0.22,
+   0.16,
+   0.28
   ]
  },
  "E": {
@@ -87,7 +135,7 @@
   "waiting": 38,
   "earthquakes": 9,
   "correlation_60_400_km": 0.53,
-  "published_inside_range": 0.7,
+  "published_inside_range": 0.68,
   "newer": 770,
   "newer_earthquakes": 46,
   "less_than_6_s_after_S_above_km": 375.0,
@@ -95,8 +143,20 @@
   "same_data_at_290_km": 0.07,
   "newer_at_290_km": 0.16,
   "newer_range_at_290_km": [
-   0.11,
-   0.2
+   0.12,
+   0.22
+  ],
+  "same_data_reflection_would_keep": 0.28,
+  "same_data_mixed_at_290_km": [
+   -0.02,
+   -0.13,
+   0.11
+  ],
+  "newer_reflection_would_keep": 0.14,
+  "newer_mixed_at_290_km": [
+   0.13,
+   0.09,
+   0.17
   ]
  },
  "F": {
@@ -117,6 +177,18 @@
   "newer_range_at_290_km": [
    0.04,
    0.11
+  ],
+  "same_data_reflection_would_keep": 0.14,
+  "same_data_mixed_at_290_km": [
+   -0.02,
+   -0.13,
+   0.11
+  ],
+  "newer_reflection_would_keep": 0.13,
+  "newer_mixed_at_290_km": [
+   0.06,
+   0.02,
+   0.1
   ]
  },
  "G": {
@@ -135,8 +207,20 @@
   "same_data_at_290_km": 0.79,
   "newer_at_290_km": 0.12,
   "newer_range_at_290_km": [
-   0.04,
-   0.21
+   0.06,
+   0.19
+  ],
+  "same_data_reflection_would_keep": 0.6,
+  "same_data_mixed_at_290_km": [
+   0.67,
+   0.54,
+   0.8
+  ],
+  "newer_reflection_would_keep": 0.15,
+  "newer_mixed_at_290_km": [
+   0.22,
+   0.14,
+   0.3
   ]
  },
  "H": {
@@ -155,8 +239,20 @@
   "same_data_at_290_km": 0.28,
   "newer_at_290_km": 0.4,
   "newer_range_at_290_km": [
-   0.35,
-   0.44
+   0.36,
+   0.45
+  ],
+  "same_data_reflection_would_keep": 0.18,
+  "same_data_mixed_at_290_km": [
+   0.1,
+   -0.07,
+   0.26
+  ],
+  "newer_reflection_would_keep": 0.2,
+  "newer_mixed_at_290_km": [
+   0.34,
+   0.3,
+   0.38
   ]
  },
  "I": {
@@ -167,7 +263,7 @@
   "waiting": 0,
   "earthquakes": 5,
   "correlation_60_400_km": 0.53,
-  "published_inside_range": 0.32,
+  "published_inside_range": 0.3,
   "newer": 332,
   "newer_earthquakes": 40,
   "less_than_6_s_after_S_above_km": 385.0,
@@ -175,8 +271,20 @@
   "same_data_at_290_km": 0.06,
   "newer_at_290_km": 0.17,
   "newer_range_at_290_km": [
-   0.05,
+   0.08,
    0.24
+  ],
+  "same_data_reflection_would_keep": 0.47,
+  "same_data_mixed_at_290_km": [
+   0.03,
+   -0.06,
+   0.13
+  ],
+  "newer_reflection_would_keep": 0.17,
+  "newer_mixed_at_290_km": [
+   0.2,
+   0.13,
+   0.28
   ]
  }
 }

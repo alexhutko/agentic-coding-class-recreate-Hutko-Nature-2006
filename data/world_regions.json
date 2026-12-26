@@ -3,6 +3,7 @@
   "places": 230,
   "most_seismograms": 2141,
   "most_earthquakes": 40,
+  "scs_minus_s_against_prem": -1.7,
   "ScS": {
    "found": 158,
    "median_height": 200
@@ -16,6 +17,7 @@
   "places": 192,
   "most_seismograms": 550,
   "most_earthquakes": 18,
+  "scs_minus_s_against_prem": 0.2,
   "ScS": {
    "found": 82,
    "median_height": 280
@@ -29,6 +31,7 @@
   "places": 184,
   "most_seismograms": 4753,
   "most_earthquakes": 90,
+  "scs_minus_s_against_prem": 3.6,
   "ScS": {
    "found": 5,
    "median_height": 220
@@ -42,6 +45,7 @@
   "places": 167,
   "most_seismograms": 543,
   "most_earthquakes": 26,
+  "scs_minus_s_against_prem": -2.0,
   "ScS": {
    "found": 85,
    "median_height": 260
@@ -55,6 +59,7 @@
   "places": 56,
   "most_seismograms": 573,
   "most_earthquakes": 13,
+  "scs_minus_s_against_prem": -2.5,
   "ScS": {
    "found": 44,
    "median_height": 215
@@ -68,6 +73,7 @@
   "places": 55,
   "most_seismograms": 159,
   "most_earthquakes": 39,
+  "scs_minus_s_against_prem": 4.0,
   "ScS": {
    "found": 3,
    "median_height": 380
@@ -81,6 +87,7 @@
   "places": 46,
   "most_seismograms": 369,
   "most_earthquakes": 24,
+  "scs_minus_s_against_prem": -0.7,
   "ScS": {
    "found": 32,
    "median_height": 285
@@ -94,6 +101,7 @@
   "places": 36,
   "most_seismograms": 98,
   "most_earthquakes": 42,
+  "scs_minus_s_against_prem": 3.4,
   "ScS": {
    "found": 0,
    "median_height": null
@@ -107,6 +115,7 @@
   "places": 25,
   "most_seismograms": 87,
   "most_earthquakes": 36,
+  "scs_minus_s_against_prem": -0.5,
   "ScS": {
    "found": 2,
    "median_height": 310
@@ -120,6 +129,7 @@
   "places": 25,
   "most_seismograms": 193,
   "most_earthquakes": 9,
+  "scs_minus_s_against_prem": -2.2,
   "ScS": {
    "found": 15,
    "median_height": 205
@@ -133,6 +143,7 @@
   "places": 20,
   "most_seismograms": 188,
   "most_earthquakes": 18,
+  "scs_minus_s_against_prem": -0.3,
   "ScS": {
    "found": 0,
    "median_height": null
@@ -146,6 +157,7 @@
   "places": 19,
   "most_seismograms": 197,
   "most_earthquakes": 4,
+  "scs_minus_s_against_prem": 0.7,
   "ScS": {
    "found": 2,
    "median_height": 245
@@ -159,6 +171,7 @@
   "places": 10,
   "most_seismograms": 81,
   "most_earthquakes": 19,
+  "scs_minus_s_against_prem": -2.9,
   "ScS": {
    "found": 0,
    "median_height": null
@@ -172,6 +185,7 @@
   "places": 10,
   "most_seismograms": 80,
   "most_earthquakes": 9,
+  "scs_minus_s_against_prem": 0.1,
   "ScS": {
    "found": 0,
    "median_height": null
@@ -185,6 +199,7 @@
   "places": 9,
   "most_seismograms": 47,
   "most_earthquakes": 8,
+  "scs_minus_s_against_prem": -2.1,
   "ScS": {
    "found": 1,
    "median_height": 215
@@ -198,6 +213,7 @@
   "places": 7,
   "most_seismograms": 77,
   "most_earthquakes": 7,
+  "scs_minus_s_against_prem": 0.3,
   "ScS": {
    "found": 0,
    "median_height": null
@@ -211,6 +227,7 @@
   "places": 6,
   "most_seismograms": 65,
   "most_earthquakes": 27,
+  "scs_minus_s_against_prem": 2.0,
   "ScS": {
    "found": 0,
    "median_height": null
@@ -224,6 +241,7 @@
   "places": 6,
   "most_seismograms": 137,
   "most_earthquakes": 24,
+  "scs_minus_s_against_prem": -3.3,
   "ScS": {
    "found": 6,
    "median_height": 188
@@ -237,6 +255,7 @@
   "places": 3,
   "most_seismograms": 62,
   "most_earthquakes": 25,
+  "scs_minus_s_against_prem": -2.2,
   "ScS": {
    "found": 0,
    "median_height": null

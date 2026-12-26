@@ -81,6 +81,40 @@ def readings(rows):
     return out
 
 
+def mixed_stacks(rows, random, draws=100):
+    """Stacks in which every seismogram is read at the delays after S that belong to another seismogram of the same bin (see test_moveout.py).
+
+    A reflection is lost in them. The tail of S stays, because it has the same delay after S in all seismograms. Readings within
+    4 s of a seismogram's own ScS are left out.
+    """
+    t = P.DT * np.arange(len(rows[0]["trace"]))
+    traces = np.array([r["trace"] / np.interp(np.arange(-1, 1.05, 0.1) + r["scs"], t, r["trace"]).max() for r in rows])
+    s, scs = (np.array([r[k] for r in rows]) for k in ("s", "scs"))
+    before = np.array([[np.interp(r["distance"], R.REFLECTION_GRID, line) for line in ahead_of_scs(round(r["depth"], 0))] for r in rows])
+    delay = (scs - s)[:, None] - before
+    out, row = [], np.arange(len(rows))[:, None]
+    for _ in range(draws):
+        when = s[:, None] + delay[random.permutation(len(rows))]
+        ok = np.isfinite(when) & (when > s[:, None] + 2.0) & (np.abs(when - scs[:, None]) > 4.0) & (when < t[-1])
+        out.append(stack(np.where(ok, traces[row, np.round(np.where(ok, when, 0) / P.DT).astype(int)], np.nan)))
+    return np.array(out)
+
+
+def reflection_keeps(rows, height=290):
+    """Share of its amplitude that a true reflection from this height would keep with mixed times.
+
+    Its pulse is taken to be like ScS. Seismogram i read at the delay of seismogram j misses the pulse by the difference of the two delays.
+    Near 1: the stations of the bin have nearly the same distance, and the test cannot tell a reflection from the tail of S.
+    """
+    t, lag = P.DT * np.arange(len(rows[0]["trace"])), np.arange(-12, 12.05, 0.1)
+    pulse = np.mean([np.interp(r["scs"] + lag, t, r["trace"]) for r in rows], 0)
+    pulse /= pulse[np.abs(lag) < 1.5].max()
+    delay = np.array([r["scs"] - r["s"] - np.interp(r["distance"], R.REFLECTION_GRID, ahead_of_scs(round(r["depth"], 0))[KM == height][0]) for r in rows])
+    delay = delay[np.isfinite(delay)]
+    miss = (delay[:, None] - delay[None, :])[~np.eye(len(delay), dtype=bool)]
+    return float(np.mean(np.interp(miss, lag, pulse, 0, 0)))
+
+
 def stack(v):
     n = np.isfinite(v).sum(0)
     return np.where(n >= 3, np.nansum(v, 0) / np.maximum(n, 1), np.nan)
@@ -207,6 +241,10 @@ def main():
                          less_than_6_s_after_S_above_km=float(close.min()) if len(close) else None,
                          published_at_290_km=round(float(theirs[KM == 290][0]), 2), same_data_at_290_km=round(float(here[KM == 290][0]), 2), newer_at_290_km=round(float(now[KM == 290][0]), 2),
                          newer_range_at_290_km=[round(float(q), 2) for q in np.nanpercentile(again[:, KM == 290], [2.5, 97.5])])
+        for key, part in (("same_data", [rows[i] for i in mine]), ("newer", [newer[i] for i in others])):
+            at = mixed_stacks(part, random)[:, KM == 290]
+            out[name][f"{key}_reflection_would_keep"] = round(reflection_keeps(part), 2)
+            out[name][f"{key}_mixed_at_290_km"] = [round(float(q), 2) for q in (np.nanmean(at), *np.nanpercentile(at, [2.5, 97.5]))]
         ax.axhline(0, color=INK, lw=0.5)
         ax.set_xlim(-150, 400)
         ax.set_ylim(-0.5, 1.05)

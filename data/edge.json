@@ -1661,6 +1661,168 @@
   "600": -0.8,
   "800": -0.89
  },
+ "sampling": [
+  {
+   "km": 0,
+   "seismograms": 514,
+   "earthquakes": 29,
+   "distance": [
+    79.5,
+    84.6
+   ],
+   "scs": 0.29
+  },
+  {
+   "km": 150,
+   "seismograms": 546,
+   "earthquakes": 28,
+   "distance": [
+    79.2,
+    84.6
+   ],
+   "scs": 0.33
+  },
+  {
+   "km": 300,
+   "seismograms": 175,
+   "earthquakes": 17,
+   "distance": [
+    82.1,
+    84.8
+   ],
+   "scs": 0.4
+  },
+  {
+   "km": 450,
+   "seismograms": 99,
+   "earthquakes": 19,
+   "distance": [
+    81.6,
+    84.8
+   ],
+   "scs": 0.47
+  },
+  {
+   "km": 600,
+   "seismograms": 145,
+   "earthquakes": 26,
+   "distance": [
+    81.1,
+    84.8
+   ],
+   "scs": 0.45
+  },
+  {
+   "km": 750,
+   "seismograms": 444,
+   "earthquakes": 34,
+   "distance": [
+    80.3,
+    84.6
+   ],
+   "scs": 0.36
+  },
+  {
+   "km": 900,
+   "seismograms": 1420,
+   "earthquakes": 54,
+   "distance": [
+    77.7,
+    84.5
+   ],
+   "scs": 0.41
+  },
+  {
+   "km": 1050,
+   "seismograms": 1741,
+   "earthquakes": 53,
+   "distance": [
+    75.6,
+    83.8
+   ],
+   "scs": 0.46
+  },
+  {
+   "km": 1200,
+   "seismograms": 1419,
+   "earthquakes": 51,
+   "distance": [
+    74.0,
+    83.3
+   ],
+   "scs": 0.45
+  },
+  {
+   "km": 1350,
+   "seismograms": 1780,
+   "earthquakes": 49,
+   "distance": [
+    74.2,
+    83.7
+   ],
+   "scs": 0.41
+  },
+  {
+   "km": 1500,
+   "seismograms": 1043,
+   "earthquakes": 45,
+   "distance": [
+    74.7,
+    83.8
+   ],
+   "scs": 0.43
+  },
+  {
+   "km": 1650,
+   "seismograms": 247,
+   "earthquakes": 32,
+   "distance": [
+    79.0,
+    84.5
+   ],
+   "scs": 0.51
+  },
+  {
+   "km": 1800,
+   "seismograms": 97,
+   "earthquakes": 12,
+   "distance": [
+    80.8,
+    84.8
+   ],
+   "scs": 0.94
+  },
+  {
+   "km": 1950,
+   "seismograms": 21,
+   "earthquakes": 7,
+   "distance": [
+    81.7,
+    84.8
+   ],
+   "scs": 0.72
+  },
+  {
+   "km": 2100,
+   "seismograms": 4,
+   "earthquakes": 3,
+   "distance": [
+    81.2,
+    82.6
+   ],
+   "scs": 0.26
+  },
+  {
+   "km": 2250,
+   "seismograms": 6,
+   "earthquakes": 4,
+   "distance": [
+    82.6,
+    83.3
+   ],
+   "scs": 0.24
+  }
+ ],
  "line": [
   {
    "km": 0,

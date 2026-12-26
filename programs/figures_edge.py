@@ -21,7 +21,7 @@ import migrate as M
 import process as P
 import tomography
 import travel_times as TT
-from style import HERE, INK, SOFT, STACK_COLORS, STACK_NORM, WIDTH, plt
+from style import HERE, INK, SOFT, STACK_COLORS, STACK_NORM, WIDTH, ccrs, distance_scale, map_axes, plt
 
 GAP = (9, 20)                    # s: seismograms with ScS this long after S are compared
 COAST = (22, 34)                 # degrees: azimuths from Tonga-Fiji of the coast of British Columbia and southeast Alaska
@@ -227,6 +227,15 @@ def main():
     ax.set_xlabel("Distance along the section (km)")
     ax.set_ylabel("Shear velocity (%)")
     X.panel(ax, "h", "Velocity models, 40 km above the core")
+    # Which seismograms reflect near each part of the line: their number, their distances, and the size of ScS
+    out["sampling"], b = [], np.array([r["bounce"] for r in tr])
+    for x in np.arange(0, 2401, 150):
+        j = int(np.argmin(np.abs(km - x)))
+        part = [tr[i] for i in np.flatnonzero(R.distance_azimuth(lat[j], lon[j], b[:, 0], b[:, 1])[0] <= X.RADIUS)]
+        if part:
+            far = np.percentile([r["distance"] for r in part], [10, 90])
+            size = np.median([np.interp(r["scs"], P.DT * np.arange(len(r["trace"])), r["trace"]) for r in part])
+            out["sampling"].append(dict(km=int(x), seismograms=len(part), earthquakes=len({r["event"] for r in part}), distance=[round(float(v), 1) for v in far], scs=round(float(size), 2)))
     out["line"] = [dict(km=round(float(k)), percent=round(100 * float(m), 1), low=round(100 * float(p), 1), high=round(100 * float(q), 1), seismograms=int(n))
                    for k, m, p, q, n in zip(km[::4][::5], mid[::5], low[::5], high[::5], number[::5])]
     (HERE / "data/edge.json").write_text(json.dumps(out, indent=1))
@@ -234,6 +243,7 @@ def main():
 
 
 CROSS = 18.0, -160.5, 5.0        # latitude and longitude of the middle of the red band, and the radius around it (degrees)
+ENOUGH = 20, 3                   # seismograms and earthquakes that the other direction needs before the test counts
 VANUATU = 160, 172, -25, -8      # longitudes and latitudes
 
 
@@ -255,7 +265,8 @@ def crossing():
              "Vanuatu": (elo >= VANUATU[0]) & (elo < VANUATU[1]) & (ela >= VANUATU[2]) & (ela < VANUATU[3])}
     out = dict(within_degrees=CROSS[2], stations_in="the western United States")
     fig = plt.figure(figsize=(WIDTH, 3.0))
-    ax = fig.add_axes([0.075, 0.15, 0.36, 0.73])
+    flat = ccrs.PlateCarree()
+    ax = map_axes(fig, [0.05, 0.1, 0.4, 0.8], ccrs.LambertAzimuthalEqualArea(-152, 18), (-197, -118, -25, 60), 20)
     for (name, k), color in zip(parts.items(), (RED, BLUE)):
         m, p, q = median_range(level[k], event[k], random)
         azimuth = np.array([R.distance_azimuth(r["elat"], r["elon"], r["lat"], r["lon"])[1] for r, use in zip(rows, k) if use]) % 360
@@ -264,20 +275,16 @@ def crossing():
         for r, use in zip(rows, k):
             if use:
                 a = np.array([M.great_circle(r["elat"], r["elon"], r["lat"], r["lon"])[j] for j in (0, 1)])
-                ax.plot(np.where(a[1] % 360 > 0, a[1] % 360 - 360, 0), a[0], color=color, lw=0.25, alpha=0.35, zorder=1)
+                ax.plot(a[1], a[0], color=color, lw=0.25, alpha=0.35, zorder=3, transform=ccrs.Geodetic())
     turn = np.radians(np.arange(0, 361, 5))
-    ax.plot(CROSS[1] + CROSS[2] * np.sin(turn) / np.cos(np.radians(CROSS[0])), CROSS[0] + CROSS[2] * np.cos(turn), color=INK, lw=1.1, zorder=3)
-    ax.set_xlim(-200, -110)
-    ax.set_ylim(-25, 62)
-    ax.set_aspect(1 / np.cos(np.radians(20)))
-    ax.set_xticks([-180, -160, -140, -120], ["180\u00b0", "160\u00b0W", "140\u00b0W", "120\u00b0W"])
-    ax.set_yticks([-20, 0, 20, 40, 60], ["20\u00b0S", "0\u00b0", "20\u00b0N", "40\u00b0N", "60\u00b0N"])
-    ax.plot([-196, -196 + 3000 / M.KM_PER_DEGREE], [-20, -20], color=INK, lw=1.6)
-    ax.text(-196 + 1500 / M.KM_PER_DEGREE, -18.5, "3,000 km", fontsize=6.5, ha="center", va="bottom")
+    ax.plot(CROSS[1] + CROSS[2] * np.sin(turn) / np.cos(np.radians(CROSS[0])), CROSS[0] + CROSS[2] * np.cos(turn), color=INK, lw=1.1, zorder=5, transform=flat)
+    distance_scale(ax, -140, -18, 2000)
     X.panel(ax, "a", "Paths that reflect at the red band")
     ax = fig.add_axes([0.52, 0.15, 0.47, 0.73])
     for n, ((name, k), color) in enumerate(zip(parts.items(), (RED, BLUE))):
         use = k & (gap >= 12) & (gap < 18)
+        if not use.any():
+            continue
         m = trace[use].mean(0)
         ax.fill_between(T, -1.3 * n, -1.3 * n + np.where((T > 2.2) & (T < 11), np.maximum(m, 0), 0), color=color, lw=0, alpha=0.45)
         ax.plot(T, -1.3 * n + m, color=INK, lw=1.0)
@@ -292,7 +299,8 @@ def crossing():
     ax.set_xlabel("Time after S (s)")
     X.panel(ax, "b", "Mean seismograms, ScS 12\u201318 s after S")
     v, o = out["Vanuatu"], out["Tonga"]
-    out["meaning"] = ("The effect belongs to the path along the margin of the province, not to the place. This also rules out a reflector." if v["high"] < o["low"]
+    few = v["seismograms"] < ENOUGH[0] or v["earthquakes"] < ENOUGH[1]
+    out["meaning"] = ("These are too few to decide." if few else "The effect belongs to the path along the margin of the province, not to the place. This also rules out a reflector." if v["high"] < o["low"]
                       else "Both directions show it, so it belongs to the place." if v["low"] > 0.5 * o["median"] else "The ranges overlap, so this test does not decide.")
     (HERE / "data/edge_crossing.json").write_text(json.dumps(out, indent=1))
     print({k: v for k, v in out.items()})

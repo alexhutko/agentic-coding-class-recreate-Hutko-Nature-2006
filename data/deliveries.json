@@ -39,6 +39,11 @@
   "received": 866,
   "good": 509
  },
+ "NRCan": {
+  "first": 0,
+  "received": 846,
+  "good": 0
+ },
  "BGR": {
   "first": 1024,
   "received": 820,
@@ -78,11 +83,6 @@
   "first": 437,
   "received": 387,
   "good": 184
- },
- "NRCan": {
-  "first": 0,
-  "received": 387,
-  "good": 0
  },
  "LMU": {
   "first": 302,

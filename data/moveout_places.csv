@@ -1,0 +1,1107 @@
+region,lat,lon,seismograms,spread_of_ScS_minus_S,ScS_found,ScS_share_kept,ScS_confirmed,ScS_false_alarms,S_found,S_share_kept,S_confirmed,S_false_alarms
+Antarctica,-61.5,-77.08,57,5.0,False,0.89,False,0.0,False,0.63,False,0.0
+Antarctica,-60.0,-75.0,62,6.3,False,0.78,False,0.25,True,0.68,True,0.0
+Tasman Sea–New Zealand,-57.0,173.51,32,11.8,False,0.43,False,0.0,True,0.19,True,0.0
+South Pacific,-57.0,-172.72,48,13.0,False,0.45,False,0.0,True,0.27,True,0.0
+Antarctica,-57.0,-68.06,37,15.2,False,0.28,False,0.0,False,0.08,False,0.0
+Tasman Sea–New Zealand,-55.5,172.14,55,11.7,False,0.5,False,0.0,True,0.27,True,0.0
+Tasman Sea–New Zealand,-55.5,174.79,67,11.9,False,0.45,False,0.0,True,0.33,True,0.0
+South Pacific,-55.5,-174.62,62,11.6,False,0.4,False,0.0,False,0.11,False,0.0
+South Pacific,-55.5,-171.97,69,13.2,False,0.36,False,0.0,True,0.19,True,0.0
+South Pacific,-55.5,-169.32,65,14.1,True,0.1,True,0.0,False,0.14,False,0.0
+South Pacific,-55.5,-166.68,52,11.2,False,0.49,False,0.0,False,0.58,False,0.0
+Tasman Sea–New Zealand,-54.0,170.98,53,11.2,False,0.7,False,0.0,True,0.4,True,0.0
+Tasman Sea–New Zealand,-54.0,173.53,80,10.7,False,0.51,False,0.0,True,0.25,True,0.0
+Tasman Sea–New Zealand,-54.0,176.08,81,11.1,False,0.55,False,0.0,True,0.36,True,0.0
+South Pacific,-54.0,-176.26,73,9.5,False,0.62,False,0.0,True,0.15,True,0.0
+South Pacific,-54.0,-173.71,69,10.6,False,0.48,False,0.0,True,0.22,True,0.0
+South Pacific,-54.0,-171.16,87,11.9,True,0.37,True,0.0,True,0.22,True,0.0
+South Pacific,-54.0,-168.6,80,12.5,False,0.37,False,0.0,False,0.46,False,0.0
+South Pacific,-54.0,-166.05,87,11.1,False,0.42,False,0.0,False,0.02,False,0.0
+Tasman Sea–New Zealand,-52.5,172.48,64,10.7,False,0.64,False,0.0,True,0.33,True,0.0
+Tasman Sea–New Zealand,-52.5,174.95,78,10.2,False,0.77,False,0.0,True,0.38,True,0.0
+Tasman Sea–New Zealand,-52.5,177.41,62,9.7,False,1.01,False,0.0,False,0.48,False,0.0
+South Pacific,-52.5,-175.2,65,9.2,False,0.58,False,0.0,False,0.32,False,0.0
+South Pacific,-52.5,-172.73,76,10.6,False,0.49,False,0.0,False,0.32,False,0.0
+South Pacific,-52.5,-170.27,79,11.0,False,0.18,False,0.0,False,0.24,False,0.0
+South Pacific,-52.5,-167.81,78,11.2,False,0.34,False,0.0,False,0.55,False,0.0
+South Pacific,-52.5,-165.34,79,11.5,False,0.98,False,0.0,False,0.29,False,0.0
+Tasman Sea–New Zealand,-51.0,176.38,43,9.5,False,0.93,False,0.0,False,0.34,False,0.0
+South Pacific,-51.0,-176.47,43,9.2,False,0.25,False,0.0,False,0.8,False,0.0
+South Pacific,-51.0,-174.09,51,9.2,False,0.49,False,0.0,False,0.32,False,0.0
+South Pacific,-51.0,-171.7,55,8.3,False,0.5,False,0.0,False,0.66,False,0.0
+South Pacific,-51.0,-169.32,69,8.5,False,0.46,False,0.0,False,0.2,False,0.0
+South Pacific,-51.0,-166.93,77,9.6,False,0.56,False,0.0,False,0.78,False,0.0
+South Pacific,-51.0,-164.55,67,10.9,False,0.89,False,0.0,False,0.46,False,0.0
+South Pacific,-49.5,-170.61,49,6.9,False,0.88,False,0.0,False,0.71,False,0.0
+South Pacific,-49.5,-168.3,51,6.1,False,0.84,False,0.0,False,0.67,False,0.0
+South Pacific,-49.5,-165.99,50,8.4,False,0.96,False,0.25,False,0.88,False,0.0
+South Pacific,-48.0,-167.21,33,5.1,False,0.78,False,0.0,False,0.57,False,0.0
+Australia,-21.0,143.0,34,7.3,False,1.09,False,0.0,False,0.66,False,0.0
+Australia,-19.5,141.62,38,10.4,False,0.65,False,0.0,False,0.64,False,0.0
+Australia,-19.5,143.21,54,8.6,False,1.06,False,0.0,False,0.57,False,0.0
+Australia,-19.5,144.81,59,8.4,False,0.78,False,0.0,False,0.92,False,0.0
+Australia,-18.0,143.52,65,8.7,False,0.91,False,0.0,False,0.77,False,0.0
+Australia,-18.0,146.68,54,8.3,False,0.42,False,0.0,False,1.1,False,0.0
+New Guinea,-16.5,145.49,84,7.2,False,0.5,False,0.0,False,0.37,False,0.0
+New Guinea,-10.5,147.98,88,8.3,False,1.28,False,0.0,False,0.91,False,0.0
+New Guinea,-10.5,149.5,49,5.7,False,0.44,False,0.0,False,0.04,False,0.0
+New Guinea,-9.0,147.31,95,8.2,False,-0.01,False,0.0,False,0.56,False,0.0
+New Guinea,-9.0,148.83,108,8.3,False,1.04,False,0.25,False,0.23,False,0.0
+New Guinea,-9.0,150.35,119,14.2,False,0.76,False,0.0,False,0.26,False,0.0
+New Guinea,-9.0,151.87,65,17.4,False,0.35,False,0.0,False,0.63,False,0.0
+New Guinea,-9.0,153.39,53,3.3,False,0.44,False,0.0,False,1.04,False,0.0
+New Guinea,-7.5,148.27,89,7.8,False,0.78,False,0.25,False,-0.07,False,0.0
+New Guinea,-7.5,149.78,106,13.7,False,0.83,False,0.0,False,0.0,False,0.0
+New Guinea,-7.5,151.29,119,17.2,False,0.22,False,0.0,False,0.28,False,0.0
+New Guinea,-7.5,152.81,90,6.5,False,0.55,False,0.0,False,0.63,False,0.0
+New Guinea,-7.5,154.32,86,3.2,True,0.6,True,0.0,False,0.91,False,0.0
+New Guinea,-7.5,155.83,50,2.2,False,1.12,False,0.0,False,0.79,False,0.0
+New Guinea,-6.0,150.83,85,17.3,False,0.19,False,0.0,False,0.43,False,0.0
+New Guinea,-6.0,152.33,97,4.7,True,0.66,True,0.25,False,0.74,False,0.0
+New Guinea,-6.0,153.84,118,3.4,False,0.81,False,0.0,False,0.55,False,0.0
+New Guinea,-6.0,155.35,117,3.5,False,0.91,False,0.0,True,0.51,True,0.0
+New Guinea,-6.0,156.86,80,3.1,False,0.81,False,0.0,False,0.65,False,0.0
+New Guinea,-4.5,153.47,89,3.8,True,0.77,False,0.0,True,0.35,True,0.0
+New Guinea,-4.5,154.98,159,5.8,False,0.71,False,0.0,False,0.49,False,0.0
+New Guinea,-4.5,156.48,133,5.9,False,0.72,False,0.0,False,0.49,False,0.0
+New Guinea,-4.5,157.99,76,3.8,False,0.88,False,0.0,False,0.67,False,0.0
+New Guinea,-3.0,151.71,40,8.9,False,0.64,False,0.0,False,0.73,False,0.0
+New Guinea,-3.0,153.21,46,9.2,False,0.78,False,0.0,False,0.81,False,0.0
+New Guinea,-3.0,154.71,110,6.6,False,0.65,False,0.0,False,0.54,False,0.0
+New Guinea,-3.0,156.21,117,6.2,False,0.73,False,0.0,False,0.58,False,0.0
+New Guinea,-3.0,157.72,90,6.4,False,0.76,False,0.0,False,0.61,False,0.0
+New Guinea,-1.5,150.05,49,7.6,False,0.68,False,0.0,False,1.07,False,0.0
+New Guinea,-1.5,151.55,46,8.3,False,0.72,False,0.0,False,1.11,False,0.0
+New Guinea,-1.5,153.05,37,8.4,False,0.8,False,0.0,False,0.72,False,0.0
+New Guinea,-1.5,154.55,50,8.8,False,0.84,False,0.0,False,0.75,False,0.0
+New Guinea,-1.5,156.05,67,7.6,False,0.78,False,0.0,False,0.79,False,0.0
+New Guinea,-1.5,157.55,50,7.6,False,0.77,False,0.0,False,0.74,False,0.0
+Cocos–Caribbean,-1.5,-82.4,57,6.0,True,0.69,True,0.25,True,0.38,True,0.0
+Cocos–Caribbean,-1.5,-80.9,82,5.4,True,0.79,True,0.75,True,0.43,True,0.0
+Cocos–Caribbean,-1.5,-79.4,81,4.3,False,0.84,False,0.0,False,0.49,False,0.0
+Cocos–Caribbean,-1.5,-77.9,52,3.0,False,0.96,False,0.0,False,1.12,False,0.0
+New Guinea,0.0,150.0,54,9.7,False,0.62,False,0.0,False,1.05,False,0.0
+New Guinea,0.0,151.5,55,7.7,False,0.88,False,0.0,False,0.75,False,0.0
+New Guinea,0.0,153.0,52,7.2,False,1.06,False,0.0,False,0.83,False,0.0
+Cocos–Caribbean,0.0,-90.0,81,11.7,True,0.85,True,0.75,True,0.59,True,0.0
+Cocos–Caribbean,0.0,-88.5,232,10.3,True,0.82,True,1.0,True,0.53,True,0.0
+Cocos–Caribbean,0.0,-87.0,178,11.0,True,0.69,True,0.25,True,0.43,True,0.25
+Cocos–Caribbean,0.0,-85.5,110,8.6,False,0.76,False,0.0,False,0.35,False,0.0
+Cocos–Caribbean,0.0,-84.0,173,7.3,True,0.72,True,0.0,False,0.44,False,0.0
+Cocos–Caribbean,0.0,-82.5,239,6.4,True,0.8,True,0.0,True,0.57,True,0.0
+Cocos–Caribbean,0.0,-81.0,308,6.3,True,0.87,True,0.5,True,0.42,True,0.0
+Cocos–Caribbean,0.0,-79.5,270,5.5,True,0.73,True,0.25,True,0.53,True,0.0
+Cocos–Caribbean,0.0,-78.0,229,5.1,True,0.95,False,0.0,True,0.66,True,0.0
+Cocos–Caribbean,0.0,-76.5,155,4.9,True,0.89,False,0.25,True,0.52,True,0.0
+Cocos–Caribbean,0.0,-75.0,76,3.9,True,0.8,True,0.5,True,0.49,True,0.0
+New Guinea,1.5,150.05,64,9.6,False,0.8,False,0.0,False,0.66,False,0.0
+New Guinea,1.5,151.55,139,6.4,False,0.96,False,0.0,False,0.99,False,0.0
+New Guinea,1.5,153.05,138,6.6,False,0.89,False,0.0,False,0.84,False,0.0
+New Guinea,1.5,154.55,86,6.3,False,0.84,False,0.0,False,0.7,False,0.0
+Central Pacific,1.5,-151.43,103,4.6,False,0.69,False,0.0,False,0.45,False,0.0
+Central Pacific,1.5,-149.93,109,4.5,False,0.84,False,0.0,False,0.4,False,0.0
+Central Pacific,1.5,-148.43,81,5.9,False,0.73,False,0.0,False,0.84,False,0.0
+Central Pacific,1.5,-146.93,64,6.4,False,0.6,False,0.0,False,0.79,False,0.0
+Cocos–Caribbean,1.5,-91.41,79,2.2,False,1.04,False,0.0,False,0.5,False,0.0
+Cocos–Caribbean,1.5,-89.91,710,6.9,True,0.84,True,0.75,True,0.52,True,0.0
+Cocos–Caribbean,1.5,-88.41,1000,7.5,True,0.81,True,0.5,True,0.53,True,0.25
+Cocos–Caribbean,1.5,-86.91,844,8.6,True,0.77,True,1.0,True,0.54,True,0.0
+Cocos–Caribbean,1.5,-85.41,342,9.5,True,0.55,True,1.0,True,0.37,True,0.0
+Cocos–Caribbean,1.5,-83.91,343,9.6,True,0.52,True,0.0,True,0.29,True,0.25
+Cocos–Caribbean,1.5,-82.4,366,7.5,True,0.57,True,0.25,True,0.24,True,0.0
+Cocos–Caribbean,1.5,-80.9,509,6.4,True,0.6,True,0.5,True,0.27,True,0.0
+Cocos–Caribbean,1.5,-79.4,558,6.6,True,0.49,True,0.5,True,0.32,True,0.0
+Cocos–Caribbean,1.5,-77.9,497,6.8,True,0.48,True,0.5,True,0.35,True,0.0
+Cocos–Caribbean,1.5,-76.4,396,6.7,True,0.54,True,1.0,True,0.29,True,0.0
+Cocos–Caribbean,1.5,-74.9,308,6.0,True,0.73,True,0.5,True,0.33,True,0.0
+Cocos–Caribbean,1.5,-73.4,175,4.6,True,0.82,True,1.0,True,0.38,True,0.0
+Cocos–Caribbean,1.5,-71.9,87,3.5,True,0.79,True,1.0,True,0.46,True,0.0
+New Guinea,3.0,150.21,68,8.9,False,1.01,False,0.0,False,0.75,False,0.0
+New Guinea,3.0,151.71,133,5.8,False,0.95,False,0.0,False,0.88,False,0.0
+New Guinea,3.0,153.21,144,5.3,False,1.08,False,0.0,False,0.99,False,0.0
+New Guinea,3.0,154.71,129,7.2,False,0.99,False,0.0,False,0.68,False,0.0
+Central Pacific,3.0,-154.22,108,4.0,False,0.78,False,0.0,False,-0.06,False,0.0
+Central Pacific,3.0,-152.72,427,4.1,False,0.62,False,0.0,False,0.17,False,0.0
+Central Pacific,3.0,-151.21,765,3.7,False,1.05,False,0.0,False,0.41,False,0.0
+Central Pacific,3.0,-149.71,664,3.9,False,1.07,False,0.0,False,0.61,False,0.0
+Central Pacific,3.0,-148.21,307,4.8,False,0.88,False,0.0,False,0.78,False,0.0
+Central Pacific,3.0,-146.71,109,5.4,False,0.75,False,0.0,False,0.93,False,0.0
+Cocos–Caribbean,3.0,-91.13,556,8.9,True,0.67,True,0.5,True,0.38,True,0.0
+Cocos–Caribbean,3.0,-89.63,1520,8.6,True,0.74,True,0.0,True,0.45,True,0.0
+Cocos–Caribbean,3.0,-88.13,1660,9.3,True,0.73,True,0.75,True,0.48,True,0.25
+Cocos–Caribbean,3.0,-86.63,1384,11.2,True,0.73,True,0.5,True,0.55,True,0.0
+Cocos–Caribbean,3.0,-85.12,633,15.7,True,0.56,True,0.5,True,0.47,True,0.0
+Cocos–Caribbean,3.0,-83.62,494,15.0,True,0.49,True,0.25,True,0.27,True,0.25
+Cocos–Caribbean,3.0,-82.12,488,11.2,True,0.45,True,0.0,True,0.18,True,0.0
+Cocos–Caribbean,3.0,-80.62,605,7.5,True,0.48,True,0.5,True,0.15,True,0.0
+Cocos–Caribbean,3.0,-79.12,652,7.4,True,0.39,True,0.25,True,0.17,True,0.0
+Cocos–Caribbean,3.0,-77.61,751,7.4,True,0.43,True,0.0,True,0.25,True,0.0
+Cocos–Caribbean,3.0,-76.11,659,7.6,True,0.55,True,0.25,True,0.33,True,0.0
+Cocos–Caribbean,3.0,-74.61,577,7.0,True,0.57,True,1.0,True,0.27,True,0.0
+Cocos–Caribbean,3.0,-73.11,384,6.0,True,0.66,True,0.75,True,0.37,True,0.0
+Cocos–Caribbean,3.0,-71.6,217,5.8,True,0.64,True,1.0,True,0.48,True,0.0
+Cocos–Caribbean,3.0,-70.1,134,6.8,True,0.65,True,0.25,True,0.58,True,0.0
+Cocos–Caribbean,3.0,-68.6,75,7.1,True,0.55,True,0.0,True,0.49,True,0.0
+New Guinea,4.5,133.91,49,17.1,False,0.67,False,0.0,False,0.46,False,0.0
+New Guinea,4.5,138.43,43,16.6,False,0.78,False,0.25,False,0.38,False,0.0
+New Guinea,4.5,151.97,128,7.0,False,0.72,False,0.0,False,1.1,False,0.0
+New Guinea,4.5,153.47,148,7.2,False,0.7,False,0.0,False,0.75,False,0.0
+New Guinea,4.5,154.98,83,9.1,False,0.47,False,0.0,False,0.8,False,0.0
+Central Pacific,4.5,-155.37,155,3.8,False,0.76,False,0.0,False,0.32,False,0.0
+Central Pacific,4.5,-153.86,626,4.0,False,0.47,False,0.0,False,0.23,False,0.0
+Central Pacific,4.5,-152.36,1598,4.2,False,0.7,False,0.0,False,0.6,False,0.0
+Central Pacific,4.5,-150.86,2142,4.8,False,0.56,False,0.0,False,0.69,False,0.0
+Central Pacific,4.5,-149.35,1629,5.1,False,0.66,False,0.0,False,0.91,False,0.0
+Central Pacific,4.5,-147.85,564,5.4,False,0.88,False,0.0,False,0.74,False,0.0
+Central Pacific,4.5,-146.34,169,6.0,False,0.78,False,0.0,False,0.84,False,0.0
+Cocos–Caribbean,4.5,-92.17,352,10.5,False,0.39,False,0.0,False,0.29,False,0.0
+Cocos–Caribbean,4.5,-90.67,1325,10.6,False,0.5,False,0.25,False,0.32,False,0.0
+Cocos–Caribbean,4.5,-89.17,2141,11.0,True,0.61,True,0.25,True,0.38,True,0.0
+Cocos–Caribbean,4.5,-87.66,2104,12.0,True,0.62,True,0.25,True,0.39,True,0.0
+Cocos–Caribbean,4.5,-86.16,1298,15.8,True,0.6,True,0.0,True,0.46,True,0.0
+Cocos–Caribbean,4.5,-84.65,785,19.2,True,0.52,True,0.25,True,0.45,True,0.0
+Cocos–Caribbean,4.5,-83.15,574,20.4,True,0.52,True,0.0,True,0.47,True,0.0
+Cocos–Caribbean,4.5,-81.64,570,18.4,True,0.49,True,0.0,True,0.14,True,0.0
+Cocos–Caribbean,4.5,-80.14,637,14.1,True,0.41,True,0.0,True,0.02,True,0.0
+Cocos–Caribbean,4.5,-78.63,634,8.9,True,0.44,True,0.0,True,0.07,True,0.0
+Cocos–Caribbean,4.5,-77.13,785,7.9,True,0.48,True,0.0,True,0.15,True,0.0
+Cocos–Caribbean,4.5,-75.62,752,8.2,True,0.43,True,0.0,True,0.15,True,0.0
+Cocos–Caribbean,4.5,-74.12,678,7.9,True,0.44,True,0.0,True,0.22,True,0.0
+Cocos–Caribbean,4.5,-72.61,502,7.0,True,0.58,True,0.75,True,0.43,True,0.0
+Cocos–Caribbean,4.5,-71.11,411,7.2,True,0.52,True,0.5,True,0.54,True,0.0
+Cocos–Caribbean,4.5,-69.6,364,6.6,True,0.54,True,0.75,True,0.36,True,0.0
+Cocos–Caribbean,4.5,-68.1,254,6.8,True,0.48,True,0.75,True,0.2,True,0.0
+Cocos–Caribbean,4.5,-66.6,118,6.0,True,0.5,True,1.0,True,0.12,True,0.0
+New Guinea,6.0,137.25,56,15.8,False,1.01,False,0.0,False,0.46,False,0.0
+New Guinea,6.0,138.76,37,14.9,False,0.87,False,0.0,False,0.67,False,0.0
+New Guinea,6.0,140.27,35,7.8,False,0.22,False,0.0,False,1.13,False,0.0
+New Guinea,6.0,158.37,51,10.6,False,0.74,False,0.0,False,0.53,False,0.0
+Western Pacific,6.0,159.88,58,5.2,False,0.7,False,0.0,False,0.78,False,0.0
+Western Pacific,6.0,161.38,62,8.2,False,0.63,False,0.0,False,1.19,False,0.0
+Central Pacific,6.0,-156.38,201,2.9,False,0.93,False,0.0,False,0.85,False,0.0
+Central Pacific,6.0,-154.88,689,3.9,False,0.46,False,0.0,False,0.55,False,0.0
+Central Pacific,6.0,-153.37,2034,5.0,False,0.43,False,0.0,False,0.65,False,0.0
+Central Pacific,6.0,-151.86,3686,5.4,False,0.55,False,0.0,False,0.79,False,0.0
+Central Pacific,6.0,-150.35,3714,5.8,False,0.67,False,0.0,False,0.96,False,0.0
+Central Pacific,6.0,-148.84,2414,6.9,False,0.65,False,0.0,False,1.07,False,0.0
+Central Pacific,6.0,-147.33,744,8.2,False,0.77,False,0.0,True,0.7,True,0.0
+Central Pacific,6.0,-145.83,204,7.7,False,0.61,False,0.0,False,0.72,False,0.0
+Central Pacific,6.0,-144.32,94,6.4,False,0.87,False,0.25,False,0.66,False,0.0
+Central Pacific,6.0,-142.81,77,4.1,False,0.86,False,0.0,False,0.84,False,0.0
+Central Pacific,6.0,-141.3,54,2.3,True,0.78,True,0.0,False,0.92,False,0.0
+Cocos–Caribbean,6.0,-93.04,184,4.9,False,0.62,False,0.0,True,0.54,True,0.0
+Cocos–Caribbean,6.0,-91.53,922,9.7,False,0.42,False,0.0,True,0.27,True,0.0
+Cocos–Caribbean,6.0,-90.02,1677,10.9,True,0.39,True,0.0,False,0.28,False,0.0
+Cocos–Caribbean,6.0,-88.51,2094,12.1,False,0.41,False,0.0,True,0.23,True,0.0
+Cocos–Caribbean,6.0,-87.0,1576,14.3,True,0.46,True,0.0,True,0.27,True,0.0
+Cocos–Caribbean,6.0,-85.5,1072,19.0,True,0.5,True,0.0,True,0.35,True,0.0
+Cocos–Caribbean,6.0,-83.99,918,21.5,True,0.49,True,0.25,True,0.49,True,0.0
+Cocos–Caribbean,6.0,-82.48,706,23.6,True,0.44,True,0.0,True,0.63,True,0.0
+Cocos–Caribbean,6.0,-80.97,535,20.7,True,0.62,True,0.0,True,0.24,True,0.0
+Cocos–Caribbean,6.0,-79.46,552,18.0,True,0.61,True,0.0,True,0.16,True,0.0
+Cocos–Caribbean,6.0,-77.95,599,13.5,True,0.58,True,0.0,False,0.17,False,0.0
+Cocos–Caribbean,6.0,-76.45,732,12.5,True,0.46,True,0.0,True,0.09,True,0.0
+Cocos–Caribbean,6.0,-74.94,735,11.7,True,0.45,True,0.0,True,0.12,True,0.0
+Cocos–Caribbean,6.0,-73.43,600,11.1,True,0.43,True,0.0,True,0.2,True,0.0
+Cocos–Caribbean,6.0,-71.92,508,9.1,True,0.51,True,0.0,False,0.51,False,0.0
+Cocos–Caribbean,6.0,-70.41,546,8.4,True,0.47,True,0.5,True,0.26,True,0.0
+Cocos–Caribbean,6.0,-68.91,523,8.3,True,0.42,True,0.5,True,0.13,True,0.0
+Cocos–Caribbean,6.0,-67.4,353,7.8,True,0.38,True,0.75,True,-0.01,True,0.0
+Cocos–Caribbean,6.0,-65.89,175,7.8,True,0.39,True,0.25,True,-0.03,True,0.0
+South America,6.0,-64.38,47,5.3,True,0.58,True,0.0,True,0.17,True,0.25
+Central Atlantic,6.0,-40.25,55,8.7,False,0.92,False,0.0,True,0.69,True,0.0
+Central Atlantic,6.0,-38.74,113,5.4,False,0.78,False,0.0,True,0.49,True,0.0
+Central Atlantic,6.0,-37.23,76,5.8,False,0.6,False,0.0,False,0.48,False,0.0
+Philippine Sea,7.5,134.65,34,21.1,False,0.75,False,0.0,False,0.86,False,0.0
+New Guinea,7.5,140.7,37,6.5,False,0.48,False,0.0,False,1.01,False,0.0
+Western Pacific,7.5,157.35,52,14.6,False,0.87,False,0.0,False,0.71,False,0.0
+Western Pacific,7.5,160.37,74,9.7,False,0.41,False,0.0,False,0.84,False,0.0
+Western Pacific,7.5,161.88,93,12.5,False,0.26,False,0.0,False,0.95,False,0.0
+Western Pacific,7.5,163.4,82,14.5,False,0.28,False,0.0,False,0.95,False,0.0
+Central Pacific,7.5,-157.27,187,2.6,False,0.96,False,0.0,False,0.94,False,0.0
+Central Pacific,7.5,-155.75,771,5.0,False,0.52,False,0.0,False,0.38,False,0.0
+Central Pacific,7.5,-154.24,1920,5.5,False,0.52,False,0.0,False,0.82,False,0.0
+Central Pacific,7.5,-152.73,3720,5.7,False,0.63,False,0.0,False,0.93,False,0.0
+Central Pacific,7.5,-151.21,4753,6.9,False,0.64,False,0.0,False,1.04,False,0.0
+Central Pacific,7.5,-149.7,4188,7.9,False,0.61,False,0.0,False,1.03,False,0.0
+Central Pacific,7.5,-148.19,2280,8.4,False,0.84,False,0.0,False,0.96,False,0.0
+Central Pacific,7.5,-146.67,740,9.0,False,0.7,False,0.0,False,0.77,False,0.0
+Central Pacific,7.5,-145.16,252,7.0,False,0.79,False,0.0,False,0.82,False,0.0
+Central Pacific,7.5,-143.65,164,4.8,False,0.96,False,0.0,False,0.81,False,0.0
+Central Pacific,7.5,-142.14,98,3.0,True,0.93,False,0.0,False,0.75,False,0.0
+Central Pacific,7.5,-140.62,63,1.9,False,0.92,False,0.25,False,0.82,False,0.0
+Cocos–Caribbean,7.5,-93.72,92,4.1,True,0.63,True,0.0,False,0.67,False,0.0
+Cocos–Caribbean,7.5,-92.21,541,8.3,False,0.55,False,0.0,True,0.51,True,0.0
+Cocos–Caribbean,7.5,-90.7,1269,9.5,True,0.43,True,0.0,True,0.29,True,0.0
+Cocos–Caribbean,7.5,-89.18,1654,10.0,True,0.47,True,0.0,True,0.23,True,0.0
+Cocos–Caribbean,7.5,-87.67,1399,11.7,True,0.49,True,0.0,True,0.12,True,0.0
+Cocos–Caribbean,7.5,-86.16,1232,14.6,True,0.33,True,0.0,False,0.18,False,0.0
+Cocos–Caribbean,7.5,-84.64,1017,18.5,False,0.34,False,0.0,False,0.3,False,0.0
+Cocos–Caribbean,7.5,-83.13,878,22.2,True,0.31,True,0.0,True,0.49,True,0.0
+Cocos–Caribbean,7.5,-81.62,648,23.5,False,0.51,False,0.0,False,0.77,False,0.0
+Cocos–Caribbean,7.5,-80.11,526,21.4,True,0.6,True,0.0,False,0.34,False,0.0
+Cocos–Caribbean,7.5,-78.59,531,19.6,True,0.54,True,0.0,True,0.29,True,0.0
+Cocos–Caribbean,7.5,-77.08,653,17.8,True,0.47,True,0.0,True,0.25,True,0.0
+Cocos–Caribbean,7.5,-75.57,711,18.0,True,0.4,True,0.25,True,0.17,True,0.0
+Cocos–Caribbean,7.5,-74.05,607,17.3,True,0.36,True,0.0,True,0.13,True,0.0
+Cocos–Caribbean,7.5,-72.54,543,15.9,True,0.44,True,0.0,False,0.32,False,0.0
+Cocos–Caribbean,7.5,-71.03,571,13.9,True,0.45,True,0.0,True,0.28,True,0.0
+Cocos–Caribbean,7.5,-69.51,612,12.9,True,0.4,True,0.25,True,0.14,True,0.0
+Cocos–Caribbean,7.5,-68.0,472,11.6,True,0.36,True,0.0,True,0.02,True,0.0
+Cocos–Caribbean,7.5,-66.49,291,9.3,True,0.37,True,0.75,True,0.01,True,0.25
+South America,7.5,-64.98,137,7.5,True,0.42,True,0.5,True,0.1,True,0.0
+South America,7.5,-63.46,52,4.4,True,0.64,True,0.0,True,0.18,True,0.25
+Central Atlantic,7.5,-40.77,98,4.8,False,0.58,False,0.0,True,0.56,True,0.0
+Central Atlantic,7.5,-39.26,160,4.8,False,0.56,False,0.0,False,0.36,False,0.0
+Central Atlantic,7.5,-37.74,147,4.8,False,0.5,False,0.0,False,0.27,False,0.0
+Central Atlantic,7.5,-36.23,58,4.6,False,0.23,False,0.25,False,0.43,False,0.0
+Philippine Sea,9.0,139.72,34,6.4,True,0.62,False,0.0,False,0.51,False,0.0
+Western Pacific,9.0,157.94,68,16.0,False,0.84,False,0.0,False,0.63,False,0.0
+Western Pacific,9.0,159.46,77,18.2,False,0.78,False,0.0,False,0.85,False,0.0
+Western Pacific,9.0,160.98,65,13.5,False,0.16,False,0.0,False,0.99,False,0.0
+Western Pacific,9.0,162.5,85,15.2,False,0.24,False,0.0,False,0.99,False,0.0
+Central Pacific,9.0,-158.01,121,3.8,False,0.95,False,0.0,False,1.05,False,0.0
+Central Pacific,9.0,-156.49,719,5.3,False,0.67,False,0.0,False,0.48,False,0.0
+Central Pacific,9.0,-154.98,1846,5.6,False,0.55,False,0.25,False,0.85,False,0.0
+Central Pacific,9.0,-153.46,3032,6.5,False,0.66,False,0.0,False,0.94,False,0.0
+Central Pacific,9.0,-151.94,4113,7.4,False,0.68,False,0.0,False,1.11,False,0.0
+Central Pacific,9.0,-150.42,4247,8.2,False,0.61,False,0.0,False,0.95,False,0.0
+Central Pacific,9.0,-148.9,2889,8.5,False,0.65,False,0.0,False,0.95,False,0.0
+Central Pacific,9.0,-147.38,1354,8.7,False,0.62,False,0.0,False,0.68,False,0.0
+Central Pacific,9.0,-145.86,544,8.0,False,0.72,False,0.0,False,0.87,False,0.0
+Central Pacific,9.0,-144.34,244,5.3,False,1.0,False,0.0,True,0.68,True,0.0
+Central Pacific,9.0,-142.83,141,3.6,False,0.9,False,0.25,False,0.66,False,0.0
+Central Pacific,9.0,-141.31,87,1.9,False,1.08,False,0.5,False,0.79,False,0.0
+Cocos–Caribbean,9.0,-94.23,53,17.2,False,0.44,False,0.0,True,0.54,True,0.0
+Cocos–Caribbean,9.0,-92.71,409,16.1,True,0.5,True,0.0,True,0.54,True,0.0
+Cocos–Caribbean,9.0,-91.19,856,13.6,True,0.42,True,0.0,True,0.41,True,0.0
+Cocos–Caribbean,9.0,-89.67,1214,11.5,True,0.42,True,0.0,True,0.29,True,0.0
+Cocos–Caribbean,9.0,-88.15,1150,9.0,True,0.54,True,0.25,True,0.16,True,0.0
+Cocos–Caribbean,9.0,-86.63,1057,10.9,False,0.33,False,0.0,False,0.15,False,0.0
+Cocos–Caribbean,9.0,-85.12,1008,14.2,False,0.07,False,0.0,False,0.28,False,0.0
+Cocos–Caribbean,9.0,-83.6,762,17.6,False,0.14,False,0.0,False,0.28,False,0.0
+Cocos–Caribbean,9.0,-82.08,594,19.8,True,0.2,True,0.0,False,0.33,False,0.0
+Cocos–Caribbean,9.0,-80.56,404,20.2,False,0.61,False,0.0,False,0.47,False,0.0
+Cocos–Caribbean,9.0,-79.04,456,19.9,True,0.56,True,0.0,True,0.34,True,0.0
+Cocos–Caribbean,9.0,-77.52,557,20.4,True,0.49,True,0.0,True,0.3,True,0.0
+Cocos–Caribbean,9.0,-76.0,643,20.8,True,0.44,True,0.5,True,0.24,True,0.0
+Cocos–Caribbean,9.0,-74.48,577,20.9,True,0.38,True,0.0,True,0.21,True,0.0
+Cocos–Caribbean,9.0,-72.97,477,19.7,True,0.45,True,0.0,True,0.3,True,0.0
+Cocos–Caribbean,9.0,-71.45,480,17.1,True,0.59,True,0.0,True,0.38,True,0.0
+Cocos–Caribbean,9.0,-69.93,542,15.3,True,0.57,True,0.0,True,0.26,True,0.0
+Cocos–Caribbean,9.0,-68.41,517,14.9,True,0.42,True,0.0,True,0.18,True,0.0
+Cocos–Caribbean,9.0,-66.89,363,14.4,True,0.36,True,0.0,True,0.13,True,0.25
+Cocos–Caribbean,9.0,-65.37,157,12.7,True,0.32,True,0.0,True,0.17,True,0.25
+South America,9.0,-63.85,97,10.6,True,0.48,True,0.25,False,0.54,False,0.0
+Central Atlantic,9.0,-41.07,125,5.2,False,0.52,False,0.0,False,0.34,False,0.0
+Central Atlantic,9.0,-39.55,188,4.7,False,0.25,False,0.0,False,0.24,False,0.0
+Central Atlantic,9.0,-38.04,169,4.3,False,0.21,False,0.0,False,0.35,False,0.0
+Central Atlantic,9.0,-36.52,81,4.1,False,-0.07,False,0.0,False,-0.15,False,0.0
+Philippine Sea,10.5,126.62,31,19.7,False,0.32,False,0.0,False,0.37,False,0.25
+Philippine Sea,10.5,128.15,43,22.4,False,0.43,False,0.0,False,0.33,False,0.0
+Western Pacific,10.5,155.61,56,10.1,False,0.52,False,0.0,False,0.89,False,0.0
+Western Pacific,10.5,157.13,76,11.7,False,0.55,False,0.0,False,1.06,False,0.0
+Western Pacific,10.5,-179.99,36,3.1,False,0.52,False,0.0,False,0.26,False,0.0
+Western Pacific,10.5,-178.46,33,3.1,False,1.19,False,0.0,False,0.27,False,0.0
+Central Pacific,10.5,-157.1,630,4.8,False,0.68,False,0.0,False,0.73,False,0.0
+Central Pacific,10.5,-155.58,1614,5.4,False,0.65,False,0.0,False,0.82,False,0.0
+Central Pacific,10.5,-154.05,2454,7.0,False,0.55,False,0.0,False,0.93,False,0.0
+Central Pacific,10.5,-152.53,2877,7.9,True,0.65,True,0.0,False,1.01,False,0.0
+Central Pacific,10.5,-151.0,2761,8.5,False,0.82,False,0.0,False,1.01,False,0.0
+Central Pacific,10.5,-149.47,2239,8.5,False,0.72,False,0.0,False,0.95,False,0.0
+Central Pacific,10.5,-147.95,1473,8.7,False,0.48,False,0.0,False,0.65,False,0.0
+Central Pacific,10.5,-146.42,644,7.8,False,0.55,False,0.0,False,0.75,False,0.0
+Central Pacific,10.5,-144.9,240,5.1,False,0.85,False,0.0,True,0.66,True,0.0
+Central Pacific,10.5,-143.37,119,3.8,False,0.89,False,0.0,False,0.58,False,0.0
+Central Pacific,10.5,-141.85,53,2.0,False,0.96,False,0.0,False,,False,0.0
+Cocos–Caribbean,10.5,-93.03,324,19.4,True,0.33,True,0.0,True,0.44,True,0.0
+Cocos–Caribbean,10.5,-91.5,655,16.8,True,0.36,True,0.0,True,0.47,True,0.0
+Cocos–Caribbean,10.5,-89.98,911,15.7,True,0.34,True,0.0,True,0.4,True,0.0
+Cocos–Caribbean,10.5,-88.45,933,12.6,True,0.3,True,0.0,True,0.34,True,0.0
+Cocos–Caribbean,10.5,-86.93,845,10.5,True,0.22,True,0.0,False,0.4,False,0.0
+Cocos–Caribbean,10.5,-85.4,786,10.8,False,0.18,False,0.0,False,0.52,False,0.0
+Cocos–Caribbean,10.5,-83.88,727,12.9,False,-0.22,False,0.0,False,0.34,False,0.0
+Cocos–Caribbean,10.5,-82.35,451,14.8,False,0.04,False,0.0,False,0.26,False,0.0
+Cocos–Caribbean,10.5,-80.83,309,16.1,False,0.42,False,0.0,False,0.39,False,0.0
+Cocos–Caribbean,10.5,-79.3,300,17.2,True,0.53,True,0.0,True,0.34,True,0.0
+Cocos–Caribbean,10.5,-77.77,397,19.3,True,0.53,True,0.25,True,0.31,True,0.25
+Cocos–Caribbean,10.5,-76.25,448,20.0,True,0.48,True,0.0,True,0.23,True,0.0
+Cocos–Caribbean,10.5,-74.72,424,20.9,True,0.39,True,0.0,True,0.24,True,0.0
+Cocos–Caribbean,10.5,-73.2,367,19.5,True,0.39,True,0.0,False,0.37,False,0.0
+Cocos–Caribbean,10.5,-71.67,403,15.3,True,0.55,True,0.0,False,0.45,False,0.25
+Cocos–Caribbean,10.5,-70.15,441,13.5,True,0.75,True,0.25,True,0.45,True,0.0
+Cocos–Caribbean,10.5,-68.62,416,12.5,True,0.71,True,0.5,True,0.45,True,0.0
+Cocos–Caribbean,10.5,-67.1,316,13.6,True,0.66,True,0.25,False,0.58,False,0.0
+Cocos–Caribbean,10.5,-65.57,169,15.2,True,0.52,True,0.0,True,0.5,True,0.25
+South America,10.5,-64.04,85,15.6,True,0.41,True,0.0,False,0.7,False,0.0
+Central Atlantic,10.5,-41.16,100,5.5,False,0.23,False,0.0,False,0.02,False,0.0
+Central Atlantic,10.5,-39.64,161,4.8,False,0.01,False,0.0,False,-1.36,False,0.0
+Central Atlantic,10.5,-38.11,120,4.1,False,0.06,False,0.0,False,-3.21,False,0.0
+Central Atlantic,10.5,-36.58,42,4.0,False,-0.35,False,0.0,False,,False,0.0
+Western Pacific,12.0,153.35,51,7.0,False,0.6,False,0.0,False,0.81,False,0.0
+Western Pacific,12.0,154.88,67,8.5,False,0.62,False,0.0,False,1.03,False,0.0
+Western Pacific,12.0,156.42,77,12.1,False,0.51,False,0.0,False,1.12,False,0.0
+Western Pacific,12.0,157.95,86,11.8,False,0.71,False,0.0,False,0.98,False,0.0
+Western Pacific,12.0,159.49,77,10.0,False,0.62,False,0.0,False,0.74,False,0.0
+Western Pacific,12.0,177.89,33,2.6,False,0.48,False,0.0,False,0.91,False,0.25
+Western Pacific,12.0,179.42,49,3.7,False,1.0,False,0.0,False,0.29,False,0.0
+Western Pacific,12.0,-179.05,66,4.4,False,1.12,False,0.0,False,0.52,False,0.0
+Central Pacific,12.0,-177.51,85,5.3,False,0.93,False,0.0,False,0.4,False,0.0
+Central Pacific,12.0,-175.98,70,5.4,False,0.54,False,0.0,False,0.48,False,0.0
+Central Pacific,12.0,-174.45,75,5.4,False,0.59,False,0.0,False,0.58,False,0.0
+Central Pacific,12.0,-157.58,479,4.1,False,0.62,False,0.0,False,0.82,False,0.0
+Central Pacific,12.0,-156.04,1403,4.9,False,0.61,False,0.0,False,0.95,False,0.0
+Central Pacific,12.0,-154.51,2102,6.9,False,0.53,False,0.0,False,0.92,False,0.0
+Central Pacific,12.0,-152.98,2173,7.8,False,0.79,False,0.0,False,0.85,False,0.0
+Central Pacific,12.0,-151.44,1584,8.3,True,0.69,True,0.0,False,0.71,False,0.0
+Central Pacific,12.0,-149.91,1324,8.4,False,1.01,False,0.0,False,0.86,False,0.0
+Central Pacific,12.0,-148.38,884,8.5,False,0.42,False,0.0,False,0.71,False,0.0
+Central Pacific,12.0,-146.84,477,6.9,False,0.5,False,0.0,False,0.84,False,0.0
+Central Pacific,12.0,-145.31,186,4.2,False,0.64,False,0.0,False,0.68,False,0.0
+Central Pacific,12.0,-143.77,72,3.0,True,0.91,False,0.0,False,0.81,False,0.0
+Cocos–Caribbean,12.0,-93.17,219,17.6,True,0.25,True,0.0,True,0.35,True,0.0
+Cocos–Caribbean,12.0,-91.64,509,19.0,True,0.25,True,0.0,True,0.43,True,0.0
+Cocos–Caribbean,12.0,-90.1,720,16.9,True,0.25,True,0.0,True,0.42,True,0.0
+Cocos–Caribbean,12.0,-88.57,721,14.1,True,0.24,True,0.0,True,0.42,True,0.0
+Cocos–Caribbean,12.0,-87.04,773,11.9,False,0.14,False,0.0,False,0.42,False,0.0
+Cocos–Caribbean,12.0,-85.5,651,9.9,False,0.09,False,0.0,False,0.31,False,0.0
+Cocos–Caribbean,12.0,-83.97,562,9.7,False,-0.1,False,0.0,False,0.26,False,0.0
+Cocos–Caribbean,12.0,-82.43,337,10.2,False,0.43,False,0.0,False,0.26,False,0.0
+Cocos–Caribbean,12.0,-80.9,233,12.0,False,0.4,False,0.0,False,0.5,False,0.0
+Cocos–Caribbean,12.0,-79.37,192,14.2,False,0.56,False,0.0,True,0.39,True,0.0
+Cocos–Caribbean,12.0,-77.83,235,15.7,True,0.46,True,0.0,True,0.22,True,0.0
+Cocos–Caribbean,12.0,-76.3,268,15.7,True,0.45,True,0.25,True,0.17,True,0.0
+Cocos–Caribbean,12.0,-74.77,229,15.6,False,0.51,False,0.0,True,0.31,True,0.0
+Cocos–Caribbean,12.0,-73.23,174,14.6,False,0.63,False,0.25,False,0.48,False,0.0
+Cocos–Caribbean,12.0,-71.7,211,12.9,True,0.51,True,0.5,False,0.47,False,0.0
+Cocos–Caribbean,12.0,-70.17,292,10.9,False,0.72,False,0.0,False,0.62,False,0.0
+Cocos–Caribbean,12.0,-68.63,308,9.3,True,0.74,True,0.25,True,0.56,True,0.0
+Cocos–Caribbean,12.0,-67.1,208,8.2,True,0.72,True,0.25,False,0.68,False,0.0
+Cocos–Caribbean,12.0,-65.57,149,13.1,True,0.57,True,0.0,False,0.58,False,0.0
+South America,12.0,-64.03,80,16.2,True,0.49,True,0.0,False,0.86,False,0.0
+Central Atlantic,12.0,-41.03,78,5.4,False,0.15,False,0.0,False,-0.39,False,0.0
+Central Atlantic,12.0,-39.5,96,4.9,False,-0.03,False,0.0,False,-0.39,False,0.0
+Central Atlantic,12.0,-37.96,56,4.2,False,0.06,False,0.0,False,0.31,False,0.0
+Western Pacific,13.5,152.72,45,8.8,False,0.6,False,0.0,False,0.82,False,0.0
+Western Pacific,13.5,154.26,67,5.6,False,0.53,False,0.0,False,0.86,False,0.0
+Western Pacific,13.5,155.8,80,8.3,False,0.77,False,0.0,False,0.66,False,0.0
+Western Pacific,13.5,157.35,91,10.7,False,0.7,False,0.0,False,0.79,False,0.0
+Western Pacific,13.5,158.89,98,9.5,False,0.92,False,0.0,False,0.68,False,0.0
+Western Pacific,13.5,160.43,80,6.5,False,0.89,False,0.0,False,0.76,False,0.0
+Western Pacific,13.5,178.94,55,4.2,False,1.07,False,0.0,False,0.33,False,0.25
+Western Pacific,13.5,-179.51,66,5.2,False,1.08,False,0.0,False,1.07,False,0.25
+Central Pacific,13.5,-177.97,112,7.6,False,0.62,False,0.0,False,0.56,False,0.0
+Central Pacific,13.5,-176.43,140,8.7,False,0.52,False,0.25,False,0.62,False,0.0
+Central Pacific,13.5,-174.89,148,8.2,False,0.6,False,0.0,False,0.63,False,0.0
+Central Pacific,13.5,-173.34,124,7.5,False,0.63,False,0.0,False,0.95,False,0.0
+Central Pacific,13.5,-171.8,58,5.0,False,0.58,False,0.0,False,0.41,False,0.0
+Central Pacific,13.5,-159.46,56,4.2,False,0.9,False,0.0,False,1.01,False,0.0
+Central Pacific,13.5,-157.92,471,3.8,False,0.84,False,0.0,False,1.07,False,0.0
+Central Pacific,13.5,-156.37,1114,4.6,False,0.6,False,0.0,False,1.0,False,0.0
+Central Pacific,13.5,-154.83,1814,6.8,False,0.96,False,0.0,False,0.88,False,0.0
+Central Pacific,13.5,-153.29,1776,7.4,False,1.03,False,0.0,False,0.86,False,0.0
+Central Pacific,13.5,-151.75,1189,7.3,False,1.07,False,0.0,False,0.7,False,0.0
+Central Pacific,13.5,-150.2,768,7.9,False,0.46,False,0.0,False,0.72,False,0.0
+Central Pacific,13.5,-148.66,477,6.9,False,0.48,False,0.0,False,0.63,False,0.0
+Central Pacific,13.5,-147.12,315,3.8,False,0.7,False,0.0,False,0.83,False,0.25
+Central Pacific,13.5,-145.58,137,3.4,False,0.88,False,0.0,False,0.88,False,0.0
+Cocos–Caribbean,13.5,-93.13,146,10.0,False,0.52,False,0.0,False,0.3,False,0.0
+Cocos–Caribbean,13.5,-91.58,290,16.5,False,0.15,False,0.0,True,0.26,True,0.0
+Cocos–Caribbean,13.5,-90.04,456,15.8,True,-0.07,True,0.25,True,0.28,True,0.0
+Cocos–Caribbean,13.5,-88.5,484,13.9,True,-0.1,True,0.0,True,0.33,True,0.0
+Cocos–Caribbean,13.5,-86.96,526,12.4,True,0.08,True,0.0,True,0.51,True,0.0
+Cocos–Caribbean,13.5,-85.41,496,10.9,False,0.2,False,0.0,False,0.28,False,0.0
+Cocos–Caribbean,13.5,-83.87,376,9.4,False,0.38,False,0.0,False,-0.15,False,0.0
+Cocos–Caribbean,13.5,-82.33,243,9.1,False,0.63,False,0.0,False,0.33,False,0.0
+Cocos–Caribbean,13.5,-80.79,141,11.5,False,0.87,False,0.0,False,0.63,False,0.0
+Cocos–Caribbean,13.5,-79.24,130,13.0,False,0.84,False,0.0,False,0.63,False,0.0
+Cocos–Caribbean,13.5,-77.7,155,12.3,False,0.62,False,0.0,False,0.22,False,0.0
+Cocos–Caribbean,13.5,-76.16,164,11.9,False,0.67,False,0.0,True,0.29,True,0.0
+Cocos–Caribbean,13.5,-74.61,123,11.8,False,0.6,False,0.0,False,0.37,False,0.0
+Cocos–Caribbean,13.5,-73.07,96,10.0,False,0.56,False,0.0,False,0.38,False,0.0
+Cocos–Caribbean,13.5,-71.53,69,9.1,True,0.96,False,0.0,True,0.48,True,0.0
+Cocos–Caribbean,13.5,-69.99,79,8.7,False,0.97,False,0.0,False,0.79,False,0.5
+Cocos–Caribbean,13.5,-68.44,106,7.0,False,0.65,False,0.0,False,0.58,False,0.0
+Cocos–Caribbean,13.5,-66.9,111,10.5,True,0.65,True,0.0,False,0.57,False,0.0
+Cocos–Caribbean,13.5,-65.36,72,14.4,True,0.53,True,0.0,False,0.64,False,0.0
+Central Atlantic,13.5,-40.68,46,5.3,False,0.56,False,0.25,False,0.13,False,0.0
+Central Atlantic,13.5,-39.13,40,5.5,False,0.64,False,0.0,False,0.65,False,0.0
+Western Pacific,15.0,159.95,94,6.9,False,0.82,False,0.0,False,0.57,False,0.0
+Western Pacific,15.0,161.5,66,4.6,False,0.75,False,0.0,False,0.64,False,0.0
+Western Pacific,15.0,163.06,31,4.8,False,1.26,False,0.0,False,0.57,False,0.0
+Western Pacific,15.0,-178.31,79,10.8,False,1.13,False,0.0,False,0.65,False,0.0
+Central Pacific,15.0,-176.76,162,12.5,False,0.64,False,0.0,False,0.71,False,0.0
+Central Pacific,15.0,-175.2,211,12.9,False,0.45,False,0.0,False,0.67,False,0.0
+Central Pacific,15.0,-173.65,181,10.9,False,0.52,False,0.0,False,0.75,False,0.0
+Central Pacific,15.0,-172.1,194,10.5,False,0.54,False,0.0,False,0.46,False,0.0
+Central Pacific,15.0,-170.54,126,7.1,False,0.27,False,0.0,False,0.46,False,0.0
+Central Pacific,15.0,-161.23,52,3.3,False,0.98,False,0.0,False,0.85,False,0.0
+Central Pacific,15.0,-159.67,111,3.5,False,0.91,False,0.0,False,1.01,False,0.0
+Central Pacific,15.0,-158.12,368,4.2,False,0.97,False,0.0,False,1.45,False,0.0
+Central Pacific,15.0,-156.57,894,5.1,False,0.69,False,0.0,False,0.92,False,0.25
+Central Pacific,15.0,-155.02,1460,6.4,False,0.47,False,0.0,False,0.83,False,0.0
+Central Pacific,15.0,-153.46,1378,6.4,False,1.13,False,0.0,False,0.72,False,0.0
+Central Pacific,15.0,-151.91,984,6.0,False,1.26,False,0.0,False,0.69,False,0.0
+Central Pacific,15.0,-150.36,496,6.1,False,0.84,False,0.0,False,0.61,False,0.0
+Central Pacific,15.0,-148.8,273,3.6,False,0.79,False,0.0,False,0.76,False,0.0
+Central Pacific,15.0,-147.25,191,2.6,False,0.89,False,0.0,False,0.85,False,0.0
+Central Pacific,15.0,-145.7,59,2.8,False,0.91,False,0.0,False,0.8,False,0.0
+Cocos–Caribbean,15.0,-94.45,111,11.9,False,0.58,False,0.25,False,0.5,False,0.0
+Cocos–Caribbean,15.0,-92.9,210,11.4,False,0.57,False,0.0,False,0.32,False,0.0
+Cocos–Caribbean,15.0,-91.35,242,13.9,True,0.44,True,0.0,True,0.25,True,0.0
+Cocos–Caribbean,15.0,-89.79,224,15.2,False,-0.02,False,0.0,False,0.35,False,0.0
+Cocos–Caribbean,15.0,-88.24,288,14.5,False,-0.45,False,0.0,False,0.46,False,0.0
+Cocos–Caribbean,15.0,-86.69,298,13.0,False,-0.27,False,0.0,False,1.04,False,0.0
+Cocos–Caribbean,15.0,-85.13,256,11.7,False,0.12,False,0.0,False,1.17,False,0.0
+Cocos–Caribbean,15.0,-83.58,203,10.4,False,0.52,False,0.0,False,0.24,False,0.0
+Cocos–Caribbean,15.0,-82.03,121,10.5,False,0.65,False,0.25,False,0.21,False,0.0
+Cocos–Caribbean,15.0,-80.48,88,17.1,False,0.4,False,0.0,False,0.13,False,0.0
+Cocos–Caribbean,15.0,-78.92,109,16.6,False,0.47,False,0.0,False,0.48,False,0.0
+Cocos–Caribbean,15.0,-77.37,128,13.5,False,0.66,False,0.0,False,0.3,False,0.0
+Cocos–Caribbean,15.0,-75.82,110,12.3,False,0.76,False,0.0,True,0.38,True,0.0
+Cocos–Caribbean,15.0,-74.26,68,12.5,False,0.73,False,0.0,False,0.42,False,0.0
+Cocos–Caribbean,15.0,-72.71,37,11.8,False,0.59,False,0.0,False,0.38,False,0.0
+South Asia,16.5,78.22,31,3.8,False,0.93,False,0.0,False,0.55,False,0.0
+Southeast Asia,16.5,101.69,40,6.3,False,0.72,False,0.0,False,0.77,False,0.0
+Southeast Asia,16.5,103.25,42,5.5,False,0.87,False,0.0,False,0.69,False,0.0
+Philippine Sea,16.5,131.41,44,16.3,False,0.48,False,0.0,False,0.76,False,0.0
+Philippine Sea,16.5,132.98,47,17.0,False,0.54,False,0.0,False,0.68,False,0.0
+Philippine Sea,16.5,134.54,40,18.9,False,0.61,False,0.0,False,0.57,False,0.0
+Western Pacific,16.5,162.7,38,6.4,False,0.96,False,0.0,False,0.51,False,0.0
+Western Pacific,16.5,-178.53,53,12.2,False,0.62,False,0.0,False,0.63,False,0.0
+Central Pacific,16.5,-176.96,84,12.9,False,0.86,False,0.0,False,0.67,False,0.0
+Central Pacific,16.5,-175.4,154,13.3,False,0.99,False,0.0,False,0.77,False,0.0
+Central Pacific,16.5,-173.83,234,13.8,False,0.44,False,0.0,False,0.48,False,0.0
+Central Pacific,16.5,-172.27,333,11.3,False,0.42,False,0.0,False,0.4,False,0.0
+Central Pacific,16.5,-170.7,388,10.2,False,0.5,False,0.0,False,0.3,False,0.0
+Central Pacific,16.5,-169.14,280,8.6,False,0.57,False,0.0,False,0.36,False,0.0
+Central Pacific,16.5,-162.88,46,3.5,False,0.66,False,0.0,False,0.93,False,0.0
+Central Pacific,16.5,-161.32,84,3.9,False,1.03,False,0.0,False,1.05,False,0.0
+Central Pacific,16.5,-159.75,138,4.2,False,0.96,False,0.0,False,1.24,False,0.0
+Central Pacific,16.5,-158.19,300,4.6,False,0.94,False,0.0,False,1.63,False,0.0
+Central Pacific,16.5,-156.62,586,5.4,False,0.65,False,0.0,False,0.92,False,0.0
+Central Pacific,16.5,-155.06,901,5.8,False,0.61,False,0.0,False,0.87,False,0.0
+Central Pacific,16.5,-153.5,908,5.1,False,1.56,False,0.25,True,0.68,True,0.0
+Central Pacific,16.5,-151.93,690,4.9,False,1.23,False,0.0,False,0.68,False,0.0
+Central Pacific,16.5,-150.37,315,3.6,False,0.59,False,0.0,False,0.65,False,0.0
+Central Pacific,16.5,-148.8,145,2.8,False,0.75,False,0.0,False,0.91,False,0.0
+Central Pacific,16.5,-147.24,77,2.5,False,0.72,False,0.0,False,0.61,False,0.0
+Cocos–Caribbean,16.5,-94.05,199,10.9,False,0.59,False,0.0,False,0.36,False,0.0
+Cocos–Caribbean,16.5,-92.48,305,12.7,True,0.42,True,0.25,False,0.29,False,0.0
+Cocos–Caribbean,16.5,-90.92,300,13.9,True,0.47,True,0.25,False,0.25,False,0.0
+Cocos–Caribbean,16.5,-89.35,167,14.4,False,0.15,False,0.0,False,0.36,False,0.0
+Cocos–Caribbean,16.5,-87.79,150,13.6,False,-0.11,False,0.0,False,0.51,False,0.0
+Cocos–Caribbean,16.5,-86.23,142,14.0,False,0.09,False,0.0,False,0.29,False,0.0
+Cocos–Caribbean,16.5,-84.66,101,12.6,False,0.01,False,0.0,False,0.67,False,0.0
+Cocos–Caribbean,16.5,-83.1,69,12.4,False,0.11,False,0.0,False,0.41,False,0.0
+Cocos–Caribbean,16.5,-81.53,52,14.6,False,0.07,False,0.0,False,0.58,False,0.0
+Cocos–Caribbean,16.5,-79.97,49,19.6,False,0.49,False,0.0,False,0.92,False,0.0
+Cocos–Caribbean,16.5,-78.4,78,17.9,True,0.46,True,0.0,False,0.82,False,0.0
+South Asia,18.0,83.59,57,6.9,False,0.73,False,0.0,False,0.8,False,0.0
+South Asia,18.0,85.17,51,7.5,False,0.83,False,0.0,False,0.36,False,0.0
+Southeast Asia,18.0,100.94,47,5.9,False,0.7,False,0.0,False,0.72,False,0.25
+Southeast Asia,18.0,102.52,58,5.7,False,1.05,False,0.0,False,0.45,False,0.0
+Southeast Asia,18.0,104.09,78,4.6,False,1.11,False,0.25,False,0.57,False,0.0
+Southeast Asia,18.0,105.67,60,4.2,False,0.56,False,0.25,False,0.59,False,0.0
+Central Pacific,18.0,-177.05,67,17.2,False,0.63,False,0.0,False,0.63,False,0.0
+Central Pacific,18.0,-175.47,94,18.0,False,0.43,False,0.25,True,0.44,True,0.0
+Central Pacific,18.0,-173.89,209,14.6,False,0.31,False,0.0,False,0.34,False,0.0
+Central Pacific,18.0,-172.31,476,10.3,False,0.37,False,0.0,True,0.27,True,0.0
+Central Pacific,18.0,-170.74,623,9.1,False,0.47,False,0.0,False,0.4,False,0.0
+Central Pacific,18.0,-169.16,583,7.8,False,0.63,False,0.0,False,0.55,False,0.0
+Central Pacific,18.0,-167.58,297,7.6,False,0.81,False,0.0,False,0.47,False,0.0
+Central Pacific,18.0,-166.01,60,6.8,False,0.72,False,0.0,False,0.71,False,0.0
+Central Pacific,18.0,-162.85,60,3.2,False,0.87,False,0.0,False,0.88,False,0.0
+Central Pacific,18.0,-161.27,121,4.2,False,0.81,False,0.0,False,1.04,False,0.0
+Central Pacific,18.0,-159.7,147,4.4,False,0.84,False,0.0,False,1.15,False,0.0
+Central Pacific,18.0,-158.12,171,4.3,False,0.82,False,0.0,False,1.3,False,0.0
+Central Pacific,18.0,-156.54,235,4.6,False,0.84,False,0.0,False,0.89,False,0.0
+Central Pacific,18.0,-154.96,403,4.3,False,0.65,False,0.0,False,0.71,False,0.0
+Central Pacific,18.0,-153.39,444,4.3,False,0.66,False,0.0,False,0.67,False,0.0
+Central Pacific,18.0,-151.81,277,3.8,False,0.45,False,0.0,False,0.67,False,0.0
+Central Pacific,18.0,-150.23,101,3.2,False,0.49,False,0.0,False,0.77,False,0.0
+Cocos–Caribbean,18.0,-95.03,71,9.0,False,0.78,False,0.0,False,0.54,False,0.0
+Cocos–Caribbean,18.0,-93.45,251,12.3,False,0.36,False,0.0,False,0.37,False,0.0
+Cocos–Caribbean,18.0,-91.88,343,12.2,True,0.33,True,0.0,True,0.12,True,0.0
+Cocos–Caribbean,18.0,-90.3,291,13.5,True,0.28,True,0.0,False,0.07,False,0.0
+Cocos–Caribbean,18.0,-88.72,154,14.8,False,0.29,False,0.0,True,0.16,True,0.0
+Cocos–Caribbean,18.0,-87.15,98,15.3,False,0.19,False,0.0,False,0.39,False,0.0
+Cocos–Caribbean,18.0,-85.57,67,12.8,False,0.09,False,0.0,False,0.37,False,0.0
+South Asia,19.5,84.34,77,6.7,False,0.63,False,0.0,False,0.46,False,0.0
+South Asia,19.5,85.93,62,7.3,False,0.68,False,0.0,False,0.4,False,0.0
+Southeast Asia,19.5,101.84,46,4.9,False,1.08,False,0.0,False,0.58,False,0.0
+Southeast Asia,19.5,103.43,76,4.9,False,1.22,False,0.0,False,0.57,False,0.0
+Southeast Asia,19.5,105.02,80,4.8,False,1.02,False,0.0,False,0.51,False,0.0
+Central Pacific,19.5,-175.41,69,12.1,False,0.17,False,0.0,False,0.33,False,0.0
+Central Pacific,19.5,-173.82,157,11.3,False,0.18,False,0.0,False,0.32,False,0.0
+Central Pacific,19.5,-172.23,497,9.1,False,0.13,False,0.0,False,0.36,False,0.0
+Central Pacific,19.5,-170.64,720,8.0,False,0.37,False,0.0,False,0.44,False,0.25
+Central Pacific,19.5,-169.05,718,7.2,False,0.56,False,0.0,False,0.47,False,0.0
+Central Pacific,19.5,-167.46,546,6.5,False,0.51,False,0.0,False,0.52,False,0.0
+Central Pacific,19.5,-165.86,317,5.7,False,0.46,False,0.0,False,0.63,False,0.0
+Central Pacific,19.5,-164.27,154,3.8,False,0.44,False,0.0,True,0.6,True,0.0
+Central Pacific,19.5,-162.68,95,3.2,False,0.58,False,0.0,False,0.66,False,0.0
+Central Pacific,19.5,-161.09,98,3.7,False,0.75,False,0.0,False,0.93,False,0.0
+Central Pacific,19.5,-159.5,89,3.9,False,0.86,False,0.0,False,0.96,False,0.0
+Central Pacific,19.5,-157.91,71,3.4,False,0.91,False,0.0,False,0.83,False,0.0
+Central Pacific,19.5,-156.32,66,3.8,False,0.74,False,0.0,False,0.66,False,0.0
+Central Pacific,19.5,-154.73,76,3.7,False,0.73,False,0.0,False,0.78,False,0.0
+Cocos–Caribbean,19.5,-94.26,96,10.8,True,0.32,True,0.0,False,1.09,False,0.0
+Cocos–Caribbean,19.5,-92.67,272,11.2,True,0.19,True,0.0,False,0.14,False,0.0
+Cocos–Caribbean,19.5,-91.07,314,11.1,True,0.19,True,0.0,False,-0.06,False,0.0
+Cocos–Caribbean,19.5,-89.48,243,12.5,True,0.25,True,0.0,True,0.05,True,0.0
+Cocos–Caribbean,19.5,-87.89,122,15.4,True,0.27,True,0.0,True,0.15,True,0.0
+Cocos–Caribbean,19.5,-86.3,68,15.7,False,0.32,False,0.0,False,0.37,False,0.0
+South Asia,21.0,85.16,68,6.7,False,0.56,False,0.0,False,0.38,False,0.0
+South Asia,21.0,86.76,40,8.0,False,0.48,False,0.0,False,0.39,False,0.0
+Southeast Asia,21.0,104.44,52,5.1,False,0.85,False,0.0,False,0.43,False,0.0
+Central Pacific,21.0,-175.23,58,6.1,False,-0.48,False,0.0,False,0.39,False,0.0
+Central Pacific,21.0,-173.62,150,6.3,False,0.22,False,0.0,False,0.28,False,0.0
+Central Pacific,21.0,-172.01,329,5.8,False,0.27,False,0.0,False,0.6,False,0.0
+Central Pacific,21.0,-170.41,577,6.4,False,0.39,False,0.0,False,0.51,False,0.0
+Central Pacific,21.0,-168.8,690,6.2,False,0.46,False,0.0,False,0.53,False,0.0
+Central Pacific,21.0,-167.19,578,5.7,False,0.48,False,0.0,False,0.69,False,0.0
+Central Pacific,21.0,-165.59,427,4.9,False,0.37,False,0.0,False,0.73,False,0.0
+Central Pacific,21.0,-163.98,256,3.9,False,,False,0.0,False,0.79,False,0.0
+Central Pacific,21.0,-162.37,143,3.7,False,0.77,False,0.0,False,0.66,False,0.0
+Central Pacific,21.0,-160.77,69,2.9,False,0.76,False,0.0,False,0.82,False,0.0
+Central Pacific,21.0,-159.16,41,3.0,False,0.68,False,0.0,False,0.93,False,0.0
+Cocos–Caribbean,21.0,-93.28,142,8.8,True,0.18,True,0.25,True,0.12,True,0.0
+Cocos–Caribbean,21.0,-91.68,229,9.7,True,0.16,True,0.0,True,-0.06,True,0.0
+Cocos–Caribbean,21.0,-90.07,220,10.3,True,0.16,True,0.0,True,-0.02,True,0.0
+Cocos–Caribbean,21.0,-88.46,152,11.3,True,0.21,True,0.0,True,0.07,True,0.0
+Cocos–Caribbean,21.0,-86.86,83,12.8,True,0.24,True,0.0,True,0.19,True,0.0
+Cocos–Caribbean,21.0,-85.25,47,12.0,True,0.38,True,0.0,True,0.36,True,0.0
+Central Pacific,22.5,-176.53,36,4.2,False,0.26,False,0.0,False,,False,0.0
+Central Pacific,22.5,-173.29,95,5.8,False,0.22,False,0.0,False,0.36,False,0.0
+Central Pacific,22.5,-171.66,179,5.8,False,0.16,False,0.0,True,0.42,True,0.0
+Central Pacific,22.5,-170.04,302,5.0,False,0.47,False,0.0,True,0.69,True,0.0
+Central Pacific,22.5,-168.42,446,5.2,False,0.38,False,0.0,False,0.59,False,0.0
+Central Pacific,22.5,-166.79,470,4.7,False,0.47,False,0.0,False,0.74,False,0.0
+Central Pacific,22.5,-165.17,363,4.3,False,,False,0.0,False,1.05,False,0.0
+Central Pacific,22.5,-163.55,216,3.6,False,,False,0.0,False,0.88,False,0.0
+Central Pacific,22.5,-161.92,99,3.1,False,0.52,False,0.0,False,0.62,False,0.0
+Cocos–Caribbean,22.5,-92.11,120,8.1,True,0.14,True,0.0,True,0.17,True,0.0
+Cocos–Caribbean,22.5,-90.48,143,9.2,True,0.18,True,0.0,True,0.04,True,0.0
+Cocos–Caribbean,22.5,-88.86,127,9.7,True,0.17,True,0.0,True,0.02,True,0.0
+Cocos–Caribbean,22.5,-87.24,82,11.3,True,0.27,True,0.0,False,0.28,False,0.0
+Cocos–Caribbean,22.5,-85.61,56,9.9,True,0.34,True,0.0,False,0.29,False,0.0
+Central Pacific,24.0,-172.82,50,4.1,False,0.17,False,0.0,False,1.08,False,0.0
+Central Pacific,24.0,-171.18,80,4.5,False,0.19,False,0.0,False,0.69,False,0.0
+Central Pacific,24.0,-169.53,126,4.7,False,0.61,False,0.0,False,0.79,False,0.0
+Central Pacific,24.0,-167.89,177,4.7,False,0.49,False,0.0,False,0.78,False,0.0
+Central Pacific,24.0,-166.25,199,4.4,False,0.55,False,0.0,False,0.83,False,0.0
+Central Pacific,24.0,-164.61,155,3.9,False,1.33,False,0.0,False,0.73,False,0.0
+Central Pacific,24.0,-162.97,74,4.1,False,0.84,False,0.0,False,0.7,False,0.0
+Cocos–Caribbean,24.0,-89.08,59,8.5,False,0.37,False,0.0,False,0.31,False,0.0
+Cocos–Caribbean,24.0,-87.44,67,9.0,True,0.27,True,0.0,False,0.31,False,0.0
+Central Pacific,25.5,-168.88,33,2.9,False,0.36,False,0.0,False,1.2,False,0.0
+Central Pacific,25.5,-167.22,46,3.3,False,0.23,False,0.0,False,0.35,False,0.0
+Northwest Pacific,28.5,167.27,55,9.7,False,0.6,False,0.0,False,0.81,False,0.0
+Northwest Pacific,28.5,168.98,99,6.7,False,0.55,False,0.0,False,0.53,False,0.0
+Northwest Pacific,28.5,170.68,100,6.3,False,0.58,False,0.0,False,0.3,False,0.0
+Northwest Pacific,30.0,168.01,121,5.3,False,0.58,False,0.0,False,0.49,False,0.0
+Northwest Pacific,30.0,169.74,175,5.9,False,0.55,False,0.25,False,0.45,False,0.0
+Northwest Pacific,30.0,171.47,162,5.6,False,0.45,False,0.0,False,0.62,False,0.0
+Northwest Pacific,30.0,173.21,107,4.2,True,0.56,True,0.0,False,0.56,False,0.0
+Northwest Pacific,31.5,167.13,106,5.0,False,0.58,False,0.0,False,0.57,False,0.0
+Northwest Pacific,31.5,168.89,179,5.2,False,0.62,False,0.0,False,0.58,False,0.0
+Northwest Pacific,31.5,170.65,197,4.9,False,0.57,False,0.0,False,0.69,False,0.0
+Northwest Pacific,31.5,172.41,142,4.1,False,0.61,False,0.0,False,0.6,False,0.0
+Northwest Pacific,31.5,174.16,94,3.4,True,0.68,True,0.25,False,0.64,False,0.0
+Philippine Sea,33.0,144.87,30,13.6,False,0.62,False,0.0,False,1.07,False,0.0
+Philippine Sea,33.0,146.66,37,12.3,False,0.51,False,0.0,False,0.95,False,0.0
+Northwest Pacific,33.0,166.33,71,4.1,False,0.75,False,0.0,False,0.91,False,0.0
+Northwest Pacific,33.0,168.12,123,4.7,False,0.71,False,0.0,False,0.8,False,0.0
+Northwest Pacific,33.0,169.91,143,4.6,False,0.67,False,0.0,False,0.7,False,0.0
+Northwest Pacific,33.0,171.7,135,4.0,False,0.68,False,0.0,False,0.71,False,0.0
+Northern Japan,34.5,147.43,36,10.4,False,0.59,False,0.0,False,0.89,False,0.0
+Northwest Pacific,34.5,167.45,55,3.8,False,0.85,False,0.0,False,0.9,False,0.0
+Northwest Pacific,34.5,169.27,82,4.1,False,0.84,False,0.0,False,0.86,False,0.0
+Northwest Pacific,34.5,171.09,54,4.0,False,1.09,False,0.0,False,0.68,False,0.0
+Northern Japan,36.0,146.47,43,11.8,False,0.39,False,0.0,False,0.5,False,0.0
+Northern Japan,36.0,148.33,45,11.7,False,0.35,False,0.0,False,0.77,False,0.0
+Northern Japan,37.5,145.58,65,8.3,False,0.23,False,0.0,False,0.49,False,0.0
+Northern Japan,37.5,147.48,95,7.1,True,0.27,True,0.0,True,0.38,True,0.0
+Northern Japan,37.5,149.37,78,6.4,True,0.28,True,0.0,False,0.4,False,0.0
+Northern Japan,39.0,142.83,64,7.7,False,0.32,False,0.0,True,0.39,True,0.0
+Northern Japan,39.0,144.76,110,7.4,False,0.25,False,0.0,False,0.44,False,0.0
+Northern Japan,39.0,146.69,157,6.2,True,0.27,True,0.0,True,0.35,True,0.0
+Northern Japan,39.0,148.62,128,5.5,True,0.25,True,0.0,False,0.35,False,0.0
+Northern Japan,39.0,150.55,71,4.3,True,0.29,True,0.0,False,0.36,False,0.0
+North Pacific–Alaska,39.0,-174.71,112,3.2,False,0.31,False,0.0,False,0.27,False,0.0
+North Pacific–Alaska,39.0,-172.78,106,2.2,False,-0.05,False,0.0,False,0.1,False,0.0
+North Pacific–Alaska,39.0,-170.85,36,1.3,False,,False,0.0,False,,False,0.0
+Northern Japan,40.5,140.06,41,4.1,False,0.59,False,0.0,True,0.39,True,0.25
+Northern Japan,40.5,142.03,90,6.2,True,0.36,True,0.0,True,0.31,True,0.0
+Northern Japan,40.5,144.0,148,6.6,True,0.26,True,0.25,True,0.35,True,0.0
+Northern Japan,40.5,145.97,188,5.8,True,0.28,True,0.0,False,0.4,False,0.0
+Northern Japan,40.5,147.95,193,5.0,True,0.21,True,0.0,True,0.32,True,0.0
+Northern Japan,40.5,149.92,106,4.2,True,0.24,True,0.0,True,0.38,True,0.0
+North Pacific–Alaska,40.5,-178.52,101,2.3,False,0.81,False,0.0,True,0.28,True,0.0
+North Pacific–Alaska,40.5,-176.55,120,3.1,False,0.63,False,0.0,True,0.32,True,0.0
+North Pacific–Alaska,40.5,-174.57,147,2.9,False,0.35,False,0.0,False,0.11,False,0.0
+North Pacific–Alaska,40.5,-172.6,107,2.3,False,-0.01,False,0.0,False,-0.15,False,0.0
+North Pacific–Alaska,40.5,-170.63,56,1.6,False,-0.91,False,0.0,False,-0.07,False,0.0
+Northern Japan,42.0,141.29,98,4.5,True,0.47,True,0.0,True,0.24,True,0.0
+Northern Japan,42.0,143.31,164,5.5,True,0.37,True,0.0,True,0.23,True,0.0
+Northern Japan,42.0,145.33,183,4.6,True,0.33,True,0.0,True,0.29,True,0.0
+Northern Japan,42.0,147.35,155,3.6,False,0.36,False,0.25,False,0.29,False,0.0
+Northern Japan,42.0,149.37,92,2.8,False,0.32,False,0.0,False,0.21,False,0.0
+North Pacific–Alaska,42.0,179.64,94,3.4,False,0.81,False,0.25,True,0.23,True,0.0
+North Pacific–Alaska,42.0,-178.34,142,3.5,True,0.68,True,0.0,True,0.26,True,0.0
+North Pacific–Alaska,42.0,-176.32,186,3.3,False,0.66,False,0.0,True,0.17,True,0.0
+North Pacific–Alaska,42.0,-174.3,222,3.2,False,0.72,False,0.25,True,-0.11,True,0.0
+North Pacific–Alaska,42.0,-172.28,173,2.6,False,0.45,False,0.0,False,-0.23,False,0.0
+North Pacific–Alaska,42.0,-170.27,94,1.7,False,,False,0.0,False,-0.46,False,0.0
+Central Asia,43.5,84.78,41,11.2,False,0.51,False,0.0,False,0.45,False,0.0
+Central Asia,43.5,93.06,77,8.0,True,0.28,True,0.0,False,0.24,False,0.0
+Central Asia,43.5,95.12,92,7.7,True,0.4,True,0.0,True,0.34,True,0.25
+Central Asia,43.5,97.19,99,7.9,True,0.42,True,0.25,True,0.34,True,0.0
+Central Asia,43.5,99.26,65,8.4,True,0.3,True,0.0,True,0.27,True,0.0
+Northern Japan,43.5,142.68,116,4.8,True,0.43,True,0.0,True,0.19,True,0.0
+Northern Japan,43.5,144.75,127,3.8,True,0.5,True,0.25,True,0.21,True,0.0
+Northern Japan,43.5,146.82,100,2.6,False,0.6,False,0.0,False,0.27,False,0.0
+North Pacific–Alaska,43.5,167.5,35,6.0,False,0.73,False,0.0,False,0.53,False,0.0
+North Pacific–Alaska,43.5,169.57,43,6.6,False,0.69,False,0.25,False,0.51,False,0.0
+North Pacific–Alaska,43.5,179.91,140,3.9,False,0.89,False,0.25,True,0.28,True,0.0
+North Pacific–Alaska,43.5,-178.03,197,3.7,True,0.67,True,0.0,True,0.2,True,0.0
+North Pacific–Alaska,43.5,-175.96,242,4.2,True,0.21,True,0.0,True,-0.05,True,0.0
+North Pacific–Alaska,43.5,-173.89,240,3.5,False,0.67,False,0.0,True,-0.1,True,0.0
+North Pacific–Alaska,43.5,-171.82,180,2.4,False,0.44,False,0.0,False,-0.12,False,0.0
+North Pacific–Alaska,43.5,-169.75,68,1.7,False,,False,0.0,False,,False,0.0
+Central Asia,45.0,89.1,58,4.2,False,0.07,False,0.0,False,0.16,False,0.0
+Central Asia,45.0,91.22,159,5.4,True,0.16,True,0.0,True,0.19,True,0.0
+Central Asia,45.0,93.34,235,8.8,True,0.22,True,0.25,True,0.23,True,0.0
+Central Asia,45.0,95.46,226,9.7,True,0.29,True,0.0,True,0.27,True,0.0
+Central Asia,45.0,97.58,163,7.9,True,0.36,True,0.0,True,0.31,True,0.0
+Central Asia,45.0,99.7,98,7.9,True,0.42,True,0.0,True,0.38,True,0.0
+North Pacific–Alaska,45.0,165.46,55,5.3,False,0.8,False,0.0,False,0.56,False,0.0
+North Pacific–Alaska,45.0,167.58,77,6.5,False,0.58,False,0.0,False,0.42,False,0.0
+North Pacific–Alaska,45.0,169.71,78,7.6,True,0.62,True,0.0,False,0.61,False,0.0
+North Pacific–Alaska,45.0,171.83,48,7.0,False,0.89,False,0.0,False,0.65,False,0.0
+North Pacific–Alaska,45.0,173.95,38,7.7,False,0.84,False,0.0,True,0.4,True,0.0
+North Pacific–Alaska,45.0,176.07,30,8.6,False,0.42,False,0.0,True,0.33,True,0.0
+North Pacific–Alaska,45.0,178.19,105,6.4,False,0.69,False,0.0,True,0.3,True,0.0
+North Pacific–Alaska,45.0,-179.69,184,4.8,False,0.78,False,0.75,True,0.18,True,0.25
+North Pacific–Alaska,45.0,-177.57,206,4.3,True,0.66,True,0.0,True,0.13,True,0.0
+North Pacific–Alaska,45.0,-175.45,251,4.6,False,0.2,False,0.0,True,0.05,True,0.0
+North Pacific–Alaska,45.0,-173.32,258,3.5,False,0.07,False,0.75,True,0.06,True,0.0
+North Pacific–Alaska,45.0,-171.2,185,2.9,False,0.94,False,0.0,False,-0.01,False,0.0
+Central Asia,46.5,87.16,43,6.2,True,0.09,True,0.0,False,0.38,False,0.0
+Central Asia,46.5,89.34,174,6.0,True,0.12,True,0.0,True,0.18,True,0.0
+Central Asia,46.5,91.52,307,9.4,True,0.16,True,0.0,True,0.17,True,0.0
+Central Asia,46.5,93.7,369,10.4,True,0.19,True,0.0,True,0.18,True,0.0
+Central Asia,46.5,95.88,303,10.3,True,0.27,True,0.0,True,0.23,True,0.0
+Central Asia,46.5,98.06,158,8.5,True,0.4,True,0.0,True,0.32,True,0.0
+North Pacific–Alaska,46.5,165.61,73,6.0,False,0.64,False,0.0,False,0.6,False,0.0
+North Pacific–Alaska,46.5,167.79,89,6.8,False,0.64,False,0.0,False,0.54,False,0.0
+North Pacific–Alaska,46.5,169.97,88,8.0,False,0.77,False,0.0,True,0.65,True,0.0
+North Pacific–Alaska,46.5,172.15,68,8.8,False,0.69,False,0.0,True,0.36,True,0.0
+North Pacific–Alaska,46.5,174.33,55,9.2,False,0.73,False,0.0,False,0.57,False,0.0
+North Pacific–Alaska,46.5,176.51,108,9.4,False,0.37,False,0.0,True,0.26,True,0.0
+North Pacific–Alaska,46.5,178.69,180,5.9,True,0.59,True,0.75,True,0.24,True,0.0
+North Pacific–Alaska,46.5,-179.13,244,4.7,True,0.67,True,0.5,True,0.23,True,0.0
+North Pacific–Alaska,46.5,-176.95,271,4.6,True,0.74,True,0.0,True,0.19,True,0.0
+North Pacific–Alaska,46.5,-174.78,249,5.1,False,0.23,False,0.0,True,0.22,True,0.0
+North Pacific–Alaska,46.5,-172.6,255,4.4,False,0.21,False,0.0,True,0.25,True,0.0
+North Pacific–Alaska,46.5,-170.42,177,3.1,False,0.45,False,0.0,False,0.34,False,0.0
+Central Asia,48.0,85.19,30,9.6,True,0.44,True,0.0,False,0.4,False,0.25
+Central Asia,48.0,87.43,73,7.1,True,0.08,True,0.0,True,0.26,True,0.0
+Central Asia,48.0,89.67,248,7.8,True,0.06,True,0.0,True,0.13,True,0.0
+Central Asia,48.0,91.91,366,10.5,True,0.11,True,0.0,True,0.13,True,0.0
+Central Asia,48.0,94.15,350,12.2,True,0.14,True,0.0,True,0.16,True,0.0
+Central Asia,48.0,96.39,210,12.4,True,0.23,True,0.0,True,0.22,True,0.0
+Central Asia,48.0,98.64,83,9.5,True,0.43,True,0.0,True,0.3,True,0.0
+North Pacific–Alaska,48.0,165.89,62,6.1,False,0.54,False,0.0,False,0.68,False,0.0
+North Pacific–Alaska,48.0,168.13,82,7.2,False,0.55,False,0.0,False,0.66,False,0.0
+North Pacific–Alaska,48.0,170.37,85,7.9,False,0.64,False,0.0,False,0.61,False,0.0
+North Pacific–Alaska,48.0,172.61,82,9.5,False,0.86,False,0.0,False,0.69,False,0.0
+North Pacific–Alaska,48.0,174.85,124,10.7,False,0.8,False,0.0,False,0.61,False,0.0
+North Pacific–Alaska,48.0,177.1,238,7.9,True,0.48,True,0.75,True,0.23,True,0.0
+North Pacific–Alaska,48.0,179.34,348,6.0,True,0.46,True,0.25,True,0.22,True,0.0
+North Pacific–Alaska,48.0,-178.42,344,4.9,True,0.62,True,0.5,True,0.23,True,0.25
+North Pacific–Alaska,48.0,-176.18,261,6.3,True,0.39,True,0.0,True,0.14,True,0.0
+North Pacific–Alaska,48.0,-173.94,276,5.7,False,0.2,False,0.0,True,0.25,True,0.0
+North Pacific–Alaska,48.0,-171.7,242,4.4,True,0.15,True,0.0,True,0.26,True,0.0
+North Pacific–Alaska,48.0,-169.45,143,2.9,True,0.5,True,0.0,False,0.32,False,0.0
+Central Asia,49.5,80.84,74,13.1,False,0.45,False,0.0,False,-0.07,False,0.0
+Central Asia,49.5,83.15,77,16.6,False,0.38,False,0.0,False,0.18,False,0.0
+Central Asia,49.5,85.46,96,14.8,False,0.06,False,0.0,True,0.12,True,0.0
+Central Asia,49.5,87.77,160,11.0,True,-0.08,True,0.0,True,0.04,True,0.0
+Central Asia,49.5,90.08,229,10.1,True,0.08,True,0.0,True,0.09,True,0.0
+Central Asia,49.5,92.39,269,11.9,True,0.01,True,0.0,True,0.07,True,0.0
+Central Asia,49.5,94.7,189,14.6,True,0.08,True,0.0,True,0.16,True,0.0
+Central Asia,49.5,97.01,72,14.0,True,0.2,True,0.0,True,0.18,True,0.0
+North Pacific–Alaska,49.5,166.3,52,8.9,False,0.71,False,0.0,False,0.73,False,0.0
+North Pacific–Alaska,49.5,168.6,70,8.6,True,0.64,True,0.0,False,0.5,False,0.0
+North Pacific–Alaska,49.5,170.91,102,12.6,False,0.82,False,0.0,False,0.81,False,0.0
+North Pacific–Alaska,49.5,173.22,129,15.1,False,0.67,False,0.0,False,0.46,False,0.0
+North Pacific–Alaska,49.5,175.53,213,10.3,True,0.52,True,0.0,False,0.43,False,0.0
+North Pacific–Alaska,49.5,177.84,345,6.9,True,0.46,True,0.0,True,0.24,True,0.0
+North Pacific–Alaska,49.5,-179.85,413,6.1,True,0.38,True,0.0,True,0.18,True,0.0
+North Pacific–Alaska,49.5,-177.54,348,6.8,True,0.41,True,0.25,True,0.11,True,0.0
+North Pacific–Alaska,49.5,-175.23,272,7.2,False,0.17,False,0.0,True,0.09,True,0.0
+North Pacific–Alaska,49.5,-172.92,236,5.7,True,0.07,True,0.0,True,0.2,True,0.0
+North Pacific–Alaska,49.5,-170.61,159,4.0,False,0.3,False,0.0,True,0.39,True,0.0
+North Pacific–Alaska,49.5,-168.3,78,3.8,False,0.39,False,0.0,False,0.48,False,0.0
+Siberia,51.0,78.66,105,12.2,False,0.25,False,0.0,False,0.17,False,0.0
+Siberia,51.0,81.04,135,14.8,True,0.3,True,0.0,False,0.43,False,0.0
+Central Asia,51.0,83.42,165,16.6,True,0.13,True,0.0,False,-0.14,False,0.0
+Central Asia,51.0,85.81,166,15.0,True,0.04,True,0.0,True,0.03,True,0.0
+Central Asia,51.0,88.19,184,12.1,False,-0.11,False,0.0,True,-0.12,True,0.0
+Central Asia,51.0,90.57,183,10.5,True,-0.08,True,0.0,True,-0.01,True,0.0
+Central Asia,51.0,92.96,176,12.4,True,-0.1,True,0.0,True,0.08,True,0.0
+Central Asia,51.0,95.34,100,15.9,False,0.02,False,0.0,False,0.22,False,0.0
+North Pacific–Alaska,51.0,164.46,34,14.5,False,0.61,False,0.0,False,0.37,False,0.25
+North Pacific–Alaska,51.0,166.85,74,18.5,False,0.38,False,0.0,False,0.49,False,0.0
+North Pacific–Alaska,51.0,169.23,123,20.3,False,0.35,False,0.0,False,0.64,False,0.0
+North Pacific–Alaska,51.0,171.61,152,18.4,False,0.47,False,0.0,True,0.43,True,0.0
+North Pacific–Alaska,51.0,174.0,162,14.9,False,0.6,False,0.0,False,0.45,False,0.0
+North Pacific–Alaska,51.0,176.38,286,8.8,False,0.55,False,0.0,True,0.37,True,0.0
+North Pacific–Alaska,51.0,178.76,372,6.7,True,0.44,True,0.25,True,0.25,True,0.0
+North Pacific–Alaska,51.0,-178.85,371,7.3,True,0.38,True,0.0,True,0.13,True,0.0
+North Pacific–Alaska,51.0,-176.47,308,8.1,True,0.19,True,0.0,True,0.09,True,0.0
+North Pacific–Alaska,51.0,-174.09,224,7.6,False,0.28,False,0.0,True,0.1,True,0.0
+North Pacific–Alaska,51.0,-171.7,185,7.5,False,0.29,False,0.0,True,0.12,True,0.0
+North Pacific–Alaska,51.0,-169.32,113,8.0,False,0.3,False,0.0,True,0.28,True,0.0
+North Pacific–Alaska,51.0,-166.93,88,16.0,False,0.42,False,0.0,False,0.37,False,0.0
+North Pacific–Alaska,51.0,-164.55,95,13.2,False,0.61,False,0.0,False,0.68,False,0.0
+North Pacific–Alaska,51.0,-162.17,132,7.7,False,0.84,False,0.0,True,0.8,True,0.0
+Siberia,52.5,76.38,74,9.3,False,0.48,False,0.0,False,0.18,False,0.0
+Siberia,52.5,78.85,171,12.6,False,0.27,False,0.25,False,0.31,False,0.25
+Siberia,52.5,81.31,212,15.1,True,0.21,True,0.0,False,0.39,False,0.0
+Siberia,52.5,83.78,218,16.2,True,0.11,True,0.0,True,0.02,True,0.0
+Central Asia,52.5,86.24,180,15.2,True,-0.04,True,0.0,True,-0.1,True,0.0
+Central Asia,52.5,88.7,182,11.8,False,-0.11,False,0.0,True,-0.08,True,0.25
+Central Asia,52.5,91.17,193,8.8,False,0.05,False,0.0,True,0.02,True,0.0
+Central Asia,52.5,93.63,145,9.5,False,0.25,False,0.0,False,0.24,False,0.0
+Central Asia,52.5,96.1,102,7.6,False,0.13,False,0.0,False,0.26,False,0.0
+North Pacific–Alaska,52.5,165.09,56,18.7,False,0.41,False,0.0,True,0.54,True,0.0
+North Pacific–Alaska,52.5,167.55,121,19.8,False,0.3,False,0.0,False,0.48,False,0.0
+North Pacific–Alaska,52.5,170.02,165,18.5,False,0.37,False,0.0,False,0.47,False,0.0
+North Pacific–Alaska,52.5,172.48,186,16.4,False,0.53,False,0.0,False,0.43,False,0.0
+North Pacific–Alaska,52.5,174.95,212,10.7,False,0.61,False,0.0,True,0.35,True,0.25
+North Pacific–Alaska,52.5,177.41,256,8.1,True,0.56,True,0.0,True,0.34,True,0.0
+North Pacific–Alaska,52.5,179.87,287,6.7,False,0.51,False,0.0,True,0.35,True,0.0
+North Pacific–Alaska,52.5,-177.66,270,9.2,False,0.33,False,0.0,True,0.11,True,0.0
+North Pacific–Alaska,52.5,-175.2,248,9.1,False,0.19,False,0.25,True,0.15,True,0.0
+North Pacific–Alaska,52.5,-172.73,273,8.8,False,0.31,False,0.0,True,0.11,True,0.0
+North Pacific–Alaska,52.5,-170.27,282,9.8,False,0.45,False,0.0,True,0.22,True,0.25
+North Pacific–Alaska,52.5,-167.81,276,15.2,False,0.44,False,0.0,True,0.34,True,0.0
+North Pacific–Alaska,52.5,-165.34,288,14.6,False,0.62,False,0.0,True,0.5,True,0.0
+North Pacific–Alaska,52.5,-162.88,317,10.5,True,0.74,True,0.0,True,0.55,True,0.0
+North Pacific–Alaska,52.5,-160.41,244,9.6,False,0.69,False,0.0,True,0.58,True,0.0
+North Pacific–Alaska,52.5,-157.95,119,7.9,False,0.69,False,0.0,False,0.62,False,0.0
+Siberia,54.0,74.01,50,4.1,False,0.87,False,0.0,False,0.51,False,0.0
+Siberia,54.0,76.56,110,7.5,False,0.76,False,0.0,False,0.43,False,0.0
+Siberia,54.0,79.11,202,11.5,True,0.25,True,0.0,False,0.27,False,0.0
+Siberia,54.0,81.66,207,14.1,True,0.09,True,0.0,False,0.19,False,0.0
+Siberia,54.0,84.21,180,15.0,True,0.11,True,0.0,False,0.21,False,0.0
+Siberia,54.0,86.77,170,12.9,False,-0.07,False,0.0,False,-0.44,False,0.0
+Siberia,54.0,89.32,221,9.0,False,0.29,False,0.0,False,-0.01,False,0.0
+Central Asia,54.0,91.87,203,10.3,False,0.23,False,0.0,False,0.26,False,0.0
+Central Asia,54.0,94.42,186,11.4,False,0.25,False,0.0,False,0.35,False,0.0
+Central Asia,54.0,96.97,101,11.5,False,0.15,False,0.0,True,0.29,True,0.0
+North Pacific–Alaska,54.0,165.88,69,17.5,False,0.38,False,0.25,True,0.57,True,0.0
+North Pacific–Alaska,54.0,168.43,118,17.0,False,0.34,False,0.0,False,0.55,False,0.0
+North Pacific–Alaska,54.0,170.98,150,15.5,False,0.42,False,0.0,False,0.51,False,0.0
+North Pacific–Alaska,54.0,173.53,161,11.8,False,0.61,False,0.0,True,0.34,True,0.0
+North Pacific–Alaska,54.0,176.08,158,10.3,False,0.64,False,0.25,True,0.42,True,0.0
+North Pacific–Alaska,54.0,178.64,198,9.9,False,0.7,False,0.0,False,0.49,False,0.0
+North Pacific–Alaska,54.0,-178.81,236,10.3,False,0.37,False,0.0,False,0.35,False,0.0
+North Pacific–Alaska,54.0,-176.26,267,10.3,True,0.3,True,0.0,True,0.24,True,0.0
+North Pacific–Alaska,54.0,-173.71,367,10.5,True,0.39,True,0.0,True,0.19,True,0.0
+North Pacific–Alaska,54.0,-171.16,459,10.7,False,0.51,False,0.0,True,0.24,True,0.0
+North Pacific–Alaska,54.0,-168.6,477,14.1,True,0.46,True,0.0,True,0.28,True,0.0
+North Pacific–Alaska,54.0,-166.05,475,15.7,True,0.47,True,0.0,True,0.4,True,0.0
+North Pacific–Alaska,54.0,-163.5,448,12.9,True,0.58,True,0.0,True,0.42,True,0.0
+North Pacific–Alaska,54.0,-160.95,380,11.2,True,0.64,True,0.0,True,0.47,True,0.0
+North Pacific–Alaska,54.0,-158.4,201,9.3,True,0.6,True,0.0,True,0.49,True,0.0
+North Pacific–Alaska,54.0,-155.84,52,8.9,False,0.53,False,0.0,False,0.51,False,0.0
+Siberia,55.5,74.15,67,5.0,False,0.84,False,0.0,True,0.43,True,0.0
+Siberia,55.5,76.8,123,6.7,False,0.72,False,0.25,True,0.38,True,0.0
+Siberia,55.5,79.45,186,10.0,True,0.39,True,0.0,True,0.3,True,0.0
+Siberia,55.5,82.1,173,13.1,True,0.17,True,0.0,True,0.17,True,0.25
+Siberia,55.5,84.74,154,15.0,True,0.12,True,0.0,False,0.08,False,0.0
+Siberia,55.5,87.39,194,10.2,False,0.47,False,0.0,False,0.0,False,0.0
+Siberia,55.5,90.04,234,12.3,False,0.44,False,0.0,False,0.28,False,0.0
+Siberia,55.5,92.69,234,13.8,False,0.45,False,0.0,False,0.33,False,0.0
+Siberia,55.5,95.34,147,16.2,False,0.37,False,0.0,False,0.38,False,0.0
+Siberia,55.5,97.99,88,17.9,False,0.42,False,0.0,False,0.55,False,0.0
+North Pacific–Alaska,55.5,166.84,49,15.8,False,0.41,False,0.0,False,0.49,False,0.0
+North Pacific–Alaska,55.5,169.49,81,15.0,True,0.38,True,0.0,False,0.48,False,0.0
+North Pacific–Alaska,55.5,172.14,80,13.5,False,0.55,False,0.0,True,0.48,True,0.0
+North Pacific–Alaska,55.5,174.79,83,12.8,False,0.5,False,0.0,False,0.51,False,0.0
+North Pacific–Alaska,55.5,177.43,123,12.7,False,0.53,False,0.0,False,0.52,False,0.0
+North Pacific–Alaska,55.5,-179.92,208,11.0,True,0.4,True,0.0,True,0.26,True,0.0
+North Pacific–Alaska,55.5,-177.27,302,12.3,True,0.21,True,0.0,True,0.16,True,0.0
+North Pacific–Alaska,55.5,-174.62,413,11.8,True,0.27,True,0.0,True,0.22,True,0.0
+North Pacific–Alaska,55.5,-171.97,533,11.0,True,0.41,True,0.0,True,0.26,True,0.0
+North Pacific–Alaska,55.5,-169.32,550,12.4,True,0.39,True,0.0,True,0.25,True,0.0
+North Pacific–Alaska,55.5,-166.68,525,14.5,False,0.43,False,0.0,True,0.34,True,0.0
+North Pacific–Alaska,55.5,-164.03,440,14.0,True,0.46,True,0.0,False,0.41,False,0.0
+North Pacific–Alaska,55.5,-161.38,358,11.8,True,0.49,True,0.0,True,0.38,True,0.25
+North Pacific–Alaska,55.5,-158.73,205,10.6,False,0.5,False,0.0,True,0.36,True,0.0
+North Pacific–Alaska,55.5,-156.08,87,11.6,True,0.42,True,0.25,True,0.39,True,0.0
+North Pacific–Alaska,55.5,-153.43,76,6.5,True,0.32,True,0.0,True,0.19,True,0.0
+Siberia,57.0,74.36,93,6.3,False,0.62,False,0.0,True,0.42,True,0.0
+Siberia,57.0,77.12,132,7.4,True,0.51,True,0.0,True,0.34,True,0.25
+Siberia,57.0,79.87,177,9.8,True,0.39,True,0.0,True,0.25,True,0.0
+Siberia,57.0,82.62,183,11.8,True,0.35,True,0.0,True,0.33,True,0.0
+Siberia,57.0,85.38,186,14.1,True,0.33,True,0.0,False,0.22,False,0.0
+Siberia,57.0,88.13,221,12.8,False,0.63,False,0.0,False,0.14,False,0.0
+Siberia,57.0,90.89,244,14.3,False,0.6,False,0.0,False,0.41,False,0.0
+Siberia,57.0,93.64,188,15.9,False,0.67,False,0.0,False,0.5,False,0.0
+Siberia,57.0,96.39,81,19.5,False,0.52,False,0.0,False,0.77,False,0.0
+Siberia,57.0,99.15,72,17.2,False,0.59,False,0.0,False,0.5,False,0.0
+Siberia,57.0,101.9,74,14.7,False,0.52,False,0.0,True,0.41,True,0.0
+Siberia,57.0,104.66,82,10.7,False,0.6,False,0.0,True,0.44,True,0.0
+Siberia,57.0,107.41,92,8.0,True,0.57,True,0.0,True,0.42,True,0.0
+Siberia,57.0,110.16,97,8.9,True,0.41,True,0.0,True,0.35,True,0.0
+Siberia,57.0,112.92,106,10.0,True,0.27,True,0.0,True,0.23,True,0.0
+Siberia,57.0,115.67,88,9.9,True,0.13,True,0.0,False,0.14,False,0.0
+Siberia,57.0,118.43,66,10.0,True,0.23,True,0.0,False,0.31,False,0.0
+North Pacific–Alaska,57.0,179.02,170,10.8,True,0.45,True,0.0,False,0.31,False,0.0
+North Pacific–Alaska,57.0,-178.23,289,12.9,True,0.3,True,0.0,True,0.22,True,0.0
+North Pacific–Alaska,57.0,-175.47,403,13.4,True,0.24,True,0.0,True,0.24,True,0.0
+North Pacific–Alaska,57.0,-172.72,506,11.9,True,0.29,True,0.0,True,0.23,True,0.0
+North Pacific–Alaska,57.0,-169.97,528,13.2,True,0.33,True,0.0,True,0.26,True,0.0
+North Pacific–Alaska,57.0,-167.21,421,14.0,True,0.31,True,0.0,True,0.25,True,0.0
+North Pacific–Alaska,57.0,-164.46,356,14.8,True,0.31,True,0.25,True,0.3,True,0.0
+North Pacific–Alaska,57.0,-161.7,284,13.1,False,0.5,False,0.0,False,0.41,False,0.0
+North Pacific–Alaska,57.0,-158.95,207,12.7,True,0.45,True,0.0,True,0.38,True,0.0
+North Pacific–Alaska,57.0,-156.2,116,11.9,True,0.37,True,0.0,True,0.41,True,0.0
+North Pacific–Alaska,57.0,-153.44,99,6.5,True,0.35,True,0.0,True,0.27,True,0.0
+Siberia,58.5,71.77,90,4.3,False,0.84,False,0.25,True,0.46,True,0.0
+Siberia,58.5,74.64,131,5.5,False,0.72,False,0.0,True,0.41,True,0.0
+Siberia,58.5,77.51,163,9.7,True,0.48,True,0.0,True,0.37,True,0.0
+Siberia,58.5,80.38,199,11.1,True,0.47,True,0.0,True,0.36,True,0.0
+Siberia,58.5,83.25,203,12.1,True,0.45,True,0.0,True,0.42,True,0.25
+Siberia,58.5,86.12,221,13.8,False,0.43,False,0.0,True,0.34,True,0.0
+Siberia,58.5,89.0,253,13.1,False,0.55,False,0.25,False,0.19,False,0.0
+Siberia,58.5,91.87,204,15.1,False,0.81,False,0.0,False,0.21,False,0.0
+Siberia,58.5,94.74,125,17.6,False,0.7,False,0.0,False,0.61,False,0.0
+Siberia,58.5,97.61,78,16.8,False,0.33,False,0.0,False,0.35,False,0.0
+Siberia,58.5,100.48,92,13.0,False,0.54,False,0.0,True,0.43,True,0.0
+Siberia,58.5,103.35,124,10.7,True,0.48,True,0.0,True,0.49,True,0.0
+Siberia,58.5,106.22,134,10.0,True,0.54,True,0.0,True,0.46,True,0.0
+Siberia,58.5,109.09,181,11.0,True,0.47,True,0.0,True,0.4,True,0.0
+Siberia,58.5,111.96,174,10.8,True,0.33,True,0.0,True,0.27,True,0.0
+Siberia,58.5,114.83,182,10.0,True,0.27,True,0.0,True,0.27,True,0.0
+Siberia,58.5,117.7,154,10.2,True,0.09,True,0.0,True,0.14,True,0.0
+Siberia,58.5,120.57,71,9.9,False,0.23,False,0.0,False,0.48,False,0.0
+North Pacific–Alaska,58.5,177.99,143,10.7,False,0.76,False,0.0,False,0.49,False,0.0
+North Pacific–Alaska,58.5,-179.14,251,11.5,True,0.41,True,0.0,True,0.26,True,0.0
+North Pacific–Alaska,58.5,-176.27,325,13.6,False,0.28,False,0.0,False,0.24,False,0.0
+North Pacific–Alaska,58.5,-173.4,369,13.9,True,0.24,True,0.0,True,0.18,True,0.0
+North Pacific–Alaska,58.5,-170.53,392,13.5,True,0.29,True,0.0,True,0.21,True,0.0
+North Pacific–Alaska,58.5,-167.65,341,13.8,True,0.33,True,0.0,True,0.21,True,0.0
+North Pacific–Alaska,58.5,-164.78,288,14.8,True,0.34,True,0.0,True,0.24,True,0.0
+North Pacific–Alaska,58.5,-161.91,246,14.4,False,0.43,False,0.0,True,0.33,True,0.0
+North Pacific–Alaska,58.5,-159.04,196,14.3,True,0.39,True,0.0,True,0.34,True,0.0
+North Pacific–Alaska,58.5,-156.17,102,10.6,True,0.46,True,0.0,True,0.47,True,0.0
+North Pacific–Alaska,58.5,-153.3,98,7.5,False,0.54,False,0.0,False,0.57,False,0.0
+Siberia,60.0,69.0,44,4.4,False,1.42,False,0.0,True,0.27,True,0.0
+Siberia,60.0,72.0,154,4.0,False,0.81,False,0.25,True,0.36,True,0.25
+Siberia,60.0,75.0,192,5.0,False,0.78,False,0.0,True,0.38,True,0.0
+Siberia,60.0,78.0,241,9.0,False,0.53,False,0.0,True,0.35,True,0.0
+Siberia,60.0,81.0,223,10.7,True,0.42,True,0.0,True,0.37,True,0.0
+Siberia,60.0,84.0,244,12.4,True,0.36,True,0.0,True,0.3,True,0.5
+Siberia,60.0,87.0,280,12.3,True,0.3,True,0.0,True,0.16,True,0.0
+Siberia,60.0,90.0,290,12.1,False,0.36,False,0.0,False,0.02,False,0.0
+Siberia,60.0,93.0,222,12.9,False,0.54,False,0.0,True,-0.03,True,0.0
+Siberia,60.0,96.0,91,15.2,False,0.41,False,0.0,True,0.15,True,0.0
+Siberia,60.0,99.0,83,13.8,False,0.49,False,0.0,True,0.27,True,0.0
+Siberia,60.0,102.0,111,13.1,False,0.48,False,0.0,False,0.5,False,0.0
+Siberia,60.0,105.0,187,13.0,True,0.35,True,0.0,True,0.45,True,0.0
+Siberia,60.0,108.0,239,14.0,True,0.38,True,0.0,True,0.42,True,0.0
+Siberia,60.0,111.0,286,14.1,True,0.3,True,0.0,True,0.31,True,0.0
+Siberia,60.0,114.0,336,12.2,True,0.29,True,0.0,True,0.26,True,0.0
+Siberia,60.0,117.0,224,10.8,True,0.31,True,0.0,True,0.38,True,0.0
+Siberia,60.0,120.0,115,10.2,False,0.19,False,0.0,True,0.23,True,0.0
+Siberia,60.0,123.0,47,13.3,False,0.26,False,0.0,False,0.51,False,0.0
+North Pacific–Alaska,60.0,174.0,44,16.7,False,0.54,False,0.0,True,0.23,True,0.0
+North Pacific–Alaska,60.0,177.0,99,13.9,False,0.54,False,0.0,True,0.37,True,0.0
+North Pacific–Alaska,60.0,-180.0,161,9.2,False,0.69,False,0.0,False,0.56,False,0.0
+North Pacific–Alaska,60.0,-177.0,234,13.2,False,0.48,False,0.0,True,0.39,True,0.0
+North Pacific–Alaska,60.0,-174.0,316,13.8,True,0.29,True,0.0,True,0.14,True,0.0
+North Pacific–Alaska,60.0,-171.0,360,13.8,True,0.25,True,0.0,True,0.23,True,0.0
+North Pacific–Alaska,60.0,-168.0,331,14.5,True,0.22,True,0.0,True,0.16,True,0.0
+North Pacific–Alaska,60.0,-165.0,284,15.7,True,0.19,True,0.0,True,0.28,True,0.0
+North Pacific–Alaska,60.0,-162.0,208,15.7,False,0.42,False,0.0,True,0.31,True,0.0
+North Pacific–Alaska,60.0,-159.0,132,14.6,False,0.42,False,0.0,True,0.4,True,0.0
+North Pacific–Alaska,60.0,-156.0,58,9.7,True,0.52,True,0.0,True,0.56,True,0.0
+North Pacific–Alaska,60.0,-153.0,83,7.2,False,0.54,False,0.0,False,0.54,False,0.25
+Siberia,61.5,69.16,49,3.3,False,0.87,False,0.0,True,0.42,True,0.0
+Siberia,61.5,72.3,207,3.7,False,0.8,False,0.25,True,0.31,True,0.0
+Siberia,61.5,75.45,303,4.9,True,0.63,True,0.0,True,0.27,True,0.0
+Siberia,61.5,78.59,326,8.0,True,0.44,True,0.0,True,0.24,True,0.0
+Siberia,61.5,81.73,251,9.6,True,0.4,True,0.0,True,0.26,True,0.0
+Siberia,61.5,84.88,281,12.7,True,0.23,True,0.0,True,0.22,True,0.0
+Siberia,61.5,88.02,323,13.6,True,0.07,True,0.0,True,0.05,True,0.0
+Siberia,61.5,91.16,297,13.8,True,0.16,True,0.0,True,-0.01,True,0.0
+Siberia,61.5,94.31,219,12.1,False,0.24,False,0.0,True,-0.09,True,0.0
+Siberia,61.5,97.45,95,13.3,False,0.34,False,0.0,True,0.15,True,0.0
+Siberia,61.5,100.6,100,13.8,False,0.27,False,0.0,True,0.26,True,0.0
+Siberia,61.5,103.74,217,12.7,False,0.26,False,0.0,False,0.27,False,0.0
+Siberia,61.5,106.88,284,14.3,True,0.2,True,0.0,True,0.3,True,0.0
+Siberia,61.5,110.03,367,15.4,True,0.29,True,0.0,True,0.29,True,0.0
+Siberia,61.5,113.17,350,13.9,True,0.38,True,0.0,True,0.41,True,0.0
+Siberia,61.5,116.31,267,12.5,True,0.4,True,0.0,True,0.36,True,0.0
+Siberia,61.5,119.46,162,11.2,False,0.36,False,0.0,False,0.27,False,0.0
+North Pacific–Alaska,61.5,176.04,59,13.7,False,0.68,False,0.0,False,0.37,False,0.0
+North Pacific–Alaska,61.5,179.19,95,10.3,False,0.55,False,0.0,True,0.52,True,0.0
+North Pacific–Alaska,61.5,-177.67,152,11.2,True,0.44,True,0.0,True,0.24,True,0.0
+North Pacific–Alaska,61.5,-174.53,231,12.4,True,0.35,True,0.25,True,0.14,True,0.0
+North Pacific–Alaska,61.5,-171.38,320,12.7,True,0.3,True,0.0,True,0.17,True,0.0
+North Pacific–Alaska,61.5,-168.24,339,13.6,True,0.26,True,0.25,True,0.2,True,0.0
+North Pacific–Alaska,61.5,-165.1,261,14.8,True,0.31,True,0.0,False,0.31,False,0.0
+North Pacific–Alaska,61.5,-161.95,150,16.4,False,0.23,False,0.0,True,0.29,True,0.0
+North Pacific–Alaska,61.5,-158.81,62,13.0,False,0.34,False,0.0,False,0.3,False,0.0
+Siberia,63.0,69.38,114,3.4,False,0.66,False,0.0,False,0.52,False,0.0
+Siberia,63.0,72.69,334,3.9,False,0.7,False,0.25,True,0.26,True,0.0
+Siberia,63.0,75.99,454,5.4,True,0.51,True,0.0,True,0.21,True,0.0
+Siberia,63.0,79.3,488,7.5,True,0.37,True,0.0,True,0.13,True,0.0
+Siberia,63.0,82.6,361,10.1,True,0.24,True,0.0,True,0.11,True,0.0
+Siberia,63.0,85.9,327,14.3,True,0.17,True,0.0,True,0.09,True,0.0
+Siberia,63.0,89.21,303,16.0,True,-0.14,True,0.0,True,0.0,True,0.0
+Siberia,63.0,92.51,248,15.6,False,-0.42,False,0.0,True,-0.03,True,0.0
+Siberia,63.0,95.82,133,12.6,False,-0.55,False,0.0,False,-0.06,False,0.0
+Siberia,63.0,99.12,123,11.3,False,0.25,False,0.0,True,0.17,True,0.0
+Siberia,63.0,102.43,193,10.2,True,0.13,True,0.0,True,0.3,True,0.25
+Siberia,63.0,105.73,288,12.1,False,0.17,False,0.0,True,0.14,True,0.0
+Siberia,63.0,109.03,323,15.8,False,0.27,False,0.0,True,0.2,True,0.0
+Siberia,63.0,112.34,314,15.0,True,0.35,True,0.0,True,0.38,True,0.0
+Siberia,63.0,115.64,214,13.3,True,0.56,True,0.25,True,0.52,True,0.0
+Siberia,63.0,118.95,112,11.7,False,0.59,False,0.25,False,0.33,False,0.0
+North Pacific–Alaska,63.0,-178.28,80,9.7,True,0.52,True,0.25,True,0.22,True,0.0
+North Pacific–Alaska,63.0,-174.97,181,9.2,True,0.37,True,0.25,True,0.15,True,0.0
+North Pacific–Alaska,63.0,-171.67,293,10.3,True,0.29,True,0.25,True,0.09,True,0.0
+North Pacific–Alaska,63.0,-168.37,303,11.5,True,0.26,True,0.0,True,0.14,True,0.0
+North Pacific–Alaska,63.0,-165.06,202,12.7,True,0.35,True,0.0,True,0.14,True,0.0
+North Pacific–Alaska,63.0,-161.76,83,13.1,False,0.14,False,0.0,True,0.28,True,0.0
+Siberia,64.5,69.68,169,4.1,False,0.49,False,0.0,False,0.35,False,0.0
+Siberia,64.5,73.17,371,4.5,True,0.51,True,0.0,True,0.25,True,0.0
+Siberia,64.5,76.65,543,6.4,True,0.39,True,0.0,True,0.16,True,0.0
+Siberia,64.5,80.14,538,8.2,True,0.32,True,0.0,True,0.12,True,0.0
+Siberia,64.5,83.62,397,10.2,True,0.3,True,0.0,True,0.14,True,0.0
+Siberia,64.5,87.11,258,14.7,True,0.1,True,0.0,True,-0.12,True,0.0
+Siberia,64.5,90.59,206,18.3,False,-0.35,False,0.0,True,-0.08,True,0.0
+Siberia,64.5,94.07,151,18.7,False,0.3,False,0.0,False,0.09,False,0.0
+Siberia,64.5,97.56,120,12.1,True,0.14,True,0.0,True,0.0,True,0.0
+Siberia,64.5,101.04,137,10.9,False,0.23,False,0.0,True,0.14,True,0.0
+Siberia,64.5,104.53,204,12.2,True,0.15,True,0.0,True,0.16,True,0.0
+Siberia,64.5,108.01,230,14.1,True,0.14,True,0.0,True,0.13,True,0.0
+Siberia,64.5,111.5,146,14.8,False,0.46,False,0.0,True,0.41,True,0.25
+Siberia,64.5,114.98,89,11.2,True,0.6,True,0.0,True,0.51,True,0.0
+North Pacific–Alaska,64.5,-175.34,133,5.4,True,0.41,True,0.0,True,0.19,True,0.0
+North Pacific–Alaska,64.5,-171.85,236,6.8,True,0.28,True,0.0,True,0.1,True,0.0
+North Pacific–Alaska,64.5,-168.37,210,7.3,True,0.31,True,0.0,True,0.12,True,0.0
+North Pacific–Alaska,64.5,-161.4,49,11.8,False,0.23,False,0.0,True,0.25,True,0.0
+Siberia,66.0,70.07,164,4.5,True,0.45,True,0.0,True,0.34,True,0.0
+Siberia,66.0,73.76,378,5.2,False,0.4,False,0.0,True,0.27,True,0.25
+Siberia,66.0,77.45,512,7.0,True,0.32,True,0.0,True,0.17,True,0.0
+Siberia,66.0,81.13,449,8.4,True,0.3,True,0.25,True,0.18,True,0.0
+Siberia,66.0,84.82,290,9.9,True,0.34,True,0.0,True,0.18,True,0.0
+Siberia,66.0,88.51,170,15.5,False,0.59,False,0.0,True,0.07,True,0.0
+Siberia,66.0,92.2,108,18.5,False,0.23,False,0.0,False,0.3,False,0.0
+Siberia,66.0,95.89,96,17.6,False,-0.14,False,0.0,False,-0.97,False,0.0
+Siberia,66.0,99.57,106,12.7,False,0.18,False,0.0,True,-0.14,True,0.0
+Siberia,66.0,103.26,112,13.5,True,0.36,True,0.25,True,0.23,True,0.0
+Siberia,66.0,106.95,100,15.4,False,0.19,False,0.0,False,0.16,False,0.0
+Siberia,66.0,110.64,60,17.5,False,0.4,False,0.0,False,0.21,False,0.0
+North Pacific–Alaska,66.0,-175.61,95,5.6,False,0.5,False,0.0,True,0.2,True,0.0
+North Pacific–Alaska,66.0,-171.92,148,5.0,True,0.35,True,0.0,True,0.13,True,0.0
+North Pacific–Alaska,66.0,-168.23,131,5.6,True,0.29,True,0.0,True,0.13,True,0.0
+Siberia,67.5,66.63,82,4.8,False,0.58,False,0.0,False,0.44,False,0.0
+Siberia,67.5,70.55,205,5.6,True,0.48,True,0.0,True,0.42,True,0.0
+Siberia,67.5,74.47,301,6.1,True,0.4,True,0.0,True,0.33,True,0.0
+Siberia,67.5,78.39,394,7.0,True,0.4,True,0.0,True,0.3,True,0.25
+Siberia,67.5,82.31,319,7.4,True,0.44,True,0.0,True,0.23,True,0.0
+Siberia,67.5,86.23,208,9.7,True,0.52,True,0.0,True,0.28,True,0.0
+Siberia,67.5,90.15,91,15.0,False,0.53,False,0.0,False,0.26,False,0.0
+Siberia,67.5,94.07,74,11.8,False,0.21,False,0.0,False,0.36,False,0.0
+Siberia,67.5,97.99,74,13.9,False,0.28,False,0.0,False,0.3,False,0.0
+Siberia,67.5,101.91,52,15.7,False,-0.24,False,0.0,False,-0.77,False,0.0
+Siberia,67.5,105.83,30,18.9,False,0.09,False,0.0,False,-0.1,False,0.0
+North Pacific–Alaska,67.5,-175.77,55,7.3,True,0.45,True,0.0,True,0.35,True,0.0
+North Pacific–Alaska,67.5,-171.85,79,5.3,True,0.39,True,0.0,True,0.27,True,0.0
+North Pacific–Alaska,67.5,-167.94,70,4.8,True,0.36,True,0.0,False,0.19,False,0.0
+Arctic Ocean,69.0,62.78,39,9.5,False,0.46,False,0.0,True,0.45,True,0.0
+Siberia,69.0,66.97,106,6.7,False,0.66,False,0.25,False,0.43,False,0.0
+Siberia,69.0,71.16,233,5.4,False,0.63,False,0.0,False,0.57,False,0.0
+Siberia,69.0,75.34,310,6.3,True,0.52,True,0.0,True,0.44,True,0.0
+Siberia,69.0,79.53,360,7.3,True,0.49,True,0.0,True,0.38,True,0.0
+Siberia,69.0,83.71,266,7.7,True,0.49,True,0.0,True,0.38,True,0.0
+Siberia,69.0,87.9,157,11.2,True,0.57,True,0.0,True,0.32,True,0.0
+Siberia,69.0,92.08,80,15.0,False,0.71,False,0.0,False,0.45,False,0.0
+Siberia,69.0,96.27,56,14.5,False,0.35,False,0.0,False,0.45,False,0.0
+Arctic Ocean,69.0,-171.65,52,4.5,False,0.41,False,0.0,False,0.39,False,0.0
+Arctic Ocean,70.5,62.91,70,7.4,False,0.72,False,0.0,True,0.37,True,0.0
+Arctic Ocean,70.5,67.4,138,5.9,True,0.67,True,0.0,True,0.47,True,0.0
+Siberia,70.5,71.9,223,5.8,True,0.7,True,0.25,True,0.51,True,0.0
+Siberia,70.5,76.39,309,7.1,True,0.61,True,0.25,False,0.52,False,0.0
+Siberia,70.5,80.89,306,8.1,True,0.68,True,0.0,True,0.41,True,0.0
+Siberia,70.5,85.38,238,9.3,False,0.72,False,0.25,True,0.41,True,0.0
+Siberia,70.5,89.87,118,13.5,False,0.4,False,0.0,True,0.23,True,0.0
+Arctic Ocean,72.0,63.1,98,6.4,True,0.64,True,0.0,True,0.4,True,0.0
+Arctic Ocean,72.0,67.96,188,5.3,True,0.61,True,0.75,True,0.44,True,0.0
+Arctic Ocean,72.0,72.81,256,6.3,True,0.44,True,0.25,True,0.41,True,0.0
+Siberia,72.0,77.67,290,7.7,True,0.36,True,0.0,True,0.34,True,0.0
+Siberia,72.0,82.52,245,9.0,True,0.37,True,0.0,True,0.25,True,0.0
+Siberia,72.0,87.37,156,11.9,True,0.35,True,0.0,True,0.28,True,0.0
+Siberia,72.0,92.23,69,19.0,True,0.22,True,0.0,False,0.34,False,0.0
+Siberia,72.0,97.08,45,21.1,False,0.44,False,0.0,False,0.77,False,0.0
+Arctic Ocean,73.5,63.38,176,4.0,True,0.69,True,1.0,True,0.45,True,0.0
+Arctic Ocean,73.5,68.66,324,4.7,True,0.45,True,0.25,True,0.43,True,0.0
+Arctic Ocean,73.5,73.94,396,7.0,True,0.34,True,0.0,True,0.3,True,0.0
+Arctic Ocean,73.5,79.22,323,7.7,True,0.37,True,0.25,True,0.22,True,0.0
+Siberia,73.5,84.5,220,10.3,True,0.28,True,0.0,True,0.11,True,0.0
+Siberia,73.5,89.78,75,16.6,True,0.1,True,0.0,True,0.23,True,0.0
+Arctic Ocean,75.0,52.16,26,6.8,False,,False,0.0,False,-0.03,False,0.0
+Arctic Ocean,75.0,57.96,138,5.8,True,0.29,True,0.25,True,0.18,True,0.0
+Arctic Ocean,75.0,63.75,328,5.8,True,0.43,True,0.0,True,0.21,True,0.0
+Arctic Ocean,75.0,69.55,544,7.0,True,0.37,True,0.25,True,0.2,True,0.0
+Arctic Ocean,75.0,75.34,517,7.7,True,0.37,True,0.0,True,0.21,True,0.25
+Arctic Ocean,75.0,81.14,376,8.7,True,0.37,True,0.0,True,0.2,True,0.0
+Arctic Ocean,75.0,86.93,173,12.4,True,0.21,True,0.25,True,0.12,True,0.0
+Arctic Ocean,75.0,92.73,69,18.5,False,0.16,False,0.0,False,0.3,False,0.0
+Arctic Ocean,76.5,51.4,115,6.7,False,0.1,False,0.0,False,0.27,False,0.0
+Arctic Ocean,76.5,57.83,238,7.0,True,0.29,True,0.0,True,0.09,True,0.0
+Arctic Ocean,76.5,64.25,473,7.8,True,0.32,True,0.0,True,0.07,True,0.0
+Arctic Ocean,76.5,70.68,573,8.1,True,0.37,True,0.0,True,0.1,True,0.0
+Arctic Ocean,76.5,77.11,523,8.7,True,0.38,True,0.0,True,0.09,True,0.0
+Arctic Ocean,76.5,83.53,283,10.6,True,0.27,True,0.0,True,0.11,True,0.0
+Arctic Ocean,76.5,89.96,112,15.0,True,0.28,True,0.0,True,0.26,True,0.0
+Arctic Ocean,76.5,96.38,36,18.3,False,0.22,False,0.0,False,0.4,False,0.0
+Arctic Ocean,78.0,43.29,64,5.1,False,0.51,False,0.0,False,0.69,False,0.0
+Arctic Ocean,78.0,50.5,154,7.4,False,0.25,False,0.0,True,0.34,True,0.0
+Arctic Ocean,78.0,57.72,261,8.7,True,0.22,True,0.0,True,0.04,True,0.0
+Arctic Ocean,78.0,64.93,424,9.6,True,0.33,True,0.0,True,-0.03,True,0.0
+Arctic Ocean,78.0,72.15,450,9.5,True,0.36,True,0.0,True,0.02,True,0.0
+Arctic Ocean,78.0,79.36,319,10.6,True,0.32,True,0.25,True,0.07,True,0.0
+Arctic Ocean,78.0,86.58,143,14.5,False,0.35,False,0.0,True,0.19,True,0.0
+Arctic Ocean,78.0,93.79,38,15.5,False,0.36,False,0.0,False,0.42,False,0.0
+Arctic Ocean,79.5,41.16,73,5.8,True,0.23,True,0.0,False,0.72,False,0.0
+Arctic Ocean,79.5,49.39,130,8.0,True,0.13,True,0.0,False,0.52,False,0.0
+Arctic Ocean,79.5,57.62,235,9.7,True,0.25,True,0.0,True,0.17,True,0.0
+Arctic Ocean,79.5,65.85,280,10.8,True,0.28,True,0.0,True,-0.01,True,0.0
+Arctic Ocean,79.5,74.08,237,10.5,True,0.37,True,0.25,True,0.01,True,0.0
+Arctic Ocean,79.5,82.31,130,13.7,True,0.35,True,0.0,True,0.2,True,0.0
+Arctic Ocean,79.5,90.54,51,14.0,False,0.59,False,0.0,False,0.65,False,0.0
+Arctic Ocean,81.0,38.35,52,7.8,True,0.14,True,0.0,False,0.47,False,0.0
+Arctic Ocean,81.0,47.94,85,9.3,True,0.11,True,0.0,False,0.43,False,0.0
+Arctic Ocean,81.0,57.53,123,10.8,True,0.13,True,0.0,False,0.27,False,0.0
+Arctic Ocean,81.0,67.12,140,10.2,True,0.29,True,0.0,False,0.16,False,0.0
+Arctic Ocean,81.0,76.71,126,12.8,True,0.38,True,0.0,False,0.18,False,0.0
+Arctic Ocean,81.0,86.3,69,11.6,True,0.47,True,0.0,False,0.24,False,0.0
+Arctic Ocean,82.5,45.97,48,11.0,True,0.06,True,0.0,True,0.15,True,0.25
+Arctic Ocean,82.5,57.46,67,11.1,True,0.21,True,0.0,True,0.14,True,0.0
+Arctic Ocean,82.5,68.95,99,10.3,True,0.33,True,0.0,False,0.18,False,0.0
+Arctic Ocean,82.5,80.44,69,9.1,True,0.45,True,0.0,True,0.22,True,0.0
+Arctic Ocean,82.5,91.94,42,8.5,True,0.52,True,0.0,True,0.26,True,0.0
+Arctic Ocean,84.0,71.75,62,9.5,True,0.41,True,0.0,True,0.14,True,0.0
+Arctic Ocean,84.0,86.1,51,8.7,True,0.44,True,0.0,True,0.19,True,0.0
+Arctic Ocean,85.5,76.47,44,12.8,True,0.45,True,0.0,True,0.21,True,0.0

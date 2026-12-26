@@ -136,12 +136,22 @@ def globe_numbers():
         n[f"{key}_places"] = str(q["places"])
         for ref in ("S", "ScS"):
             n[f"{key}_found_{ref}"], n[f"{key}_height_{ref}"] = str(q[ref]["found"]), f"{q[ref]['median_height']}" if q[ref]["found"] >= 5 else "\u2013"
+    mixed, speed = READ("test_moveout.json")["all"], READ("world_speed.json")
+    for key in ("early", "late"):
+        n |= {f"{key}{ref}": str(speed[key][ref]) for ref in ("S", "ScS")} | {f"{key}Places": str(speed[key]["places"])}
+    for ref in ("S", "ScS"):
+        n[f"mixed{ref}"], n[f"confirmed{ref}"] = f"{mixed[ref]['false_alarms']:.0f}", str(mixed[ref]["confirmed"])
+    for key, name in (("keptBand", "Red band, central Pacific"), ("keptCocos", "Cocos\u2013Caribbean"), ("keptSiberia", "Siberia")):
+        n[key] = question_pages.kept(name)
     edge, bins, theirs = READ("edge.json"), READ("avants_bins.json"), TABLE("traces_avants.csv")
     n["coastLevel"], n["interiorLevel"] = (f"{100 * edge['parts_level'][k]['median']:.0f}" for k in ("coast", "interior"))
     n["avantsFound"], n["avantsUsed"], n["avantsWaiting"] = str(len(theirs)), str(sum(r["used"] == "1" for r in theirs)), str(sum(q["waiting"] for q in bins.values()))
     n["avantsAgree"] = ("none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine")[sum(q["correlation_60_400_km"] >= 0.5 for q in bins.values())]
     model = READ("province.json")
     n["provinceLow"], n["provinceTall"] = f"{100 * model['top300_slow3.0_edge50']['level']:.0f}", f"{100 * model['top600_slow3.0_edge42']['level']:.0f} to {100 * model['top600_slow3.0_edge50']['level']:.0f}"
+    words = ("none", "one", "two", "three", "four", "five", "six", "seven", "eight", "all")
+    n["avantsTail"] = words[sum(q["newer_at_290_km"] <= q["newer_mixed_at_290_km"][2] for q in bins.values())]
+    n["avantsLeft"] = f"{max(q['newer_at_290_km'] - q['newer_mixed_at_290_km'][0] for q in bins.values()):.2f}"
     for k in "DGH":
         n[f"avants{k}Published"], n[f"avants{k}Same"], n[f"avants{k}Newer"] = (f"{bins[k][w]:.2f}" for w in ("published_at_290_km", "same_data_at_290_km", "newer_at_290_km"))
     return n
@@ -185,7 +195,7 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 | The same, ScS as reference | {n['q_south_ScS_true']} km | {n['q_north_ScS_true']} km | **{n['q_step_ScS']} km** |
 
 - **The width of the step is open.** A rise over {n['tiltedRange']} km fits the newer records. The paper gave less than about 100 km. [Test](figures/expanded/slope.png)
-- **The whole globe.** {n['globeUsed']} seismograms of {n['globeEvents']} earthquakes cover {n['globePlaces']} places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, beneath northern Japan, and beneath Siberia and the Arctic Ocean. Beneath the central Pacific it is weak. [Map](figures/world/heights.png)
+- **The whole globe.** {n['globeUsed']} seismograms of {n['globeEvents']} earthquakes cover {n['globePlaces']} places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, beneath northern Japan, and beneath Siberia and the Arctic Ocean. It is found at {n['earlyS']}% of the places where ScS comes early, that is, where the lowermost mantle is fast, and at {n['lateS']}% where it is slow. Beneath the slow central Pacific it is hardly ever found. [Map](figures/world/heights.png) \u00b7 [fast and slow places](figures/world/speed.png)
 
 ![Height of the reflector on the whole globe](figures/world/heights.png)
 
@@ -307,7 +317,7 @@ The measured height jumps within 1° of latitude in every case. The strong south
 
 **Comparison with earlier studies.** Beneath Alaska, [Young & Lay (1990)](https://doi.org/10.1029/JB095iB11p17385) placed the reflector 243 km above the core, close to the heights found here. Beneath the central Pacific, {AVANTS} found a strong reflector in the southwest of their region, {n['binDPublished']} and {n['binGPublished']} km above the core in their bins D and G. The new records do not confirm it. In stacks with PREM their models should appear at {n['binDSeen']} and {n['binGSeen']} km. The readings there that come at least 6 s after S average {n['binDLate']} and {n['binGLate']} of ScS, and nothing is left when the end of the S pulse is taken off ({n['binDClear']} and {n['binGClear']}, both within their errors of zero). The weak reflector of bin H does appear, at {n['binHNear']} km (expected: {n['binHSeen']} km). In all, {n['binNear']} of the nine bins have a peak within 30 km of the expected height; chance alone would give about {n['binChance']}.
 
-**Their own data give their result.** {n['avantsFound']} of their 442 seismograms could be identified. Processed here, they correlate with the published stacks at 0.5 or better in {n['avantsAgree']} of the nine bins. In bin G the peak at 290 km is {n['avantsGPublished']} of ScS in print, {n['avantsGSame']} with the same data, and {n['avantsGNewer']} with the newer earthquakes. So the difference comes from the small number of seismograms before 2002, not from the processing. [Figure and list of missing data](questions/2_avants_2006.md)
+**Their own data give their result.** {n['avantsFound']} of their 442 seismograms could be identified. Processed here, they correlate with the published stacks at 0.5 or better in {n['avantsAgree']} of the nine bins. In bin G the peak at 290 km is {n['avantsGPublished']} of ScS in print, {n['avantsGSame']} with the same data, and {n['avantsGNewer']} with the newer earthquakes. So the difference comes from the small number of seismograms before 2002, not from the processing. In the newer data most of this amplitude is the tail of S: in {n['avantsTail']} of the nine bins it stays when the reading times are mixed between seismograms, which destroys a reflection. [Figure, tests and list of missing data](questions/2_avants_2006.md)
 
 **The red band beneath the central Pacific is not a reflector.** In section P2\u2013P2\u2032 the image is red at all heights near 500 km. There S is broadened: between S and ScS the seismograms stay at {n['coastLevel']}% of S, against {n['interiorLevel']}% at neighboring paths. Those waves graze the edge of the Pacific low-velocity province. [Tests](questions/1_red_band.md)
 
@@ -325,6 +335,10 @@ With stations of all continents and earthquakes {n['globeDepth']} to 610 km deep
 **European stations are the best addition.** They record the deep earthquakes between Japan and the Sea of Okhotsk at the right distance, and the waves reflect beneath Siberia and the Arctic Ocean. The median height beneath Siberia is {n['siberia_height_S']} km (S) and {n['siberia_height_ScS']} km (ScS), at {n['siberia_found_S']} and {n['siberia_found_ScS']} of {n['siberia_places']} places. Earlier studies found about 290 km there ([Weber & Davis, 1990](https://doi.org/10.1111/j.1365-246X.1990.tb00544.x); [Gaherty & Lay, 1992](https://doi.org/10.1029/91JB02347)).
 
 ![Height of the reflector on the whole globe](figures/world/heights.png)
+
+**The reflector is found where the lowermost mantle is fast.** Where ScS comes at least 1 s earlier after S than in PREM, {n['earlyS']}% of the places have a reflector (S as reference). Where it comes at least 1 s late, it is {n['lateS']}%. A phase change that rises in cold mantle would do this. [Figure](figures/world/speed.png)
+
+**Few false alarms.** With wrong reading times, which destroy a reflection but keep the tail of S and the noise, only {n['mixedS']} (S) and {n['mixedScS']} (ScS) places pass the same rules. [Test](figures/world/moveout.png)
 
 *[Which stations see which earthquakes](questions/3_globe.md) \u00b7 [All worldwide figures](figures/world/README.md)*
 
@@ -372,7 +386,7 @@ $N$ is the number of seismograms that contribute at the point, and $N_{{\\max}}$
 
 For the newer and wider data sets, a seismogram counts only at points where the scattered wave arrives at most 3 s after a mirror reflection from the same depth. Otherwise, seismograms that reflect far away would blur the image.
 
-**Stacks for flat reflectors.** Seismograms with nearby reflection points are read at the time of a mirror reflection from each height and averaged, as in the double-array stacks of the paper. On the map of heights, a place needs 30 seismograms from at least three earthquakes. A reflector counts there only when 95% of the resamplings give the same height within 30 km, when the stack falls below 70% of its peak on both sides, and when the readings at least 6 s after S, with the end of the S pulse taken off, give the same height and at least half of the strength. Uncertainties are 95% ranges of random resamplings of the seismograms.
+**Stacks for flat reflectors.** Seismograms with nearby reflection points are read at the time of a mirror reflection from each height and averaged, as in the double-array stacks of the paper. On the map of heights, a place needs 30 seismograms from at least three earthquakes. A reflector counts there only when 95% of the resamplings give the same height within 30 km, when the stack falls below 70% of its peak on both sides, and when the readings at least 6 s after S, with the end of the S pulse taken off, give the same height and at least half of the strength. How often the tail of S or noise passes these rules is tested with mixed reading times ([test_moveout.py](programs/test_moveout.py), [figure](figures/world/moveout.png)): every seismogram is read at the delays that belong to another station of the same place. A reflection is lost, anything with a fixed delay stays. Then {n['mixedS']} (S as reference) and {n['mixedScS']} (ScS) of {n['globePlaces']} places pass, instead of {n['globeS']} and {n['globeScS']}. Uncertainties are 95% ranges of random resamplings of the seismograms.
 
 ## 3. Settings
 
@@ -576,7 +590,7 @@ def timeline(n, t):
              ("Seismograms of the expanded data set", ("seismograms, expanded",)), ("Step heights", ("step heights",)),
              ("Figures of the original data set", ("figures, original", "figures, comparison")), ("Figures of the same region, all records", ("figures, modern", "figures, modern, four models")), ("Figures of the expanded data set", ("figures, expanded", "figures, newer earthquakes")),
              ("Stations of other continents: download", ("download, world",)), ("Shallower earthquakes: download", ("download, 100-218 km",)),
-             ("Seismograms of the other continents and of the shallower earthquakes", ("seismograms, world", "seismograms, 100-218 km")), ("Worldwide figures", ("figures, world",)),
+             ("Seismograms of the other continents and of the shallower earthquakes", ("seismograms, world", "seismograms, 100-218 km")), ("Worldwide figures and their test", ("figures, world", "test of the moveout")),
              ("Test of the red band and data of Avants et al. (2006)", ("figures, edge", "figures, Avants", "synthetic seismograms, slow province")),
              ("Data supplements", ("supplement, original", "supplement, avants", "supplement, modern", "supplement, expanded", "supplement, world", "supplement, middle")), ("PDF files as pictures", ("pictures of PDF files",)))
     lines = []
@@ -872,11 +886,12 @@ def times(n):
     path = HERE.parent / "raw/waves/progress.json"
     down = json.loads(path.read_text()).get("total_seconds", down) if path.is_file() else down
     rate = 60 * wanted / down if down else 250.0
+    more = sum(use.get(k, zero)[0] for k in ("download, world", "download, 100-218 km"))      # the other continents and the shallower earthquakes
     process = use.get("seismograms, expanded", zero)
     path = HERE / "logs/rebuilds.csv"                      # the last complete run of rebuild.sh with all records on disk
     whole = [float(r["seconds"]) for r in csv.DictReader(open(path)) if r["first_step"] == "records" and r["outcome"] == "all steps finished"] if path.is_file() else []
     return dict(smallDownload="less than a minute", bigDownload=f"about {max(1, round(700 / rate))} min", bigProcess=f"about {max(1, round(700 * process[1] / wanted))} s on one CPU" if process[1] else "seconds",
-                image=f"about {max(1, round(use.get('figures, modern', zero)[0] / 60))} min", downloadAll=f"about {down / 3600:.0f} hours" if down else "hours", rest=f"about {round(whole[-1] / 60)} minutes" if whole else "less than an hour", rate=f"{rate:.0f}")
+                image=f"about {max(1, round(use.get('figures, modern', zero)[0] / 60))} min", downloadAll=f"about {(down + more) / 3600:.0f} hours" if down else "hours", rest=f"about {round(whole[-1] / 60)} minutes" if whole else "less than an hour", rate=f"{rate:.0f}")
 
 
 def macros(n, t):

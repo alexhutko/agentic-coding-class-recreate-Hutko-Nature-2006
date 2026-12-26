@@ -22,6 +22,11 @@ from style import HERE, INK, NEW, SOFT, STACK_COLORS, WIDTH, ccrs, cfeature, dis
 import figures_expanded as X
 import figures_region as R
 import migrate as M
+from matplotlib.colors import LinearSegmentedColormap
+
+# Blue: ScS early, fast. Red: ScS late, slow. The middle is gray, not white, so that it can be seen on a white map
+SPEED = LinearSegmentedColormap.from_list("speed", ["#173f8a", "#5b93d6", "#c4c4c0", "#e2855f", "#9e1f14"])
+SPEED_BINS = np.arange(-4.5, 5.6, 1.0)             # s: classes of the ScS-S time against PREM
 
 FLAT = ccrs.PlateCarree()
 GLOBE = ccrs.Robinson(central_longitude=-160)
@@ -157,9 +162,28 @@ def fig_coverage():
     save(fig, "world/coverage")
 
 
+def scs_against_prem():
+    """Observed ScS-S time minus that of PREM (s) for every seismogram. Negative: ScS comes early, so PREM is too slow above the core."""
+    rows, by = X.data(), {}
+    for k, r in enumerate(rows):
+        by.setdefault(r["depth"], []).append(k)
+    late, names = np.empty(len(rows)), list(by)
+    for depth, table in zip(names, M.tables(names)):
+        distance = np.array([rows[k]["distance"] for k in by[depth]])
+        late[by[depth]] = np.array([rows[k]["scs"] - rows[k]["s"] for k in by[depth]]) - np.interp(distance, M.REACH, table["scs"] - table["s"])
+    return late
+
+
 def fig_heights():
     """Height of the reflector above the core for the whole globe, with both reference phases."""
     table = X.heights_table("reflector_heights_world")
+    late = scs_against_prem()
+    for t in table:                                # one more column: the ScS-S time of the same seismograms
+        t["scs_minus_s_against_prem"] = round(float(np.median(late[X.nearby(t["lat"], t["lon"])])), 2)
+    with open(HERE / "data/reflector_heights_world.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, table[0].keys())
+        w.writeheader()
+        w.writerows(table)
     fig = plt.figure(figsize=(WIDTH, 7.3))
     for k, ref in enumerate(("ScS", "S")):
         ax = globe(fig, [0.04, (0.56, 0.095)[k], 0.95, 0.41], bool(k))
@@ -175,13 +199,47 @@ def fig_heights():
         regions.setdefault(t["region"], []).append(t)
     out = {}
     for name, part in sorted(regions.items(), key=lambda v: -len(v[1])):
-        line = dict(places=len(part), most_seismograms=max(t["seismograms"] for t in part), most_earthquakes=max(t["earthquakes"] for t in part))
+        near = np.unique(np.concatenate([X.nearby(t["lat"], t["lon"]) for t in part]))
+        line = dict(places=len(part), most_seismograms=max(t["seismograms"] for t in part), most_earthquakes=max(t["earthquakes"] for t in part), scs_minus_s_against_prem=round(float(np.median(late[near])), 1))
         for ref in ("ScS", "S"):
             h = [t[f"{ref}_height"] for t in part if t[f"{ref}_found"] is True]
             line[ref] = dict(found=len(h), median_height=round(float(np.median(h))) if h else None)
         out[name] = line
         print(f"  {name:28s}", line)
     (HERE / "data/world_regions.json").write_text(json.dumps(out, indent=1))
+
+
+def fig_speed():
+    """ScS-S time against PREM at every place, and how often a reflector is found where ScS is early or late."""
+    table = list(csv.DictReader(open(HERE / "data/reflector_heights_world.csv")))
+    late = np.array([float(t["scs_minus_s_against_prem"]) for t in table])
+    fig = plt.figure(figsize=(WIDTH, 2.75))
+    ax = globe(fig, [0.03, 0.18, 0.58, 0.78])
+    im = ax.scatter([float(t["lon"]) for t in table], [float(t["lat"]) for t in table], c=late, s=4.5, marker="s", lw=0, cmap=SPEED, vmin=-5, vmax=5, transform=FLAT, zorder=3)
+    panel(ax, "a", f"ScS\u2013S time against PREM at {len(table):,} places")
+    R.bars(fig, im, [0.17, 0.088, 0.3, 0.025], "Observed minus PREM (s)", extend="both")
+    ax = fig.add_axes([0.7, 0.2, 0.29, 0.7])
+    middle, out = (SPEED_BINS[:-1] + SPEED_BINS[1:]) / 2, []
+    for low, high in zip(SPEED_BINS[:-1], SPEED_BINS[1:]):
+        part = [t for t, x in zip(table, late) if low <= x < high]
+        out.append(dict(low=float(low), high=float(high), places=len(part), **{ref: sum(t[f"{ref}_found"] == "True" for t in part) for ref in ("S", "ScS")}))
+    use = [k for k, q in enumerate(out) if q["places"] >= 10]
+    for ref, color, mark in (("S", NEW, "o"), ("ScS", "#c22f1f", "s")):
+        ax.plot(middle[use], [100 * out[k][ref] / out[k]["places"] for k in use], "-", marker=mark, ms=4, color=color, lw=1.2, label=f"{ref} as reference")
+    for k in use:
+        ax.text(middle[k], 101, out[k]["places"], ha="center", va="bottom", fontsize=6.2, color=INK)
+    ax.set_ylim(0, 100)
+    ax.set_xlim(middle[use[0]] - 0.7, middle[use[-1]] + 0.7)
+    ax.axvline(0, color=SOFT, lw=0.5)
+    ax.set_xlabel("ScS\u2013S time minus PREM (s)")
+    ax.set_ylabel("Places with a reflector (%)")
+    ax.legend(loc="upper right")
+    panel(ax, "b", "Fast and slow places", dy=9)
+    save(fig, "world/speed")
+    share = lambda k: {ref: round(100 * sum(t[f"{ref}_found"] == "True" for t, x in zip(table, k) if x) / max(sum(k), 1)) for ref in ("S", "ScS")} | {"places": int(sum(k))}
+    out = dict(classes=out, early=share(late <= -1), between=share((late > -1) & (late < 1)), late=share(late >= 1))
+    print("  ", {k: v for k, v in out.items() if k != "classes"})
+    (HERE / "data/world_speed.json").write_text(json.dumps(out, indent=1))
 
 
 def covered():
@@ -337,7 +395,7 @@ def main():
     X.SETS[:] = ["expanded", "world"] + ["middle"] * (HERE / "data/traces_middle.csv").is_file()
     X.LATITUDES[:] = [-85.5, 85.5]
     X.CENTERS.update(CENTERS)
-    figures = {"map": fig_map, "coverage": fig_coverage, "heights": fig_heights, "stacks": fig_stacks, "sections": fig_sections}
+    figures = {"map": fig_map, "coverage": fig_coverage, "heights": fig_heights, "speed": fig_speed, "stacks": fig_stacks, "sections": fig_sections}
     for name in sys.argv[1:] or figures:
         figures[name]()
 

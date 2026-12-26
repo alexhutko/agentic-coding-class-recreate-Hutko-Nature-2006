@@ -1,33 +1,31 @@
+# The step in the D″ reflector beneath the Cocos plate, made again from public records
+
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-26 09:00 UTC · 2026-12-26 01:00 PST
+> **Status** · 2026-12-26 04:37 UTC · 2026-12-25 20:37 PST
 >
 > | | |
 > |---|---|
 > | **Done** | **Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. [Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) · [Results of version 1](version1/README.md) |
-> | **Running** | Large download: 66,700 of 66,700 earthquake-station pairs asked for, 51,993 received, about 1 h left |
-> | **Next** | Add these records to the maps, and test the red band beneath the central Pacific with waves from Vanuatu, which cross the same place in another direction |
+> | **Running** | Nothing |
+> | **Next** | The approved work is finished. What could follow: how wide the step is, and heights in the new regions corrected for the velocity in D″. [Handoff](HANDOFF.md) |
 > | **Time for a full run** | About 4 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md) |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $175.39 | $2,000 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 337.7 million, of which 327.4 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 7.25 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 14% · weekly 29% (whole account, read 2026-12-26 08:58 UTC) | |
-> | **CPUs in use now** | | 0.0 by this project, 2.1 by all of the user's programs | 48 for all of the user's programs |
-> | **CPU time** of finished runs | 2.0 CPU-hours | 78.0 CPU-hours | |
+> | **AI cost** at published prices | $43.92 | $126.67 | $2,000 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 242.7 million, of which 235.2 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.30 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 4% · weekly 20% (whole account, read 2026-12-26 04:36 UTC) | |
+> | **CPUs in use now** | | 0.0 by this project, 0.1 by all of the user's programs | 48 for all of the user's programs |
+> | **CPU time** of finished runs | 2.0 CPU-hours | 67.5 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
-> | **Disk** | 11.2 GB | 8.3 GB | 60 GB |
+> | **Disk** | 11.2 GB | 5.1 GB | 60 GB |
 >
 > **Questions that need the investigator:** none
 >
 > [Full status, with the results so far](STATUS.md) · [Limits](USAGE_CAP.txt)
 <!-- status end -->
-
-# The step in the D″ reflector beneath the Cocos plate, made again from public records
-
-
 
 Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The investigator can change them at any time.
 
@@ -51,7 +49,7 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 | The same, ScS as reference | 222 km | 295 km | **73 km** |
 
 - **The width of the step is open.** A rise over 100 to 600 km fits the newer records. The paper gave less than about 100 km. [Test](figures/expanded/slope.png)
-- **The whole globe.** 44,087 seismograms of 339 earthquakes cover 1,106 places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, beneath northern Japan, and beneath Siberia and the Arctic Ocean. Beneath the central Pacific it is weak. [Map](figures/world/heights.png)
+- **The whole globe.** 44,087 seismograms of 339 earthquakes cover 1,106 places. The reflector also shows from the Cocos plate to the Caribbean, from the North Pacific to Alaska, beneath northern Japan, and beneath Siberia and the Arctic Ocean. It is found at 62% of the places where ScS comes early, that is, where the lowermost mantle is fast, and at 16% where it is slow. Beneath the slow central Pacific it is hardly ever found. [Map](figures/world/heights.png) · [fast and slow places](figures/world/speed.png)
 
 ![Height of the reflector on the whole globe](figures/world/heights.png)
 
@@ -86,7 +84,7 @@ Limits for CPUs, memory, disk and AI cost: [USAGE_CAP.txt](USAGE_CAP.txt). The i
 
 **One new earthquake takes about half an hour, most of it waiting for the waves.** ScS has been recorded everywhere about 25 minutes after the origin time. The download then takes less than a minute for 20 stations and about 3 min for 700. Processing takes about 51 s on one CPU, and a new image with its figures about 4 min. Some stations send their records only hours or days later.
 
-The whole project: about 4 hours to download, then about 24 minutes for everything else. [Timeline](TIMELINE.md)
+The whole project: about 7 hours to download, then about 24 minutes for everything else. [Timeline](TIMELINE.md)
 
 ## Run it
 

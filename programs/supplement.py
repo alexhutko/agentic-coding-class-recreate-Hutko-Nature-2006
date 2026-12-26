@@ -208,7 +208,7 @@ def main():
                   "They have no page here, but their seismograms are used.")
     if name == "middle":
         count += " The arrival 20 s or more after ScS is sS, the wave reflected at the surface above the earthquake."
-    credit = ("Data: EarthScope, NCEDC, SCEDC and NRCan" + (" and the data centers of the other continents (see the page on the data)" if several else "") + "; earthquake locations: U.S. Geological Survey.")
+    credit = ("Data: EarthScope, NCEDC, SCEDC" + (", NRCan and the data centers of the other continents (see the page on the data)" if several else " and NRCan") + "; earthquake locations: U.S. Geological Survey.")
     # Page with the table and links to the pictures; a small set shows them too
     page_text = [f"# Data supplement: {WHAT[name]}", "", f"[All supplements](../README.md) \u00b7 [the same as one PDF](../data_{name}.pdf) \u00b7 [Landing page](../../README.md)", "",
                  f"**{count}** Each date opens the page of that earthquake.", "", EXPLAINED + " " + RECIPE, "", credit, "",
