@@ -39,8 +39,8 @@ NEW_FOLDERS = ("raw", "processed", "work", "references/papers", "github_copy/dat
 
 DONE = ("**Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. "
         "[Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) \u00b7 [Results of version 1](version1/README.md)")
-RUNNING = "Nothing"
-NEXT = "The approved work is finished. What could follow: how wide the step is, and heights in the new regions corrected for the velocity in D\u2033. [Handoff](HANDOFF.md)"
+RUNNING = "Four checks and additions asked for on December 25: records from stations outside North America (15 data centers), the sharp red and blue patches of one Pacific section, the central Pacific with only the data of Avants et al. (2006), and a picture version of every PDF"
+NEXT = "The map of reflector heights for the whole globe, then new pages, report and summary"
 QUESTIONS = []
 
 # US dollars per million tokens: new input, read from cache, written to cache, output.
