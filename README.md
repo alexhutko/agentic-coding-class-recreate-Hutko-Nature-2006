@@ -1,21 +1,21 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-26 06:03 UTC · 2026-12-25 22:03 PST
+> **Status** · 2026-12-26 06:10 UTC · 2026-12-25 22:10 PST
 >
 > | | |
 > |---|---|
 > | **Done** | **Version 2** (Claude, December 2026): the paper's data set recovered, all its figures made again, and the step confirmed with newer earthquakes and all of USArray. [Results](RESULTS.md). It replaces **version 1** (Codex, October 2026). [What changed](DIFFERENCES.md) · [Results of version 1](version1/README.md) |
-> | **Running** | Large download: 151 of 430 earthquake-station pairs asked for, 148 received, about 0 h left |
+> | **Running** | Large download: 16,527 of 30,474 earthquake-station pairs asked for, 11,155 received, about 2 h left; 1 other program of this project |
 > | **Next** | The map of reflector heights for the whole globe, then new pages, report and summary |
 > | **Time for a full run** | About 4 hours for the download of all records, then about 24 minutes for everything else. A new earthquake: about half an hour. [Timeline](TIMELINE.md) |
 >
 > | Used so far | Version 1 (Codex), fixed record | Version 2 (Claude), still counting | Limit |
 > |---|---|---|---|
-> | **AI cost** at published prices | $43.92 | $136.52 | $2,000 for Claude |
-> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 259.2 million, of which 251.2 million read again from cache | |
-> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.64 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 18% · weekly 22% (whole account, read 2026-12-26 06:03 UTC) | |
-> | **CPUs in use now** | | 0.2 by this project, 0.3 by all of the user's programs | 48 for all of the user's programs |
+> | **AI cost** at published prices | $43.92 | $138.72 | $2,000 for Claude |
+> | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 261.4 million, of which 253.2 million read again from cache | |
+> | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 5.78 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
+> | **AI account limits** used now | not recorded | 5-hour 21% · weekly 23% (whole account, read 2026-12-26 06:09 UTC) | |
+> | **CPUs in use now** | | 0.0 by this project, 1.0 by all of the user's programs | 48 for all of the user's programs |
 > | **CPU time** of finished runs | 2.0 CPU-hours | 67.5 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
 > | **Disk** | 11.2 GB | 6.1 GB | 60 GB |
