@@ -1,6 +1,6 @@
 <!-- status start -->
 > [!NOTE]
-> **Status** · 2026-12-27 08:00 UTC · 2026-12-27 00:00 PST
+> **Status** · 2026-12-27 08:10 UTC · 2026-12-27 00:10 PST
 >
 > | | |
 > |---|---|
@@ -14,7 +14,7 @@
 > | **AI cost** at published prices | $43.92 | $222.73 | $2,000 for Claude |
 > | **AI tokens** | 27.6 million, of which 26.6 million read again from cache | 450.2 million, of which 437.4 million read again from cache | |
 > | **AI working time** by reasoning level | medium (gpt-6-astra): 1.29 h<br>ultra (gpt-6-astra): 0.06 h<br>low (gpt-5.6-luna): 0.02 h | max (claude-opus-5-6): 9.27 h<br>xhigh (claude-opus-5-6): 0.42 h<br>medium (claude-haiku-5-5): 0.00 h | |
-> | **AI account limits** used now | not recorded | 5-hour 0% · weekly 37% (whole account, read 2026-12-27 07:35 UTC) | |
+> | **AI account limits** used now | not recorded | 5-hour 0% · weekly 0% (whole account, read 2026-12-27 08:07 UTC) | |
 > | **CPUs in use now** | | 0.0 by this project, 0.0 by all of the user's programs | 48 for all of the user's programs |
 > | **CPU time** of finished runs | 2.0 CPU-hours | 102.8 CPU-hours | |
 > | **Memory**, largest | 3.7 GB | 18.6 GB | 100 GB for all of the user's programs |
